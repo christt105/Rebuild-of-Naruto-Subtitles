@@ -59,11 +59,6 @@ In the Academy-days flashback, Lee is mocked as "Hot-Blooded" / "Hot-Blooded los
 
 Rechecked against the local archive on 2026-12-08. Official guide vol. 3, OCR p. 21, uses sangre ardiente for a Cloud ninja. No match for the nickname in Lee's flashback.
 
-### `{CHUNIN}` - Chūnin/Jōnin macron inconsistency
-The glossary's verified:false entry for "Chūnin"/"Jōnin" keeps the macron, and S01E01/S01E03 used it that way, but S01E09 (Christian-reviewed, 2026-09-22) dropped the macron to "Chunin"/"Jonin" throughout. S01E10 continues directly from S01E09's arc, so it follows S01E09's no-macron spelling for consistency with the immediately preceding episode, diverging from the glossary and from S01E01/S01E03. Only the first occurrence in S01E10 is tagged (cue 102); the word is too frequent to tag every instance. Needs a decision on which spelling is canonical, then a pass to unify S01E01/S01E03 (or S01E09/S01E10) to match. Checked 2026-09-24: Planeta doesn't use "Chunin"/"Jonin" as loanwords at all — it translates the rank as "grado medio" throughout (e.g. Naruto vol.4 pp.140-164). Interesting, but doesn't settle the macron question on its own since the loanword itself isn't used in the source.
-
-Rechecked against the local archive on 2026-12-08. Manga vols. 4 and 11 and official guide vol. 2, OCR p. 80, use grado medio, and manga vol. 10, OCR p. 161, uses ninja superior. The source translates the ranks. The open question concerns spelling within the project's existing Japanese rank vocabulary, so it remains open as a style decision.
-
 ### `{REINODIABLO}` - Realm of Devil's Beyond the Horizon
 Part of Jiraiya's self-introduction bravado: "The legendary ninja Jiraiya's... Realm of Devil's Beyond the Horizon... will now rage!" (S01E11, cue 713-714). Rendered "el Reino del Diablo Más Allá del Horizonte". The English itself reads as garbled/non-standard grammar (possibly a mangled fansub line); translated as literally as the English allows. Flagging for review rather than just terminology. Checked 2026-09-24 against the manga/guide OCR database: no hit.
 
