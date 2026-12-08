@@ -93,3 +93,67 @@ Jiraiya's lesson to Naruto about "the 'Shinobi's Three Taboos'" (alcohol, women,
 
 ### `{DARKNIN}` - the legendary "Dark Ninja" (S01E12)
 Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: "the legendary 'Dark Ninja'" (cue 837). Rendered "el legendario 'Ninja de las Tinieblas'". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.
+
+### `{VILLAARTESANOS}` - Village of Artisans (S02E04, cue 5)
+
+Rendered «Villa de los Artesanos» following the project's village naming convention. Neither the Spanish phrase nor «Takumi» with «villa» identified this place in the local Planeta OCR index.
+
+### `{JABALINACUERDA}` - Rope javelin (S02E04, cue 101)
+
+Rendered «jabalina con cuerda» for Matsuri's weapon. The local Planeta OCR search did not return this name.
+
+### `{CELESTIALES}` - Four Celestials (S02E04, cue 129)
+
+Rendered «Cuatro Celestiales». The local Planeta OCR index did not return this group.
+
+### `{ESCAMAINVERTIDA}` - Reverse Scale Position / Formation (S02E04, cues 257 and 499)
+
+Rendered «posición de la Escama Invertida» and «Formación de la Escama Invertida» for the location and technique respectively. The local Planeta OCR index did not return «escama invertida».
+
+### `{ESPADASKUJAKU}` - Flying Kujaku Double Edge Sword (S02E04, cue 271)
+
+Rendered «Espadas Voladoras de Doble Filo de Kujaku» and shortened where the source shortens it. The local Planeta OCR index did not identify this pair of swords under «espadas voladoras de doble filo» or «Kujaku».
+
+### `{HOZCICLON}` - Cyclone Scythe Jutsu (S02E04, cue 294)
+
+Rendered «Técnica de la Hoz del Ciclón». The local Planeta OCR search did not return «hoz del ciclón». The guide lists several comparable Temari techniques, including «Espirales guadaña». The source uses «Cyclone» here and «Wind Scythe» for the existing `{HOZVIENTO}` entry, so the two uses are tracked pending identification.
+
+### `{CORTEVIENTO}` - Wind Slash (S02E04, cue 295)
+
+Rendered «Corte de Viento» for Kujaku's counterattack. The local Planeta OCR index did not identify this move under «corte de viento». The similar «Filo del viento» is described as Baki's attack.
+
+### `{ESPADAOSCURA}` - Dragon Eye: Fang Release: Dark Sword (S02E04, cue 311)
+
+Rendered «Ojo del Dragón: Liberación del Colmillo: Espada Oscura», with the shorter name where the source shortens it. Local Planeta OCR hits for «ojo del dragón» did not describe this sword, and «espada oscura» with «colmillo» did not return a match.
+
+### `{DRAGONMARINO}` - Wind Style: Great Sea Dragon (S02E04, cue 379)
+
+Rendered «Técnica de viento: Gran Dragón Marino». The local Planeta OCR index did not confirm the name under «dragón marino».
+
+### `{INVERSIONVIENTO}` - Wind Reversal (S02E04, cue 385)
+
+Rendered «Inversión del Viento». The local Planeta OCR index did not return this name.
+
+### `{ARMADURAKUJAKU}` - Infinite Kujaku Armor (S02E04, cue 480)
+
+Rendered «Armadura Infinita de Kujaku». The local Planeta OCR results for «Kujaku» concerned other terms, and «armadura infinita» did not return a match.
+
+### `{VENDAVALKUJAKU}` - Kujaku Hurricane / Hurricane Formation (S02E04, cues 693 and 941)
+
+Rendered «Vendaval de Kujaku» and «Kujaku: Formación del Vendaval». The local Planeta OCR index did not confirm either under «vendaval de Kujaku», «torbellino de Kujaku» or «formación del vendaval».
+
+### `{VORTICEVIENTO}` - Vortex Wind (S02E04, cue 797)
+
+Rendered «Vórtice de Viento». The local Planeta OCR index did not identify Seimei's attack under «vórtice de viento» or «torbellino de viento».
+
+### `{PROYECTILESSOLIDOS}` - Solid Blanks (S02E04, cue 831)
+
+Rendered «Proyectiles Sólidos», interpreting the unusual English label as the name of Seimei's projectile attack. The local Planeta OCR search did not return this name.
+
+### `{LANZASHUKAKU}` - Ultimate Absolute Attack: Shukaku's Pike (S02E04, cues 951-952)
+
+Rendered «Ataque Absoluto Definitivo: Lanza de Shukaku». The local Planeta OCR index did not return the attack under «lanza de Shukaku», «ataque supremo» or the combination of «lanza» and «Shukaku».
+
+### `{JIRAIYAGALANTE}` - The Tale of Jiraiya the Gallant (S02E04, cue 1029)
+
+Rendered «El relato de Jiraiya el Galante». Jiraiya presents it as his own life story. The local Planeta OCR index did not return the title or epithet under «relato de Jiraiya el Galante» or «Jiraiya el Galante».
