@@ -1026,7 +1026,7 @@ Bueno... ¿quién es?
 
 233
 00:15:58,123 --> 00:15:59,875
-¡El Pervertido de Armario {CLOSET}!
+¡El Pervertido Cara Palo!
 
 234
 00:16:00,125 --> 00:16:01,126
@@ -1937,7 +1937,7 @@ No armes escándalo.
 
 439
 00:28:08,203 --> 00:28:10,664
-<i>¿Perdió el Pervertido de Armario?</i>
+<i>¿Perdió el Pervertido Cara Palo?</i>
 
 440
 00:28:12,607 --> 00:28:16,528
@@ -1946,7 +1946,7 @@ pervertido descarado?!</i>
 
 441
 00:28:25,214 --> 00:28:27,133
-Oye... pervertido de armario.
+Oye... pervertido cara palo.
 
 442
 00:28:29,082 --> 00:28:31,876
@@ -1972,15 +1972,17 @@ es débil.
 
 447
 00:28:54,941 --> 00:28:58,486
-Soy el Sabio Sapo del Monte Myoboku {MYOBOKU}, el inmortal...
+Soy Gama, el sapo inmortal
+del monte Myóboku...
 
 448
 00:28:58,528 --> 00:29:01,740
-también conocido como el Sabio Montaña Sapo.
+¡El Sapo de las Montañas,
+el ermitaño Gama-Sennin!
 
 449
 00:29:04,159 --> 00:29:05,910
-¿S-Sabio Montaña?
+¿E-Ermitaño?
 
 450
 00:29:06,244 --> 00:29:07,244
@@ -2391,7 +2393,7 @@ si me traes eso.
 
 543
 00:35:34,048 --> 00:35:36,259
-Este Sabio Montaña Sapo no miente.
+Este Gama-Sennin no miente.
 
 544
 00:35:36,284 --> 00:35:38,203
@@ -2644,12 +2646,12 @@ Así que esta es la fórmula de sellado.</i>
 
 602
 00:40:38,352 --> 00:40:42,231
-<i>Dos Sellos de los Cuatro Símbolos que forman
-un Sello de los Ocho Trigramas... {TRIGRAMAS}</i>
+<i>Dos Sellos de las Cuatro Marcas que forman
+un Sello de las Ocho Marcas...</i>
 
 603
 00:40:42,606 --> 00:40:44,275
-<i>Así que es un Estilo de Sellado de los Ocho Trigramas.</i>
+<i>Así que es el Sello de las Ocho Marcas.</i>
 
 604
 00:40:44,692 --> 00:40:48,112
@@ -3261,7 +3263,7 @@ al escabullirse de mí.
 
 743
 00:51:28,102 --> 00:51:29,312
-<i>¡Danza de la Luna Creciente! {DANZALUNA}</i>
+<i>¡Danza de las Tres Lunas!</i>
 
 744
 00:51:39,047 --> 00:51:40,231
@@ -5315,7 +5317,7 @@ Mejor me largo rápido.
 1213
 01:25:46,390 --> 01:25:50,769
 Hablo de ese libidinoso que
-se hace llamar Sabio Sapo o algo así.
+se hace llamar Gama-Sennin o algo así.
 
 1214
 01:25:50,944 --> 01:25:53,863

@@ -2767,7 +2767,7 @@ y a quien se confía la voluntad de la Hoja.
 
 629
 00:57:20,186 --> 00:57:22,522
-<i>¡Genjutsu: Técnica de la Oscuridad Infinita! {OSCURINF}</i>
+<i>¡Genjutsu: Portador de Oscuridad!</i>
 
 630
 00:57:30,530 --> 00:57:32,157
@@ -3106,7 +3106,7 @@ Tenemos que contenerlos aquí como sea.
 705
 01:07:32,548 --> 01:07:36,844
 <i>¡Arte ninja: Invocación,
-Técnica de Derribar la Casa! {DERRIBACASA}</i>
+Demolición de la Torre!</i>
 
 706
 01:07:49,356 --> 01:07:51,358
@@ -3984,7 +3984,7 @@ ya habría muerto hace tiempo.</i>
 
 908
 01:27:46,803 --> 01:27:49,806
-<i>¡Técnica ígnea: Bola de Fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 909
 01:27:58,147 --> 01:27:59,947
@@ -5726,8 +5726,8 @@ usar la arena como defensa!</i>
 
 1312
 02:03:41,122 --> 02:03:46,001
-- ¡U-zu-ma-ki... Combo Dos Mil de Naruto!
-- ¡U-zu-ma-ki... Combo Dos Mil de Naruto!
+- ¡U-zu-ma-ki... Dos Mil Golpes Encadenados!
+- ¡U-zu-ma-ki... Dos Mil Golpes Encadenados!
 
 1313
 02:03:59,890 --> 02:04:01,350
@@ -6499,7 +6499,7 @@ La técnica oculta de la Hoja...
 
 1490
 02:18:58,872 --> 02:19:00,790
-<i>¡Técnica de Destrucción Mental! {MENTEDEST}</i>
+<i>¡Técnica de la Confusión Mental!</i>
 
 1491
 02:19:05,503 --> 02:19:06,503
@@ -6829,7 +6829,7 @@ Volvemos.
 
 1565
 02:25:46,279 --> 02:25:48,573
-<i>¡Arte ninja: Red de Telaraña! {TELARANA}</i>
+<i>¡Arte ninja: Tela de Araña!</i>
 
 1566
 02:25:50,324 --> 02:25:53,006
@@ -7236,7 +7236,7 @@ Estás tan plana como una tabla de cortar.
 
 1658
 02:36:08,150 --> 02:36:10,986
-¡¿Qué has dicho?! ¡Pervertido de armario!
+¡¿Qué has dicho, pervertido en potencia?!
 
 1659
 02:36:12,321 --> 02:36:15,157
@@ -7279,8 +7279,8 @@ diciendo Orochimaru esto, Orochimaru lo otro!
 
 1668
 02:36:46,953 --> 02:36:50,563
-Cuando se trata de espiar,
-se me da genial la Técnica de Transparencia. {TRANSPAR}
+Para espiar, se me da genial
+la Técnica de Transparencia Oculta.
 
 1669
 02:36:51,947 --> 02:36:52,920
@@ -7292,7 +7292,7 @@ Ni siquiera quiero saber
 
 1671
 02:36:54,943 --> 02:36:56,254
-qué nivel de la Técnica de Transparencia
+qué nivel de la Técnica de Transparencia Oculta
 tienes...
 
 1672

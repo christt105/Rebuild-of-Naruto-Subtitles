@@ -18,11 +18,11 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S01E10 | Finals | La Final | Naruto | Fusionado | PR #27 — PR #31 |
 | S01E11 | Destruction | Destrucción | Naruto | Fusionado | PR #28 — PR #31 |
 | S01E12 | Reunions | Reencuentros | Naruto | Fusionado | PR #29 — PR #31 |
-| S01E13 | The Offer | La Oferta | Naruto | Pendiente |  |
-| S01E14 | Rift | Fisura | Naruto | Pendiente |  |
-| S01E15 | Sasuke Retrieval Squad | Escuadrón de Recuperación de Sasuke | Naruto | Pendiente |  |
-| S01E16 | Miscalculation | Error de Cálculo | Naruto | Pendiente |  |
-| S01E17 | Broken Bond | Vínculo Roto | Naruto | Pendiente |  |
+| S01E13 | The Offer | La Oferta | Naruto | Fusionado | PR #33, PR #42 |
+| S01E14 | Rift | Fisura | Naruto | Fusionado | PR #34, PR #42 |
+| S01E15 | Sasuke Retrieval Squad | Escuadrón de Recuperación de Sasuke | Naruto | Fusionado | PR #35, PR #42 |
+| S01E16 | Miscalculation | Error de Cálculo | Naruto | Fusionado | PR #37, PR #42 |
+| S01E17 | Broken Bond | Vínculo Roto | Naruto | Fusionado | PR #36, PR #42 |
 | S02E01 | Land of Rice Fields | El País del Arroz | Naruto Gaiden | Pendiente |  |
 | S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | Pendiente |  |
 | S02E03 | Curry of Life | El Curry de la Vida | Naruto Gaiden | Pendiente |  |

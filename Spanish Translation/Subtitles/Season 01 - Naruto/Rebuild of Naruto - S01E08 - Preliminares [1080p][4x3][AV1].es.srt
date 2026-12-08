@@ -3929,7 +3929,7 @@ que significa rojo.
 
 913
 01:06:06,754 --> 01:06:07,838
-<i>Píldoras de soldado, ¿eh...?</i>
+<i>Píldoras del soldado, ¿eh...?</i>
 
 914
 01:06:08,965 --> 01:06:09,966
@@ -3970,7 +3970,7 @@ Está usando unas píldoras raras.
 
 923
 01:06:33,322 --> 01:06:36,575
-Sí. Las píldoras alimenticias se consideran
+Sí. Las píldoras del soldado se consideran
 un tipo de herramienta ninja.
 
 924
@@ -4008,11 +4008,11 @@ el chakra en mis piernas</i>
 
 932
 01:07:09,984 --> 01:07:11,736
-<i>Técnica de Taijutsu Hombre-Bestia:</i> {KIBA}
+<i>¡Técnica animal:</i>
 
 933
 01:07:15,948 --> 01:07:17,658
-<i>Colmillos Cruzados</i>
+<i>Colmillos Cruzados!</i>
 
 934
 01:07:28,502 --> 01:07:31,130
