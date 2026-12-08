@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:50:00.571824+00:00",
+  "generated_at": "2026-12-08T21:50:08.004756+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -255,8 +255,8 @@
       "title_en": "Land of Rice Fields",
       "title_es": "El País del Arroz",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #39",
       "cue_count": 1365,
       "translated_count": 1340,
       "unresolved_tags": [
