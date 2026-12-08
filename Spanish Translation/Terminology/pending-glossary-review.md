@@ -98,3 +98,19 @@ Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p.
 Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
+
+### `{REYCARACOLAS}` - Conch King (S02E05, cue 485)
+
+Rendered «Rey de las Caracolas» for Kandachi's summon. Local Planeta OCR searches for «rey de las caracolas», «rey caracola» and «Kandachi» did not identify this creature.
+
+### `{LATICARACOLA}` - Conch Whip (S02E05, cue 487)
+
+Rendered «Arte ninja: Látigo de Caracola». The local Planeta OCR index did not return this move under «látigo de caracola».
+
+### `{LANZACARACOLA}` - Conch Spear (S02E05, cue 523)
+
+Rendered «Lanza de Caracola». The local Planeta OCR index did not return this move under «lanza de caracola».
+
+### `{PRISIONNIEBLA}` - Water Style Genjutsu: Mystic Fog Prison (S02E05, cue 577)
+
+Rendered «Genjutsu acuático: Prisión de Niebla Mística». The Planeta OCR results for the proposed name and «prisión de la niebla» did not identify Kandachi's genjutsu.
