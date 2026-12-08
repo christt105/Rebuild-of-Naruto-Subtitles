@@ -98,3 +98,19 @@ Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p.
 Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
+
+### `{MORIRSHINOBI}` - How a Shinobi Should Die (S03E02, cue 130)
+
+Rendered «Cómo debe morir un shinobi». This is the title read from Kakashi's book. Searches for «cómo debe morir un shinobi», «cómo debe morir un ninja» and «muerte de un ninja» in the local Planeta OCR index did not identify this book.
+
+### `{KAKASHIFRIO}` - Cold-Blooded Kakashi (S03E02, cue 217)
+
+Rendered «Kakashi el de Sangre Fría». The local Planeta OCR searches for «Kakashi» with «sangre fría» and «Kakashi el frío» did not verify this epithet.
+
+### `{KAKASHIAMIGOS}` - Friend-Killer Kakashi (S03E02, cue 857)
+
+Rendered «Kakashi, el que mata a sus amigos». Searches for «mataamigos», «mató a su amiga» and «asesino de sus amigos» with «Kakashi» did not establish an official equivalent in the local Planeta OCR index.
+
+### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
+
+Rendered «Derrumbe de Rocas». The local Planeta OCR index did not identify the Prajñá pair's attack under «derrumbe de rocas», «derrumbamiento de rocas» or «caída de rocas». The guide's «Destrucción de la Gruta» names a similar technique that causes a cave to collapse.
