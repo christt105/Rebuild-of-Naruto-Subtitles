@@ -37,8 +37,8 @@ while Jiraiya investigates Orochimaru and prepares to train Naruto.
 - S02E02-03: Team 8 searches for the bikochu with Naruto. Naruto then joins
   Team Guy against Raiga and the Kurosuki family at the Katabami mine.
 - S02E04-05: The Leaf helps the Sand rescue Matsuri. Sakura trains under
-  Tsunade, and Naruto leaves with Jiraiya after the mission in the village
-  of the Sugi.
+  Tsunade, and Naruto leaves with Jiraiya after helping free a village from
+  a group of former Rain ninja.
 
 ## Known ambiguity risks for this arc
 
