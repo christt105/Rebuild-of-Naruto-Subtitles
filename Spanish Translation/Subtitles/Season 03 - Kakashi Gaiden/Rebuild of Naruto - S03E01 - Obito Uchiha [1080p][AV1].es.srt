@@ -2819,7 +2819,7 @@ T-Tienes razón...
 
 663
 00:41:21,579 --> 00:41:25,251
-Desde hoy Kakashi es Jōnin, como yo.
+Desde hoy Kakashi es Jonin, como yo.
 
 664
 00:41:25,960 --> 00:41:28,045
@@ -2921,7 +2921,7 @@ Si no sirve para nada, solo estorba.
 
 687
 00:42:31,473 --> 00:42:35,227
-¡No me puedo creer que te hayan hecho Jōnin!
+¡No me puedo creer que te hayan hecho Jonin!
 
 688
 00:42:35,252 --> 00:42:37,004
@@ -4520,7 +4520,7 @@ desde el principio...
 1054
 01:08:37,094 --> 01:08:40,597
 ¡¿De qué sirve ser capitán?!
-¡¿De qué sirve ser Jōnin?!
+¡¿De qué sirve ser Jonin?!
 
 1055
 01:08:42,038 --> 01:08:45,541
@@ -4536,7 +4536,7 @@ no te hizo un regalo...
 
 1058
 01:08:54,342 --> 01:08:57,597
-por hacerte Jōnin, Kakashi.
+por hacerte Jonin, Kakashi.
 
 1059
 01:09:01,367 --> 01:09:04,453
@@ -4564,7 +4564,7 @@ Diga lo que diga la villa...
 
 1065
 01:09:34,534 --> 01:09:37,454
-eres... un gran Jōnin.
+eres... un gran Jonin.
 
 1066
 01:09:38,153 --> 01:09:41,323
