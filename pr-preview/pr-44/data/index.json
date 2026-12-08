@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:11:18.964434+00:00",
+  "generated_at": "2026-12-08T22:11:30.315432+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -296,8 +296,8 @@
       "title_en": "Departure",
       "title_es": "La Partida",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #44",
       "cue_count": 725,
       "translated_count": 718,
       "unresolved_tags": [
