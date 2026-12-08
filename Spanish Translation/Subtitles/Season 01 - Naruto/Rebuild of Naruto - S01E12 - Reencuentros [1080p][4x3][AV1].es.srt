@@ -1543,7 +1543,7 @@ de lo increíble que soy, ¿eh?
 
 352
 00:27:18,205 --> 00:27:20,749
-¡Ser el Sabio Sapo es solo un disfraz! {MYOBOKU}
+¡Lo de Gama-Sennin es solo un disfraz!
 
 353
 00:27:21,781 --> 00:27:25,243
@@ -1555,8 +1555,8 @@ de lo increíble que soy, ¿eh?
 
 355
 00:27:30,065 --> 00:27:31,733
-Soy el Apuesto Sabio Sapo
-de Cabellera Blanca,
+Soy Gama-Sennin,
+apuesto y de pelo blanco,
 
 356
 00:27:31,758 --> 00:27:35,545
@@ -2375,8 +2375,8 @@ Qué pena, Itachi... Kisame.
 
 544
 00:42:25,636 --> 00:42:29,389
-He invocado el esófago
-del gran sapo del monte Myoboku.
+He invocado el esófago de Iwagama,
+el gran sapo de la roca del monte Myóboku.
 
 545
 00:42:30,089 --> 00:42:32,299
@@ -2384,7 +2384,7 @@ De todos modos, sois criminales buscados.
 
 546
 00:42:32,481 --> 00:42:35,609
-Os daré de comer al Sapo de Piedra sin más. {SAPOROCA}
+Os daré de comer a Iwagama sin más.
 
 547
 00:42:37,728 --> 00:42:41,356
@@ -2486,8 +2486,8 @@ Es negro...
 
 570
 00:44:18,685 --> 00:44:22,606
-<i>Al Sapo de Piedra Lanzallamas
-le quemaron un agujero en la garganta...</i>
+<i>¡Le han quemado el esófago a Iwagama,
+y eso que escupe fuego...!</i>
 
 571
 00:44:26,789 --> 00:44:27,789

@@ -266,7 +266,7 @@ a tu sustituto.
 63
 00:05:53,978 --> 00:05:57,148
 ¡Posee un poder equiparable
-a tu Sello Maldito de la Tierra! {E16SELLOS}
+a tu Sello Maldito de la Tierra!
 
 64
 00:05:57,753 --> 00:05:59,922
@@ -733,7 +733,7 @@ esto rápido y bien!
 
 170
 00:17:55,741 --> 00:17:56,909
-<i>¡Ráfaga de Puños Múltiples!</i> {E16RAFAGAS}
+<i>¡Golpes Encadenados!</i>
 
 171
 00:18:03,123 --> 00:18:04,416
@@ -1512,7 +1512,7 @@ Vamos.
 
 350
 00:31:34,353 --> 00:31:35,187
-<i>¡Ráfaga de Puños Múltiples!</i>
+<i>¡Golpes Encadenados!</i>
 
 351
 00:31:39,606 --> 00:31:40,690
@@ -1552,7 +1552,7 @@ Así, ¿ves?
 
 359
 00:32:11,471 --> 00:32:12,472
-<i>¡Ráfaga de Patadas Múltiples!</i>
+<i>¡Patadas Encadenadas!</i>
 
 360
 00:32:18,436 --> 00:32:21,272
@@ -1685,7 +1685,7 @@ que hayas tenido que morderme.</i>
 
 389
 00:35:05,937 --> 00:35:06,813
-<i>¡Colmillos Cruzados del Lobo!</i> {E16LOBO}
+<i>¡Colmillos del Lobo!</i>
 
 390
 00:35:21,118 --> 00:35:22,119
@@ -1697,7 +1697,7 @@ que hayas tenido que morderme.</i>
 
 392
 00:35:25,248 --> 00:35:26,833
-¡Es Marcaje Dinámico! {E16INUZUKA}
+¡Es Marcaje Dinámico!
 
 393
 00:35:28,167 --> 00:35:30,044
@@ -1709,11 +1709,12 @@ que hayas tenido que morderme.</i>
 
 395
 00:35:34,799 --> 00:35:36,884
-<i>¡Estilo Inuzuka: Combo de Transformación Hombre-Bestia!</i>
+<i>¡Estilo Inuzuka: Transformación
+Combinada Hombre-Bestia!</i>
 
 396
 00:35:47,812 --> 00:35:48,938
-<i>¡Lobo de Dos Cabezas!</i>
+<i>¡Lobo Bicéfalo!</i>
 
 397
 00:35:59,365 --> 00:36:00,658
@@ -1748,7 +1749,7 @@ que no para de babear.
 
 404
 00:36:19,093 --> 00:36:20,261
-<i>¡Colmillos Cruzados del Lobo!</i>
+<i>¡Colmillos del Lobo!</i>
 
 405
 00:36:40,315 --> 00:36:41,917
@@ -1756,8 +1757,8 @@ que no para de babear.
 
 406
 00:36:42,491 --> 00:36:44,827
-<i>La velocidad de rotación de los Colmillos
-Cruzados del Lobo es demasiado alta.</i>
+<i>Los Colmillos del Lobo giran
+a demasiada velocidad.</i>
 
 407
 00:36:45,036 --> 00:36:49,040
@@ -1811,7 +1812,7 @@ La verdadera batalla empieza ahora.
 418
 00:37:41,884 --> 00:37:43,511
 <i>Un disparo más de
-Colmillos Cruzados del Lobo.</i>
+Colmillos del Lobo.</i>
 
 419
 00:37:44,178 --> 00:37:45,680
@@ -1823,7 +1824,7 @@ Colmillos Cruzados del Lobo.</i>
 
 421
 00:37:51,018 --> 00:37:51,852
-<i>¡Colmillos Cruzados del Lobo!</i>
+<i>¡Colmillos del Lobo!</i>
 
 422
 00:37:58,192 --> 00:37:59,402
@@ -2200,7 +2201,7 @@ lo haremos juntos.
 
 506
 00:45:04,243 --> 00:45:05,744
-<i>¡Danza del Sauce!</i> {E16DANZAS}
+<i>¡Danza de los Sauces!</i>
 
 507
 00:45:38,902 --> 00:45:39,695
@@ -2246,7 +2247,7 @@ Mis huesos más densos son duros como el acero.
 
 517
 00:47:32,140 --> 00:47:34,768
-Poseo cinco Danzas.
+Poseo cinco danzas.
 
 518
 00:47:37,604 --> 00:47:42,150
@@ -2263,7 +2264,7 @@ Permíteme demostrártelo...
 
 521
 00:47:49,867 --> 00:47:52,077
-La Danza de la Camelia.
+La Danza de las Camelias.
 
 522
 00:47:54,413 --> 00:47:55,247
@@ -2444,7 +2445,7 @@ esta canción y haya vivido.
 
 562
 00:51:23,246 --> 00:51:26,958
-<i>¡Flauta Demoníaca: Cadenas de Sonido Fantasma!</i> {E16FLAUTA}
+<i>¡Rebelión Infernal!</i>
 
 563
 00:51:41,306 --> 00:51:42,766
@@ -2473,7 +2474,7 @@ tras determinar</i>
 
 569
 00:52:39,222 --> 00:52:40,973
-<i>que estos Fantasmas de Chakra
+<i>que estos espíritus de chakra
 son peligrosos...</i>
 
 570
@@ -2927,7 +2928,7 @@ tendré que abrirme paso a la fuerza.</i>
 670
 01:00:18,793 --> 01:00:21,879
 <i>No pensé que tendría que usar
-el Estado 2 en un sitio como este...</i>
+la fase 2 en un sitio como este...</i>
 
 671
 01:00:22,880 --> 01:00:24,090
@@ -3015,7 +3016,7 @@ esa fuerza me va a ganar!</i>
 
 690
 01:01:38,242 --> 01:01:40,828
-<i>¡Flauta Demoníaca: Cadenas de Fantasía!</i>
+<i>¡Flauta Diabólica: Diapasón de Ilusiones!</i>
 
 691
 01:01:47,453 --> 01:01:48,413
@@ -3035,7 +3036,7 @@ esa fuerza me va a ganar!</i>
 
 695
 01:02:38,296 --> 01:02:39,714
-<i>Estando en el Estado 2,</i>
+<i>Estando en la fase 2,</i>
 
 696
 01:02:39,839 --> 01:02:42,550
@@ -3325,11 +3326,11 @@ Muere.
 
 761
 01:08:38,989 --> 01:08:40,282
-El rejuvenecido... {E16LEE}
+He renacido...
 
 762
 01:08:41,700 --> 01:08:44,078
-Apuesto Diablo de la Hoja...
+¡La Bella y Joven Bestia de la Hoja!
 
 763
 01:08:51,335 --> 01:08:52,628
@@ -3646,7 +3647,7 @@ Dándotelas de guay... Qué irritante...
 
 836
 01:15:26,063 --> 01:15:28,398
-<i>¡Puño Borracho!</i> {E16BORRACHO}
+<i>¡Boxeo Borracho!</i>
 
 837
 01:15:30,025 --> 01:15:34,988
@@ -3692,7 +3693,7 @@ En plena juventud...
 
 847
 01:16:33,797 --> 01:16:35,090
-<i>¡Danza de la Camelia!</i>
+<i>¡Danza de las Camelias!</i>
 
 848
 01:16:41,597 --> 01:16:42,598
@@ -3826,7 +3827,7 @@ Pero para mí, esa cifra no es fija.
 
 878
 01:20:10,003 --> 01:20:11,380
-<i>¡Danza del Alerce!</i>
+<i>¡Danza de los Pinos!</i>
 
 879
 01:20:31,243 --> 01:20:32,452
@@ -4010,7 +4011,7 @@ Shinobi...
 
 921
 01:24:24,893 --> 01:24:26,061
-<i>¡Balas Perforadoras de Diez Dedos!</i>
+<i>¡Falanges Perforadoras!</i>
 
 922
 01:24:40,776 --> 01:24:43,570
@@ -4153,7 +4154,7 @@ con el sonido de su flauta.
 
 953
 01:26:45,366 --> 01:26:47,255
-<i>¡Técnica de la Hoz Ciclón!</i> {E16HOZ}
+<i>¡Técnica de las Grandes Espirales Guadaña!</i>
 
 954
 01:26:57,629 --> 01:26:59,505
@@ -4240,7 +4241,7 @@ no te acerques sin cuidado...
 
 973
 01:28:47,155 --> 01:28:48,364
-¡a la Hormiga Negra!
+¡a Kuroari!
 
 974
 01:28:53,745 --> 01:28:55,830
@@ -4322,8 +4323,8 @@ después de que se burlen así de nosotros.
 
 991
 01:30:26,003 --> 01:30:28,798
-La Hormiga Negra no es un mecanismo
-para atacar.
+Kuroari no es una marioneta
+de ataque.
 
 992
 01:30:29,090 --> 01:30:31,509
@@ -4331,8 +4332,8 @@ Principalmente, sirve solo para capturar.
 
 993
 01:30:32,385 --> 01:30:37,223
-Y... Cuervo emparejado
-con la Hormiga Negra es exclusivamente para atacar.
+Y Karasu, junto a Kuroari,
+se usa solo para atacar.
 
 994
 01:30:37,932 --> 01:30:43,229
@@ -4340,7 +4341,7 @@ con la Hormiga Negra es exclusivamente para atacar.
 
 995
 01:30:56,784 --> 01:30:59,454
-<i>¡Técnica Secreta Negra: Doncella de Hierro!</i> {E16KANKURO}
+<i>¡Golpe Negro del Mecanismo Secreto!</i>
 
 996
 01:31:13,426 --> 01:31:15,261
@@ -4371,7 +4372,7 @@ para que llegue el sonido de su flauta...
 
 1002
 01:31:36,132 --> 01:31:39,885
-<i>¡Invocación: Danza de las Cuchillas!</i>
+<i>¡Invocación: Danza Cortante!</i>
 
 1003
 01:31:42,656 --> 01:31:43,336
@@ -4467,7 +4468,7 @@ como indica tu nombre, ¿eh...?
 
 1025
 01:34:09,977 --> 01:34:10,936
-<i>¡Balas Perforadoras de Diez Dedos!</i>
+<i>¡Falanges Perforadoras!</i>
 
 1026
 01:34:17,443 --> 01:34:18,736
@@ -4499,7 +4500,7 @@ cargando con arena pesada</i>
 
 1032
 01:34:40,383 --> 01:34:41,717
-<i>Lluvia de Arena...</i> {E16ARENA}
+<i>Lluvia de Arena...</i>
 
 1033
 01:34:43,010 --> 01:34:44,303
@@ -4592,7 +4593,7 @@ en tu arena.
 
 1054
 01:36:16,854 --> 01:36:19,356
-<i>¡Maremoto de Arena!</i>
+<i>¡Inmensidad de Arenas Movedizas!</i>
 
 1055
 01:36:49,386 --> 01:36:51,472
@@ -4601,7 +4602,7 @@ el propio terreno...</i>
 
 1056
 01:37:03,818 --> 01:37:05,694
-<i>¡Gran Funeral del Desierto!</i>
+<i>¡Réquiem del Desierto!</i>
 
 1057
 01:37:14,954 --> 01:37:16,914
@@ -4893,11 +4894,11 @@ Tú primero, Gaara.
 
 1124
 01:44:04,613 --> 01:44:06,573
-<i>Danza de la Clemátide...</i>
+<i>Danza de las Clemátides...</i>
 
 1125
 01:44:06,865 --> 01:44:07,699
-<i>¡Vid!</i>
+<i>¡Sarmiento!</i>
 
 1126
 01:44:15,791 --> 01:44:16,750
@@ -5032,7 +5033,7 @@ ni un dedo...
 
 1156
 01:47:15,345 --> 01:47:16,972
-<i>¡del Helecho Joven!</i>
+<i>¡de los Helechos!</i>
 
 1157
 01:47:35,449 --> 01:47:36,992

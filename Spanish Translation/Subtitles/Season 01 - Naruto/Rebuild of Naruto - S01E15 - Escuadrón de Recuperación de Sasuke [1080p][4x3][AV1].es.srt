@@ -13,7 +13,7 @@ Vas a tener que morir una vez.
 
 4
 00:00:15,687 --> 00:00:18,607
-Píldoras del Despertar Mental. {PILDORAS}
+Píldoras del Despertar del Alma.
 Tómalas, por favor.
 
 5
@@ -49,12 +49,12 @@ Estoy en vuestras manos...
 
 12
 00:01:00,166 --> 00:01:02,303
-- <i>¡Formación de las Cuatro Brumas Negras!</i> {NIEBLAS}
-- <i>¡Formación de las Cuatro Brumas Negras!</i>
+- <i>¡Cuádruple Barrera de Niebla Negra!</i>
+- <i>¡Cuádruple Barrera de Niebla Negra!</i>
 
 13
 00:01:03,229 --> 00:01:04,634
-<i>¡Sello Negro!</i>
+<i>¡Sello Oscuro!</i>
 
 14
 00:01:07,445 --> 00:01:09,155
@@ -698,7 +698,7 @@ No hay más remedio.
 
 161
 00:13:19,322 --> 00:13:22,492
-Combatir en Estado 2 {ESTADO2}
+Combatir en la fase 2
 agota el cuerpo drásticamente.
 
 162
@@ -1018,7 +1018,7 @@ antes de que se me acabe todo el chakra!
 
 235
 00:20:27,929 --> 00:20:29,097
-<i>¡Las píldoras de comida!</i>
+<i>¡Las píldoras del soldado!</i>
 
 236
 00:20:43,700 --> 00:20:45,869
@@ -1450,7 +1450,7 @@ de frente ahora mismo!
 
 333
 00:29:50,872 --> 00:29:53,249
-<i>¡Arte Ninja de Tierra: Esfera de Tumbas!</i> {ESFTUMBAS}
+<i>¡Técnica terrestre: Bola Túmulo!</i>
 
 334
 00:29:53,374 --> 00:29:54,501
@@ -1545,7 +1545,7 @@ Choji... tú...
 355
 00:31:24,882 --> 00:31:27,802
 Shikamaru...
-Toma estas píldoras de comida para todos...
+Toma estas píldoras del soldado para todos...
 
 356
 00:31:29,014 --> 00:31:31,308
@@ -1579,8 +1579,8 @@ salirme con la vuestra.
 
 363
 00:31:55,865 --> 00:31:58,868
-<i>¿Las Píldoras Tricolores? {TRICOLOR}
-Esas no son píldoras de comida.</i>
+<i>¿Las píldoras de tres colores?
+Esas no son píldoras del soldado.</i>
 
 364
 00:31:59,375 --> 00:32:00,293
@@ -1711,7 +1711,7 @@ secretas definitivas del clan Akimichi...
 
 394
 00:34:27,774 --> 00:34:30,902
-Son las Píldoras Tricolores:
+Son las píldoras de tres colores:
 verde, amarilla y roja.
 
 395
@@ -1784,7 +1784,7 @@ de rotación y destrucción</i>
 
 410
 00:36:35,661 --> 00:36:37,301
-<i>¡Palma Aplastante!</i> {PALMAPLAST}
+<i>¡Palmas Abiertas!</i>
 
 411
 00:36:48,340 --> 00:36:49,578
@@ -1985,7 +1985,7 @@ de ser un plato principal...
 457
 00:41:08,632 --> 00:41:11,010
 No puedo creer que haya tenido que pasar
-al Estado 2
+a la fase 2
 
 458
 00:41:11,061 --> 00:41:13,814
@@ -1993,7 +1993,7 @@ para un oponente como este...
 
 459
 00:41:17,936 --> 00:41:19,604
-<i>Palma Aplastante</i>
+<i>¡Bofetada Ascendente!</i>
 
 460
 00:41:39,580 --> 00:41:42,124
@@ -2005,7 +2005,7 @@ Ahora que se ha llegado a esto, se acabó.
 
 462
 00:41:45,722 --> 00:41:49,726
-En el Estado 2, puedo sacar diez veces
+En la fase 2, puedo sacar diez veces
 más poder que antes.
 
 463
@@ -2095,7 +2095,7 @@ Ojalá ya se hubiera cambiado conmigo...
 483
 00:43:41,087 --> 00:43:44,716
 Necesito mucho chakra
-para el Estado 2.
+para la fase 2.
 
 484
 00:43:45,122 --> 00:43:48,917
@@ -2383,7 +2383,7 @@ es demasiado tarde!
 
 549
 00:49:00,969 --> 00:49:02,002
-<i>¡Palma Aplastante!</i>
+<i>¡Golpe de Presión!</i>
 
 550
 00:49:28,173 --> 00:49:30,384
@@ -2395,7 +2395,7 @@ Pero...
 
 552
 00:49:34,023 --> 00:49:35,525
-<i>¡Golpe de Roca!</i>
+<i>¡Puño de Roca!</i>
 
 553
 00:49:38,332 --> 00:49:39,333
@@ -2626,7 +2626,7 @@ Je, ya veo.
 
 606
 00:56:34,430 --> 00:56:35,746
-<i>Arte ninja: Red de Telaraña</i> {TELARANA}
+<i>Arte ninja: Tela de Araña</i>
 
 607
 00:56:43,576 --> 00:56:45,570
@@ -2634,7 +2634,7 @@ Je, ya veo.
 
 608
 00:56:51,840 --> 00:56:53,308
-<i>Arte ninja: Telaraña en Espiral</i> {TELESPIRAL}
+<i>Arte ninja: Apertura de la Telaraña</i>
 
 609
 00:56:58,341 --> 00:56:59,180
@@ -2754,7 +2754,7 @@ El nivel de este jutsu es increíble.</i>
 
 636
 00:59:38,501 --> 00:59:40,147
-<i>Arte ninja: Oro Pegajoso de Araña</i> {OROARANA}
+<i>Arte ninja: Adherente Dorado de la Araña</i>
 
 637
 00:59:41,973 --> 00:59:44,361
@@ -3064,7 +3064,7 @@ pero ya estoy harto de ti.
 
 707
 01:06:52,309 --> 01:06:53,736
-<i>Arte ninja: Oro Pegajoso de Araña</i>
+<i>Arte ninja: Adherente Dorado de la Araña</i>
 
 708
 01:07:09,451 --> 01:07:10,081
@@ -3169,7 +3169,7 @@ no solo de tu boca.
 
 732
 01:09:35,764 --> 01:09:37,231
-Hilo de Araña de Estilo Goma... {GOMA}
+El Adherente Dorado de la Araña...
 
 733
 01:09:37,805 --> 01:09:41,027
@@ -3197,7 +3197,7 @@ Ahora tiene sentido...</i>
 
 738
 01:10:08,380 --> 01:10:10,226
-<i>La Red de Telaraña no funcionará
+<i>La Tela de Araña no funcionará
 con él de cerca.</i>
 
 739

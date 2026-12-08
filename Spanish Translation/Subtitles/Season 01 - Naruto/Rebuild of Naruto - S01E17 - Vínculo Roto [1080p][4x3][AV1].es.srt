@@ -495,7 +495,7 @@ donde trabaja Padre, ¿verdad?
 116
 00:13:40,986 --> 00:13:44,406
 Sí... El cuartel
-de la Policía de la Hoja. {E17POLICIA}
+del Cuerpo de Policía de la Hoja.
 
 117
 00:13:44,897 --> 00:13:47,066
@@ -1061,7 +1061,7 @@ quiero preguntaros algo más...
 243
 00:22:41,935 --> 00:22:47,732
 Se trata de Shisui Uchiha, que se suicidó
-arrojándose al río Nakano... {E17NAKANO}
+arrojándose al río Nakanogawa...
 
 244
 00:22:48,617 --> 00:22:49,618
@@ -1427,8 +1427,7 @@ de la clase, así que...
 
 324
 00:28:59,571 --> 00:29:01,983
-<i>¡Técnica ígnea: Bola de
-fuego!</i> {E17BOLAFUEGO}
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 325
 00:29:08,121 --> 00:29:09,122
@@ -1480,7 +1479,7 @@ de sus expectativas!</i>
 
 336
 00:29:41,112 --> 00:29:43,281
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 337
 00:29:50,211 --> 00:29:52,400
@@ -1512,11 +1511,11 @@ que controla el fuego.</i>
 
 343
 00:30:18,900 --> 00:30:20,860
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 344
 00:30:28,993 --> 00:30:30,870
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 345
 00:30:40,004 --> 00:30:41,089
@@ -1524,7 +1523,7 @@ que controla el fuego.</i>
 
 346
 00:30:43,007 --> 00:30:45,051
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 347
 00:30:50,436 --> 00:30:51,312
@@ -1568,7 +1567,7 @@ Vale...
 
 357
 00:31:26,050 --> 00:31:28,011
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 358
 00:31:39,212 --> 00:31:44,175
@@ -1577,7 +1576,7 @@ Vale...
 
 359
 00:31:46,121 --> 00:31:48,331
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 360
 00:31:59,125 --> 00:31:59,792
@@ -1623,7 +1622,7 @@ Así que quiero que lo veas.
 
 370
 00:32:41,427 --> 00:32:43,804
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 371
 00:33:15,159 --> 00:33:17,582
@@ -2983,7 +2982,7 @@ romperte todos los huesos!
 
 681
 01:05:13,762 --> 01:05:16,139
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 682
 01:05:59,414 --> 01:06:03,001
@@ -3385,7 +3384,7 @@ algún tipo de poder especial.</i>
 
 773
 01:18:01,556 --> 01:18:03,724
-<i>¡Técnica ígnea: Bola de fuego!</i>
+<i>¡Técnica ígnea: Gran bola de fuego!</i>
 
 774
 01:18:22,281 --> 01:18:24,283
@@ -3489,7 +3488,7 @@ este lugar...
 
 798
 01:23:25,834 --> 01:23:28,420
-se llama el Valle del Fin? {E17VALLE}
+se llama el Valle del Final?
 
 799
 01:23:31,090 --> 01:23:37,012
@@ -3576,7 +3575,7 @@ Debes de haber luchado desesperadamente.
 
 818
 01:30:56,169 --> 01:30:57,629
-El Valle del Fin...
+El Valle del Final...
 
 819
 01:30:58,352 --> 01:31:01,522

@@ -2941,7 +2941,7 @@ de bobo?! ¿Me está subestimando?</i>
 658
 00:57:24,566 --> 00:57:26,025
 <i>¡Arte ninja:
-Técnica de la Hoz de Viento! {HOZVIENTO}</i>
+Espirales Guadaña!</i>
 
 659
 00:57:39,122 --> 00:57:44,127

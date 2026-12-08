@@ -4918,11 +4918,11 @@ su miedo a la sangre,</i>
 
 1127
 01:40:42,119 --> 01:40:43,787
-<i>¡Sello Yin: Liberación!</i>
+<i>¡Eliminación de Sello!</i>
 
 1128
 01:40:44,329 --> 01:40:47,541
-<i>¡Arte ninja: Renacimiento de la Creación! {CREACION}</i>
+<i>¡Arte ninja: Regeneración Creadora!</i>
 
 1129
 01:40:58,594 --> 01:41:00,137
@@ -5202,7 +5202,7 @@ ya no nos llamaremos los Sannin!
 
 1192
 01:46:30,258 --> 01:46:31,259
-<i>¡Baba Ácida! {ACIDO}</i>
+<i>¡Lenguas de Ácido Irreductible!</i>
 
 1193
 01:46:38,725 --> 01:46:40,352
@@ -5242,7 +5242,7 @@ Tsunade...
 
 1202
 01:47:29,192 --> 01:47:31,236
-<i>Lanzallamas de Aceite de Sapo! {ACEITESAPO}</i>
+<i>Llamas Aceitosas del Sapo!</i>
 
 1203
 01:47:45,750 --> 01:47:47,586

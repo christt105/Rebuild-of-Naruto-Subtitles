@@ -318,10 +318,12 @@
 # ---------------------------------------------------------------------------
 
 - japanese: "火遁・豪火球の術"
-  english: "Fire Release: Great Fireball Jutsu"
+  english: "Fire Release: Great Fireball Jutsu / Fire Style: Fireball Jutsu"
   spanish_es: "Técnica ígnea: Gran bola de fuego"
-  source: "Guia oficial Planeta (tomo 03 Libro de combate / Jin no sho, indice maestro de tecnicas): «Técnica ígnea: gran bola de fuego» citado varias veces (p.ej. Rin p. 174); corrige el prefijo «Elemento Fuego» de Wikipedia ES"
+  source: "Official guide vol. 1, OCR p. 175, and vol. 3, technique index. Manga vol. 25, OCR p. 184, identifies the fireball taught to Sasuke in the S01E17 flashback as Gōkakyū, the same technique as Great Fireball. Resolves {E17BOLAFUEGO}."
   verified: true
+  deprecated:
+    - "Técnica ígnea: Bola de fuego"
 
 - japanese: "火遁・鳳仙火の術"
   english: "Fire Release: Phoenix Sage Fire Jutsu"
@@ -347,11 +349,13 @@
   source: "Prefijo corregido segun el patron «Tecnica terrestre:» confirmado en el indice maestro de la guia oficial Planeta (tomo 03); el nombre en si sigue sin re-verificar individualmente, viene de Wikipedia ES"
   verified: false
 
-- japanese: "風遁・蝦蟇油炎弾"
-  english: "Wind Release: Toad Gun"
-  spanish_es: "Técnica de viento: Llamas de Sapo"
-  source: "Prefijo corregido segun el patron «Tecnica de viento:» confirmado en el indice maestro de la guia oficial Planeta (tomo 03); OJO: el indice tambien lista tecnicas igneas de sapo («llamas aceitosas del sapo», «bala aceitosa del sapo») que podrian ser esta misma tecnica mal clasificada como viento en Wikipedia ES en vez de fuego; revisar si aparece en dialogo real antes de fijar"
-  verified: false
+- japanese: "火遁・蝦蟇油炎弾"
+  english: "Fire Style: Toad Oil Flamethrower / Toad Oil Flame Bullet"
+  spanish_es: "Técnica ígnea: Llamas Aceitosas del Sapo"
+  source: "Official guide vol. 2, OCR p. 203, and manga vol. 19, OCR p. 180, identify Jiraiya and Gamabunta's combined fire technique. Resolves {ACEITESAPO} and corrects the former wind classification."
+  verified: true
+  deprecated:
+    - "Lanzallamas de Aceite de Sapo"
 
 - japanese: "風遁・無限砂塵大突破"
   english: "Wind Release: Infinite Sand Storm Great Breakthrough"
@@ -747,8 +751,8 @@
 
 - japanese: "木ノ葉の碧き猛獣"
   english: "Beautiful Green Beast of the Leaf"
-  spanish_es: "la Bella Bestia Verde de la Hoja"
-  source: "Manga Planeta tomo 6 («¡La bella bestia!») y guía 3 p206 («la bella y joven bestia de la Hoja»); «Verde» se conserva del inglés del anime. Resuelto 2026-09-21, S01E07 (antes {BESTIA})"
+  spanish_es: "la Bella Bestia Verde de la Hoja / la Bella y Joven Bestia de la Hoja"
+  source: "Manga vol. 6 and official guide vol. 3, OCR p. 206. Manga vol. 24, OCR p. 24, confirms Lee calls himself la bella y joven bestia de la Hoja on his return to fight Kimimaro. Use Verde when it is in the dialogue, as in S01E07. Resolves {BESTIA} and {E16LEE}."
   verified: true
 
 - japanese: "表蓮華 / 裏蓮華"
@@ -901,8 +905,10 @@
 - japanese: "八門遁甲"
   english: "Eight (Inner) Gates"
   spanish_es: "las Ocho Puertas: Puerta de la Apertura, del Descanso, de la Vida, de la Herida, de la Espiritualidad, de la Sombra, de la Sorpresa y de la Muerte"
-  source: "Manga Planeta tomo 10 p73 (nombres de cada puerta) y guías 1 y 3. Se siguen los nombres de Planeta aunque no coincidan literalmente con el inglés (Healing, Limit, View, Wonder). Resuelto 2026-09-22, S01E08 (antes {PUERTAS})"
+  source: "Manga vol. 10, OCR p. 73, names the individual gates. Official guide vol. 1, OCR pp. 165-166, confirms las ocho puertas, the collective name used for Lee. Resolves {PUERTAS} and {PUERTAS8}."
   verified: true
+  deprecated:
+    - "Ocho Puertas Internas"
 
 - japanese: "剛拳 / 柔拳"
   english: "Strong Fist / Gentle Fist"
@@ -941,9 +947,9 @@
   verified: true
 
 - japanese: "擬獣忍法"
-  english: "Ninja Art of Beast Mimicry (Beast Mimicry)"
+  english: "Ninja Art of Beast Mimicry (Beast Mimicry) / Man Beast Taijutsu Technique"
   spanish_es: "Técnica animal"
-  source: "Guía oficial Planeta 1 p195 (grito «¡Técnica animal!»). Resuelto 2026-09-22, S01E08 (antes {KIBA})"
+  source: "Official guide vol. 1, OCR p. 196 (printed p. 195), and manga vol. 9, OCR pp. 74-75. In the fight with Naruto, Kiba calls out técnica animal immediately before Colmillos Cruzados. Resolves the remaining part of {KIBA}."
   verified: true
 
 - japanese: "四脚の術"
@@ -1031,7 +1037,7 @@
 - japanese: ""
   english: "Ninja Art: Toad Mouth Trap"
   spanish_es: "Técnica del hechicero: Unión con la Boca del Sapo"
-  source: "Guía oficial Planeta 2 p209 (ficha de Jiraiya): «TÉCNICA DEL HECHICERO: UNIÓN CON LA BOCA DEL SAPO», invocación del esófago del gran sapo de piedra del monte Myóboku para atrapar al enemigo. Usa el prefijo de invocación «Técnica del hechicero:», no «Arte ninja:». Japonés no capturado por el OCR. Resuelto 2026-09-24, S01E12 (antes {GAMAGUCHI}, 'Arte ninja: Trampa de la Boca del Sapo')"
+  source: "Official guide vol. 2, OCR p. 209, names the technique and describes summoning the esophagus of the great rock toad from Mount Myóboku to trap the enemy. Manga vol. 17, OCR p. 67, names the toad Iwagama. Resolves {GAMAGUCHI}."
   verified: true
   deprecated:
     - "Arte ninja: Trampa de la Boca del Sapo"
@@ -1059,4 +1065,346 @@
   verified: true
   deprecated:
     - "Colmillo sobre Colmillo"
+  verified: true
+
+- japanese: "四象封印"
+  english: "Four-Symbols Seal"
+  spanish_es: "Sello de las Cuatro Marcas"
+  source: "Official guide vol. 1, OCR pp. 191 and 217, and manga vol. 16, OCR p. 194. The guide identifies this as one of the two seals placed on Naruto. Review code: {TRIGRAMAS}."
+  verified: true
+
+- japanese: "八卦の封印式"
+  english: "Eight Trigrams Seal / Eight Trigrams Sealing Style"
+  spanish_es: "Sello de las Ocho Marcas"
+  source: "Official guide vol. 1, OCR pp. 191 and 217. The combination of two Four-Symbols Seals is named explicitly. Review code: {TRIGRAMAS}."
+  verified: true
+
+- japanese: "Mikka tsuki no mai"
+  english: "Leaf Style: Crescent Moon Dance"
+  spanish_es: "Danza de las Tres Lunas"
+  source: "Manga vol. 16, OCR p. 193, bilingual technique index. Official guide vol. 1, OCR p. 224, identifies the Leaf sword technique. Review code: {DANZALUNA}."
+  verified: true
+
+- japanese: "Kamaitachi"
+  english: "Ninja Art: Wind Scythe Jutsu"
+  spanish_es: "Espirales Guadaña"
+  source: "Manga vol. 16, OCR p. 193, and official guide vol. 2, OCR p. 242. The basic form is distinct from the greater one used in S01E16. Review code: {HOZVIENTO}."
+  verified: true
+
+- japanese: "Kokuangyō no jutsu"
+  english: "Genjutsu: Infinite Darkness Jutsu"
+  spanish_es: "Portador de Oscuridad"
+  source: "Manga vol. 16, OCR p. 193, and official guide vol. 2, OCR p. 219, the barrier fight against the Third Hokage. Review code: {OSCURINF}."
+  verified: true
+
+- japanese: "Yatai kuzushi"
+  english: "Summoning: Bring Down the House Jutsu"
+  spanish_es: "Demolición de la Torre"
+  source: "Manga vol. 16, OCR p. 194, bilingual technique index. The official guide vol. 2 index at OCR p. 287 records a different rendering of the same summoning. Review code: {DERRIBACASA}."
+  verified: true
+
+- japanese: "Uzumaki Naruto nisenrendan"
+  english: "Naruto Two Thousand Combo"
+  spanish_es: "Dos Mil Golpes Encadenados de Naruto Uzumaki"
+  source: "Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 201. This is the confirmed 2,000-hit move in S01E11. Review code: {COMBONARUTO}."
+  verified: true
+
+- japanese: "Shinranshin no jutsu"
+  english: "Mind Destruction Jutsu"
+  spanish_es: "Técnica de la Confusión Mental"
+  source: "Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 233. Inoichi controls a target's movements, a separate technique from Mind Transfer. Review code: {MENTEDEST}."
+  verified: true
+
+- japanese: "Kumoshibari"
+  english: "Ninja Art: Spider Web Net"
+  spanish_es: "Tela de Araña"
+  source: "Manga vol. 16, OCR p. 193, and vol. 22, OCR pp. 23 and 180. Kidomaru uses this technique in both S01E11 and S01E15. Review code: {TELARANA}."
+  verified: true
+
+- japanese: "Tōton no jutsu"
+  english: "Transparency Jutsu"
+  spanish_es: "Técnica de Transparencia Oculta"
+  source: "Manga vol. 16, OCR pp. 84 and 194. The same flashback explicitly names the technique for spying. Review code: {TRANSPAR}."
+  verified: true
+
+- japanese: "Iwagama"
+  english: "Rock Toad / Fire-Breathing Rock Toad"
+  spanish_es: "Iwagama, el gran sapo de la roca"
+  source: "Manga vol. 17, OCR pp. 67 and 73, names Iwagama in the scene and describes him as breathing fire. The official guide vol. 2, OCR p. 209, identifies it as the toad whose esophagus Jiraiya summons. Review code: {SAPOROCA}."
+  verified: true
+
+- japanese: "Sōzō Saisei"
+  english: "Ninja Art: Creation Rebirth"
+  spanish_es: "Regeneración Creadora"
+  source: "Manga vol. 19, OCR p. 180, and official guide vol. 2, OCR pp. 200 and 241. Review code: {CREACION}."
+  verified: true
+
+- japanese: "Infūin: Kai"
+  english: "Yin Seal: Release"
+  spanish_es: "Eliminación de Sello"
+  source: "Official guide vol. 2, OCR p. 200. Tsunade releases the seal on her forehead before using Creation Rebirth. Review code: {CREACION}."
+  verified: true
+
+- japanese: "Zesshi nensan"
+  english: "Acid Slime"
+  spanish_es: "Lenguas de Ácido Irreductible"
+  source: "Manga vol. 19, OCR p. 180, and official guide vol. 2, OCR p. 240, name Katsuyu's acid technique in the same fight. Review code: {ACIDO}."
+  verified: true
+
+- japanese: "In'yushōmetsu"
+  english: "Cell Revitalization / cell regeneration technique"
+  spanish_es: "Curación del Yin"
+  source: "Official guide vol. 2, OCR p. 200. Its entry describes Kabuto starting to heal before Naruto's attack lands, as in S01E13 cues 1020-1026. Tsunade studies that technique in S01E14. Review code: {REVITAL}."
+  verified: true
+
+- japanese: ""
+  english: "Sound Four"
+  spanish_es: "los Cuatro del Sonido"
+  source: "Official guide vol. 2, OCR pp. 62, 183 and 228. Review code: {SONIDO4}."
+  verified: true
+
+- japanese: "Seishingan"
+  english: "Mind Awakening Pills"
+  spanish_es: "Píldora del Despertar del Alma"
+  source: "Official guide vol. 2, OCR pp. 185, 228 and 305. Manga vol. 21, OCR p. 69, uses the shorter name Píldora del Despertar. Review code: {PILDORAS}."
+  verified: true
+
+- japanese: "Shikokumujin"
+  english: "Four Black Mists Formation"
+  spanish_es: "Cuádruple Barrera de Niebla Negra"
+  source: "Manga vol. 21, OCR p. 202, and official guide vol. 2, OCR p. 228, name the barrier used in Sasuke's ritual. Review code: {NIEBLAS}."
+  verified: true
+
+- japanese: "Fukokuhōin"
+  english: "Black Seal"
+  spanish_es: "Sello Oscuro"
+  source: "Manga vol. 21, OCR p. 202, bilingual notes for printed p. 76. Review code: {NIEBLAS}."
+  verified: true
+
+- japanese: ""
+  english: "Curse Mark State 2"
+  spanish_es: "fase 2 del Sello Maldito"
+  source: "Manga vol. 21, OCR pp. 69 and 181, and official guide vol. 2, OCR p. 87. The series uses fase 2 to number the seal's stages. Sello Maldito follows the existing glossary convention. Review code: {ESTADO2}."
+  verified: true
+
+- japanese: "Doryō dango"
+  english: "Earth Style: Sphere of Graves"
+  spanish_es: "Técnica terrestre: Bola Túmulo"
+  source: "Manga vol. 21, OCR p. 203, and official guide vol. 2, OCR p. 259. Review code: {ESFTUMBAS}."
+  verified: true
+
+- japanese: ""
+  english: "Tri-Colored Pills"
+  spanish_es: "píldoras de tres colores"
+  source: "Official guide vol. 2, OCR pp. 19, 185 and 304. Manga vol. 21, OCR p. 162, and the guide list the first pill as blue. The subtitles follow the anime dialogue's green. Review code: {TRICOLOR}."
+  verified: true
+
+- japanese: ""
+  english: "Food Pills / Soldier Pills"
+  spanish_es: "píldoras del soldado"
+  source: "Manga vol. 21, OCR p. 157. Distinct from the Akimichi clan's pills. Review code: {TRICOLOR}."
+  verified: true
+
+- japanese: "Hōshō"
+  english: "Slamming Palm (Jirobo's first strike, S01E15 cue 410)"
+  spanish_es: "Palmas Abiertas"
+  source: "Manga vol. 21, OCR pp. 173 and 203. The panel places this strike after the earth counterattack and before Jirobo's speech about groups of five. Review code: {PALMAPLAST}."
+  verified: true
+
+- japanese: "Shōgekishō"
+  english: "Slamming Palm (Jirobo's first strike in phase 2, S01E15 cue 459)"
+  spanish_es: "Bofetada Ascendente"
+  source: "Manga vol. 21, OCR pp. 184 and 203. Jirobo strikes the enlarged Choji just after transforming. Review code: {PALMAPLAST}."
+  verified: true
+
+- japanese: "Asshō"
+  english: "Slamming Palm (Jirobo's final palm strike, S01E15 cue 549)"
+  spanish_es: "Golpe de Presión"
+  source: "Manga vol. 21, OCR pp. 196 and 203. Jirobo strikes down as Choji draws on the red pill. Review code: {PALMAPLAST}."
+  verified: true
+
+- japanese: "Gangeki"
+  english: "Boulder Slam"
+  spanish_es: "Puño de Roca"
+  source: "Manga vol. 21, OCR pp. 197 and 203. Jirobo throws this punch after Choji survives the Golpe de Presión. Review code: {PALMAPLAST}."
+  verified: true
+
+- japanese: "Kumosōkai"
+  english: "Ninja Art: Spiral Spider Web"
+  spanish_es: "Apertura de la Telaraña"
+  source: "Manga vol. 22, OCR pp. 24 and 180, and official guide vol. 2, OCR p. 215. Kidomaru deploys the large, round web as Kiba counters with Colmillos Cruzados. Review code: {TELESPIRAL}."
+  verified: true
+
+- japanese: "Kumonenkin"
+  english: "Spider Sticky Gold / Gum Style Spider Thread"
+  spanish_es: "Adherente Dorado de la Araña"
+  source: "Manga vol. 22, OCR p. 180, and official guide vol. 2, OCR p. 216. The guide describes the gold-colored metal hardening immediately on contact with air, the same material discussed in S01E15 cue 732. Review code: {OROARANA}, {GOMA}."
+  verified: true
+
+- japanese: "Tarenken"
+  english: "Multiple Fist Barrage"
+  spanish_es: "Golpes Encadenados"
+  source: "Manga vol. 23, OCR p. 181, and official guide vol. 2, OCR pp. 87 and 245. Sakon and Ukon use extra fists. Review code: {E16RAFAGAS}."
+  verified: true
+
+- japanese: "Tarenkyaku"
+  english: "Multiple Leg Barrage"
+  spanish_es: "Patadas Encadenadas"
+  source: "Official guide vol. 2, OCR p. 245. Sakon and Ukon use extra legs. Review code: {E16RAFAGAS}."
+  verified: true
+
+- japanese: "Garōga"
+  english: "Wolf Fang Over Fang"
+  spanish_es: "Colmillos del Lobo"
+  source: "Manga vol. 23, OCR p. 182, and official guide vol. 2, OCR p. 207. Review code: {E16LOBO}."
+  verified: true
+
+- japanese: ""
+  english: "Dynamic Marking"
+  spanish_es: "Marcaje Dinámico"
+  source: "Official guide vol. 2, OCR p. 243, and manga vol. 23, OCR p. 182. The original technique name is in English. Review code: {E16INUZUKA}."
+  verified: true
+
+- japanese: "Jinjū konbi henge: sōtōrō"
+  english: "Inuzuka Style: Man-Beast Transformation Combo / Two-Headed Wolf"
+  spanish_es: "Transformación Combinada Hombre-Bestia: Lobo Bicéfalo"
+  source: "Manga vol. 23, OCR p. 182, and official guide vol. 2, OCR p. 233. Review code: {E16INUZUKA}."
+  verified: true
+
+- japanese: "Yanagi no mai"
+  english: "Willow Dance"
+  spanish_es: "Danza de los Sauces"
+  source: "Manga vol. 23, OCR p. 183, bilingual notes for printed p. 119. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Tsubaki no mai"
+  english: "Dance of the Camellia"
+  spanish_es: "Danza de las Camelias"
+  source: "Manga vol. 23, OCR p. 183, and vol. 24, OCR p. 181. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Karamatsu no mai"
+  english: "Dance of the Larch"
+  spanish_es: "Danza de los Pinos"
+  source: "Manga vol. 24, OCR p. 181, bilingual notes for printed p. 70. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Tessenka no mai"
+  english: "Dance of the Clematis: Vine / Flower"
+  spanish_es: "Danza de las Clemátides: Sarmiento / Flor"
+  source: "Manga vol. 24, OCR p. 183, and official guide vol. 2, OCR pp. 255-256. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Sawarabi no mai"
+  english: "Dance of the Seedling Fern"
+  spanish_es: "Danza de los Helechos"
+  source: "Manga vol. 24, OCR p. 183, bilingual notes for printed p. 175. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Teshi sendan"
+  english: "Ten-Finger Drilling Bullets"
+  spanish_es: "Falanges Perforadoras"
+  source: "Manga vol. 24, OCR p. 181, and official guide vol. 2, OCR p. 254. Review code: {E16DANZAS}."
+  verified: true
+
+- japanese: "Makyō no ran"
+  english: "Demonic Flute: Phantom Sound Chains"
+  spanish_es: "Rebelión Infernal"
+  source: "Official guide vol. 2, OCR pp. 114 and 272. The technique releases spirits from the Doki to absorb physical energy. The guide calls them espíritus. Review code: {E16FLAUTA}."
+  verified: true
+
+- japanese: "Mugen onsa"
+  english: "Demonic Flute: Chains of Fantasia"
+  spanish_es: "Flauta Diabólica: Diapasón de Ilusiones"
+  source: "Manga vol. 23, OCR p. 183, and official guide vol. 2, OCR p. 275. Tayuya's genjutsu immobilizes Shikamaru. Review code: {E16FLAUTA}."
+  verified: true
+
+- japanese: "Suiken"
+  english: "Drunken Fist"
+  spanish_es: "Boxeo Borracho"
+  source: "Manga vol. 24, OCR p. 181, and official guide vol. 2, OCR p. 234. Review code: {E16BORRACHO}."
+  verified: true
+
+- japanese: "Dai kamaitachi no jutsu"
+  english: "Cyclone Scythe Jutsu"
+  spanish_es: "Técnica de las Grandes Espirales Guadaña"
+  source: "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR p. 326. Review code: {E16HOZ}."
+  verified: true
+
+- japanese: "Kiri kiri mai"
+  english: "Summoning: Blade Dance"
+  spanish_es: "Danza Cortante"
+  source: "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 210. This is Temari's summoning attack with her weasel. Review code: {E16HOZ}."
+  verified: true
+
+- japanese: "Kuroari / Karasu"
+  english: "Black Ant / Crow (Kankuro's puppets)"
+  spanish_es: "Kuroari / Karasu"
+  source: "Manga vol. 24, OCR p. 113, and official guide vol. 2, OCR pp. 76 and 218. The Spanish edition keeps the Japanese names. Review code: {E16KANKURO}."
+  verified: true
+
+- japanese: "Kuro higi kiki ippatsu"
+  english: "Black Secret Technique: Iron Maiden"
+  spanish_es: "Golpe Negro del Mecanismo Secreto"
+  source: "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 218. Review code: {E16KANKURO}."
+  verified: true
+
+- japanese: "Suna shigure"
+  english: "Sand Shower"
+  spanish_es: "Lluvia de Arena"
+  source: "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 238. Review code: {E16ARENA}."
+  verified: true
+
+- japanese: "Ryūsa bakuryū"
+  english: "Sand Tsunami"
+  spanish_es: "Inmensidad de Arenas Movedizas"
+  source: "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. This is the large wave that Gaara uses before the Réquiem. Review code: {E16ARENA}."
+  verified: true
+
+- japanese: "Sabaku taisō"
+  english: "Giant Sand Burial"
+  spanish_es: "Réquiem del Desierto"
+  source: "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. Distinct from Funeral del Desierto (Sand Burial). Review code: {E16ARENA}."
+  verified: true
+
+- japanese: ""
+  english: "Earth Curse Mark / Heaven Curse Mark"
+  spanish_es: "Sello Maldito de la Tierra / Sello Maldito del Cielo"
+  source: "Official guide vol. 2, OCR p. 81, identifies the tierra and cielo types. The subtitles extend the glossary's established Sello Maldito convention for the base name. Review code: {E16SELLOS}."
+  verified: true
+
+- japanese: ""
+  english: "Leaf Police Force"
+  spanish_es: "Cuerpo de Policía de la Hoja"
+  source: "Official guide vol. 2, OCR pp. 53, 169 and 178. The brief form Policía also appears in the manga vol. 25, OCR p. 55. Review code: {E17POLICIA}."
+  verified: true
+
+- japanese: ""
+  english: "Nakano River / Nakano Shrine"
+  spanish_es: "río Nakanogawa / santuario Nakano"
+  source: "Manga vol. 25, OCR pp. 89 and 156 (printed pp. 90 and 157), directly names the river and shrine in the corresponding scenes. Review code: {E17NAKANO}."
+  verified: true
+
+- japanese: ""
+  english: "Valley of the End"
+  spanish_es: "Valle del Final"
+  source: "Manga vol. 26, OCR p. 107, gives this name in Sasuke's line. The official guide vol. 2, OCR pp. 35 and 52, uses the same name. Other volumes also use Valle del Fin. Review code: {E17VALLE}."
+  verified: true
+
+- japanese: ""
+  english: "Closet Perv / Closet pervert (Ebisu)"
+  spanish_es: "Pervertido Cara Palo"
+  source: "Manga vol. 10, OCR pp. 160 and 167, uses pervertido cara palo and the short form cara palo for Ebisu. Review code: {CLOSET}."
+  verified: true
+
+- japanese: ""
+  english: "Closet perv (Tsunade to Jiraiya)"
+  spanish_es: "pervertido en potencia"
+  source: "Manga vol. 16, OCR p. 83, has this line in the same flashback. The target is Jiraiya. Review code: {CLOSET}."
+  verified: true
+
+- japanese: "Gama-Sennin"
+  english: "Great Toad Sage of Mount Myoboku / Toad Mountain Sage / Toad Sage (Jiraiya)"
+  spanish_es: "Gama, el Sapo de las Montañas / el ermitaño Gama-Sennin"
+  source: "Manga vol. 11, OCR p. 10 (printed p. 8), names both titles in Jiraiya's entrance. Manga vol. 17, OCR p. 67, confirms monte Myóboku. The official guide vol. 3, OCR p. 84, identifies Ogama Sennin as a different character. Review code: {MYOBOKU}."
   verified: true
