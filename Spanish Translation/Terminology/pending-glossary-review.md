@@ -102,3 +102,15 @@ Katsuyu's attack against Orochimaru and Manda, "Acid Slime!" (S01E13, cue 1192).
 
 ### `{ACEITESAPO}` - Fire Style: Toad Oil Flamethrower
 Jiraiya and Bunta's combined attack, "Fire Style: Toad Oil Flamethrower!" (S01E13, cue 1202). Rendered "Técnica ígnea: Lanzallamas de Aceite de Sapo". "Aceite de sapo" is confirmed by the guide (vol.2 p.203, vol.4 p.238-240), but the full technique name and the "Lanzallamas" wording are not.
+
+### `{VIGOR}` - Youthful Vigor Herbal Pills (S01E14)
+Guy's bitter pills in Lee's flashback, "Youthful Vigor Herbal Pills" (cue 168). Rendered "Píldoras Herbales del Vigor Juvenil". Literal translation of the English; filler flashback content, no official Spain rendering known.
+
+### `{REVITAL}` - Cell Revitalization (S01E14)
+Tsunade's research on Kabuto's technique, first shown as the title "Cell Revitalization" (cue 247) and then described as his "cell regeneration technique" (cue 258). Rendered "Revitalización Celular" and "regeneración celular". Literal translation, unverified against the manga/guide.
+
+### `{PUERTAS8}` - Eight Inner Gates (S01E14)
+Lee's thoughts about "The Eight Inner Gates" and the "Forbidden Jutsu that destroys the user's body" (cues 332-333, 336). Rendered "las Ocho Puertas Internas" and "técnica prohibida". Literal translation, not checked against the manga/guide (Planeta may keep a Japanese name).
+
+### `{SONIDO4}` - Sound Four (S01E14)
+Tayuya introduces her group as "the Sound Four" (cue 598). Rendered "los Cuatro del Sonido", following the "Villa Oculta del Sonido" convention. Official Spain rendering unverified (Planeta may use a different name for the group).
