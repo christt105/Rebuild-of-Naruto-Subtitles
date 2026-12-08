@@ -93,3 +93,39 @@ Jiraiya's lesson to Naruto about "the 'Shinobi's Three Taboos'" (alcohol, women,
 
 ### `{DARKNIN}` - the legendary "Dark Ninja" (S01E12)
 Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: "the legendary 'Dark Ninja'" (cue 837). Rendered "el legendario 'Ninja de las Tinieblas'". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.
+
+### `{NUDOMARIPOSA}` - Reverse butterfly knot (S02E01, cue 24)
+
+Rendered as «nudo ninja de mariposa invertida». The local Planeta OCR index did not return this knot under «mariposa invertida».
+
+### `{ZANBATOFUMA}` - Fuma Ninja Blade Zanbato (S02E01, cue 319)
+
+Rendered as «Zanbato, espada ninja de los Fuma», retaining the weapon name from the English subtitle. The local Planeta OCR index did not return the weapon under «Zanbato», «Zambato» or «Fuma» with «espada».
+
+### `{TERRTELARANA}` - Spider Web Area (S02E01, cue 446)
+
+Rendered as «Territorio de la Telaraña». The Planeta guide index uses that name for a comparable technique credited to Kidomaru. The local OCR result does not establish that Jigumo's technique has the same official rendering.
+
+### `{VENTRILOQUIA}` - Ventriloquism Jutsu (S02E01, cue 450)
+
+Rendered as «Técnica de Ventriloquia». The technique conceals the caster's location by making his voice sound from multiple directions. The local Planeta OCR index did not return a named technique under «ventriloquia».
+
+### `{HORMIGALEON}` - Ant Lion Jutsu (S02E01, cue 469)
+
+Rendered as «Técnica de la Hormiga León». The local Planeta OCR result for «hormiga león» describes another trap by analogy to the insect.
+
+### `{EFIMERA}` - Kagero Ninja Art: Ephemera (S02E01, cue 670)
+
+Rendered as «Arte ninja de Kagero: Efímera». «Efímera» is the insect in Kagero's earlier speech. The local Planeta OCR index returned the ordinary adjective and no named technique.
+
+### `{LLAMASBRUMA}` - Fire Style: Misty Flames Dance Jutsu (S02E01, cue 978)
+
+Rendered as «Técnica ígnea: Danza de las Llamas Brumosas». The local Planeta OCR index did not establish the technique name under «llamas brumosas», «Kasumi Enbu» or the combination of «danza» and «niebla».
+
+### `{MARIONETACADAVER}` - Corpse Puppet Jutsu (S02E01, cue 1136)
+
+Rendered as «Arte ninja: Técnica de la Marioneta de Cadáver». It sustains Arashi's composite body. The local Planeta OCR index did not return this name under «marioneta de cadáver».
+
+### `{MANDALA}` - Fuma Ninja Art: Spell of the Mandala (S02E01, cue 1182)
+
+Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shrinking chakra cage. The local Planeta OCR index did not return the technique under «mandala».
