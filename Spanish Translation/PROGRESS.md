@@ -24,7 +24,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S01E16 | Miscalculation | Error de Cálculo | Naruto | Pendiente |  |
 | S01E17 | Broken Bond | Vínculo Roto | Naruto | Pendiente |  |
 | S02E01 | Land of Rice Fields | El País del Arroz | Naruto Gaiden | Pendiente |  |
-| S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | Pendiente |  |
+| S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | PR abierta | PR #40 |
 | S02E03 | Curry of Life | El Curry de la Vida | Naruto Gaiden | Pendiente |  |
 | S02E04 | Ultimate Weapon | Arma Definitiva | Naruto Gaiden | Pendiente |  |
 | S02E05 | Departure | La Partida | Naruto Gaiden | Pendiente |  |
