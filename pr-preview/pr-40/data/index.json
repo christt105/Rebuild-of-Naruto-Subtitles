@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:55:25.483340+00:00",
+  "generated_at": "2026-12-08T21:55:47.947454+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -267,8 +267,8 @@
       "title_en": "Search for the Bikochu",
       "title_es": "La Búsqueda del Bikochu",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #40",
       "cue_count": 1047,
       "translated_count": 1025,
       "unresolved_tags": [
