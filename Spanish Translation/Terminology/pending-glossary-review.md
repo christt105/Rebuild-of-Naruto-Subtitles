@@ -98,3 +98,11 @@ Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p.
 Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
+
+### `{OLABARRO}` - Earth Style: Mud Wave Jutsu (S03E01, cue 30)
+
+Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-technique prefix. The local Planeta OCR index did not identify Kakashi's school-contest move under «ola de barro», «onda de barro» or «ola de fango».
+
+### `{SACUDIDASISMICA}` - Earth Style: Earthquake Slam (S03E01, cue 1089)
+
+Rendered «Técnica terrestre: Sacudida Sísmica». The local Planeta OCR index did not identify this second collapse under «sacudida sísmica», «impacto sísmico», «temblor» with «Kakko» or «terremoto» with «Kakashi». The earlier cave collapse corresponds to the manga's «Destrucción de la Gruta».
