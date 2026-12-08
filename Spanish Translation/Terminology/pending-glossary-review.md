@@ -177,3 +177,18 @@ Lee's drunken fighting style "Drunken Fist!" (cue 836) rendered "Puño Borracho"
 
 ### `{E16SELLOS}` - Earth / Heaven Curse Mark (S01E16)
 Kabuto contrasts Kimimaro's "Earth Curse Mark" with the replacement's "Heaven Curse Mark" (cues 63-64). Rendered "Sello Maldito de la Tierra" and "Sello Maldito del Cielo", extending the resolved "Sello Maldito". Unverified, the Planeta edition may use other wording for the two variants. Only cue 63 is tagged.
+
+### `{E17POLICIA}` - Leaf Police Force (S01E17)
+English "Leaf Police Force" / "Police Force", the Uchiha-run organization with the clan crest as its emblem (S01E17, first use cue 116). Rendered "Policía de la Hoja" (first mention) and "la Policía" afterwards. The official Spain rendering is unverified. Only the first occurrence is tagged.
+
+### `{E17NAKANO}` - Nakano River / Nakano Shrine (S01E17)
+Place names tied to Shisui's death and the Uchiha secret meeting place: "Nakano River" (cue 243) and "Nakano Shrine" (cues 513, 541). Rendered "río Nakano" and "santuario Nakano" (translating "Shrine" rather than keeping it as a loanword). Official Spain rendering unverified. Only the first occurrence is tagged.
+
+### `{E17SHISUI}` - Shisui of the Body Flicker (S01E17)
+Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
+
+### `{E17BOLAFUEGO}` - Fire Style: Fireball Jutsu (S01E17)
+The Uchiha fundamental technique, "Fire Style: Fireball Jutsu" (first use cue 324, used many times afterwards). Rendered "Técnica ígnea: Bola de fuego" using the resolved "Técnica ígnea" prefix. The glossary only lists the "Great Fireball" variant ("Gran bola de fuego"), so this simpler form is unconfirmed. Only the first occurrence is tagged.
+
+### `{E17VALLE}` - Valley of the End (S01E17)
+Location of Naruto and Sasuke's fight (first use cue 798). Rendered "Valle del Fin". Official Spain rendering unverified. Only the first occurrence is tagged.
