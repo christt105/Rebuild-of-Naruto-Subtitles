@@ -3462,6 +3462,7 @@
           104,
           236,
           237,
+          407,
           468,
           495,
           519,
@@ -5241,7 +5242,6 @@
           696,
           698,
           712,
-          727,
           728,
           734,
           737,
@@ -7152,8 +7152,13 @@
       "japanese": "下忍",
       "english": "Genin",
       "spanish_es": "Genin",
-      "source": "Wikipedia ES - articulo Naruto (confirmado sin traducir)",
+      "source": "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks.",
       "verified": true,
+      "deprecated": [
+        "Gēnin",
+        "Genīn",
+        "Gēnīn"
+      ],
       "episodes": [
         "S01E01",
         "S01E02",
@@ -7630,15 +7635,53 @@
     },
     {
       "japanese": "中忍",
-      "english": "Chūnin",
-      "spanish_es": "Chūnin",
-      "source": "Convencion (mismo patron que Genin/Jōnin, no localizado en el fragmento de Wikipedia consultado)",
-      "verified": false,
+      "english": "Chunin",
+      "spanish_es": "Chunin",
+      "source": "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks.",
+      "verified": true,
+      "deprecated": [
+        "Chūnin"
+      ],
       "episodes": [
         "S01E01",
         "S01E02",
         "S01E03",
-        "S01E06"
+        "S01E06",
+        "S01E07",
+        "S01E08",
+        "S01E09",
+        "S01E10",
+        "S01E11",
+        "S01E12",
+        "S01E13",
+        "S01E14",
+        "S01E15",
+        "S01E17",
+        "S02E01",
+        "S02E02",
+        "S02E04",
+        "S02E05",
+        "S03E02",
+        "S03E03",
+        "S04E01",
+        "S04E02",
+        "S04E03",
+        "S04E04",
+        "S04E07",
+        "S04E09",
+        "S04E11",
+        "S04E12",
+        "S04E17",
+        "S04E18",
+        "S04E22",
+        "S04E23",
+        "S05E02",
+        "S05E07",
+        "S05E09",
+        "S05E15",
+        "S05E19",
+        "S07E04",
+        "S08E02"
       ],
       "cues": {
         "S01E01": [
@@ -7685,19 +7728,356 @@
           1128,
           1133,
           1135
+        ],
+        "S01E07": [
+          62,
+          91,
+          1171
+        ],
+        "S01E08": [
+          36,
+          57,
+          60,
+          62,
+          67,
+          104,
+          151,
+          235,
+          1078
+        ],
+        "S01E09": [
+          2,
+          168,
+          177,
+          178,
+          179,
+          564,
+          867,
+          870,
+          1296,
+          1299,
+          1301,
+          1302
+        ],
+        "S01E10": [
+          102,
+          554,
+          624,
+          780,
+          795,
+          803,
+          916
+        ],
+        "S01E11": [
+          3,
+          5,
+          73,
+          74,
+          311,
+          547,
+          822
+        ],
+        "S01E12": [
+          15,
+          836
+        ],
+        "S01E13": [
+          791,
+          816,
+          884,
+          969
+        ],
+        "S01E14": [
+          350,
+          356,
+          362,
+          739,
+          751,
+          808,
+          873
+        ],
+        "S01E15": [
+          266,
+          912
+        ],
+        "S01E17": [
+          435
+        ],
+        "S02E01": [
+          894
+        ],
+        "S02E02": [
+          351,
+          641,
+          969
+        ],
+        "S02E04": [
+          185,
+          218
+        ],
+        "S02E05": [
+          187
+        ],
+        "S03E02": [
+          444
+        ],
+        "S03E03": [
+          175,
+          178,
+          181,
+          182,
+          195
+        ],
+        "S04E01": [
+          25,
+          32,
+          33,
+          40,
+          44,
+          52,
+          57,
+          63,
+          67,
+          95,
+          100,
+          161,
+          175,
+          178,
+          194,
+          216,
+          226,
+          238,
+          242,
+          256,
+          297,
+          313,
+          322,
+          382,
+          384,
+          389,
+          400,
+          405,
+          417,
+          429,
+          435,
+          446,
+          448,
+          452,
+          458,
+          464,
+          470,
+          475,
+          476,
+          497,
+          499,
+          524,
+          556,
+          783,
+          899,
+          1023,
+          1032,
+          1049,
+          1056,
+          1057,
+          1059,
+          1080,
+          1173,
+          1226,
+          1314,
+          1317,
+          1337
+        ],
+        "S04E02": [
+          17,
+          21,
+          24,
+          56,
+          538,
+          543,
+          853,
+          980,
+          1115,
+          1201,
+          1274,
+          1278,
+          1279,
+          1286,
+          1289
+        ],
+        "S04E03": [
+          34,
+          83,
+          158,
+          214,
+          381,
+          447,
+          586,
+          666,
+          755,
+          858,
+          863,
+          1134,
+          1216,
+          1220,
+          1222,
+          1228,
+          1267,
+          1272,
+          1279,
+          1287,
+          1292,
+          1296
+        ],
+        "S04E04": [
+          465,
+          467,
+          486,
+          492,
+          497,
+          498,
+          500,
+          517,
+          518,
+          780
+        ],
+        "S04E07": [
+          183
+        ],
+        "S04E09": [
+          188,
+          189,
+          1481,
+          1486
+        ],
+        "S04E11": [
+          1873,
+          1900
+        ],
+        "S04E12": [
+          1033,
+          1152
+        ],
+        "S04E17": [
+          367
+        ],
+        "S04E18": [
+          26
+        ],
+        "S04E22": [
+          524
+        ],
+        "S04E23": [
+          996
+        ],
+        "S05E02": [
+          1449
+        ],
+        "S05E07": [
+          1622
+        ],
+        "S05E09": [
+          938
+        ],
+        "S05E15": [
+          1027,
+          1148
+        ],
+        "S05E19": [
+          936
+        ],
+        "S07E04": [
+          969
+        ],
+        "S08E02": [
+          658,
+          676,
+          686,
+          716,
+          728,
+          735,
+          741,
+          759,
+          770,
+          862,
+          969,
+          1031,
+          1056,
+          1115,
+          1145,
+          1147,
+          1154,
+          1185,
+          1313,
+          1363,
+          1413,
+          1433,
+          1499,
+          1635,
+          1641,
+          1700,
+          1926,
+          1935,
+          2374,
+          2669,
+          2745,
+          2937,
+          3180,
+          3599,
+          3637,
+          3764
         ]
       }
     },
     {
       "japanese": "上忍",
-      "english": "Jōnin",
-      "spanish_es": "Jōnin",
-      "source": "Convencion (mismo patron que Genin/Chūnin, no localizado en el fragmento de Wikipedia consultado)",
-      "verified": false,
+      "english": "Jonin",
+      "spanish_es": "Jonin",
+      "source": "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks.",
+      "verified": true,
+      "deprecated": [
+        "Jōnin"
+      ],
       "episodes": [
         "S01E02",
         "S01E03",
-        "S01E06"
+        "S01E05",
+        "S01E06",
+        "S01E07",
+        "S01E08",
+        "S01E09",
+        "S01E10",
+        "S01E11",
+        "S01E12",
+        "S01E14",
+        "S01E15",
+        "S02E01",
+        "S02E04",
+        "S03E01",
+        "S03E02",
+        "S03E03",
+        "S04E01",
+        "S04E02",
+        "S04E03",
+        "S04E04",
+        "S04E05",
+        "S04E06",
+        "S04E08",
+        "S04E09",
+        "S04E10",
+        "S04E11",
+        "S04E13",
+        "S04E22",
+        "S05E01",
+        "S05E08",
+        "S05E09",
+        "S05E13",
+        "S05E17",
+        "S05E18",
+        "S05E19",
+        "S06E01",
+        "S07E04",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E02": [
@@ -7715,9 +8095,159 @@
           331,
           492
         ],
+        "S01E05": [
+          642
+        ],
         "S01E06": [
           956,
           1154
+        ],
+        "S01E07": [
+          543
+        ],
+        "S01E08": [
+          202,
+          1268,
+          1685
+        ],
+        "S01E09": [
+          253
+        ],
+        "S01E10": [
+          196,
+          272,
+          349
+        ],
+        "S01E11": [
+          322,
+          822
+        ],
+        "S01E12": [
+          412
+        ],
+        "S01E14": [
+          751,
+          755
+        ],
+        "S01E15": [
+          53,
+          164
+        ],
+        "S02E01": [
+          1081,
+          1116
+        ],
+        "S02E04": [
+          145,
+          185
+        ],
+        "S03E01": [
+          663,
+          687,
+          1054,
+          1058,
+          1065
+        ],
+        "S03E02": [
+          367,
+          1421
+        ],
+        "S03E03": [
+          3,
+          24,
+          40,
+          120,
+          150,
+          545,
+          586
+        ],
+        "S04E01": [
+          319,
+          335,
+          931,
+          969,
+          970,
+          1306
+        ],
+        "S04E02": [
+          812
+        ],
+        "S04E03": [
+          1283
+        ],
+        "S04E04": [
+          503,
+          782
+        ],
+        "S04E05": [
+          487,
+          772
+        ],
+        "S04E06": [
+          424
+        ],
+        "S04E08": [
+          565
+        ],
+        "S04E09": [
+          454,
+          1482
+        ],
+        "S04E10": [
+          899
+        ],
+        "S04E11": [
+          1873
+        ],
+        "S04E13": [
+          950
+        ],
+        "S04E22": [
+          352
+        ],
+        "S05E01": [
+          99,
+          357,
+          900,
+          1522
+        ],
+        "S05E08": [
+          145,
+          181,
+          207
+        ],
+        "S05E09": [
+          813
+        ],
+        "S05E13": [
+          518,
+          885
+        ],
+        "S05E17": [
+          1016
+        ],
+        "S05E18": [
+          999
+        ],
+        "S05E19": [
+          940,
+          963
+        ],
+        "S06E01": [
+          395,
+          587,
+          789
+        ],
+        "S07E04": [
+          125,
+          2211
+        ],
+        "S08E01": [
+          177
+        ],
+        "S08E02": [
+          461,
+          686
         ]
       }
     },
@@ -8846,8 +9376,16 @@
       "spanish_es": "Mangekyō Sharingan",
       "source": "Convencion (mismo patron que Sharingan)",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S01E17"
+      ],
+      "cues": {
+        "S01E17": [
+          473,
+          506,
+          521
+        ]
+      }
     },
     {
       "japanese": "天照",
@@ -9622,7 +10160,8 @@
       "episodes": [
         "S01E05",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S01E14"
       ],
       "cues": {
         "S01E05": [
@@ -9636,6 +10175,10 @@
         ],
         "S01E11": [
           1419
+        ],
+        "S01E14": [
+          155,
+          286
         ]
       }
     },
@@ -9713,7 +10256,9 @@
         "S01E08",
         "S01E09",
         "S01E10",
-        "S01E11"
+        "S01E11",
+        "S01E13",
+        "S01E17"
       ],
       "cues": {
         "S01E01": [
@@ -9764,6 +10309,13 @@
           1246,
           1252,
           1253
+        ],
+        "S01E13": [
+          838,
+          1003
+        ],
+        "S01E17": [
+          591
         ]
       }
     },
@@ -9803,7 +10355,8 @@
       "episodes": [
         "S01E01",
         "S01E02",
-        "S01E09"
+        "S01E09",
+        "S01E17"
       ],
       "cues": {
         "S01E01": [
@@ -9817,6 +10370,9 @@
         ],
         "S01E09": [
           577
+        ],
+        "S01E17": [
+          1053
         ]
       }
     },
@@ -9842,13 +10398,19 @@
     },
     {
       "japanese": "火遁・豪火球の術",
-      "english": "Fire Release: Great Fireball Jutsu",
+      "english": "Fire Release: Great Fireball Jutsu / Fire Style: Fireball Jutsu",
       "spanish_es": "Técnica ígnea: Gran bola de fuego",
-      "source": "Guia oficial Planeta (tomo 03 Libro de combate / Jin no sho, indice maestro de tecnicas): «Técnica ígnea: gran bola de fuego» citado varias veces (p.ej. Rin p. 174); corrige el prefijo «Elemento Fuego» de Wikipedia ES",
+      "source": "Official guide vol. 1, OCR p. 175, and vol. 3, technique index. Manga vol. 25, OCR p. 184, identifies the fireball taught to Sasuke in the S01E17 flashback as Gōkakyū, the same technique as Great Fireball. Resolves {E17BOLAFUEGO}.",
       "verified": true,
+      "deprecated": [
+        "Técnica ígnea: Bola de fuego"
+      ],
       "episodes": [
         "S01E02",
-        "S01E04"
+        "S01E04",
+        "S01E11",
+        "S01E14",
+        "S01E17"
       ],
       "cues": {
         "S01E02": [
@@ -9856,6 +10418,24 @@
         ],
         "S01E04": [
           364
+        ],
+        "S01E11": [
+          908
+        ],
+        "S01E14": [
+          484
+        ],
+        "S01E17": [
+          324,
+          336,
+          343,
+          344,
+          346,
+          357,
+          359,
+          370,
+          681,
+          773
         ]
       }
     },
@@ -9875,11 +10455,15 @@
       "source": "Prefijo corregido segun el patron «Tecnica ignea:» confirmado en el indice maestro de la guia oficial Planeta (tomo 03); el indice lista variantes propias de dragon de fuego («gran dragon de fuego», «fuego del dragon») sin que se haya podido casar con certeza cual corresponde a esta tecnica exacta, asi que el nombre sigue sin re-verificar, viene de Wikipedia ES",
       "verified": false,
       "episodes": [
-        "S01E07"
+        "S01E07",
+        "S01E17"
       ],
       "cues": {
         "S01E07": [
           491
+        ],
+        "S01E17": [
+          752
         ]
       }
     },
@@ -9902,11 +10486,14 @@
       "cues": {}
     },
     {
-      "japanese": "風遁・蝦蟇油炎弾",
-      "english": "Wind Release: Toad Gun",
-      "spanish_es": "Técnica de viento: Llamas de Sapo",
-      "source": "Prefijo corregido segun el patron «Tecnica de viento:» confirmado en el indice maestro de la guia oficial Planeta (tomo 03); OJO: el indice tambien lista tecnicas igneas de sapo («llamas aceitosas del sapo», «bala aceitosa del sapo») que podrian ser esta misma tecnica mal clasificada como viento en Wikipedia ES en vez de fuego; revisar si aparece en dialogo real antes de fijar",
-      "verified": false,
+      "japanese": "火遁・蝦蟇油炎弾",
+      "english": "Fire Style: Toad Oil Flamethrower / Toad Oil Flame Bullet",
+      "spanish_es": "Técnica ígnea: Llamas Aceitosas del Sapo",
+      "source": "Official guide vol. 2, OCR p. 203, and manga vol. 19, OCR p. 180, identify Jiraiya and Gamabunta's combined fire technique. Resolves {ACEITESAPO} and corrects the former wind classification.",
+      "verified": true,
+      "deprecated": [
+        "Lanzallamas de Aceite de Sapo"
+      ],
       "episodes": [],
       "cues": {}
     },
@@ -9959,8 +10546,14 @@
       "spanish_es": "Arte Ninja de Tierra: Escudo de Tierra",
       "source": "Subtítulo en castellano verificado (rótulo en pantalla, arco Recuperación de Sasuke, técnica de Jirōbō)",
       "verified": true,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          407
+        ]
+      }
     },
     {
       "japanese": "霧隠れの術",
@@ -10086,7 +10679,12 @@
         "S01E08",
         "S01E09",
         "S01E11",
-        "S01E12"
+        "S01E12",
+        "S01E13",
+        "S01E14",
+        "S01E15",
+        "S01E16",
+        "S01E17"
       ],
       "cues": {
         "S01E04": [
@@ -10120,6 +10718,23 @@
         ],
         "S01E12": [
           389
+        ],
+        "S01E13": [
+          872,
+          883,
+          1148
+        ],
+        "S01E14": [
+          415
+        ],
+        "S01E15": [
+          771
+        ],
+        "S01E16": [
+          335
+        ],
+        "S01E17": [
+          10
         ]
       }
     },
@@ -10238,7 +10853,8 @@
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G (clan de marionetistas)",
       "verified": false,
       "episodes": [
-        "S01E11"
+        "S01E11",
+        "S01E15"
       ],
       "cues": {
         "S01E11": [
@@ -10246,6 +10862,9 @@
           850,
           857,
           860
+        ],
+        "S01E15": [
+          782
         ]
       }
     },
@@ -10264,7 +10883,9 @@
         "S01E08",
         "S01E09",
         "S01E10",
-        "S01E11"
+        "S01E11",
+        "S01E15",
+        "S01E16"
       ],
       "cues": {
         "S01E05": [
@@ -10289,6 +10910,19 @@
           393,
           407,
           1486
+        ],
+        "S01E15": [
+          138,
+          202
+        ],
+        "S01E16": [
+          182,
+          590,
+          623,
+          624,
+          646,
+          661,
+          678
         ]
       }
     },
@@ -10311,7 +10945,8 @@
         "S01E05",
         "S01E07",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S01E15"
       ],
       "cues": {
         "S01E05": [
@@ -10325,6 +10960,14 @@
         ],
         "S01E11": [
           1489
+        ],
+        "S01E15": [
+          319,
+          340,
+          403,
+          445,
+          447,
+          449
         ]
       }
     },
@@ -10334,8 +10977,16 @@
       "spanish_es": "Multitamaño Parcial",
       "source": "Subtítulo en castellano verificado (rótulo en pantalla, arco Recuperación de Sasuke)",
       "verified": true,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          445,
+          447,
+          449
+        ]
+      }
     },
     {
       "japanese": "超倍化の術",
@@ -10343,8 +10994,14 @@
       "spanish_es": "Jutsu Super Multi Tamaño",
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G (clan Akimichi)",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          454
+        ]
+      }
     },
     {
       "japanese": "(no confirmado)",
@@ -10355,7 +11012,8 @@
       "episodes": [
         "S01E05",
         "S01E07",
-        "S01E08"
+        "S01E08",
+        "S01E15"
       ],
       "cues": {
         "S01E05": [
@@ -10367,6 +11025,11 @@
         "S01E08": [
           1756,
           1757
+        ],
+        "S01E15": [
+          321,
+          340,
+          404
         ]
       }
     },
@@ -10376,8 +11039,14 @@
       "spanish_es": "Bola de Tanque Humano Espinosa",
       "source": "Subtítulo en castellano verificado (rótulo en pantalla, arco Recuperación de Sasuke, técnica de Chōji)",
       "verified": true,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          404
+        ]
+      }
     },
     {
       "japanese": "治活再生の術",
@@ -11273,6 +11942,8 @@
         "S01E09",
         "S01E10",
         "S01E11",
+        "S01E13",
+        "S01E14",
         "S01E17",
         "S02E02",
         "S02E04",
@@ -11417,8 +12088,15 @@
           626,
           627
         ],
+        "S01E13": [
+          461
+        ],
+        "S01E14": [
+          35
+        ],
         "S01E17": [
-          310
+          310,
+          847
         ],
         "S02E02": [
           24,
@@ -11793,7 +12471,6 @@
         "S01E10",
         "S01E12",
         "S01E13",
-        "S01E17",
         "S03E02",
         "S03E03",
         "S04E05",
@@ -11894,9 +12571,6 @@
           892,
           1016,
           1041
-        ],
-        "S01E17": [
-          1032
         ],
         "S03E02": [
           294,
@@ -12539,7 +13213,8 @@
       "verified": true,
       "episodes": [
         "S01E02",
-        "S01E09"
+        "S01E09",
+        "S01E14"
       ],
       "cues": {
         "S01E02": [
@@ -12551,6 +13226,11 @@
         ],
         "S01E09": [
           409
+        ],
+        "S01E14": [
+          2,
+          192,
+          278
         ]
       }
     },
@@ -12567,7 +13247,8 @@
         "S01E03",
         "S01E09",
         "S01E10",
-        "S01E12"
+        "S01E12",
+        "S01E14"
       ],
       "cues": {
         "S01E03": [
@@ -12583,6 +13264,9 @@
         "S01E12": [
           164,
           192
+        ],
+        "S01E14": [
+          581
         ]
       }
     },
@@ -12777,7 +13461,10 @@
         "S01E05",
         "S01E07",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S01E13",
+        "S01E15",
+        "S01E17"
       ],
       "cues": {
         "S01E03": [
@@ -12804,6 +13491,15 @@
         ],
         "S01E11": [
           854
+        ],
+        "S01E13": [
+          843
+        ],
+        "S01E15": [
+          697
+        ],
+        "S01E17": [
+          875
         ]
       }
     },
@@ -12821,7 +13517,10 @@
         "S01E06",
         "S01E08",
         "S01E09",
-        "S01E10"
+        "S01E10",
+        "S01E13",
+        "S01E14",
+        "S01E17"
       ],
       "cues": {
         "S01E04": [
@@ -12841,6 +13540,17 @@
         ],
         "S01E10": [
           421
+        ],
+        "S01E13": [
+          360,
+          996
+        ],
+        "S01E14": [
+          328,
+          912
+        ],
+        "S01E17": [
+          971
         ]
       }
     },
@@ -12917,15 +13627,19 @@
     {
       "japanese": "木ノ葉の碧き猛獣",
       "english": "Beautiful Green Beast of the Leaf",
-      "spanish_es": "la Bella Bestia Verde de la Hoja",
-      "source": "Manga Planeta tomo 6 («¡La bella bestia!») y guía 3 p206 («la bella y joven bestia de la Hoja»); «Verde» se conserva del inglés del anime. Resuelto 2026-09-21, S01E07 (antes {BESTIA})",
+      "spanish_es": "la Bella Bestia Verde de la Hoja / la Bella y Joven Bestia de la Hoja",
+      "source": "Manga vol. 6 and official guide vol. 3, OCR p. 206. Manga vol. 24, OCR p. 24, confirms Lee calls himself la bella y joven bestia de la Hoja on his return to fight Kimimaro. Use Verde when it is in the dialogue, as in S01E07. Resolves {BESTIA} and {E16LEE}.",
       "verified": true,
       "episodes": [
-        "S01E07"
+        "S01E07",
+        "S01E16"
       ],
       "cues": {
         "S01E07": [
           659
+        ],
+        "S01E16": [
+          762
         ]
       }
     },
@@ -12937,7 +13651,8 @@
       "verified": true,
       "episodes": [
         "S01E07",
-        "S01E08"
+        "S01E08",
+        "S01E16"
       ],
       "cues": {
         "S01E07": [
@@ -12951,6 +13666,10 @@
           1598,
           1643,
           1653
+        ],
+        "S01E16": [
+          820,
+          905
         ]
       }
     },
@@ -12978,7 +13697,8 @@
       "episodes": [
         "S01E07",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S01E16"
       ],
       "cues": {
         "S01E07": [
@@ -12991,6 +13711,9 @@
         "S01E11": [
           1329,
           1444
+        ],
+        "S01E16": [
+          1045
         ]
       }
     },
@@ -13039,7 +13762,11 @@
         "S01E08",
         "S01E09",
         "S01E10",
-        "S01E11"
+        "S01E11",
+        "S01E14",
+        "S01E15",
+        "S01E16",
+        "S01E17"
       ],
       "cues": {
         "S01E07": [
@@ -13072,6 +13799,23 @@
         ],
         "S01E11": [
           947
+        ],
+        "S01E14": [
+          606
+        ],
+        "S01E15": [
+          55
+        ],
+        "S01E16": [
+          42,
+          44,
+          50,
+          63,
+          64
+        ],
+        "S01E17": [
+          88,
+          745
         ]
       }
     },
@@ -13083,7 +13827,8 @@
       "verified": false,
       "episodes": [
         "S01E07",
-        "S01E09"
+        "S01E09",
+        "S01E13"
       ],
       "cues": {
         "S01E07": [
@@ -13092,6 +13837,9 @@
         "S01E09": [
           606,
           619
+        ],
+        "S01E13": [
+          888
         ]
       }
     },
@@ -13155,7 +13903,10 @@
         "S01E04",
         "S01E05",
         "S01E07",
-        "S01E11"
+        "S01E11",
+        "S01E13",
+        "S01E14",
+        "S01E17"
       ],
       "cues": {
         "S01E02": [
@@ -13178,6 +13929,27 @@
           466,
           908,
           909
+        ],
+        "S01E13": [
+          1201
+        ],
+        "S01E14": [
+          484
+        ],
+        "S01E17": [
+          324,
+          336,
+          340,
+          343,
+          344,
+          346,
+          357,
+          359,
+          370,
+          620,
+          681,
+          752,
+          773
         ]
       }
     },
@@ -13188,11 +13960,15 @@
       "source": "Mismo jutsu (鳳仙火) que la entrada «Llamas del Fénix» de arriba, que viene de Wikipedia ES; el inglés del anime dice «Phoenix Flower». Solo el prefijo está confirmado por Planeta. Resuelto 2026-09-21, S01E07 (antes {FENIX})",
       "verified": false,
       "episodes": [
-        "S01E07"
+        "S01E07",
+        "S01E17"
       ],
       "cues": {
         "S01E07": [
           135
+        ],
+        "S01E17": [
+          620
         ]
       }
     },
@@ -13206,7 +13982,8 @@
         "S01E05",
         "S01E07",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S01E15"
       ],
       "cues": {
         "S01E05": [
@@ -13220,6 +13997,14 @@
         ],
         "S01E11": [
           1489
+        ],
+        "S01E15": [
+          319,
+          340,
+          403,
+          445,
+          447,
+          449
         ]
       }
     },
@@ -13237,7 +14022,9 @@
         "S01E07",
         "S01E08",
         "S01E09",
-        "S01E10"
+        "S01E10",
+        "S01E14",
+        "S01E16"
       ],
       "cues": {
         "S01E06": [
@@ -13262,6 +14049,16 @@
         ],
         "S01E10": [
           308
+        ],
+        "S01E14": [
+          50,
+          125
+        ],
+        "S01E16": [
+          764,
+          765,
+          770,
+          785
         ]
       }
     },
@@ -13365,11 +14162,15 @@
         "Ráfaga de Naruto"
       ],
       "episodes": [
-        "S01E08"
+        "S01E08",
+        "S01E14"
       ],
       "cues": {
         "S01E08": [
           1006
+        ],
+        "S01E14": [
+          483
         ]
       }
     },
@@ -13380,13 +14181,17 @@
       "source": "Guías oficiales Planeta 2 y 3 («sellos explosivos», también dentro de nombres de técnica). La guía 4 usa una vez «papel explosivo». Resuelto 2026-09-22, S01E07 (antes {BOMBA})",
       "verified": true,
       "episodes": [
-        "S01E07"
+        "S01E07",
+        "S01E16"
       ],
       "cues": {
         "S01E07": [
           140,
           586,
           602
+        ],
+        "S01E16": [
+          596
         ]
       }
     },
@@ -13462,8 +14267,11 @@
       "japanese": "八門遁甲",
       "english": "Eight (Inner) Gates",
       "spanish_es": "las Ocho Puertas: Puerta de la Apertura, del Descanso, de la Vida, de la Herida, de la Espiritualidad, de la Sombra, de la Sorpresa y de la Muerte",
-      "source": "Manga Planeta tomo 10 p73 (nombres de cada puerta) y guías 1 y 3. Se siguen los nombres de Planeta aunque no coincidan literalmente con el inglés (Healing, Limit, View, Wonder). Resuelto 2026-09-22, S01E08 (antes {PUERTAS})",
+      "source": "Manga vol. 10, OCR p. 73, names the individual gates. Official guide vol. 1, OCR pp. 165-166, confirms las ocho puertas, the collective name used for Lee. Resolves {PUERTAS} and {PUERTAS8}.",
       "verified": true,
+      "deprecated": [
+        "Ocho Puertas Internas"
+      ],
       "episodes": [],
       "cues": {}
     },
@@ -13475,7 +14283,8 @@
       "verified": true,
       "episodes": [
         "S01E08",
-        "S01E10"
+        "S01E10",
+        "S01E15"
       ],
       "cues": {
         "S01E08": [
@@ -13485,6 +14294,15 @@
         "S01E10": [
           274,
           289
+        ],
+        "S01E15": [
+          662,
+          700,
+          726,
+          739,
+          865,
+          898,
+          899
         ]
       }
     },
@@ -13496,7 +14314,8 @@
       "verified": true,
       "episodes": [
         "S01E08",
-        "S01E10"
+        "S01E10",
+        "S01E15"
       ],
       "cues": {
         "S01E08": [
@@ -13516,6 +14335,12 @@
           271,
           448,
           459
+        ],
+        "S01E15": [
+          696,
+          712,
+          727,
+          737
         ]
       }
     },
@@ -13545,7 +14370,9 @@
       "verified": true,
       "episodes": [
         "S01E09",
-        "S01E12"
+        "S01E12",
+        "S01E13",
+        "S01E17"
       ],
       "cues": {
         "S01E09": [
@@ -13592,6 +14419,15 @@
           958,
           1039,
           1148
+        ],
+        "S01E13": [
+          242,
+          650,
+          882
+        ],
+        "S01E17": [
+          976,
+          994
         ]
       }
     },
@@ -13632,9 +14468,9 @@
     },
     {
       "japanese": "擬獣忍法",
-      "english": "Ninja Art of Beast Mimicry (Beast Mimicry)",
+      "english": "Ninja Art of Beast Mimicry (Beast Mimicry) / Man Beast Taijutsu Technique",
       "spanish_es": "Técnica animal",
-      "source": "Guía oficial Planeta 1 p195 (grito «¡Técnica animal!»). Resuelto 2026-09-22, S01E08 (antes {KIBA})",
+      "source": "Official guide vol. 1, OCR p. 196 (printed p. 195), and manga vol. 9, OCR pp. 74-75. In the fight with Naruto, Kiba calls out técnica animal immediately before Colmillos Cruzados. Resolves the remaining part of {KIBA}.",
       "verified": true,
       "episodes": [
         "S01E08"
@@ -13642,7 +14478,8 @@
       "cues": {
         "S01E08": [
           862,
-          917
+          917,
+          932
         ]
       }
     },
@@ -13696,7 +14533,10 @@
         "S01E08",
         "S01E09",
         "S01E10",
-        "S01E11"
+        "S01E11",
+        "S01E13",
+        "S01E15",
+        "S01E16"
       ],
       "cues": {
         "S01E01": [
@@ -13726,6 +14566,22 @@
           483,
           705,
           1565
+        ],
+        "S01E13": [
+          913,
+          918,
+          1128
+        ],
+        "S01E15": [
+          236,
+          237,
+          606,
+          608,
+          636,
+          707
+        ],
+        "S01E16": [
+          683
         ]
       }
     },
@@ -13739,11 +14595,16 @@
         "Ocho Trigramas: 64 Palmas"
       ],
       "episodes": [
-        "S01E10"
+        "S01E10",
+        "S01E15"
       ],
       "cues": {
         "S01E10": [
           290
+        ],
+        "S01E15": [
+          714,
+          790
         ]
       }
     },
@@ -13784,12 +14645,20 @@
       "source": "Guía oficial Planeta 2 p269 (ficha de Orochimaru): «TÉCNICA DE LA INMORTALIDAD», traslado del espíritu a otro cuerpo; listada aparte de «Resurrección de ultratumba». Coincide exactamente con la traducción ya usada. Japonés no capturado por el OCR. Resuelto 2026-09-24, S01E11 (antes {INMORTAL})",
       "verified": true,
       "episodes": [
-        "S01E11"
+        "S01E11",
+        "S01E16",
+        "S01E17"
       ],
       "cues": {
         "S01E11": [
           576,
           577
+        ],
+        "S01E16": [
+          292
+        ],
+        "S01E17": [
+          995
         ]
       }
     },
@@ -13819,11 +14688,16 @@
         "Técnica de Estrangulación de Sombra"
       ],
       "episodes": [
-        "S01E11"
+        "S01E11",
+        "S01E16"
       ],
       "cues": {
         "S01E11": [
           1488
+        ],
+        "S01E16": [
+          683,
+          711
         ]
       }
     },
@@ -13861,7 +14735,7 @@
       "japanese": "",
       "english": "Ninja Art: Toad Mouth Trap",
       "spanish_es": "Técnica del hechicero: Unión con la Boca del Sapo",
-      "source": "Guía oficial Planeta 2 p209 (ficha de Jiraiya): «TÉCNICA DEL HECHICERO: UNIÓN CON LA BOCA DEL SAPO», invocación del esófago del gran sapo de piedra del monte Myóboku para atrapar al enemigo. Usa el prefijo de invocación «Técnica del hechicero:», no «Arte ninja:». Japonés no capturado por el OCR. Resuelto 2026-09-24, S01E12 (antes {GAMAGUCHI}, 'Arte ninja: Trampa de la Boca del Sapo')",
+      "source": "Official guide vol. 2, OCR p. 209, names the technique and describes summoning the esophagus of the great rock toad from Mount Myóboku to trap the enemy. Manga vol. 17, OCR p. 67, names the toad Iwagama. Resolves {GAMAGUCHI}.",
       "verified": true,
       "deprecated": [
         "Arte ninja: Trampa de la Boca del Sapo"
@@ -13923,11 +14797,966 @@
         "Colmillo sobre Colmillo"
       ],
       "episodes": [
-        "S01E08"
+        "S01E08",
+        "S01E15",
+        "S01E16"
       ],
       "cues": {
         "S01E08": [
           933
+        ],
+        "S01E15": [
+          216,
+          238,
+          289,
+          609
+        ],
+        "S01E16": [
+          176,
+          332,
+          334
+        ]
+      }
+    },
+    {
+      "japanese": "四象封印",
+      "english": "Four-Symbols Seal",
+      "spanish_es": "Sello de las Cuatro Marcas",
+      "source": "Official guide vol. 1, OCR pp. 191 and 217, and manga vol. 16, OCR p. 194. The guide identifies this as one of the two seals placed on Naruto. Review code: {TRIGRAMAS}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "八卦の封印式",
+      "english": "Eight Trigrams Seal / Eight Trigrams Sealing Style",
+      "spanish_es": "Sello de las Ocho Marcas",
+      "source": "Official guide vol. 1, OCR pp. 191 and 217. The combination of two Four-Symbols Seals is named explicitly. Review code: {TRIGRAMAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E09"
+      ],
+      "cues": {
+        "S01E09": [
+          602,
+          603
+        ]
+      }
+    },
+    {
+      "japanese": "Mikka tsuki no mai",
+      "english": "Leaf Style: Crescent Moon Dance",
+      "spanish_es": "Danza de las Tres Lunas",
+      "source": "Manga vol. 16, OCR p. 193, bilingual technique index. Official guide vol. 1, OCR p. 224, identifies the Leaf sword technique. Review code: {DANZALUNA}.",
+      "verified": true,
+      "episodes": [
+        "S01E09"
+      ],
+      "cues": {
+        "S01E09": [
+          743
+        ]
+      }
+    },
+    {
+      "japanese": "Kamaitachi",
+      "english": "Ninja Art: Wind Scythe Jutsu",
+      "spanish_es": "Espirales Guadaña",
+      "source": "Manga vol. 16, OCR p. 193, and official guide vol. 2, OCR p. 242. The basic form is distinct from the greater one used in S01E16. Review code: {HOZVIENTO}.",
+      "verified": true,
+      "episodes": [
+        "S01E10",
+        "S01E16"
+      ],
+      "cues": {
+        "S01E10": [
+          658
+        ],
+        "S01E16": [
+          953
+        ]
+      }
+    },
+    {
+      "japanese": "Kokuangyō no jutsu",
+      "english": "Genjutsu: Infinite Darkness Jutsu",
+      "spanish_es": "Portador de Oscuridad",
+      "source": "Manga vol. 16, OCR p. 193, and official guide vol. 2, OCR p. 219, the barrier fight against the Third Hokage. Review code: {OSCURINF}.",
+      "verified": true,
+      "episodes": [
+        "S01E11"
+      ],
+      "cues": {
+        "S01E11": [
+          629
+        ]
+      }
+    },
+    {
+      "japanese": "Yatai kuzushi",
+      "english": "Summoning: Bring Down the House Jutsu",
+      "spanish_es": "Demolición de la Torre",
+      "source": "Manga vol. 16, OCR p. 194, bilingual technique index. The official guide vol. 2 index at OCR p. 287 records a different rendering of the same summoning. Review code: {DERRIBACASA}.",
+      "verified": true,
+      "episodes": [
+        "S01E11"
+      ],
+      "cues": {
+        "S01E11": [
+          705
+        ]
+      }
+    },
+    {
+      "japanese": "Uzumaki Naruto nisenrendan",
+      "english": "Naruto Two Thousand Combo",
+      "spanish_es": "Dos Mil Golpes Encadenados de Naruto Uzumaki",
+      "source": "Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 201. This is the confirmed 2,000-hit move in S01E11. Review code: {COMBONARUTO}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Shinranshin no jutsu",
+      "english": "Mind Destruction Jutsu",
+      "spanish_es": "Técnica de la Confusión Mental",
+      "source": "Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 233. Inoichi controls a target's movements, a separate technique from Mind Transfer. Review code: {MENTEDEST}.",
+      "verified": true,
+      "episodes": [
+        "S01E11"
+      ],
+      "cues": {
+        "S01E11": [
+          1490
+        ]
+      }
+    },
+    {
+      "japanese": "Kumoshibari",
+      "english": "Ninja Art: Spider Web Net",
+      "spanish_es": "Tela de Araña",
+      "source": "Manga vol. 16, OCR p. 193, and vol. 22, OCR pp. 23 and 180. Kidomaru uses this technique in both S01E11 and S01E15. Review code: {TELARANA}.",
+      "verified": true,
+      "episodes": [
+        "S01E11",
+        "S01E15"
+      ],
+      "cues": {
+        "S01E11": [
+          1565
+        ],
+        "S01E15": [
+          606,
+          738
+        ]
+      }
+    },
+    {
+      "japanese": "Tōton no jutsu",
+      "english": "Transparency Jutsu",
+      "spanish_es": "Técnica de Transparencia Oculta",
+      "source": "Manga vol. 16, OCR pp. 84 and 194. The same flashback explicitly names the technique for spying. Review code: {TRANSPAR}.",
+      "verified": true,
+      "episodes": [
+        "S01E11"
+      ],
+      "cues": {
+        "S01E11": [
+          1668,
+          1671
+        ]
+      }
+    },
+    {
+      "japanese": "Iwagama",
+      "english": "Rock Toad / Fire-Breathing Rock Toad",
+      "spanish_es": "Iwagama, el gran sapo de la roca",
+      "source": "Manga vol. 17, OCR pp. 67 and 73, names Iwagama in the scene and describes him as breathing fire. The official guide vol. 2, OCR p. 209, identifies it as the toad whose esophagus Jiraiya summons. Review code: {SAPOROCA}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Sōzō Saisei",
+      "english": "Ninja Art: Creation Rebirth",
+      "spanish_es": "Regeneración Creadora",
+      "source": "Manga vol. 19, OCR p. 180, and official guide vol. 2, OCR pp. 200 and 241. Review code: {CREACION}.",
+      "verified": true,
+      "episodes": [
+        "S01E13"
+      ],
+      "cues": {
+        "S01E13": [
+          1128
+        ]
+      }
+    },
+    {
+      "japanese": "Infūin: Kai",
+      "english": "Yin Seal: Release",
+      "spanish_es": "Eliminación de Sello",
+      "source": "Official guide vol. 2, OCR p. 200. Tsunade releases the seal on her forehead before using Creation Rebirth. Review code: {CREACION}.",
+      "verified": true,
+      "episodes": [
+        "S01E13"
+      ],
+      "cues": {
+        "S01E13": [
+          1127
+        ]
+      }
+    },
+    {
+      "japanese": "Zesshi nensan",
+      "english": "Acid Slime",
+      "spanish_es": "Lenguas de Ácido Irreductible",
+      "source": "Manga vol. 19, OCR p. 180, and official guide vol. 2, OCR p. 240, name Katsuyu's acid technique in the same fight. Review code: {ACIDO}.",
+      "verified": true,
+      "episodes": [
+        "S01E13"
+      ],
+      "cues": {
+        "S01E13": [
+          1192
+        ]
+      }
+    },
+    {
+      "japanese": "In'yushōmetsu",
+      "english": "Cell Revitalization / cell regeneration technique",
+      "spanish_es": "Curación del Yin",
+      "source": "Official guide vol. 2, OCR p. 200. Its entry describes Kabuto starting to heal before Naruto's attack lands, as in S01E13 cues 1020-1026. Tsunade studies that technique in S01E14. Review code: {REVITAL}.",
+      "verified": true,
+      "episodes": [
+        "S01E14"
+      ],
+      "cues": {
+        "S01E14": [
+          247,
+          258
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Sound Four",
+      "spanish_es": "los Cuatro del Sonido",
+      "source": "Official guide vol. 2, OCR pp. 62, 183 and 228. Review code: {SONIDO4}.",
+      "verified": true,
+      "episodes": [
+        "S01E14",
+        "S01E16"
+      ],
+      "cues": {
+        "S01E14": [
+          598
+        ],
+        "S01E16": [
+          60
+        ]
+      }
+    },
+    {
+      "japanese": "Seishingan",
+      "english": "Mind Awakening Pills",
+      "spanish_es": "Píldora del Despertar del Alma",
+      "source": "Official guide vol. 2, OCR pp. 185, 228 and 305. Manga vol. 21, OCR p. 69, uses the shorter name Píldora del Despertar. Review code: {PILDORAS}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Shikokumujin",
+      "english": "Four Black Mists Formation",
+      "spanish_es": "Cuádruple Barrera de Niebla Negra",
+      "source": "Manga vol. 21, OCR p. 202, and official guide vol. 2, OCR p. 228, name the barrier used in Sasuke's ritual. Review code: {NIEBLAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          12
+        ]
+      }
+    },
+    {
+      "japanese": "Fukokuhōin",
+      "english": "Black Seal",
+      "spanish_es": "Sello Oscuro",
+      "source": "Manga vol. 21, OCR p. 202, bilingual notes for printed p. 76. Review code: {NIEBLAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          13
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Curse Mark State 2",
+      "spanish_es": "fase 2 del Sello Maldito",
+      "source": "Manga vol. 21, OCR pp. 69 and 181, and official guide vol. 2, OCR p. 87. The series uses fase 2 to number the seal's stages. Sello Maldito follows the existing glossary convention. Review code: {ESTADO2}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Doryō dango",
+      "english": "Earth Style: Sphere of Graves",
+      "spanish_es": "Técnica terrestre: Bola Túmulo",
+      "source": "Manga vol. 21, OCR p. 203, and official guide vol. 2, OCR p. 259. Review code: {ESFTUMBAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          333
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Tri-Colored Pills",
+      "spanish_es": "píldoras de tres colores",
+      "source": "Official guide vol. 2, OCR pp. 19, 185 and 304. Manga vol. 21, OCR p. 162, and the guide list the first pill as blue. The subtitles follow the anime dialogue's green. Review code: {TRICOLOR}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          363,
+          394
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Food Pills / Soldier Pills",
+      "spanish_es": "píldoras del soldado",
+      "source": "Manga vol. 21, OCR p. 157. Distinct from the Akimichi clan's pills. Review code: {TRICOLOR}.",
+      "verified": true,
+      "episodes": [
+        "S01E08",
+        "S01E15"
+      ],
+      "cues": {
+        "S01E08": [
+          913,
+          923
+        ],
+        "S01E15": [
+          235,
+          355,
+          363
+        ]
+      }
+    },
+    {
+      "japanese": "Hōshō",
+      "english": "Slamming Palm (Jirobo's first strike, S01E15 cue 410)",
+      "spanish_es": "Palmas Abiertas",
+      "source": "Manga vol. 21, OCR pp. 173 and 203. The panel places this strike after the earth counterattack and before Jirobo's speech about groups of five. Review code: {PALMAPLAST}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          410
+        ]
+      }
+    },
+    {
+      "japanese": "Shōgekishō",
+      "english": "Slamming Palm (Jirobo's first strike in phase 2, S01E15 cue 459)",
+      "spanish_es": "Bofetada Ascendente",
+      "source": "Manga vol. 21, OCR pp. 184 and 203. Jirobo strikes the enlarged Choji just after transforming. Review code: {PALMAPLAST}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          459
+        ]
+      }
+    },
+    {
+      "japanese": "Asshō",
+      "english": "Slamming Palm (Jirobo's final palm strike, S01E15 cue 549)",
+      "spanish_es": "Golpe de Presión",
+      "source": "Manga vol. 21, OCR pp. 196 and 203. Jirobo strikes down as Choji draws on the red pill. Review code: {PALMAPLAST}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          549
+        ]
+      }
+    },
+    {
+      "japanese": "Gangeki",
+      "english": "Boulder Slam",
+      "spanish_es": "Puño de Roca",
+      "source": "Manga vol. 21, OCR pp. 197 and 203. Jirobo throws this punch after Choji survives the Golpe de Presión. Review code: {PALMAPLAST}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          552
+        ]
+      }
+    },
+    {
+      "japanese": "Kumosōkai",
+      "english": "Ninja Art: Spiral Spider Web",
+      "spanish_es": "Apertura de la Telaraña",
+      "source": "Manga vol. 22, OCR pp. 24 and 180, and official guide vol. 2, OCR p. 215. Kidomaru deploys the large, round web as Kiba counters with Colmillos Cruzados. Review code: {TELESPIRAL}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          608
+        ]
+      }
+    },
+    {
+      "japanese": "Kumonenkin",
+      "english": "Spider Sticky Gold / Gum Style Spider Thread",
+      "spanish_es": "Adherente Dorado de la Araña",
+      "source": "Manga vol. 22, OCR p. 180, and official guide vol. 2, OCR p. 216. The guide describes the gold-colored metal hardening immediately on contact with air, the same material discussed in S01E15 cue 732. Review code: {OROARANA}, {GOMA}.",
+      "verified": true,
+      "episodes": [
+        "S01E15"
+      ],
+      "cues": {
+        "S01E15": [
+          636,
+          707,
+          732
+        ]
+      }
+    },
+    {
+      "japanese": "Tarenken",
+      "english": "Multiple Fist Barrage",
+      "spanish_es": "Golpes Encadenados",
+      "source": "Manga vol. 23, OCR p. 181, and official guide vol. 2, OCR pp. 87 and 245. Sakon and Ukon use extra fists. Review code: {E16RAFAGAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E11",
+        "S01E16"
+      ],
+      "cues": {
+        "S01E11": [
+          1312
+        ],
+        "S01E16": [
+          170,
+          350
+        ]
+      }
+    },
+    {
+      "japanese": "Tarenkyaku",
+      "english": "Multiple Leg Barrage",
+      "spanish_es": "Patadas Encadenadas",
+      "source": "Official guide vol. 2, OCR p. 245. Sakon and Ukon use extra legs. Review code: {E16RAFAGAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          359
+        ]
+      }
+    },
+    {
+      "japanese": "Garōga",
+      "english": "Wolf Fang Over Fang",
+      "spanish_es": "Colmillos del Lobo",
+      "source": "Manga vol. 23, OCR p. 182, and official guide vol. 2, OCR p. 207. Review code: {E16LOBO}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          389,
+          404,
+          406,
+          418,
+          421
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Dynamic Marking",
+      "spanish_es": "Marcaje Dinámico",
+      "source": "Official guide vol. 2, OCR p. 243, and manga vol. 23, OCR p. 182. The original technique name is in English. Review code: {E16INUZUKA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          392
+        ]
+      }
+    },
+    {
+      "japanese": "Jinjū konbi henge: sōtōrō",
+      "english": "Inuzuka Style: Man-Beast Transformation Combo / Two-Headed Wolf",
+      "spanish_es": "Transformación Combinada Hombre-Bestia: Lobo Bicéfalo",
+      "source": "Manga vol. 23, OCR p. 182, and official guide vol. 2, OCR p. 233. Review code: {E16INUZUKA}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Yanagi no mai",
+      "english": "Willow Dance",
+      "spanish_es": "Danza de los Sauces",
+      "source": "Manga vol. 23, OCR p. 183, bilingual notes for printed p. 119. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          506
+        ]
+      }
+    },
+    {
+      "japanese": "Tsubaki no mai",
+      "english": "Dance of the Camellia",
+      "spanish_es": "Danza de las Camelias",
+      "source": "Manga vol. 23, OCR p. 183, and vol. 24, OCR p. 181. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          521,
+          847
+        ]
+      }
+    },
+    {
+      "japanese": "Karamatsu no mai",
+      "english": "Dance of the Larch",
+      "spanish_es": "Danza de los Pinos",
+      "source": "Manga vol. 24, OCR p. 181, bilingual notes for printed p. 70. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          878
+        ]
+      }
+    },
+    {
+      "japanese": "Tessenka no mai",
+      "english": "Dance of the Clematis: Vine / Flower",
+      "spanish_es": "Danza de las Clemátides: Sarmiento / Flor",
+      "source": "Manga vol. 24, OCR p. 183, and official guide vol. 2, OCR pp. 255-256. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E01",
+        "S01E05",
+        "S01E07",
+        "S01E08",
+        "S01E09",
+        "S01E14",
+        "S01E16",
+        "S01E17",
+        "S05E11"
+      ],
+      "cues": {
+        "S01E01": [
+          302
+        ],
+        "S01E05": [
+          578
+        ],
+        "S01E07": [
+          135,
+          702,
+          921
+        ],
+        "S01E08": [
+          579,
+          580,
+          581,
+          583,
+          584,
+          585,
+          587,
+          588,
+          589,
+          591,
+          601,
+          603,
+          613,
+          618,
+          623,
+          629,
+          700,
+          701,
+          1460,
+          1574,
+          1579,
+          1583,
+          1595,
+          1598,
+          1643,
+          1653
+        ],
+        "S01E09": [
+          894,
+          897,
+          901,
+          903,
+          912,
+          916
+        ],
+        "S01E14": [
+          108,
+          292
+        ],
+        "S01E16": [
+          820,
+          905,
+          1098,
+          1106,
+          1126
+        ],
+        "S01E17": [
+          620
+        ],
+        "S05E11": [
+          764
+        ]
+      }
+    },
+    {
+      "japanese": "Sawarabi no mai",
+      "english": "Dance of the Seedling Fern",
+      "spanish_es": "Danza de los Helechos",
+      "source": "Manga vol. 24, OCR p. 183, bilingual notes for printed p. 175. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "Teshi sendan",
+      "english": "Ten-Finger Drilling Bullets",
+      "spanish_es": "Falanges Perforadoras",
+      "source": "Manga vol. 24, OCR p. 181, and official guide vol. 2, OCR p. 254. Review code: {E16DANZAS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          921,
+          1025
+        ]
+      }
+    },
+    {
+      "japanese": "Makyō no ran",
+      "english": "Demonic Flute: Phantom Sound Chains",
+      "spanish_es": "Rebelión Infernal",
+      "source": "Official guide vol. 2, OCR pp. 114 and 272. The technique releases spirits from the Doki to absorb physical energy. The guide calls them espíritus. Review code: {E16FLAUTA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          562
+        ]
+      }
+    },
+    {
+      "japanese": "Mugen onsa",
+      "english": "Demonic Flute: Chains of Fantasia",
+      "spanish_es": "Flauta Diabólica: Diapasón de Ilusiones",
+      "source": "Manga vol. 23, OCR p. 183, and official guide vol. 2, OCR p. 275. Tayuya's genjutsu immobilizes Shikamaru. Review code: {E16FLAUTA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          690
+        ]
+      }
+    },
+    {
+      "japanese": "Suiken",
+      "english": "Drunken Fist",
+      "spanish_es": "Boxeo Borracho",
+      "source": "Manga vol. 24, OCR p. 181, and official guide vol. 2, OCR p. 234. Review code: {E16BORRACHO}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          836
+        ]
+      }
+    },
+    {
+      "japanese": "Dai kamaitachi no jutsu",
+      "english": "Cyclone Scythe Jutsu",
+      "spanish_es": "Técnica de las Grandes Espirales Guadaña",
+      "source": "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR p. 326. Review code: {E16HOZ}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          953
+        ]
+      }
+    },
+    {
+      "japanese": "Kiri kiri mai",
+      "english": "Summoning: Blade Dance",
+      "spanish_es": "Danza Cortante",
+      "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 210. This is Temari's summoning attack with her weasel. Review code: {E16HOZ}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          1002
+        ]
+      }
+    },
+    {
+      "japanese": "Kuroari / Karasu",
+      "english": "Black Ant / Crow (Kankuro's puppets)",
+      "spanish_es": "Kuroari / Karasu",
+      "source": "Manga vol. 24, OCR p. 113, and official guide vol. 2, OCR pp. 76 and 218. The Spanish edition keeps the Japanese names. Review code: {E16KANKURO}.",
+      "verified": true,
+      "episodes": [
+        "S01E06",
+        "S01E10",
+        "S01E11",
+        "S01E16"
+      ],
+      "cues": {
+        "S01E06": [
+          141,
+          849,
+          927,
+          942
+        ],
+        "S01E10": [
+          592
+        ],
+        "S01E11": [
+          815
+        ],
+        "S01E16": [
+          973,
+          991,
+          993
+        ]
+      }
+    },
+    {
+      "japanese": "Kuro higi kiki ippatsu",
+      "english": "Black Secret Technique: Iron Maiden",
+      "spanish_es": "Golpe Negro del Mecanismo Secreto",
+      "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 218. Review code: {E16KANKURO}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          995
+        ]
+      }
+    },
+    {
+      "japanese": "Suna shigure",
+      "english": "Sand Shower",
+      "spanish_es": "Lluvia de Arena",
+      "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 238. Review code: {E16ARENA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          1032
+        ]
+      }
+    },
+    {
+      "japanese": "Ryūsa bakuryū",
+      "english": "Sand Tsunami",
+      "spanish_es": "Inmensidad de Arenas Movedizas",
+      "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. This is the large wave that Gaara uses before the Réquiem. Review code: {E16ARENA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          1054
+        ]
+      }
+    },
+    {
+      "japanese": "Sabaku taisō",
+      "english": "Giant Sand Burial",
+      "spanish_es": "Réquiem del Desierto",
+      "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. Distinct from Funeral del Desierto (Sand Burial). Review code: {E16ARENA}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          1056
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Earth Curse Mark / Heaven Curse Mark",
+      "spanish_es": "Sello Maldito de la Tierra / Sello Maldito del Cielo",
+      "source": "Official guide vol. 2, OCR p. 81, identifies the tierra and cielo types. The subtitles extend the glossary's established Sello Maldito convention for the base name. Review code: {E16SELLOS}.",
+      "verified": true,
+      "episodes": [
+        "S01E16"
+      ],
+      "cues": {
+        "S01E16": [
+          63,
+          64
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Leaf Police Force",
+      "spanish_es": "Cuerpo de Policía de la Hoja",
+      "source": "Official guide vol. 2, OCR pp. 53, 169 and 178. The brief form Policía also appears in the manga vol. 25, OCR p. 55. Review code: {E17POLICIA}.",
+      "verified": true,
+      "episodes": [
+        "S01E17"
+      ],
+      "cues": {
+        "S01E17": [
+          116
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Nakano River / Nakano Shrine",
+      "spanish_es": "río Nakanogawa / santuario Nakano",
+      "source": "Manga vol. 25, OCR pp. 89 and 156 (printed pp. 90 and 157), directly names the river and shrine in the corresponding scenes. Review code: {E17NAKANO}.",
+      "verified": true,
+      "episodes": [
+        "S01E17"
+      ],
+      "cues": {
+        "S01E17": [
+          243,
+          513,
+          541
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Valley of the End",
+      "spanish_es": "Valle del Final",
+      "source": "Manga vol. 26, OCR p. 107, gives this name in Sasuke's line. The official guide vol. 2, OCR pp. 35 and 52, uses the same name. Other volumes also use Valle del Fin. Review code: {E17VALLE}.",
+      "verified": true,
+      "episodes": [
+        "S01E17"
+      ],
+      "cues": {
+        "S01E17": [
+          798,
+          818
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Closet Perv / Closet pervert (Ebisu)",
+      "spanish_es": "Pervertido Cara Palo",
+      "source": "Manga vol. 10, OCR pp. 160 and 167, uses pervertido cara palo and the short form cara palo for Ebisu. Review code: {CLOSET}.",
+      "verified": true,
+      "episodes": [
+        "S01E09"
+      ],
+      "cues": {
+        "S01E09": [
+          233,
+          439,
+          441
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Closet perv (Tsunade to Jiraiya)",
+      "spanish_es": "pervertido en potencia",
+      "source": "Manga vol. 16, OCR p. 83, has this line in the same flashback. The target is Jiraiya. Review code: {CLOSET}.",
+      "verified": true,
+      "episodes": [
+        "S01E11"
+      ],
+      "cues": {
+        "S01E11": [
+          1658
+        ]
+      }
+    },
+    {
+      "japanese": "Gama-Sennin",
+      "english": "Great Toad Sage of Mount Myoboku / Toad Mountain Sage / Toad Sage (Jiraiya)",
+      "spanish_es": "Gama, el Sapo de las Montañas / el ermitaño Gama-Sennin",
+      "source": "Manga vol. 11, OCR p. 10 (printed p. 8), names both titles in Jiraiya's entrance. Manga vol. 17, OCR p. 67, confirms monte Myóboku. The official guide vol. 3, OCR p. 84, identifies Ogama Sennin as a different character. Review code: {MYOBOKU}.",
+      "verified": true,
+      "episodes": [
+        "S01E09"
+      ],
+      "cues": {
+        "S01E09": [
+          448
         ]
       }
     }
@@ -13942,7 +15771,7 @@
     {
       "code": "INOCERDA",
       "title": "Ino Pig (apodo que Sakura da a Ino)",
-      "body": "Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.",
+      "body": "Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.",
       "cues": {
         "S01E06": [
           591
@@ -13955,7 +15784,7 @@
     {
       "code": "PAWENC",
       "title": "Paw Encyclopedia (S01E05)",
-      "body": "English \"Paw Encyclopedia\", the book of cat paw prints Sasuke and Itachi compiled. Translated literally as \"Enciclopedia de Patas\". The official Spain rendering is unknown. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-filler content not covered by the manga.",
+      "body": "English \"Paw Encyclopedia\", the book of cat paw prints Sasuke and Itachi compiled. Translated literally as \"Enciclopedia de Patas\". The official Spain rendering is unknown. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-filler content not covered by the manga.\n\nRechecked against the local archive on 2026-12-08. Searches for the encyclopedia and cat paw prints gave no match. The nekomata references in official guide vol. 4, OCR p. 351, are about a creature design.",
       "cues": {
         "S01E05": [
           78
@@ -13965,7 +15794,7 @@
     {
       "code": "MATATABI",
       "title": "silvervine drink (S01E05)",
-      "body": "English \"silvervine drink\" (the plant cats are drawn to, matatabi in Japanese). Kept as \"bebida de matatabi\" to preserve the cat-plant reference. Alternatives: \"actinidia\" or a plain \"bebida para gatos\". Checked 2026-09-24 against the manga/guide OCR database: no hit.",
+      "body": "English \"silvervine drink\" (the plant cats are drawn to, matatabi in Japanese). Kept as \"bebida de matatabi\" to preserve the cat-plant reference. Alternatives: \"actinidia\" or a plain \"bebida para gatos\". Checked 2026-09-24 against the manga/guide OCR database: no hit.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 39, OCR p. 86, and official guide vol. 4, OCR p. 341, refer to a vial of cat herb extract in a different scene. Searches for matatabi and actinidia gave no match for the drink in this episode.",
       "cues": {
         "S01E05": [
           197
@@ -13975,7 +15804,7 @@
     {
       "code": "VENDETTA",
       "title": "vendetta (S01E05)",
-      "body": "English \"vendetta\" / \"vendetta permit\" / \"34 vendettas\" for the legal revenge-killing arc. Kept as \"vendetta\" (common in Spain Spanish) with \"permiso de vendetta\". Alternative: \"venganza\" / \"permiso de venganza\". Checked 2026-09-24 against the manga/guide OCR database: no hit (only unrelated \"venganza\" hits about Sasuke's arc) — this is an anime-filler arc, not in the manga.",
+      "body": "English \"vendetta\" / \"vendetta permit\" / \"34 vendettas\" for the legal revenge-killing arc. Kept as \"vendetta\" (common in Spain Spanish) with \"permiso de vendetta\". Alternative: \"venganza\" / \"permiso de venganza\". Checked 2026-09-24 against the manga/guide OCR database: no hit (only unrelated \"venganza\" hits about Sasuke's arc) — this is an anime-filler arc, not in the manga.\n\nRechecked against the local archive on 2026-12-08. Searches for vendetta and a revenge permit gave no match for the Land of Key's revenge system.",
       "cues": {
         "S01E05": [
           302
@@ -13985,7 +15814,7 @@
     {
       "code": "LOCK",
       "title": "Lock Village and Land of Key (S01E05)",
-      "body": "English \"Hidden Lock Village\" in the \"Land of Key\", later shortened to \"Lock Village\" and \"ninja of the Lock\". Rendered \"Villa Oculta del Cerrojo\", \"País de la Llave\", \"Villa del Cerrojo\". The official village and country names are unverified (follows the \"Villa Oculta de la Hoja\" convention). Checked 2026-09-24 against the manga/guide OCR database: no hit — anime-filler location, not in the manga.",
+      "body": "English \"Hidden Lock Village\" in the \"Land of Key\", later shortened to \"Lock Village\" and \"ninja of the Lock\". Rendered \"Villa Oculta del Cerrojo\", \"País de la Llave\", \"Villa del Cerrojo\". The official village and country names are unverified (follows the \"Villa Oculta de la Hoja\" convention). Checked 2026-09-24 against the manga/guide OCR database: no hit — anime-filler location, not in the manga.\n\nRechecked against the local archive on 2026-12-08. Searches for the village and country under cerrojo, candado and llave gave no match for the anime location.",
       "cues": {
         "S01E05": [
           549
@@ -13995,7 +15824,7 @@
     {
       "code": "PACHINKO",
       "title": "Pachinko Jutsu (S01E05)",
-      "body": "Combination attack named \"Pachinko Jutsu\" in the English. Rendered \"Técnica Pachinko\". Unknown whether the Spanish edition transliterates or adapts it. Checked 2026-09-24 against the manga/guide OCR database: one hit (Naruto vol.18 p.59) but it's a footnote about a literal pachinko gambling machine, unrelated to this filler combo attack.",
+      "body": "Combination attack named \"Pachinko Jutsu\" in the English. Rendered \"Técnica Pachinko\". Unknown whether the Spanish edition transliterates or adapts it. Checked 2026-09-24 against the manga/guide OCR database: one hit (Naruto vol.18 p.59) but it's a footnote about a literal pachinko gambling machine, unrelated to this filler combo attack.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 18, OCR p. 59, uses pachinko for the gambling machine. No match for Naruto's attack name.",
       "cues": {
         "S01E05": [
           1082
@@ -14005,7 +15834,7 @@
     {
       "code": "PESCA",
       "title": "Shadow Clone Jutsu: Fishing Version",
-      "body": "Naruto's joke technique rendered \"Técnica de Clones de Sombra: Versión Pesca\", introduced by \"Técnica especial:\" (S01E07, cue 1010). Checked 2026-09-24 against the manga/guide OCR database: no hit — anime-filler joke technique.",
+      "body": "Naruto's joke technique rendered \"Técnica de Clones de Sombra: Versión Pesca\", introduced by \"Técnica especial:\" (S01E07, cue 1010). Checked 2026-09-24 against the manga/guide OCR database: no hit — anime-filler joke technique.\n\nRechecked against the local archive on 2026-12-08. Searches for fishing as a clone technique gave no match for Naruto's joke.",
       "cues": {
         "S01E07": [
           1010
@@ -14013,19 +15842,9 @@
       }
     },
     {
-      "code": "KIBA",
-      "title": "Kiba's Man Beast Taijutsu Technique (remaining)",
-      "body": "S01E08: \"Man Beast Taijutsu Technique\" rendered \"Técnica de Taijutsu Hombre-Bestia\" (cue 932). \"Técnica animal\", \"Técnica de las Cuatro Garras\" and \"Multiplicación Bestial\" are already resolved in the glossary; \"Fang Over Fang\" was resolved 2026-09-24 as \"Colmillos Cruzados\" (guía oficial 1 p.174). This specific one is still unconfirmed: the guide's p.196 entry \"¡¡La combinación hombre-bestia!!\" is tagged as Ninjutsu, not Taijutsu, and doesn't match the \"Técnica de Taijutsu...\" wording exactly, so it's not a confident enough match to resolve.",
-      "cues": {
-        "S01E08": [
-          932
-        ]
-      }
-    },
-    {
       "code": "SANGRE",
       "title": "Hot-Blooded (young Lee's Academy nickname)",
-      "body": "In the Academy-days flashback, Lee is mocked as \"Hot-Blooded\" / \"Hot-Blooded loser\" (S01E08, cues 1485-1490). Rendered \"Sangre Caliente\" / \"Perdedor de Sangre Caliente\". No source found for an official rendering; pending confirmation. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-only flashback content.",
+      "body": "In the Academy-days flashback, Lee is mocked as \"Hot-Blooded\" / \"Hot-Blooded loser\" (S01E08, cues 1485-1490). Rendered \"Sangre Caliente\" / \"Perdedor de Sangre Caliente\". No source found for an official rendering; pending confirmation. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-only flashback content.\n\nRechecked against the local archive on 2026-12-08. Official guide vol. 3, OCR p. 21, uses sangre ardiente for a Cloud ninja. No match for the nickname in Lee's flashback.",
       "cues": {
         "S01E08": [
           1485
@@ -14033,92 +15852,9 @@
       }
     },
     {
-      "code": "CLOSET",
-      "title": "Closet Perv (Naruto's nickname for Ebisu)",
-      "body": "Naruto calls Ebisu \"The Closet Perv\" / \"Closet pervert\" on first meeting him (S01E09, first use cue 233). Rendered \"el Pervertido de Armario\", a literal calque of the English \"closet\" (hidden/secret) metaphor. No official Spanish-dub or manga source found; the character guide only confirms \"pervertido\" as a listed personality trait for Ebisu, not this specific nickname. Only the first occurrence is tagged. Re-checked 2026-09-24: still no hit for a \"closet\"/\"armario\" nickname specifically.",
-      "cues": {
-        "S01E09": [
-          233
-        ]
-      }
-    },
-    {
-      "code": "MYOBOKU",
-      "title": "Great Toad Sage of Mount Myoboku",
-      "body": "Jiraiya's mock self-introduction the first time Naruto meets him, \"I am the Great Toad Sage of Mount Myoboku, the immortal... also known as the Toad Mountain Sage\" (S01E09, cue 447-448). Rendered \"el Sabio Sapo del Monte Myoboku\" / \"el Sabio Montaña Sapo\". \"Monte Myoboku\" itself is confirmed by the Planeta character guide (recurring as \"monte Myóboku\"); the \"Great Toad Sage\" title is Jiraiya's own comedic exaggeration in-universe (not the same as \"Ogama Sennin\", the actual toad elder character named later in the guide) and has no direct official rendering. The place name is confirmed; only the title \"Sabio Sapo\" is pending. Re-checked 2026-09-24: guide vol.3 p.84 confirms \"Ogama Sennin\" as the distinct real toad-elder name, matching this entry's own reasoning; still no hit for a \"Gran Sabio Sapo\" title itself.",
-      "cues": {
-        "S01E09": [
-          447
-        ],
-        "S01E12": [
-          352
-        ]
-      }
-    },
-    {
-      "code": "TRIGRAMAS",
-      "title": "Eight Trigrams Sealing Style / Four-Symbols Seal",
-      "body": "Jiraiya's internal analysis of Naruto's seal: \"Two Four-Symbols Seals making up an Eight Trigrams Seal... So it's an Eight Trigrams Sealing Style\" (S01E09, cue 602-603). Rendered \"Sello de los Cuatro Símbolos\" and \"Sello/Estilo de Sellado de los Ocho Trigramas\". No source found in the manga/guide database; literal translation of the English fansub terms (the seal's canonical Japanese name is Hakke no Fūin Shiki). Checked 2026-09-24: no hit for \"trigrama(s)\" anywhere in the OCR database — Planeta consistently keeps \"hakke\" as an untranslated loanword instead (e.g. \"Hakke rokujúyon shó\", \"Hakke kú shó\"; see the now-resolved 64PALMAS = \"64 signos hakke\"). Suggests \"Ocho Trigramas\" may not be how Spain renders \"hakke\" here either, but no direct hit for this specific seal concept (distinct from Neji's techniques), so left pending rather than guessed.",
-      "cues": {
-        "S01E09": [
-          602
-        ]
-      }
-    },
-    {
-      "code": "DANZALUNA",
-      "title": "Leaf Style: Crescent Moon Dance",
-      "body": "A sword technique used against Zaku during the forest sequence, \"Leaf Style: Crescent Moon Dance\" (S01E09, cue 742-743). Rendered \"Estilo Hoja: Danza de la Luna Creciente\". No source found; literal translation, unverified against manga/guide. Checked 2026-09-24: only a coincidental hit, \"Tajo de Luna Creciente de la Escuela de la Nube\" (guide vol.3 p.318) — a different technique/style (Cloud \"tajo\"/slash, not Leaf \"danza\"/dance), not the same move.",
-      "cues": {
-        "S01E09": [
-          743
-        ]
-      }
-    },
-    {
-      "code": "CHUNIN",
-      "title": "Chūnin/Jōnin macron inconsistency",
-      "body": "The glossary's verified:false entry for \"Chūnin\"/\"Jōnin\" keeps the macron, and S01E01/S01E03 used it that way, but S01E09 (Christian-reviewed, 2026-09-22) dropped the macron to \"Chunin\"/\"Jonin\" throughout. S01E10 continues directly from S01E09's arc, so it follows S01E09's no-macron spelling for consistency with the immediately preceding episode, diverging from the glossary and from S01E01/S01E03. Only the first occurrence in S01E10 is tagged (cue 102); the word is too frequent to tag every instance. Needs a decision on which spelling is canonical, then a pass to unify S01E01/S01E03 (or S01E09/S01E10) to match. Checked 2026-09-24: Planeta doesn't use \"Chunin\"/\"Jonin\" as loanwords at all — it translates the rank as \"grado medio\" throughout (e.g. Naruto vol.4 pp.140-164). Interesting, but doesn't settle the macron question on its own since the loanword itself isn't used in the source.",
-      "cues": {
-        "S01E10": [
-          102
-        ]
-      }
-    },
-    {
-      "code": "HOZVIENTO",
-      "title": "Ninja Art: Wind Scythe Jutsu",
-      "body": "Temari's fan technique, \"Ninja Art: Wind Scythe Jutsu!\" (S01E10, cue 658). Rendered \"Arte ninja: Técnica de la Hoz de Viento!\", using the already-resolved \"Arte ninja:\" prefix. No official Spain source found for \"Wind Scythe\" itself; \"Hoz de Viento\" is a literal translation, unverified against manga/guide. Checked 2026-09-24: guide vol.2 p.210 describes Temari's ultimate wind-scythe technique, \"Danza Cortante\" (weasel-summoning, \"una guadaña que lo corta todo\"), and the technique index lists other Temari wind/scythe entries (\"Filo del viento\", \"Espirales guadaña\", \"Grandes espirales guadaña\") — several candidates exist but none titled \"Hoz de Viento\" exactly, and none clearly matches this specific simple S01E10 shout. Left pending rather than guessing which one (if any) applies.",
-      "cues": {
-        "S01E10": [
-          658
-        ]
-      }
-    },
-    {
-      "code": "OSCURINF",
-      "title": "Genjutsu: Infinite Darkness Jutsu",
-      "body": "Orochimaru's genjutsu cast on Sarutobi during the barrier fight: \"Genjutsu: Infinite Darkness Jutsu!\" (S01E11, cue 629). Rendered \"Genjutsu: Técnica de la Oscuridad Infinita\". Literal translation, unverified against manga/guide. Checked 2026-09-24: only a coincidental hit, \"Hacia la oscuridad infinita\" (guide vol.2 p.52) — a narrative chapter-title metaphor for Sasuke's path, unrelated to this genjutsu.",
-      "cues": {
-        "S01E11": [
-          629
-        ]
-      }
-    },
-    {
-      "code": "DERRIBACASA",
-      "title": "Ninja Art: Summoning Bring Down the House Jutsu",
-      "body": "Jiraiya's comedic entrance technique: \"Ninja Art: Summoning Bring Down the House Jutsu!\" (S01E11, cue 705). Rendered \"Arte ninja: Invocación, Técnica de Derribar la Casa\". Literal/idiomatic translation, unverified. Checked 2026-09-24 against the manga/guide OCR database: no hit — anime-only comedic content.",
-      "cues": {
-        "S01E11": [
-          705
-        ]
-      }
-    },
-    {
       "code": "REINODIABLO",
       "title": "Realm of Devil's Beyond the Horizon",
-      "body": "Part of Jiraiya's self-introduction bravado: \"The legendary ninja Jiraiya's... Realm of Devil's Beyond the Horizon... will now rage!\" (S01E11, cue 713-714). Rendered \"el Reino del Diablo Más Allá del Horizonte\". The English itself reads as garbled/non-standard grammar (possibly a mangled fansub line); translated as literally as the English allows. Flagging for review rather than just terminology. Checked 2026-09-24 against the manga/guide OCR database: no hit.",
+      "body": "Part of Jiraiya's self-introduction bravado: \"The legendary ninja Jiraiya's... Realm of Devil's Beyond the Horizon... will now rage!\" (S01E11, cue 713-714). Rendered \"el Reino del Diablo Más Allá del Horizonte\". The English itself reads as garbled/non-standard grammar (possibly a mangled fansub line); translated as literally as the English allows. Flagging for review rather than just terminology. Checked 2026-09-24 against the manga/guide OCR database: no hit.\n\nRechecked against the local archive on 2026-12-08. Searches for the realm, horizon and devil wording gave no match for this part of Jiraiya's introduction.",
       "cues": {
         "S01E11": [
           713
@@ -14127,8 +15863,8 @@
     },
     {
       "code": "COMBONARUTO",
-      "title": "Naruto's comedic combo-move names",
-      "body": "A cluster of joke technique names Naruto invents mid-fight, parodying Lee/Guy-style taijutsu naming (S01E11, cues 1249-1316): \"Naruto Uzumaki... Clone Body Slam!\", \"The First Scroll of the Naruto Uzumaki Ninja Chronicles\", \"Naruto's... Ninja... Handbook!\", \"U-zu-ma-ki... Naruto Two Thousand Combo!\", \"Barrage!\", \"Four Thousand Hit Barrage!\". Rendered as \"¡Placaje de Clones!\", \"El Primer Pergamino de las Crónicas Ninja de Naruto Uzumaki\", \"¡El Manual Ninja de Naruto!\", \"¡Combo Dos Mil de Naruto!\", \"¡Ráfaga!\", \"¡Ráfaga de Cuatro Mil Golpes!\". Only the first cue (1249) is tagged; treat the whole cluster as one naming decision to review together. No official source checked, these read as fully invented/joke names in the English source itself. Checked 2026-09-24 against the manga/guide OCR database: no hit, consistent with being anime-only invented content.",
+      "title": "Naruto's remaining comedic combo-move names",
+      "body": "S01E11, cues 1249, 1295, 1307 and 1316. Only cue 1249 is tagged. The subtitles retain the provisional Placaje de Clones, the First Scroll and the Ninja Handbook names, and Ráfaga de Cuatro Mil Golpes.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 201, confirmed Dos Mil Golpes Encadenados, now used at cue 1312. Gran golpe cuádruple in guide vol. 1, OCR p. 164, is the separate basic Uzumaki Naruto Combo. Clone Body Slam, the scroll and handbook names, and the 4,000-hit extension remain provisional.",
       "cues": {
         "S01E11": [
           1249
@@ -14136,49 +15872,9 @@
       }
     },
     {
-      "code": "MENTEDEST",
-      "title": "Mind Destruction Jutsu",
-      "body": "An Ino-Shika-Cho-arc technique shouted during the group fight (S01E11, cue 1490): \"Mind Destruction Jutsu!\". Rendered \"Técnica de Destrucción Mental\". Literal translation; not the same as any already-verified Yamanaka technique in the glossary, unverified against manga/guide. Checked 2026-09-24: only \"traspaso mental\" hits (Ino's classic Mind Transfer, already a distinct verified entry) — no hit for this technique specifically.",
-      "cues": {
-        "S01E11": [
-          1490
-        ]
-      }
-    },
-    {
-      "code": "TELARANA",
-      "title": "Ninja Art: Spider Web Net",
-      "body": "A Sound-shinobi trap technique used to try to stop Kakashi/Guy from pursuing the retreating enemy: \"Ninja Art: Spider Web Net!\" (S01E11, cue 1565). Rendered \"Arte ninja: Red de Telaraña\". Literal translation, unverified. Checked 2026-09-24: guide vol.2 pp.213-218 list several Kidomaru (Sound Four) spider-web techniques used against Team Guy's pursuit in this exact arc — matching context, e.g. \"Apertura de la Telaraña\" (p.215: \"Utiliza sus brazos para crear una bola de hilos en un instante y luego la convierte en una amplia red\"), plus \"Tela de Araña\", \"Territorio de la Telaraña\", \"Flor de Telaraña\". Strong conceptual match but no technique is named exactly \"Red de Telaraña\", and there are multiple similarly-themed candidates — left pending rather than picking one.",
-      "cues": {
-        "S01E11": [
-          1565
-        ]
-      }
-    },
-    {
-      "code": "TRANSPAR",
-      "title": "Transparency Jutsu",
-      "body": "Young Sarutobi's joking name for his peeping/snooping technique in the flashback with Jiraiya/Tsunade/Orochimaru (S01E11, cue 1668, referenced again 1671): \"I'm great at Transparency Jutsu.\" Rendered \"Técnica de Transparencia\". Likely related to the canonical \"Invisibility Jutsu\" (Toumei no Jutsu) but no official source checked to confirm the Spain rendering. Checked 2026-09-24: \"invisibilidad\" hits are all Konohamaru's unrelated \"capa de invisibilidad\" (guide vol.1 p.170) — wrong character/context; \"transparencia\" itself never appears.",
-      "cues": {
-        "S01E11": [
-          1668
-        ]
-      }
-    },
-    {
-      "code": "SAPOROCA",
-      "title": "Rock Toad / Fire-Breathing Rock Toad (S01E12)",
-      "body": "The toad summon Jiraiya feeds Itachi and Kisame to, referred to as \"the Rock Toad\" (cue 546) and \"The Fire-Breathing Rock Toad\" (cue 570). Rendered \"el Sapo de Piedra\" / \"el Sapo de Piedra Lanzallamas\". No source found confirming an official name for this specific summon. Checked 2026-09-24: guide vol.2 p.209 (same passage that resolved GAMAGUCHI) calls the summon \"el gran sapo de la roca del monte Myóboku\", supporting \"Sapo de Piedra/de la Roca\" as directionally right, but there's no dedicated named profile for this specific toad and nothing confirms a \"lanzallamas\" (fire-breathing) epithet — left pending.",
-      "cues": {
-        "S01E12": [
-          546
-        ]
-      }
-    },
-    {
       "code": "TABU",
       "title": "Shinobi's Three Taboos (S01E12)",
-      "body": "Jiraiya's lesson to Naruto about \"the 'Shinobi's Three Taboos'\" (alcohol, women, money), cues 772-782 and reprised at cue 820. Rendered \"los Tres Tabúes del Shinobi\". No source found; appears to be filler-episode invented terminology, not core canon vocabulary. Checked 2026-09-24: \"tabú\" appears several times in the guide but always as a generic word (Naruto's fox secret, Chōji's weight, etc.), never as \"Tres Tabúes del Shinobi\" — consistent with this being filler-invented.",
+      "body": "Jiraiya's lesson to Naruto about \"the 'Shinobi's Three Taboos'\" (alcohol, women, money), cues 772-782 and reprised at cue 820. Rendered \"los Tres Tabúes del Shinobi\". No source found; appears to be filler-episode invented terminology, not core canon vocabulary. Checked 2026-09-24: \"tabú\" appears several times in the guide but always as a generic word (Naruto's fox secret, Chōji's weight, etc.), never as \"Tres Tabúes del Shinobi\" — consistent with this being filler-invented.\n\nRechecked against the local archive on 2026-12-08. Searches for the three taboos and for the combined alcohol, women and money wording gave no match for this title.",
       "cues": {
         "S01E12": [
           772
@@ -14188,10 +15884,40 @@
     {
       "code": "DARKNIN",
       "title": "the legendary \"Dark Ninja\" (S01E12)",
-      "body": "Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: \"the legendary 'Dark Ninja'\" (cue 837). Rendered \"el legendario 'Ninja de las Tinieblas'\". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.",
+      "body": "Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: \"the legendary 'Dark Ninja'\" (cue 837). Rendered \"el legendario 'Ninja de las Tinieblas'\". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.\n\nRechecked against the local archive on 2026-12-08. Searches for Ninja de las Tinieblas and related epithets gave no match for the filler gang leader.",
       "cues": {
         "S01E12": [
           837
+        ]
+      }
+    },
+    {
+      "code": "VIGOR",
+      "title": "Youthful Vigor Herbal Pills (S01E14)",
+      "body": "Guy's bitter pills in Lee's flashback, \"Youthful Vigor Herbal Pills\" (cue 168). Rendered \"Píldoras Herbales del Vigor Juvenil\". Literal translation of the English; filler flashback content, no official Spain rendering known.\n\nRechecked against the local archive on 2026-12-08. Searches combining píldora with vigor, hierbas and juventud gave no match for Guy's herbal pills in the flashback.",
+      "cues": {
+        "S01E14": [
+          168
+        ]
+      }
+    },
+    {
+      "code": "HOMBREBESTIA",
+      "title": "Ninja Art: Human Beast Mimicry / Beast Human Mimicry (S01E15)",
+      "body": "Kiba and Akamaru's transformation before the new Fang Over Fang (cues 236-237). Rendered \"Arte ninja: Imitación Hombre-Bestia\" and \"Arte ninja: Imitación Bestia-Hombre\". The glossary has \"Técnica animal\" (Beast Mimicry) and \"Multiplicación Bestial\" (Man Beast Clone), both from Planeta; this variant does not match either exactly, so it was kept literal and flagged.\n\nRechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p. 196, names the older Multiplicación Bestial and shows both partners using Técnica animal. Official guide vol. 2, OCR p. 233, covers the later wolf transformation. Neither source distinguishes the two mirrored calls at S01E15 cues 236-237, so both remain provisional.",
+      "cues": {
+        "S01E15": [
+          236
+        ]
+      }
+    },
+    {
+      "code": "E17SHISUI",
+      "title": "Shisui of the Body Flicker (S01E17)",
+      "body": "Shisui's epithet \"Shisui of the Body Flicker\" (cue 257), with \"Body Flicker\" referring to the high-speed movement jutsu. Rendered \"Shisui del Cuerpo Parpadeante\", a literal translation. The official Spain rendering of \"Body Flicker\" is unverified.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.",
+      "cues": {
+        "S01E17": [
+          257
         ]
       }
     }

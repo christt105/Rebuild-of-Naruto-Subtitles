@@ -1023,11 +1023,9 @@
       "start": "00:09:46,277",
       "end": "00:09:50,990",
       "en": "to the Hidden Leaf Village\nChunin Exam.",
-      "es": "al Examen Chunin de la Villa Oculta\nde la Hoja. {CHUNIN}",
+      "es": "al Examen Chunin de la Villa Oculta\nde la Hoja.",
       "translated": true,
-      "tags": [
-        "CHUNIN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6585,11 +6583,9 @@
       "start": "00:57:24,566",
       "end": "00:57:26,025",
       "en": "<i>Ninja Art: Wind Scythe Jutsu!</i>",
-      "es": "<i>¡Arte ninja:\nTécnica de la Hoz de Viento! {HOZVIENTO}</i>",
+      "es": "<i>¡Arte ninja:\nEspirales Guadaña!</i>",
       "translated": true,
-      "tags": [
-        "HOZVIENTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

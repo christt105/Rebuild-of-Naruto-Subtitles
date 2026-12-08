@@ -9133,7 +9133,7 @@
       "start": "01:06:06,754",
       "end": "01:06:07,838",
       "en": "<i>Soldier pills huh...?</i>",
-      "es": "<i>Píldoras de soldado, ¿eh...?</i>",
+      "es": "<i>Píldoras del soldado, ¿eh...?</i>",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -9233,7 +9233,7 @@
       "start": "01:06:33,322",
       "end": "01:06:36,575",
       "en": "Yes. Food pills are considered a\ntype of ninja tool.",
-      "es": "Sí. Las píldoras alimenticias se consideran\nun tipo de herramienta ninja.",
+      "es": "Sí. Las píldoras del soldado se consideran\nun tipo de herramienta ninja.",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -9323,11 +9323,9 @@
       "start": "01:07:09,984",
       "end": "01:07:11,736",
       "en": "<i>Man Beast Taijutsu Technique:</i>",
-      "es": "<i>Técnica de Taijutsu Hombre-Bestia:</i> {KIBA}",
+      "es": "<i>¡Técnica animal:</i>",
       "translated": true,
-      "tags": [
-        "KIBA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9335,7 +9333,7 @@
       "start": "01:07:15,948",
       "end": "01:07:17,658",
       "en": "<i>Fang Over Fang</i>",
-      "es": "<i>Colmillos Cruzados</i>",
+      "es": "<i>Colmillos Cruzados!</i>",
       "translated": true,
       "tags": [],
       "es_prev": null

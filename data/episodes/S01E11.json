@@ -6293,11 +6293,9 @@
       "start": "00:57:20,186",
       "end": "00:57:22,522",
       "en": "<i>Genjutsu: Infinite Darkness Jutsu!</i>",
-      "es": "<i>¡Genjutsu: Técnica de la Oscuridad Infinita! {OSCURINF}</i>",
+      "es": "<i>¡Genjutsu: Portador de Oscuridad!</i>",
       "translated": true,
-      "tags": [
-        "OSCURINF"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7055,11 +7053,9 @@
       "start": "01:07:32,548",
       "end": "01:07:36,844",
       "en": "<i>Ninja Art: Summoning\nBring Down the House Jutsu!</i>",
-      "es": "<i>¡Arte ninja: Invocación,\nTécnica de Derribar la Casa! {DERRIBACASA}</i>",
+      "es": "<i>¡Arte ninja: Invocación,\nDemolición de la Torre!</i>",
       "translated": true,
-      "tags": [
-        "DERRIBACASA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9089,7 +9085,7 @@
       "start": "01:27:46,803",
       "end": "01:27:49,806",
       "en": "<i>Fire Style: Fireball Jutsu!</i>",
-      "es": "<i>¡Técnica ígnea: Bola de Fuego!</i>",
+      "es": "<i>¡Técnica ígnea: Gran bola de fuego!</i>",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -13131,7 +13127,7 @@
       "start": "02:03:41,122",
       "end": "02:03:46,001",
       "en": "- U-zu-ma-ki... Naruto Two Thousand Combo!\n- U-zu-ma-ki... Naruto Two Thousand Combo!",
-      "es": "- ¡U-zu-ma-ki... Combo Dos Mil de Naruto!\n- ¡U-zu-ma-ki... Combo Dos Mil de Naruto!",
+      "es": "- ¡U-zu-ma-ki... Dos Mil Golpes Encadenados!\n- ¡U-zu-ma-ki... Dos Mil Golpes Encadenados!",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -14911,11 +14907,9 @@
       "start": "02:18:58,872",
       "end": "02:19:00,790",
       "en": "<i>Mind Destruction Jutsu!</i>",
-      "es": "<i>¡Técnica de Destrucción Mental! {MENTEDEST}</i>",
+      "es": "<i>¡Técnica de la Confusión Mental!</i>",
       "translated": true,
-      "tags": [
-        "MENTEDEST"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15663,11 +15657,9 @@
       "start": "02:25:46,279",
       "end": "02:25:48,573",
       "en": "<i>Ninja Art: Spider Web Net!</i>",
-      "es": "<i>¡Arte ninja: Red de Telaraña! {TELARANA}</i>",
+      "es": "<i>¡Arte ninja: Tela de Araña!</i>",
       "translated": true,
-      "tags": [
-        "TELARANA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16595,7 +16587,7 @@
       "start": "02:36:08,150",
       "end": "02:36:10,986",
       "en": "What did you say?! You closet perv!",
-      "es": "¡¿Qué has dicho?! ¡Pervertido de armario!",
+      "es": "¡¿Qué has dicho, pervertido en potencia?!",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -16695,11 +16687,9 @@
       "start": "02:36:46,953",
       "end": "02:36:50,563",
       "en": "When it comes to snooping,\nI'm great at Transparency Jutsu.",
-      "es": "Cuando se trata de espiar,\nse me da genial la Técnica de Transparencia. {TRANSPAR}",
+      "es": "Para espiar, se me da genial\nla Técnica de Transparencia Oculta.",
       "translated": true,
-      "tags": [
-        "TRANSPAR"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16727,7 +16717,7 @@
       "start": "02:36:54,943",
       "end": "02:36:56,254",
       "en": "what level of Transparency Jutsu\nyou possess...",
-      "es": "qué nivel de la Técnica de Transparencia\ntienes...",
+      "es": "qué nivel de la Técnica de Transparencia Oculta\ntienes...",
       "translated": true,
       "tags": [],
       "es_prev": null

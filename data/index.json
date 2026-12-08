@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-26T09:49:51.925000+00:00",
+  "generated_at": "2026-12-08T22:22:34.621268+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -115,7 +115,6 @@
       "cue_count": 1774,
       "translated_count": 1727,
       "unresolved_tags": [
-        "KIBA",
         "SANGRE"
       ],
       "srt_error": null
@@ -130,11 +129,7 @@
       "cue_count": 1518,
       "translated_count": 1503,
       "unresolved_tags": [
-        "CLOSET",
-        "DANZALUNA",
-        "INOCERDA",
-        "MYOBOKU",
-        "TRIGRAMAS"
+        "INOCERDA"
       ],
       "srt_error": null
     },
@@ -147,10 +142,7 @@
       "notes": "PR #27 — PR #31",
       "cue_count": 1134,
       "translated_count": 1113,
-      "unresolved_tags": [
-        "CHUNIN",
-        "HOZVIENTO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -164,12 +156,7 @@
       "translated_count": 1678,
       "unresolved_tags": [
         "COMBONARUTO",
-        "DERRIBACASA",
-        "MENTEDEST",
-        "OSCURINF",
-        "REINODIABLO",
-        "TELARANA",
-        "TRANSPAR"
+        "REINODIABLO"
       ],
       "srt_error": null
     },
@@ -184,8 +171,6 @@
       "translated_count": 1235,
       "unresolved_tags": [
         "DARKNIN",
-        "MYOBOKU",
-        "SAPOROCA",
         "TABU"
       ],
       "srt_error": null
@@ -195,10 +180,10 @@
       "title_en": "The Offer",
       "title_es": "La Oferta",
       "season": "Naruto",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #33, PR #42",
       "cue_count": 1282,
-      "translated_count": 0,
+      "translated_count": 1272,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -207,11 +192,13 @@
       "title_en": "Rift",
       "title_es": "Fisura",
       "season": "Naruto",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #34, PR #42",
       "cue_count": 915,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 899,
+      "unresolved_tags": [
+        "VIGOR"
+      ],
       "srt_error": null
     },
     {
@@ -219,11 +206,13 @@
       "title_en": "Sasuke Retrieval Squad",
       "title_es": "Escuadrón de Recuperación de Sasuke",
       "season": "Naruto",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #35, PR #42",
       "cue_count": 952,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 942,
+      "unresolved_tags": [
+        "HOMBREBESTIA"
+      ],
       "srt_error": null
     },
     {
@@ -231,10 +220,10 @@
       "title_en": "Miscalculation",
       "title_es": "Error de Cálculo",
       "season": "Naruto",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #37, PR #42",
       "cue_count": 1195,
-      "translated_count": 0,
+      "translated_count": 1179,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -243,11 +232,13 @@
       "title_en": "Broken Bond",
       "title_es": "Vínculo Roto",
       "season": "Naruto",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #36, PR #42",
       "cue_count": 1061,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1047,
+      "unresolved_tags": [
+        "E17SHISUI"
+      ],
       "srt_error": null
     },
     {
@@ -926,7 +917,7 @@
   "totals": {
     "episodes": 73,
     "cues_total": 98188,
-    "cues_translated": 15457,
-    "unresolved_tags": 25
+    "cues_translated": 20796,
+    "unresolved_tags": 15
   }
 }

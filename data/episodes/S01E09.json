@@ -2333,11 +2333,9 @@
       "start": "00:15:58,123",
       "end": "00:15:59,875",
       "en": "The Closet Perv!",
-      "es": "¡El Pervertido de Armario {CLOSET}!",
+      "es": "¡El Pervertido Cara Palo!",
       "translated": true,
-      "tags": [
-        "CLOSET"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4395,7 +4393,7 @@
       "start": "00:28:08,203",
       "end": "00:28:10,664",
       "en": "<i>The Closet Perv lost?</i>",
-      "es": "<i>¿Perdió el Pervertido de Armario?</i>",
+      "es": "<i>¿Perdió el Pervertido Cara Palo?</i>",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -4415,7 +4413,7 @@
       "start": "00:28:25,214",
       "end": "00:28:27,133",
       "en": "Hey... Closet pervert.",
-      "es": "Oye... pervertido de armario.",
+      "es": "Oye... pervertido cara palo.",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -4475,11 +4473,9 @@
       "start": "00:28:54,941",
       "end": "00:28:58,486",
       "en": "I am the Great Toad Sage\nof Mount Myoboku, the immortal...",
-      "es": "Soy el Sabio Sapo del Monte Myoboku {MYOBOKU}, el inmortal...",
+      "es": "Soy Gama, el sapo inmortal\ndel monte Myóboku...",
       "translated": true,
-      "tags": [
-        "MYOBOKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4487,7 +4483,7 @@
       "start": "00:28:58,528",
       "end": "00:29:01,740",
       "en": "also known as the Toad Mountain Sage.",
-      "es": "también conocido como el Sabio Montaña Sapo.",
+      "es": "¡El Sapo de las Montañas,\nel ermitaño Gama-Sennin!",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -4497,7 +4493,7 @@
       "start": "00:29:04,159",
       "end": "00:29:05,910",
       "en": "M-Mountain Sage?",
-      "es": "¿S-Sabio Montaña?",
+      "es": "¿E-Ermitaño?",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -5437,7 +5433,7 @@
       "start": "00:35:34,048",
       "end": "00:35:36,259",
       "en": "This Toad Mountain Sage doesn't lie.",
-      "es": "Este Sabio Montaña Sapo no miente.",
+      "es": "Este Gama-Sennin no miente.",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -6027,11 +6023,9 @@
       "start": "00:40:38,352",
       "end": "00:40:42,231",
       "en": "<i>Two Four-Symbols Seals making up\nan Eight Trigrams Seal...</i>",
-      "es": "<i>Dos Sellos de los Cuatro Símbolos que forman\nun Sello de los Ocho Trigramas... {TRIGRAMAS}</i>",
+      "es": "<i>Dos Sellos de las Cuatro Marcas que forman\nun Sello de las Ocho Marcas...</i>",
       "translated": true,
-      "tags": [
-        "TRIGRAMAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6039,7 +6033,7 @@
       "start": "00:40:42,606",
       "end": "00:40:44,275",
       "en": "<i>So it's an Eight Trigrams Sealing Style.</i>",
-      "es": "<i>Así que es un Estilo de Sellado de los Ocho Trigramas.</i>",
+      "es": "<i>Así que es el Sello de las Ocho Marcas.</i>",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -7439,11 +7433,9 @@
       "start": "00:51:28,102",
       "end": "00:51:29,312",
       "en": "<i>Crescent Moon Dance!</i>",
-      "es": "<i>¡Danza de la Luna Creciente! {DANZALUNA}</i>",
+      "es": "<i>¡Danza de las Tres Lunas!</i>",
       "translated": true,
-      "tags": [
-        "DANZALUNA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12143,7 +12135,7 @@
       "start": "01:25:46,390",
       "end": "01:25:50,769",
       "en": "I'm talking about that lecher who\ncalls himself Toad Sage or something!",
-      "es": "Hablo de ese libidinoso que\nse hace llamar Sabio Sapo o algo así.",
+      "es": "Hablo de ese libidinoso que\nse hace llamar Gama-Sennin o algo así.",
       "translated": true,
       "tags": [],
       "es_prev": null

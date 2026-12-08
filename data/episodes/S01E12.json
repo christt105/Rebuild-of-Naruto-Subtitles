@@ -3523,11 +3523,9 @@
       "start": "00:27:18,205",
       "end": "00:27:20,749",
       "en": "Toad Sage is only a disguise!",
-      "es": "¡Ser el Sabio Sapo es solo un disfraz! {MYOBOKU}",
+      "es": "¡Lo de Gama-Sennin es solo un disfraz!",
       "translated": true,
-      "tags": [
-        "MYOBOKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3555,7 +3553,7 @@
       "start": "00:27:30,065",
       "end": "00:27:31,733",
       "en": "I'm the White-Haired Gallant Toad Sage,",
-      "es": "Soy el Apuesto Sabio Sapo\nde Cabellera Blanca,",
+      "es": "Soy Gama-Sennin,\napuesto y de pelo blanco,",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -5445,7 +5443,7 @@
       "start": "00:42:25,636",
       "end": "00:42:29,389",
       "en": "I've summoned the esophagus\nof the Great Toad from Mount Myoboku.",
-      "es": "He invocado el esófago\ndel gran sapo del monte Myoboku.",
+      "es": "He invocado el esófago de Iwagama,\nel gran sapo de la roca del monte Myóboku.",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -5465,11 +5463,9 @@
       "start": "00:42:32,481",
       "end": "00:42:35,609",
       "en": "I'll just feed you to the Rock Toad.",
-      "es": "Os daré de comer al Sapo de Piedra sin más. {SAPOROCA}",
+      "es": "Os daré de comer a Iwagama sin más.",
       "translated": true,
-      "tags": [
-        "SAPOROCA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5707,7 +5703,7 @@
       "start": "00:44:18,685",
       "end": "00:44:22,606",
       "en": "<i>The Fire-Breathing Rock Toad\nhad its gullet burned through...</i>",
-      "es": "<i>Al Sapo de Piedra Lanzallamas\nle quemaron un agujero en la garganta...</i>",
+      "es": "<i>¡Le han quemado el esófago a Iwagama,\ny eso que escupe fuego...!</i>",
       "translated": true,
       "tags": [],
       "es_prev": null
