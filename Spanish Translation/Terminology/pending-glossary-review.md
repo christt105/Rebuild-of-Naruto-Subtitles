@@ -120,7 +120,7 @@ Rendered «Técnica de la Hoz del Ciclón». The local Planeta OCR search did no
 
 ### `{CORTEVIENTO}` - Wind Slash (S02E04, cue 295)
 
-Rendered «Corte de Viento» for Kujaku's counterattack. The local Planeta OCR index did not identify this move under «corte de viento». The similar «Filo del viento» is described as Baki's attack.
+Rendered «Corte de Viento» for Kujaku's counterattack. The Planeta guide index lists «Técnica de viento: corte de viento» but the available OCR does not identify it as Kujaku's move. The similarly named «Filo del viento» is described as Baki's attack.
 
 ### `{ESPADAOSCURA}` - Dragon Eye: Fang Release: Dark Sword (S02E04, cue 311)
 
