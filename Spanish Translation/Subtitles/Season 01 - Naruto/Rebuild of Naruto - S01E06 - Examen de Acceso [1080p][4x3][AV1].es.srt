@@ -740,11 +740,11 @@ Según las circunstancias...
 171
 00:14:38,586 --> 00:14:41,505
 Hemos venido a esta villa
-a presentarnos al Examen Chūnin.
+a presentarnos al Examen Chunin.
 
 172
 00:14:42,822 --> 00:14:45,992
-¿Qué es el Examen Chūnin, por cierto?
+¿Qué es el Examen Chunin, por cierto?
 
 173
 00:14:46,552 --> 00:14:48,554
@@ -754,7 +754,7 @@ nada, ¿eh?
 174
 00:14:49,555 --> 00:14:54,602
 Hermano mayor, si apruebas este examen,
-¡ascenderás de Genin a Chūnin!
+¡ascenderás de Genin a Chunin!
 
 175
 00:14:54,876 --> 00:14:57,837
@@ -846,7 +846,7 @@ esos dos merecen que les echemos un ojo.
 196
 00:16:02,920 --> 00:16:07,883
 Ahora bien, en cuanto a la selección
-para el Examen Chūnin,
+para el Examen Chunin,
 
 197
 00:16:08,175 --> 00:16:12,262
@@ -896,7 +896,7 @@ Sakura Haruno...
 207
 00:16:46,380 --> 00:16:52,428
 Yo, Kakashi Hatake, recomiendo a estos
-tres para el Examen Chūnin.
+tres para el Examen Chunin.
 
 208
 00:16:53,303 --> 00:16:53,804
@@ -937,7 +937,7 @@ Los tres recomendados...
 216
 00:17:20,064 --> 00:17:21,983
 Pensar que los novatos se presentan
-al Examen Chūnin...
+al Examen Chunin...
 
 217
 00:17:22,124 --> 00:17:23,083
@@ -990,7 +990,7 @@ hayan ganado más experiencia!
 
 228
 00:17:47,357 --> 00:17:51,904
-Yo me hice Chūnin cuando tenía
+Yo me hice Chunin cuando tenía
 seis años menos que Naruto ahora.
 
 229
@@ -1049,7 +1049,7 @@ Qué hombres... tan problemáticos.
 
 242
 00:18:29,900 --> 00:18:32,736
-P-Pero el Examen Chūnin
+P-Pero el Examen Chunin
 también es conocido como...
 
 243
@@ -1137,7 +1137,7 @@ Eh, bueno...
 262
 00:19:31,795 --> 00:19:36,133
 Es repentino, pero os he recomendado
-para el Examen Chūnin, así que...
+para el Examen Chunin, así que...
 
 263
 00:19:36,550 --> 00:19:38,177
@@ -1145,7 +1145,7 @@ Tomad, estas son vuestras solicitudes.
 
 264
 00:19:38,652 --> 00:19:39,986
-Examen Chūnin...
+Examen Chunin...
 
 265
 00:19:40,804 --> 00:19:43,473
@@ -1181,7 +1181,7 @@ dentro de cinco días, a las 15:00...
 
 272
 00:20:05,746 --> 00:20:07,581
-<i>Examen Chūnin, eh...</i>
+<i>Examen Chunin, eh...</i>
 
 273
 00:20:08,415 --> 00:20:11,251
@@ -1214,7 +1214,7 @@ fuertes...</i>
 
 280
 00:20:37,027 --> 00:20:38,654
-<i>¿Y ahora el Examen Chūnin...?</i>
+<i>¿Y ahora el Examen Chunin...?</i>
 
 281
 00:21:00,509 --> 00:21:03,136
@@ -1243,7 +1243,7 @@ vais a intentar presentaros
 
 287
 00:21:23,365 --> 00:21:24,866
-al Examen Chūnin con esas habilidades?
+al Examen Chunin con esas habilidades?
 
 288
 00:21:24,950 --> 00:21:27,661
@@ -1272,7 +1272,7 @@ Qué... cruel...
 
 294
 00:21:46,354 --> 00:21:48,439
-El Examen Chūnin es todo menos fácil.
+El Examen Chunin es todo menos fácil.
 
 295
 00:21:49,057 --> 00:21:51,393
@@ -1290,7 +1290,7 @@ solo por presentarse a este examen.
 
 298
 00:21:57,399 --> 00:21:59,401
-<i>¿Este crío, un Chūnin?</i>
+<i>¿Este crío, un Chunin?</i>
 
 299
 00:22:01,028 --> 00:22:04,948
@@ -2117,7 +2117,7 @@ usar esa técnica prohibida...
 
 489
 00:34:07,295 --> 00:34:11,049
-pero solo después del Examen Chūnin.
+pero solo después del Examen Chunin.
 
 490
 00:34:11,174 --> 00:34:12,008
@@ -2345,7 +2345,7 @@ Ya veo. Sakura, tú también has venido.
 542
 00:37:31,598 --> 00:37:35,436
 Ahora podéis inscribiros
-formalmente en el Examen Chūnin.
+formalmente en el Examen Chunin.
 
 543
 00:37:35,878 --> 00:37:36,921
@@ -2510,11 +2510,11 @@ muy bien como Genin.
 580
 00:39:59,739 --> 00:40:03,242
 Tengo entendido que se presentará
-al Examen Chūnin.
+al Examen Chunin.
 
 581
 00:40:03,716 --> 00:40:04,968
-¿El Examen Chūnin?
+¿El Examen Chunin?
 
 582
 00:40:05,336 --> 00:40:07,838
@@ -2523,7 +2523,7 @@ Sí. Es una prueba que hay que superar
 583
 00:40:07,863 --> 00:40:10,408
 para ascender del rango
-de Genin al de Chūnin.
+de Genin al de Chunin.
 
 584
 00:40:11,492 --> 00:40:14,620
@@ -3057,7 +3057,7 @@ cuatro años presentándose a este examen.</i>
 706
 00:46:53,477 --> 00:46:56,605
 Esos tres de la Villa del Sonido...
-Sin duda tienen nivel Chūnin.
+Sin duda tienen nivel Chunin.
 
 707
 00:47:00,609 --> 00:47:02,861
@@ -3091,7 +3091,7 @@ Perdonad la espera.
 714
 00:47:35,477 --> 00:47:41,650
 Soy Ibiki Morino, el examinador jefe
-de la primera prueba del Examen Chūnin.
+de la primera prueba del Examen Chunin.
 
 715
 00:47:46,864 --> 00:47:48,198
@@ -3152,7 +3152,7 @@ Hmph. Qué blandengue.
 727
 00:48:30,214 --> 00:48:34,343
 ¡Bien, empezaremos
-la primera prueba del Examen Chūnin!
+la primera prueba del Examen Chunin!
 
 728
 00:48:34,995 --> 00:48:36,413
@@ -3347,7 +3347,7 @@ Os vigilaremos en todo momento.
 
 770
 00:51:00,115 --> 00:51:02,701
-Si aspiráis a ser Chūnin,
+Si aspiráis a ser Chunin,
 
 771
 00:51:02,834 --> 00:51:06,546
@@ -3859,7 +3859,7 @@ Escuchad...
 
 884
 00:59:48,893 --> 00:59:54,315
-Somos un grupo de élite de Chūnin
+Somos un grupo de élite de Chunin
 seleccionados para esta misma prueba.
 
 885
@@ -4168,7 +4168,7 @@ han elegido a ese sádico...
 
 956
 01:05:16,305 --> 01:05:22,436
-Kurenai, eres una Jōnin nueva,
+Kurenai, eres una Jonin nueva,
 así que no lo sabrías.
 
 957
@@ -4289,7 +4289,7 @@ entonces seréis...
 983
 01:07:01,685 --> 01:07:05,689
 ¡excluidos de presentaros
-al Examen Chūnin de por vida!
+al Examen Chunin de por vida!
 
 984
 01:07:09,026 --> 01:07:11,028
@@ -4303,7 +4303,7 @@ de gente aquí
 986
 01:07:13,989 --> 01:07:15,866
 ¡que se ha presentado
-muchas veces al Examen Chūnin!
+muchas veces al Examen Chunin!
 
 987
 01:07:17,826 --> 01:07:20,120
@@ -4726,7 +4726,7 @@ Dicho esto,
 
 1082
 01:13:32,525 --> 01:13:35,553
-infiltré entre vosotros a dos Chūnin
+infiltré entre vosotros a dos Chunin
 que conocían todas las respuestas,
 
 1083
@@ -4863,7 +4863,7 @@ Entonces, ¿qué tal estas dos opciones?
 
 1113
 01:15:23,728 --> 01:15:26,397
-Supongamos que sois Chūnin.
+Supongamos que sois Chunin.
 
 1114
 01:15:27,482 --> 01:15:30,026
@@ -4934,7 +4934,7 @@ cualquier adversidad...
 1128
 01:16:17,031 --> 01:16:20,702
 ¡Estas son las cualidades necesarias
-para el líder de un equipo Chūnin!
+para el líder de un equipo Chunin!
 
 1129
 01:16:25,373 --> 01:16:29,711
@@ -4958,7 +4958,7 @@ de una determinación tan firme
 
 1133
 01:16:42,598 --> 01:16:46,643
-no tienen derecho a ser Chūnin!
+no tienen derecho a ser Chunin!
 
 1134
 01:16:48,187 --> 01:16:49,814
@@ -4967,7 +4967,7 @@ no tienen derecho a ser Chūnin!
 1135
 01:16:51,149 --> 01:16:54,611
 La primera prueba del
-Examen Chūnin ha terminado.
+Examen Chunin ha terminado.
 
 1136
 01:16:55,704 --> 01:16:58,623
@@ -5051,7 +5051,7 @@ Cambiaremos de lugar,
 1154
 01:18:07,850 --> 01:18:11,854
 ¡así que pedidle la hora y el lugar
-a vuestro líder Jōnin!
+a vuestro líder Jonin!
 
 1155
 01:18:12,814 --> 01:18:14,607

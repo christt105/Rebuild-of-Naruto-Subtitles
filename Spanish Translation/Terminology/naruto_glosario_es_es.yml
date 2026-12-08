@@ -89,8 +89,12 @@
 - japanese: "下忍"
   english: "Genin"
   spanish_es: "Genin"
-  source: "Wikipedia ES - articulo Naruto (confirmado sin traducir)"
+  source: "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks."
   verified: true
+  deprecated:
+    - "Gēnin"
+    - "Genīn"
+    - "Gēnīn"
 
 - japanese: "三忍"
   english: "Sannin / Legendary Sannin"
@@ -105,16 +109,20 @@
   verified: true
 
 - japanese: "中忍"
-  english: "Chūnin"
-  spanish_es: "Chūnin"
-  source: "Convencion (mismo patron que Genin/Jōnin, no localizado en el fragmento de Wikipedia consultado)"
-  verified: false
+  english: "Chunin"
+  spanish_es: "Chunin"
+  source: "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks."
+  verified: true
+  deprecated:
+    - "Chūnin"
 
 - japanese: "上忍"
-  english: "Jōnin"
-  spanish_es: "Jōnin"
-  source: "Convencion (mismo patron que Genin/Chūnin, no localizado en el fragmento de Wikipedia consultado)"
-  verified: false
+  english: "Jonin"
+  spanish_es: "Jonin"
+  source: "Project style uses Japanese rank names without macrons. The Spanish Planeta edition translates the ranks."
+  verified: true
+  deprecated:
+    - "Jōnin"
 
 - japanese: "暗部"
   english: "ANBU"

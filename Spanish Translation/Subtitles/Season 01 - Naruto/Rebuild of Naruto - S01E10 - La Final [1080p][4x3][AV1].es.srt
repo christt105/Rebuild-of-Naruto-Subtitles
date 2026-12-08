@@ -445,7 +445,7 @@ por venir
 102
 00:09:46,277 --> 00:09:50,990
 al Examen Chunin de la Villa Oculta
-de la Hoja. {CHUNIN}
+de la Hoja.
 
 103
 00:09:51,774 --> 00:09:55,008

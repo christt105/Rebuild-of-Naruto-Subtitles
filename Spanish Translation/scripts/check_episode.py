@@ -14,6 +14,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from unicodedata import normalize
 
 import yaml
 
@@ -60,10 +61,9 @@ def load_documented_codes():
 
 def load_deprecated_terms():
     """(deprecated term, current spanish_es) pairs for glossary entries that
-    replaced an older rendering. Terms are matched as a case-insensitive
-    substring against each cue's raw text, so keep them specific enough not
-    to collide with an unrelated, still-current entry (checked separately
-    by the glossary's own test, not here)."""
+    replaced an older rendering. Terms are matched as case-insensitive
+    substrings after NFC normalization. Use terms specific enough to avoid
+    matching unrelated current entries."""
     if not GLOSSARY.exists():
         return []
     entries = yaml.safe_load(GLOSSARY.read_text(encoding="utf-8")) or []
@@ -97,7 +97,10 @@ def check(code, en_path, es_path):
         result["errors"].append(f"número de cues no coincide: EN={len(en_cues)} ES={len(es_cues)}")
 
     documented = load_documented_codes()
-    deprecated_terms = load_deprecated_terms()
+    deprecated_terms = [
+        (normalize("NFC", term).lower(), term, current)
+        for term, current in load_deprecated_terms()
+    ]
     seen_tags = {}
     seen_deprecated = {}
 
@@ -116,9 +119,9 @@ def check(code, en_path, es_path):
         for tm in TAG_RE.finditer(es.text):
             seen_tags.setdefault(tm.group(1), []).append(i)
 
-        es_lower = es.text.lower()
-        for term, current in deprecated_terms:
-            if term.lower() in es_lower:
+        es_lower = normalize("NFC", es.text).lower()
+        for normalized_term, term, current in deprecated_terms:
+            if normalized_term in es_lower:
                 seen_deprecated.setdefault((term, current), []).append(i)
 
     for tag, cues in seen_tags.items():

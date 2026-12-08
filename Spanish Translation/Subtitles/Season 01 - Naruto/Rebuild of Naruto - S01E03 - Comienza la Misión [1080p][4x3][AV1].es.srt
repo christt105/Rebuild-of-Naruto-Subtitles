@@ -214,7 +214,7 @@ Todos los ninja de nuestra villa...
 51
 00:04:03,757 --> 00:04:09,346
 se clasifican por habilidad:
-Jōnin, Chūnin y Genin.
+Jonin, Chunin y Genin.
 
 52
 00:04:10,725 --> 00:04:14,020
@@ -405,7 +405,7 @@ este renacuajo puede protegerme?
 
 95
 00:06:42,623 --> 00:06:45,876
-Soy Jōnin, así que estaré yo a cargo.
+Soy Jonin, así que estaré yo a cargo.
 No hay de qué preocuparse.
 
 96
@@ -852,7 +852,7 @@ Necesito hablar contigo.
 
 197
 00:13:07,177 --> 00:13:09,638
-Chūnin de la
+Chunin de la
 Villa Oculta de la Niebla...
 
 198
@@ -1457,8 +1457,8 @@ Claro.
 
 331
 00:23:20,824 --> 00:23:25,996
-<i>El siguiente no será un Chūnin.
-Será un Jōnin.</i>
+<i>El siguiente no será un Chunin.
+Será un Jonin.</i>
 
 332
 00:23:26,995 --> 00:23:28,413
@@ -2158,7 +2158,7 @@ Sasuke...
 
 492
 00:34:24,495 --> 00:34:28,791
-<i>E-Esto es de nivel Jōnin...
+<i>E-Esto es de nivel Jonin...
 Un ninja de verdad...</i>
 
 493
