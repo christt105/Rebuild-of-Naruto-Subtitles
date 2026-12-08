@@ -1,346 +1,344 @@
 1
 00:01:40,026 --> 00:01:41,235
-Wh-Why...
+P-Por qué...
 
 2
 00:01:41,723 --> 00:01:46,561
-Why does such
-a good man have to... die?!
+¡¿Por qué tiene que morir
+un hombre tan bueno?!
 
 3
 00:01:47,597 --> 00:01:50,725
-It's sad...
-It's so sad!
+Qué pena...
+¡Qué pena tan grande!
 
 4
 00:02:02,352 --> 00:02:03,873
-I remember now...
+Ahora me acuerdo...
 
 5
 00:02:04,299 --> 00:02:07,794
-I don't remember when,
-but you showed it to me, didn't you?
+No me acuerdo de cuándo,
+pero tú me la enseñaste, ¿verdad?
 
 6
 00:02:10,549 --> 00:02:12,501
-With a twinkle in your eye,
+Te brillaban los ojos
 
 7
 00:02:12,526 --> 00:02:14,843
-you proudly told me
-it was a memento from your father.
+cuando me dijiste, orgulloso,
+que era un recuerdo de tu padre.
 
 8
 00:02:15,294 --> 00:02:19,261
-That pipe box, right?
-It was an amazing piece of work.
+El estuche de la pipa, ¿no?
+Era una maravilla.
 
 9
 00:02:19,286 --> 00:02:20,860
-No wonder you were so proud of it...
+Normal que estuvieras tan orgulloso...
 
 10
 00:02:21,561 --> 00:02:27,024
-Even though I took it and smashed it,
-you only laughed.
+Te lo quité y lo hice pedazos,
+y tú solo te reíste.
 
 11
 00:02:29,212 --> 00:02:33,294
-You were still smiling when
-we kicked and threw you around.
+Seguías sonriendo cuando
+te pateábamos y te tirábamos al suelo.
 
 12
 00:02:33,512 --> 00:02:35,514
-It was a great smile.
+Qué gran sonrisa.
 
 13
 00:02:36,263 --> 00:02:37,587
-Really...
+De verdad...
 
 14
 00:02:39,821 --> 00:02:42,387
-Hold it in, Rokusuke!
-They'll all be gone.
+¡Aguántate, Rokusuke!
+Se van a ir todos.
 
 15
 00:02:42,412 --> 00:02:44,375
-If we let this moment go,
+Si dejamos escapar este momento,
 
 16
 00:02:44,400 --> 00:02:46,647
-there won't be another chance
-to get out of the village!
+¡no habrá otra ocasión
+de salir de la villa!
 
 17
 00:02:46,672 --> 00:02:49,050
-But Kanpachi is!
+¡Pero Kanpachi...!
 
 18
 00:02:49,368 --> 00:02:50,745
-It's for the village,
+Es por la villa.
 
 19
 00:02:50,770 --> 00:02:54,940
-we have to do something and
-make our way to that village!
+¡Tenemos que hacer algo
+y llegar a ese sitio!
 
 20
 00:03:05,685 --> 00:03:07,108
-Yeah...
+Sí...
 
 21
 00:03:07,133 --> 00:03:09,392
-Funerals are the best, aren't they!
+¡No hay nada como un buen entierro!
 
 22
 00:03:12,442 --> 00:03:14,019
-I want to do that again.
+Quiero hacerlo otra vez.
 
 23
 00:03:18,501 --> 00:03:25,243
-One... two... three of them...
-got away again...
+Uno... dos... tres...
+Se han vuelto a escapar tres...
 
 24
 00:03:26,321 --> 00:03:29,399
-Looks like we can have
-another funeral.
+Parece que podremos celebrar
+otro entierro.
 
 25
 00:03:47,415 --> 00:03:48,415
-This is...
+Esto es...
 
 26
 00:03:48,902 --> 00:03:50,394
-The Hidden Leaf Village.
+la Villa Oculta de la Hoja.
 
 27
 00:03:51,929 --> 00:03:52,701
-You are...?
+¿Y tú eres...?
 
 28
 00:03:54,443 --> 00:03:58,041
-Naruto Uzumaki! I'm in the middle
-of my training right now!
+¡Naruto Uzumaki!
+¡Ahora mismo estoy entrenando!
 
 29
 00:03:58,593 --> 00:04:00,303
-The Hidden Leaf Village...
+La Villa Oculta de la Hoja...
 
 30
 00:04:01,779 --> 00:04:03,757
-H-Hey! I said hey!
+¡E-Eh! ¡Que te estoy hablando!
 
 31
 00:04:04,399 --> 00:04:06,089
-Hang in there!
+¡Aguanta!
 
 32
 00:04:12,559 --> 00:04:14,203
-This is training too...!
+¡Esto también es entrenar...!
 
 33
 00:04:38,366 --> 00:04:39,909
-I can't give up yet! Not yet!
+¡No puedo rendirme! ¡Todavía no!
 
 34
 00:04:48,881 --> 00:04:51,439
-The escort mission for the ruler of
-the Land of Swamps, Lord Chichiyasu,
+La misión de escoltar a Chichiyasu-sama,
+señor del País de los Pantanos, {PAISPANTANOS}
 
 35
 00:04:51,464 --> 00:04:52,805
-was completed without incident!
+¡se ha completado sin incidentes!
 
 36
 00:04:53,341 --> 00:04:54,054
-Well done.
+Bien hecho.
 
 37
 00:04:56,692 --> 00:04:58,255
-That's Lady Tsunade's...!
+¡Eso es de la señora Tsunade...!
 
 38
 00:05:01,054 --> 00:05:03,510
-The best dumplings always come from
-the Leaf Village, don't they?
+Las mejores brochetas de dango
+son de la Villa de la Hoja, ¿verdad?
 
 39
 00:05:04,406 --> 00:05:06,700
-That was my last one!
+¡Era la última que me quedaba!
 
 40
 00:05:13,079 --> 00:05:14,393
-Mission Accomplished!
+¡Misión cumplida!
 
 41
 00:05:14,761 --> 00:05:17,974
-I've come to strike down
-the pirates of the Have toni Channel
+¡He venido a derrotar a los piratas
+del canal de Have Toni {HAVETONI}
 
 42
 00:05:17,999 --> 00:05:19,380
-with the fist of love!
+con el puño del amor!
 
 43
 00:05:19,710 --> 00:05:23,823
-If they take this opportunity
-to rehabilitate themselves,
+Si aprovechan esta oportunidad
+para enmendarse,
 
 44
 00:05:23,848 --> 00:05:27,198
-it makes shedding these
-tears of youth worthwhile!
+¡habrá merecido la pena derramar
+estas lágrimas de juventud!
 
 45
 00:05:35,962 --> 00:05:37,608
-I'll have your team do it for me.
+Se lo encargaré a tu equipo.
 
 46
 00:05:38,787 --> 00:05:39,391
-Yes?
+¿Sí?
 
 47
 00:05:41,093 --> 00:05:46,195
-Just when we're busy enough,
-Naruto goes and brings in more work.
+Con el trabajo que tenemos,
+va Naruto y nos trae más.
 
 48
 00:05:46,602 --> 00:05:50,064
-After this, Guy has that S-rank mission.
+Ahora Guy tiene esa misión de rango S.
 
 49
 00:05:50,324 --> 00:05:54,829
-The client picked him,
-so he must depart today.
+El cliente lo eligió a él,
+así que tiene que salir hoy.
 
 50
 00:05:55,205 --> 00:05:56,502
-So, you'll do it without Guy.
+Por eso os toca hacerlo sin Guy.
 
 51
 00:05:57,218 --> 00:05:58,845
-That's pretty straightforward...
+Está bastante claro...
 
 52
 00:05:59,935 --> 00:06:03,022
-I called Neji, Tenten and Lee.
+He llamado a Neji, Tenten y Lee.
 
 53
 00:06:03,224 --> 00:06:04,521
-Ohh!
+¡Oh!
 
 54
 00:06:04,546 --> 00:06:08,800
-My pupils are more than capable of
-completing this mission without any trouble!
+¡Mis alumnos son más que capaces
+de completar la misión sin problemas!
 
 55
 00:06:09,297 --> 00:06:09,998
-Wait...
+Espera...
 
 56
 00:06:12,013 --> 00:06:13,406
-Take Naruto Uzumaki, too.
+Lleva también a Naruto Uzumaki.
 
 57
 00:06:13,931 --> 00:06:19,442
-Why can't it just be my pupils,
-who are adored by the heavens?
+¿Por qué no pueden ir solo mis alumnos,
+a quienes adoran los cielos?
 
 58
 00:06:19,467 --> 00:06:21,079
-Please answer me, Lady Tsunade!
+¡Respóndeme, señora Tsunade!
 
 59
 00:06:22,225 --> 00:06:23,013
-It just is.
+Porque sí.
 
 60
 00:06:32,008 --> 00:06:34,095
-Those three people that Naruto saved
-came all the way
+Las tres personas a las que salvó Naruto
+han venido desde muy lejos,
 
 61
 00:06:34,120 --> 00:06:36,799
-from the Katabami Gold Mine
-to request a mission.
+desde la mina de oro de Katabami,
+para solicitar una misión. {MINAKATABAMI}
 
 62
 00:06:38,015 --> 00:06:41,929
-The Katabami Gold Mine is one of
-the Land of Rivers' greatest mines,
+La de Katabami es una de las mayores
+minas del País de los Ríos.
 
 63
 00:06:41,954 --> 00:06:45,396
-but about half a year ago, a group
-calling themselves the Kurosuki family
+Pero hace medio año, un grupo
+que se hace llamar la familia Kurosuki
 
 64
 00:06:45,421 --> 00:06:49,579
-appeared on the pretext of guarding it,
-and took control of the village...
+apareció con el pretexto de protegerla
+y tomó el control de la villa...
 
 65
 00:06:49,604 --> 00:06:53,504
-killing villagers for
-no particular reason.
+Empezaron a matar vecinos
+sin motivo alguno.
 
 66
 00:06:54,020 --> 00:06:55,010
-How vile!
+¡Qué infamia!
 
 67
 00:06:56,178 --> 00:06:57,791
-Your mission is this:
+Vuestra misión es esta.
 
 68
 00:06:57,816 --> 00:07:00,369
-Once those three have
-regained their strength,
+Cuando los tres hayan recuperado fuerzas,
 
 69
 00:07:00,394 --> 00:07:04,114
-escort them to the Katabami Gold Mine
-and eliminate the Kurosuki family.
+escoltadlos a la mina de oro de Katabami
+y acabad con la familia Kurosuki.
 
 70
 00:07:04,916 --> 00:07:06,376
-It's a simple mission.
+Es una misión sencilla.
 
 71
 00:07:07,377 --> 00:07:10,214
-Anyway, they're probably just
-a bunch of punks after money.
+Seguro que no son más
+que unos matones que quieren dinero.
 
 72
 00:07:10,879 --> 00:07:13,800
-Why did you call me for
-such an easy mission?
+¿Por qué me llamáis
+para una misión tan fácil?
 
 73
 00:07:17,113 --> 00:07:18,909
-Who do you think you are?
+¿Quién te crees que eres?
 
 74
 00:07:19,187 --> 00:07:23,689
-I'm busy training and searching
-for Sasuke, and—
+Estoy ocupado entrenando
+y buscando a Sasuke, y...
 
 75
 00:07:24,671 --> 00:07:27,340
-You forced your way into missions
-that you weren't called for.
+Te has colado en misiones
+a las que nadie te había llamado.
 
 76
 00:07:27,686 --> 00:07:29,605
-It's not a genin's place
-to pick and choose missions!
+¡Un Genin no elige las misiones!
 
 77
 00:07:30,141 --> 00:07:32,898
-Would you like to be sent back
-to the Academy? Well?!
+¿Quieres que te mande
+de vuelta a la Academia, eh?
 
 78
 00:07:33,846 --> 00:07:34,555
@@ -348,195 +346,193 @@ Neji Hyuga.
 
 79
 00:07:34,696 --> 00:07:35,301
-Yes!
+¡Sí!
 
 80
 00:07:35,401 --> 00:07:36,613
-You're the leader!
+¡Tú vas al mando!
 
 81
 00:07:37,624 --> 00:07:40,618
-It'll be good training for you
-to handle someone so unruly.
+Te vendrá bien aprender
+a lidiar con semejante gamberro.
 
 82
 00:07:41,188 --> 00:07:43,995
-I'd rather not... but I accept.
+Preferiría que no, pero acepto.
 
 83
 00:07:47,307 --> 00:07:49,309
-I'll go continue my training!
+¡Me voy a seguir entrenando!
 
 84
 00:07:49,638 --> 00:07:51,056
-Hey Naruto!
+¡Eh, Naruto!
 
 85
 00:07:54,060 --> 00:07:57,898
-Please excuse them.
-They have no manners...
+Discúlpalos, por favor.
+Qué maleducados...
 
 86
 00:08:00,679 --> 00:08:01,931
-Wait!
+¡Esperad!
 
 87
 00:08:09,195 --> 00:08:10,454
-Those little brats...!
+¡Esos mocosos...!
 
 88
 00:08:10,832 --> 00:08:12,802
-What do they think a mission is?!
+¡¿Qué se creen que es una misión?!
 
 89
 00:08:13,701 --> 00:08:14,862
-Umm, excuse me?
+Esto... ¿Perdona?
 
 90
 00:08:15,303 --> 00:08:15,914
-What?!
+¡¿Qué?!
 
 91
 00:08:16,285 --> 00:08:17,755
-The Kurosuki Family...
+La familia Kurosuki...
 
 92
 00:08:17,780 --> 00:08:20,116
-What did you say
-their boss' name was?
+¿Cómo dijiste que se llamaba su jefe?
 
 93
 00:08:20,141 --> 00:08:20,999
-Raiga!
+¡Raiga!
 
 94
 00:08:21,391 --> 00:08:22,603
-That's what I thought...
+Lo que me temía...
 
 95
 00:08:23,284 --> 00:08:23,888
-What?
+¿Qué?
 
 96
 00:08:24,187 --> 00:08:27,607
-Well, on a previous mission,
-I heard a rumor about him.
+Bueno, en otra misión
+oí un rumor acerca de él.
 
 97
 00:08:29,918 --> 00:08:30,707
-A rumor...?
+¿Un rumor...?
 
 98
 00:08:31,039 --> 00:08:35,010
-Pervy Sage isn't back yet... and
-now I'm being forced on a mission...
+El Senninfómano todavía no ha vuelto...
+y ahora me obligan a salir de misión...
 
 99
 00:08:35,656 --> 00:08:37,491
-Oh, this is irritating...
+Uf, qué rabia...
 
 100
 00:08:39,449 --> 00:08:40,617
-Sakura!
+¡Sakura!
 
 101
 00:08:41,037 --> 00:08:41,794
-Naruto?
+¿Naruto?
 
 102
 00:08:41,999 --> 00:08:44,600
-What's going on? A bird?
+¿Qué pasa? ¿Un pájaro?
 
 103
 00:08:46,191 --> 00:08:49,444
-Yesterday I found it injured
-and treated it, but...
+Ayer lo encontré herido
+y lo curé, pero...
 
 104
 00:09:03,924 --> 00:09:05,759
-Sakura, that's amazing!
+¡Sakura, es increíble!
 
 105
 00:09:08,914 --> 00:09:10,084
-But poor thing.
+Aunque, pobrecito.
 
 106
 00:09:10,659 --> 00:09:12,244
-It's separated from its friends.
+Está separado de sus amigos.
 
 107
 00:09:19,011 --> 00:09:19,709
-Naruto!
+¡Naruto!
 
 108
 00:09:21,202 --> 00:09:23,214
-Oh, sorry, did I intrude?
+Ah, perdona. ¿Molesto?
 
 109
 00:09:23,291 --> 00:09:24,876
-You intruded big time!
+¡Y tanto que molestas!
 
 110
 00:09:25,607 --> 00:09:26,306
-No, no!
+¡No, no!
 
 111
 00:09:26,996 --> 00:09:31,202
-You mustn't look back! In youth,
-injuries are an absolute must!
+¡No mires atrás!
+¡Sin heridas no hay juventud!
 
 112
 00:09:32,019 --> 00:09:33,504
-Sakura, Hello!
+¡Hola, Sakura!
 
 113
 00:09:35,485 --> 00:09:36,236
-Hello!
+¡Hola!
 
 114
 00:09:36,389 --> 00:09:37,800
-What did you come here for?
+¿A qué habéis venido?
 
 115
 00:09:38,104 --> 00:09:39,036
-Just to have a word.
+A hablar un momento.
 
 116
 00:09:39,061 --> 00:09:39,793
-Huh? What the—?!
+¿Eh? ¡¿Pero qué?!
 
 117
 00:09:39,881 --> 00:09:41,544
-Oh, Sakura, goodbye!
+¡Ah, Sakura, adiós!
 
 118
 00:09:41,722 --> 00:09:43,974
-- Hey! What was that?!
-- She went wild, didn't she?
+- ¡Eh! ¿A qué ha venido eso?
+- Se ha puesto hecha una fiera, ¿no?
 
 119
 00:09:44,406 --> 00:09:46,501
-She should act her age...
+Ya tiene edad para comportarse...
 
 120
 00:09:49,043 --> 00:09:51,637
-What?! The boss of
-the Kurosuki family
+¡¿Qué?! ¿El jefe de la familia Kurosuki
 
 121
 00:09:51,662 --> 00:09:53,608
-is one of the
-Seven Ninja Swordsmen of the Mist?
+es uno de los Siete Espadachines
+de la Niebla?
 
 122
 00:09:53,633 --> 00:09:58,118
-Yeah, it's exclusive information
-from our respected Guy-sensei.
+Sí. Información exclusiva
+de nuestro respetado Guy-sensei.
 
 123
 00:09:59,670 --> 00:10:01,677
-Who are the
-Seven Ninja Swordsmen of the Mist?
+¿Quiénes son los Siete Espadachines
+de la Niebla?
 
 124
 00:10:02,677 --> 00:10:03,937
@@ -544,407 +540,395 @@ Naruto...
 
 125
 00:10:03,962 --> 00:10:06,605
-you fought in the Land of
-the Waves mission, didn't you?
+Peleaste en la misión del País de las Olas,
+¿verdad?
 
 126
 00:10:07,166 --> 00:10:07,927
-At that time...
+En aquella ocasión...
 
 127
 00:10:11,257 --> 00:10:13,302
-Oh, Zabuza! And?
+¡Ah, Zabuza! ¿Y qué?
 
 128
 00:10:13,618 --> 00:10:17,831
-And Guy-sensei and Kakashi-sensei
-fought Kisame Hoshigaki.
+Y Guy-sensei y Kakashi-sensei
+lucharon contra Kisame Hoshigaki.
 
 129
 00:10:18,300 --> 00:10:20,868
-I heard that
-you met them there too, Naruto.
+Me han dicho que tú también
+te cruzaste con él, Naruto.
 
 130
 00:10:23,460 --> 00:10:25,807
-Oh! I know that guy!
+¡Ah! ¡A ese lo conozco!
 
 131
 00:10:26,314 --> 00:10:27,677
-Those two were once called
+Esos dos pertenecieron en su día
 
 132
 00:10:27,702 --> 00:10:31,455
-the Seven Ninja Swordsmen of the Mist.
+a los Siete Espadachines de la Niebla.
 
 133
 00:10:32,073 --> 00:10:34,912
-And at that time,
-who was with Kisame Hoshigaki?
+Y aquella vez,
+¿quién iba con Kisame Hoshigaki?
 
 134
 00:10:35,113 --> 00:10:35,711
-Oh!
+¡Ah!
 
 135
 00:10:38,266 --> 00:10:40,398
- The man called Itachi! So?
+¡Un tío llamado Itachi! ¿Y qué?
 
 136
 00:10:41,715 --> 00:10:42,803
-You still don't understand?
+¿Todavía no lo entiendes?
 
 137
 00:10:43,492 --> 00:10:46,305
-If Raiga is one of the
-Seven Ninja Swordsmen of the Mist,
+Si Raiga es uno de los
+Siete Espadachines de la Niebla,
 
 138
 00:10:46,958 --> 00:10:51,229
-then he's probably tied to Itachi
-who was with Kisame.
+seguramente tendrá algún vínculo
+con Itachi, el que iba con Kisame.
 
 139
 00:10:51,640 --> 00:10:53,202
-Oh! And?
+¡Ah! ¿Y?
 
 140
 00:10:53,806 --> 00:10:55,800
-Tell me, who's after Itachi?
+A ver, ¿quién va detrás de Itachi?
 
 141
 00:10:57,365 --> 00:10:59,202
-I know! Sasuke!
+¡Ya lo sé! ¡Sasuke!
 
 142
 00:10:59,486 --> 00:11:00,574
-That's right!
+¡Exacto!
 
 143
 00:11:02,073 --> 00:11:04,674
-We can probably get a clue
-about Sasuke's whereabouts
+¡En la mina de oro de Katabami
+podríamos encontrar alguna pista
 
 144
 00:11:04,699 --> 00:11:05,997
-at the Katabami Gold Mine!
+sobre el paradero de Sasuke!
 
 145
 00:11:06,285 --> 00:11:07,286
-But...
+Pero...
 
 146
 00:11:07,808 --> 00:11:09,845
-If that's what Guy-sensei said then...
+Si lo ha dicho Guy-sensei...
 
 147
 00:11:11,473 --> 00:11:13,183
-Don't say anything rude!
+¡No digas ninguna grosería!
 
 148
 00:11:14,334 --> 00:11:17,045
-It's information that's
-100% reliable!
+¡La información es fiable al cien por cien!
 
 149
 00:11:21,559 --> 00:11:24,173
-Starting now,
-while guarding Rokusuke and the others,
+A partir de ahora,
+escoltaremos a Rokusuke y a los demás
 
 150
 00:11:24,198 --> 00:11:25,971
-we head toward the Katabami Gold Mine
+hasta la mina de oro de Katabami
 
 151
 00:11:25,996 --> 00:11:28,156
-to fulfill our mission to
-wipe out the Kurosuki family.
+para cumplir la misión
+de acabar con la familia Kurosuki.
 
 152
 00:11:28,454 --> 00:11:31,064
-There's a shop I'm familiar
-with close to the gold mine.
+Conozco un local cerca de la mina.
 
 153
 00:11:31,558 --> 00:11:32,893
-Let's make that the base.
+Usemos ese sitio como base.
 
 154
 00:11:34,186 --> 00:11:35,811
-What do you mean
-a shop you're familiar with?
+¿Qué local conoces tú?
 
 155
 00:11:36,182 --> 00:11:38,267
-That's something to look forward to
-on our journey.
+Eso será una sorpresa
+para el viaje.
 
 156
 00:11:39,714 --> 00:11:42,300
-That aside, Naruto is late...
+Por cierto, Naruto está tardando...
 
 157
 00:11:42,768 --> 00:11:45,173
-If the source of the information
-is Guy-sensei,
+Como la información viene
+de Guy-sensei,
 
 158
 00:11:45,198 --> 00:11:47,158
-maybe he couldn't quite trust it?
+igual no se ha fiado mucho.
 
 159
 00:11:47,298 --> 00:11:50,303
-That's not true!
-Naruto will definitely come!
+¡Eso no es verdad!
+¡Naruto vendrá seguro!
 
 160
 00:11:50,643 --> 00:11:53,646
-That's because Guy-sensei's
-information is correct!
+¡Porque la información de Guy-sensei
+es correcta!
 
 161
 00:11:55,017 --> 00:11:55,953
-Whatever.
+Lo que tú digas.
 
 162
 00:11:57,517 --> 00:11:59,061
-Here I am!
+¡Ya estoy aquí!
 
 163
 00:12:00,496 --> 00:12:03,012
-We're all here so...!
+Ahora que estamos todos...
 
 164
 00:12:04,427 --> 00:12:05,825
-Is that for you to say?!
+¡¿Y eso lo dices tú?!
 
 165
 00:12:05,850 --> 00:12:07,770
-Let's go!
+¡Vamos!
 
 166
 00:12:09,464 --> 00:12:11,309
-So... which way?
+Y bien... ¿Por dónde se va?
 
 167
 00:12:39,355 --> 00:12:40,732
-Don't be so anxious, Rokusuke,
+No tengas tanta prisa, Rokusuke.
 
 168
 00:12:41,164 --> 00:12:43,704
-Those kids will save our town.
+Estos chavales salvarán nuestra villa.
 
 169
 00:12:47,995 --> 00:12:49,908
-It's post meal training!
+¡El entrenamiento de después de comer!
 
 170
 00:12:52,405 --> 00:12:54,008
-I won't lose!
+¡No voy a perder!
 
 171
 00:13:01,327 --> 00:13:02,662
-I won't lose!
+¡No voy a perder!
 
 172
 00:13:06,176 --> 00:13:08,606
-How long do you intend
-to rest here?!
+¡¿Cuánto tiempo pensáis descansar aquí?!
 
 173
 00:13:10,348 --> 00:13:12,693
-If we hurry, maybe we can still save
-Kanpachi from being buried...
+Si nos damos prisa, igual aún podemos evitar
+que entierren a Kanpachi...
 
 174
 00:13:13,602 --> 00:13:14,499
-Give it up...
+Olvídalo...
 
 175
 00:13:15,226 --> 00:13:17,501
-How long do you think
-it's been since that happened?
+¿Cuánto crees que ha pasado desde entonces?
 
 176
 00:13:18,318 --> 00:13:19,401
-It's painful but...
+Es duro, pero...
 
 177
 00:13:26,685 --> 00:13:31,796
-I remember... this sleepiness.
-The shop is close by.
+Me suena... esta modorra.
+El local está cerca.
 
 178
 00:13:32,185 --> 00:13:34,950
-You say you're sleepy,
-so are you walking in your sleep?!
+Dices que tienes sueño.
+¡¿Estás andando dormido?!
 
 179
 00:13:35,230 --> 00:13:36,092
-It's okay.
+No pasa nada.
 
 180
 00:13:36,504 --> 00:13:41,507
-I slept while on a marathon on
-this road for three days straight.
+Corrí dormido por este camino
+durante un maratón de tres días seguidos.
 
 181
 00:13:41,787 --> 00:13:43,004
-You're joking, right?
+Estás de broma, ¿no?
 
 182
 00:13:43,253 --> 00:13:44,311
-It's true.
+Es verdad.
 
 183
 00:13:44,624 --> 00:13:47,087
-A youthful marathon with Guy-sensei.
+Un maratón de juventud con Guy-sensei.
 
 184
 00:13:47,726 --> 00:13:49,895
-My body still remembers it.
+Mi cuerpo aún lo recuerda.
 
 185
 00:13:50,586 --> 00:13:52,102
-I've gotten sleepy.
+Me está entrando sueño.
 
 186
 00:13:52,587 --> 00:13:55,004
-Hey, Bushy Brow,
-are you really okay?
+Oye, Cejudo, ¿de verdad estás bien?
 
 187
 00:13:55,200 --> 00:14:00,585
-That's right. In this area,
-there's the scent of spicy curry.
+Eso es. Por aquí
+huele a curry picante.
 
 188
 00:14:00,610 --> 00:14:03,293
-Curry? Now that you mention it...
+¿Curry? Ahora que lo dices...
 
 189
 00:14:05,045 --> 00:14:06,064
-That's right!
+¡Eso es!
 
 190
 00:14:06,089 --> 00:14:08,549
-Over there!
-It's the Curry of Life Shop!
+¡Ahí! ¡Es el local del Curry de la Vida! {CURRVIDA}
 
 191
 00:14:14,208 --> 00:14:15,871
-Grandma Sansho!
+¡Abuela Sansho!
 
 192
 00:14:16,023 --> 00:14:18,128
-Oh my...
-Oh goodness!
+Vaya... ¡Madre mía!
 
 193
 00:14:18,153 --> 00:14:19,511
-I haven't seen you for a while!
+¡Cuánto tiempo sin verte!
 
 194
 00:14:19,536 --> 00:14:22,364
-- Oh my my my!
-- You're looking well!
+- ¡Ay, ay, ay!
+- ¡Se la ve muy bien!
 
 195
 00:14:22,389 --> 00:14:24,202
-So this is the shop Lee was talking about?
+¿Este es el local del que hablaba Lee?
 
 196
 00:14:27,508 --> 00:14:29,555
-That mountain is
-the Katabami Gold Mine.
+En esa montaña está
+la mina de oro de Katabami.
 
 197
 00:14:38,244 --> 00:14:41,404
-Grandma Sansho's curry saved my life.
+El curry de la abuela Sansho
+me salvó la vida.
 
 198
 00:14:42,746 --> 00:14:44,500
-So you're saying
-it's delicious curry?
+O sea, ¿que está buenísimo?
 
 199
 00:14:44,525 --> 00:14:48,503
-No, it really saved my life.
-I'm indebted to this curry.
+No, me salvó la vida de verdad.
+Le debo la vida a este curry.
 
 200
 00:14:48,973 --> 00:14:51,814
-It was when
-I'd just become a Genin...
+Fue cuando acababa de ascender a Genin...
 
 201
 00:14:52,325 --> 00:14:56,204
-When Guy-sensei gave me
-a special training routine.
+Guy-sensei me puso
+un entrenamiento especial.
 
 202
 00:14:56,790 --> 00:15:01,445
-Oh my, that's right.
-I remember.
+Ay, es verdad. Me acuerdo.
 
 203
 00:15:04,586 --> 00:15:05,586
-Do your best!
+¡Seguid así!
 
 204
 00:15:08,048 --> 00:15:09,048
-Oh my...
+Ay, madre...
 
 205
 00:15:09,686 --> 00:15:11,438
-Hey Grandma Sansho!
+¡Eh, abuela Sansho!
 
 206
 00:15:15,639 --> 00:15:17,391
-Oh my, they've come again!
+¡Anda, otra vez por aquí!
 
 207
 00:15:23,985 --> 00:15:26,480
-Those people are running in their sleep.
+Esos dos van corriendo dormidos.
 
 208
 00:15:31,043 --> 00:15:32,782
-Karashi! Karashi!
+¡Karashi! ¡Karashi!
 
 209
 00:15:33,949 --> 00:15:39,079
-If you had that kind of energy,
-you wouldn't lose to the bullies.
+Con esa energía,
+no te dejarías amedrentar por esos matones.
 
 210
 00:15:42,249 --> 00:15:46,628
-Oh my,
-I might have said too much.
+Ay, igual me he pasado.
 
 211
 00:16:08,876 --> 00:16:10,711
-Oh my! It's the third day.
+¡Madre mía! Ya van tres días.
 
 212
 00:16:10,736 --> 00:16:12,821
-They've been running the whole time.
+No han parado de correr.
 
 213
 00:16:16,116 --> 00:16:18,160
-Oh my. What a problem.
+Ay, madre. Menudo lío.
 
 214
 00:16:34,593 --> 00:16:37,221
-I wonder if he's hungry...?
+¿Tendrá hambre...?
 
 215
 00:16:44,353 --> 00:16:47,481
-What a pickle! He's not waking up!
+¡Qué apuro! ¡No despierta!
 
 216
 00:16:47,564 --> 00:16:49,983
-Maybe I didn't use
-enough spice?
+¿Y si le he echado poco picante?
 
 217
 00:17:06,041 --> 00:17:07,084
@@ -952,732 +936,712 @@ Karashi...
 
 218
 00:17:09,044 --> 00:17:12,047
-I've never seen a person
-who works this hard.
+Nunca he visto a nadie
+esforzarse tanto.
 
 219
 00:17:12,422 --> 00:17:17,386
-Oh really... so you want to help
-this young man too?
+Ah, ¿sí? ¿Tú también
+quieres ayudar a este chico?
 
 220
 00:17:37,072 --> 00:17:38,984
-This is the Curry of Life.
+Este es el Curry de la Vida.
 
 221
 00:17:41,627 --> 00:17:45,298
-Now! Grandma Sansho went to
-the trouble of making this curry.
+¡Venga! La abuela Sansho
+se ha molestado en preparar este curry.
 
 222
 00:17:45,831 --> 00:17:46,957
-Let's eat!
+¡A comer!
 
 223
 00:17:48,000 --> 00:17:49,377
-I'm digging in!
+¡Que aproveche!
 
 224
 00:18:15,454 --> 00:18:19,690
-Delicious! This is super delicious!
+¡Qué rico! ¡Está buenísimo!
 
 225
 00:18:20,882 --> 00:18:24,678
-Delicious! The use of spices
-is wonderful!
+¡Buenísimo!
+¡Qué bien le quedan las especias!
 
 226
 00:18:24,703 --> 00:18:27,770
-And this rice
-goes perfectly with the curry!
+¡Y este arroz va perfecto con el curry!
 
 227
 00:18:41,903 --> 00:18:42,903
-Delicious!
+¡Qué rico!
 
 228
 00:18:44,743 --> 00:18:47,246
-By the way, I don't see Karashi.
+Por cierto, no veo a Karashi.
 
 229
 00:18:47,696 --> 00:18:50,721
-Karashi saw how hard you worked
+Karashi vio lo mucho que te esforzabas
 
 230
 00:18:50,746 --> 00:18:53,666
-and became a bright kid
-full of energy, but...
+y se volvió un chico alegre
+y lleno de energía, pero...
 
 231
 00:18:54,082 --> 00:18:57,669
-He got too much energy
-and left for town.
+Le sobró energía y se fue al pueblo.
 
 232
 00:18:57,819 --> 00:18:58,473
-What?
+¿Qué?
 
 233
 00:18:59,132 --> 00:19:03,428
-I was wrong to keep telling him
-to be stronger.
+Me equivoqué al insistirle
+tanto en que fuera más fuerte.
 
 234
 00:19:04,049 --> 00:19:05,384
-"I'm going to be a man!
+«¡Voy a hacerme un hombre!
 
 235
 00:19:05,412 --> 00:19:07,532
-I'm going to be part of
-the Kurosuki family, he said.
+¡Voy a unirme a la familia Kurosuki!»,
+me dijo.
 
 236
 00:19:11,397 --> 00:19:16,486
-Oh my! I'm not blaming you.
-Don't worry.
+¡Ay! No te estoy echando la culpa.
+No te preocupes.
 
 237
 00:19:16,670 --> 00:19:17,838
-It's too late.
+Ya es tarde.
 
 238
 00:19:18,137 --> 00:19:19,764
-I'm responsible...
+Es culpa mía...
 
 239
 00:19:20,321 --> 00:19:21,404
-Oh my.
+Ay...
 
 240
 00:19:22,010 --> 00:19:22,803
-Neji!
+¡Neji!
 
 241
 00:19:23,256 --> 00:19:26,176
-Please add Karashi's rescue
-to our mission objectives!
+¡Por favor, añade el rescate de Karashi
+a los objetivos de la misión!
 
 242
 00:19:26,397 --> 00:19:28,874
-We'll bring him back from
-the road of evil!
+¡Lo apartaremos del mal camino!
 
 243
 00:19:34,147 --> 00:19:35,147
-It's fine.
+De acuerdo.
 
 244
 00:19:39,000 --> 00:19:43,338
-We'll use this shop as a base
-and take a good look into the village.
+Usaremos este local como base
+y examinaremos bien la villa.
 
 245
 00:19:43,907 --> 00:19:46,610
-Then we'll come up with a strategy
-and spring into action.
+Luego trazaremos un plan
+y entraremos en acción.
 
 246
 00:19:46,660 --> 00:19:47,341
-Yes!
+¡Sí!
 
 247
 00:19:50,101 --> 00:19:52,353
-You guys await orders here.
+Vosotros esperad aquí nuestras órdenes.
 
 248
 00:19:53,029 --> 00:19:55,490
-Because it's dangerous
-if the Kurosuki family finds us.
+Si nos encuentra la familia Kurosuki,
+correremos peligro.
 
 249
 00:19:58,021 --> 00:19:59,481
-It's a disaster!
+¡Ha pasado algo terrible!
 
 250
 00:20:01,341 --> 00:20:04,447
-Rokusuke! Rokusuke!
-He's gone!
+¡Rokusuke! ¡Rokusuke ha desaparecido!
 
 251
 00:20:07,728 --> 00:20:10,731
-I'm sure he went to town alone!
+¡Seguro que se ha ido al pueblo él solo!
 
 252
 00:20:10,767 --> 00:20:11,768
-That's not good!
+¡Esto pinta mal!
 
 253
 00:20:12,102 --> 00:20:14,271
-If those guys find Rokusuke...!
+¡Como esos tipos encuentren a Rokusuke...!
 
 254
 00:20:17,302 --> 00:20:18,178
-Now that it's come to this,
+Tal como están las cosas,
 
 255
 00:20:18,203 --> 00:20:20,080
-we don't have time
-to come up with a strategy!
+¡no tenemos tiempo para trazar un plan!
 
 256
 00:20:20,444 --> 00:20:22,077
-Let's get right to it!
+¡Vamos ya!
 
 257
 00:20:23,157 --> 00:20:23,838
-No!
+¡No!
 
 258
 00:20:24,448 --> 00:20:26,283
-We'll get right to it!
+¡Entraremos en acción ya!
 
 259
 00:20:29,204 --> 00:20:30,204
-Let's hurry.
+Démonos prisa.
 
 260
 00:20:34,191 --> 00:20:37,569
-<i>Wait for me, Kanpachi,
-I'm coming now...</i>
+<i>Espérame, Kanpachi. Ya voy...</i>
 
 261
 00:20:41,882 --> 00:20:43,967
-Someone... is coming...
+Viene... alguien...
 
 262
 00:20:45,135 --> 00:20:50,057
-Oh, another one...
-Looks like it's time for a funeral!
+Vaya, otro más...
+¡Parece que toca un entierro!
 
 263
 00:21:03,147 --> 00:21:06,234
-Please don't die...
-I'll get you out now.
+Por favor, no te mueras...
+Ahora te saco de ahí.
 
 264
 00:21:12,913 --> 00:21:13,913
-Hey!
+¡Eh!
 
 265
 00:21:15,007 --> 00:21:17,760
-What are you doing there?
+¿Qué haces ahí?
 
 266
 00:21:34,267 --> 00:21:40,273
-One, two...
-One, two...
+Uno, dos...
+Uno, dos...
 
 267
 00:21:44,759 --> 00:21:46,427
-<i>Hope they're all right.</i>
+<i>Espero que estén bien.</i>
 
 268
 00:21:47,063 --> 00:21:50,942
-<i>I'm sure they'll be able
-to bring Karashi back.</i>
+<i>Seguro que podrán traer a Karashi.</i>
 
 269
 00:21:52,577 --> 00:21:55,080
-Definitely, Definitely.
+Seguro, seguro.
 
 270
 00:21:55,766 --> 00:21:57,726
-One, two...
+Uno, dos...
 
 271
 00:22:05,006 --> 00:22:08,510
-That's the Katabami Gold Mine...
+Esa es la mina de oro de Katabami...
 
 272
 00:22:08,655 --> 00:22:11,850
-Instead of just getting
-Rokusuke and Karashi back,
+Además de traer de vuelta
+a Rokusuke y a Karashi,
 
 273
 00:22:11,875 --> 00:22:15,003
-let's finish the Kurosuki Family
-once and for all!
+¡acabemos de una vez
+con la familia Kurosuki!
 
 274
 00:22:15,392 --> 00:22:17,644
-Don't get carried away, Naruto.
+No te embales, Naruto.
 
 275
 00:22:17,936 --> 00:22:20,230
-So, what's the plan then?
+Y entonces, ¿cuál es el plan?
 
 276
 00:22:20,564 --> 00:22:23,692
-I'm kind of worried about
-what Guy-sensei told us.
+Me preocupa un poco
+lo que nos contó Guy-sensei.
 
 277
 00:22:24,028 --> 00:22:25,927
-The boss of the Kurosuki Family
-may be
+Puede que el jefe de la familia Kurosuki
 
 278
 00:22:25,952 --> 00:22:28,538
-one of the
-Seven Ninja Swordsmen of the Mist.
+sea uno de los Siete Espadachines
+de la Niebla.
 
 279
 00:22:28,864 --> 00:22:31,491
-Who knows what
-they'll do to Rokusuke?
+¿Quién sabe qué le harán a Rokusuke?
 
 280
 00:22:31,658 --> 00:22:35,412
-Yeah, but how reliable is
-Guy-sensei's information?
+Ya, pero ¿hasta qué punto podemos fiarnos
+de la información de Guy-sensei?
 
 281
 00:22:36,580 --> 00:22:40,042
-What are you talking about?!
-Guy-sensei is always right!
+¡¿Qué dices?!
+¡Guy-sensei siempre tiene razón!
 
 282
 00:22:40,333 --> 00:22:43,128
-Calm down, Lee.
-We should investigate first.
+Cálmate, Lee.
+Primero hay que investigar.
 
 283
 00:22:43,503 --> 00:22:44,588
-Yeah!
+¡Sí!
 
 284
 00:23:04,399 --> 00:23:07,402
-Lord Raiga, we were able
-to capture Rokusuke,
+Raiga-sama, hemos conseguido
+atrapar a Rokusuke,
 
 285
 00:23:07,771 --> 00:23:09,773
-one of the three that
-slipped out of the village.
+uno de los tres que se escaparon
+de la villa.
 
 286
 00:23:15,702 --> 00:23:16,995
-Well done.
+Bien hecho.
 
 287
 00:23:22,096 --> 00:23:26,517
-It seems that they went to ask
-for some help from a ninja village.
+Parece que fueron a pedir ayuda
+a una villa ninja.
 
 288
 00:23:27,881 --> 00:23:29,468
-Where did you go?!
+¡¿Adónde fuisteis?!
 
 289
 00:23:29,493 --> 00:23:30,369
-I'm sorry.
+Lo siento.
 
 290
 00:23:30,572 --> 00:23:32,198
-Stand down, rookie.
+Apártate, novato.
 
 291
 00:23:33,316 --> 00:23:34,316
-Yes sir!
+¡Sí, señor!
 
 292
 00:23:35,339 --> 00:23:39,919
-Rokusuke, I thought we had
-a good relationship
+Rokusuke, creía que nos llevábamos bien
 
 293
 00:23:39,944 --> 00:23:42,959
-with everybody in the Gold Mine.
+con todos los de la mina.
 
 294
 00:23:44,543 --> 00:23:45,586
-Well, that's...
+Bueno, es que...
 
 295
 00:23:46,399 --> 00:23:53,073
-Why would you do that? I'm so sad
-to hear that you left the village.
+¿Por qué lo hiciste? Qué pena me ha dado
+enterarme de que te fuiste de la villa.
 
 296
 00:23:54,313 --> 00:23:56,607
-I can't remember how things
-were in the past,
+Ya no recuerdo cómo eran las cosas antes,
 
 297
 00:23:56,632 --> 00:23:58,133
-when everything was going well.
+cuando todo iba bien.
 
 298
 00:23:58,495 --> 00:24:00,997
-I'm sorry, I'm sorry.
-I won't do it again!
+Lo siento, lo siento.
+¡No volveré a hacerlo!
 
 299
 00:24:01,138 --> 00:24:03,765
-Yeah, I have a good idea.
+Ah, ya sé.
 
 300
 00:24:04,190 --> 00:24:06,942
-I'm going to arrange for your funeral.
+Voy a organizar tu entierro.
 
 301
 00:24:08,951 --> 00:24:12,204
-Please don't! Please let me go!
+¡Por favor, no! ¡Déjeme ir!
 
 302
 00:24:12,522 --> 00:24:15,706
-I won't do it again,
-so please forgive me!
+¡No volveré a hacerlo!
+¡Perdóneme, por favor!
 
 303
 00:24:16,429 --> 00:24:19,683
-Why? Don't you like funerals?
+¿Por qué? ¿No te gustan los entierros?
 
 304
 00:24:19,948 --> 00:24:22,871
-No, I don't want to die yet!
+¡No, todavía no me quiero morir!
 
 305
 00:24:22,933 --> 00:24:26,478
-You know, I really like funerals...
+A mí me encantan los entierros...
 
 306
 00:24:27,257 --> 00:24:28,550
-Think about it.
+Piénsalo.
 
 307
 00:24:29,067 --> 00:24:33,238
-When they are alive, humans speak ill
-of each other,
+Mientras están vivos,
+los humanos se ponen verdes,
 
 308
 00:24:33,567 --> 00:24:35,944
-they betray each other,
-and they hate each other.
+se traicionan y se odian.
 
 309
 00:24:36,241 --> 00:24:39,160
-But at a funeral,
+Pero en un entierro,
 
 310
 00:24:39,244 --> 00:24:42,789
-they forget all the hatred
-they had for the other.
+se olvidan de todo el odio
+que se tenían.
 
 311
 00:24:43,057 --> 00:24:47,145
-They even remember
-the good times they had together.
+Hasta recuerdan los buenos ratos
+que pasaron juntos.
 
 312
 00:24:47,954 --> 00:24:48,954
-Right?
+¿A que sí?
 
 313
 00:24:49,271 --> 00:24:53,111
-You have to be kidding me!
-No! Please don't do it.
+¡Tiene que estar de broma!
+¡No! ¡Por favor, no lo haga!
 
 314
 00:24:53,302 --> 00:24:54,302
-Hey!
+¡Eh!
 
 315
 00:24:55,302 --> 00:24:56,469
-Let me go!
+¡Soltadme!
 
 316
 00:24:56,511 --> 00:25:00,557
-It's a done deal then.
-Let's have a big funeral for Rokusuke.
+Pues decidido.
+Hagámosle un gran entierro a Rokusuke.
 
 317
 00:25:00,724 --> 00:25:01,975
-- Yeah!
-- Yeah!
+- ¡Sí!
+- ¡Sí!
 
 318
 00:25:31,685 --> 00:25:33,183
-Come on!
+¡Vamos!
 
 319
 00:25:34,166 --> 00:25:35,560
-Hurry up!
+¡Daos prisa!
 
 320
 00:25:37,061 --> 00:25:40,565
-Is that gold?
-There's nothing shiny about it.
+¿Eso es oro?
+No brilla nada.
 
 321
 00:25:40,912 --> 00:25:43,135
-They have to melt that ore with mercury.
+Tienen que fundir la mena con mercurio.
 
 322
 00:25:43,160 --> 00:25:46,879
-After that, they evaporate the mercury,
-and only then do they get pure gold.
+Luego evaporan el mercurio
+y así obtienen oro puro.
 
 323
 00:25:47,695 --> 00:25:49,155
-I don't get it.
+No me entero.
 
 324
 00:25:49,356 --> 00:25:51,876
-Well, there is no need
-for you to understand it.
+Bueno, tampoco hace falta
+que te enteres.
 
 325
 00:26:00,408 --> 00:26:01,408
-Oh!
+¡Ah!
 
 326
 00:26:01,534 --> 00:26:05,330
-Huh? What are you doing
-Hurry up!
+¿Eh? ¿Qué estás haciendo?
+¡Date prisa!
 
 327
 00:26:05,613 --> 00:26:06,797
-If you don't hurry up,
+Como no te des prisa,
 
 328
 00:26:06,822 --> 00:26:09,387
-I'll ask the boss to hold
-a funeral for you!
+¡le pediré al jefe que te haga un entierro!
 
 329
 00:26:10,350 --> 00:26:11,768
-Please forgive me!
+¡Perdóneme, por favor!
 
 330
 00:26:13,713 --> 00:26:17,008
-I'm getting really mad now.
-I won't forgive them!
+Me estoy cabreando de verdad.
+¡Se van a enterar!
 
 331
 00:26:17,342 --> 00:26:18,551
-Calm down, Naruto...
+Cálmate, Naruto...
 
 332
 00:26:18,978 --> 00:26:21,981
-We don't know anything
-about them yet.
+Todavía no sabemos nada de ellos.
 
 333
 00:26:22,055 --> 00:26:24,599
-That's right. We should do
-what Neji is telling us.
+Eso es. Hay que hacer lo que dice Neji.
 
 334
 00:26:24,690 --> 00:26:25,816
-Yeah, but...
+Ya, pero...
 
 335
 00:26:26,148 --> 00:26:29,568
-if we don't do something,
-that poor old guy is going to die!
+¡si no hacemos algo,
+ese pobre hombre va a morir!
 
 336
 00:26:29,613 --> 00:26:31,657
-Naruto, leave this to me.
+Naruto, déjamelo a mí.
 
 337
 00:26:32,183 --> 00:26:33,309
-Wait, Lee!
+¡Espera, Lee!
 
 338
 00:26:33,530 --> 00:26:36,200
-Hey, hey.
-Hurry up and pick them up!
+¡Eh, eh!
+¡Date prisa y recógelos!
 
 339
 00:26:51,209 --> 00:26:53,177
-Yeah! Way to go, Lee!
+¡Eso es! ¡Bien hecho, Lee!
 
 340
 00:26:54,170 --> 00:26:56,047
-Are you okay, old man?
+¿Está bien, señor?
 
 341
 00:26:58,508 --> 00:27:01,886
-Oh my gosh!
-What have you done?!
+¡Madre mía! ¡¿Qué habéis hecho?!
 
 342
 00:27:02,983 --> 00:27:04,360
-Here. Drink some water.
+Tome. Beba un poco de agua.
 
 343
 00:27:07,116 --> 00:27:08,590
-What are you doing?!
+¡¿Qué está haciendo?!
 
 344
 00:27:08,935 --> 00:27:11,771
-I beg you.
-Please punch me, kick me.
+Os lo suplico.
+Pegadme, dadme patadas.
 
 345
 00:27:11,965 --> 00:27:13,181
-Please knock me around
+Por favor, dadme una paliza,
 
 346
 00:27:13,206 --> 00:27:14,846
-like the way you just did
-with those guys.
+como la que acabáis de darles
+a esos tipos.
 
 347
 00:27:15,316 --> 00:27:16,609
-What are you saying?
+¿Qué está diciendo?
 
 348
 00:27:17,152 --> 00:27:19,487
-If you won't do it,
-I'll do it myself!
+Si no me pegáis,
+¡me pegaré yo mismo!
 
 349
 00:27:21,094 --> 00:27:22,137
-What are you doing?!
+¡¿Qué hace?!
 
 350
 00:27:22,191 --> 00:27:23,442
-Stop!
+¡Pare!
 
 351
 00:27:23,522 --> 00:27:25,149
-I'm scared.
+Tengo miedo.
 
 352
 00:27:25,326 --> 00:27:27,386
-Just think what they'll do
+Imaginad qué harán
 
 353
 00:27:27,770 --> 00:27:30,356
-if they find out I was
-the only one who was safe.
+si descubren que fui
+el único que salió ileso.
 
 354
 00:27:38,024 --> 00:27:39,400
-What was that sound?
+¿Qué ha sido ese ruido?
 
 355
 00:27:39,966 --> 00:27:41,134
-Did they find us?
+¿Nos han encontrado?
 
 356
 00:27:41,818 --> 00:27:45,571
-Oh my, that's the sound
-of the funeral bell.
+Ay, esa es la campana de los entierros.
 
 357
 00:27:46,159 --> 00:27:47,159
-Funeral?
+¿Entierros?
 
 358
 00:27:47,640 --> 00:27:48,640
-Yeah.
+Sí.
 
 359
 00:27:49,474 --> 00:27:53,728
-Raiga, the boss of the Kurosuki family
-which rules this town,
+Raiga, el jefe de la familia Kurosuki,
+que gobierna este pueblo,
 
 360
 00:27:53,839 --> 00:27:56,217
-arranges a funeral for
-those who betray him.
+organiza un entierro
+para los que lo traicionan.
 
 361
 00:27:56,242 --> 00:27:57,410
-He buries them alive.
+Los entierra vivos.
 
 362
 00:27:57,785 --> 00:28:01,706
-What? They bury them alive?
-That's so cruel!
+¿Cómo? ¿Los entierra vivos?
+¡Qué crueldad!
 
 363
 00:28:02,139 --> 00:28:04,141
-Yeah, but...
+Sí, pero...
 
 364
 00:28:04,480 --> 00:28:08,828
-Raiga always cries sadly
-during the funeral.
+Raiga siempre llora de pena
+durante el entierro.
 
 365
 00:28:09,240 --> 00:28:11,748
-That's one weird guy.
+Menudo tío más raro.
 
 366
 00:28:12,129 --> 00:28:13,172
-But...
+Pero...
 
 367
 00:28:13,403 --> 00:28:16,961
-That doesn't seem to be
-the sound of the bell for you.
+Esa campana no parece sonar por ti.
 
 368
 00:28:17,241 --> 00:28:21,787
-Yeah, I heard that Rokusuke
-was caught this morning, so...
+Ya, he oído que han capturado
+a Rokusuke esta mañana, así que...
 
 369
 00:28:22,315 --> 00:28:23,707
-What?!
+¡¿Qué?!
 
 370
 00:28:58,419 --> 00:29:04,175
-I'm so happy, I remember
-the first day I met that guy.
+Qué alegría. Me acuerdo
+del día en que lo conocí.
 
 371
 00:29:04,801 --> 00:29:07,178
-Yeah? That's nice.
+¿Sí? Qué bien.
 
 372
 00:29:07,804 --> 00:29:14,185
-Yeah... When I told him we were taking
-over the mountain from the magistrate,
+Sí... Cuando le dije que íbamos a quitarle
+la montaña al magistrado,
 
 373
 00:29:15,016 --> 00:29:19,107
-he was so relieved to be freed from
-the high taxes that he was paying.
+qué aliviado se quedó al librarse
+de esos impuestos tan altos.
 
 374
 00:29:19,916 --> 00:29:26,823
-He was laughing out of pure joy...
-He was a really nice guy.
+Se reía de pura alegría...
+Era un tío estupendo.
 
 375
 00:29:28,585 --> 00:29:32,172
-I like funerals.
-Makes me feel nostalgic.
+Me gustan los entierros.
+Me da nostalgia.
 
 376
 00:29:32,845 --> 00:29:36,015
-Would you put on
-a big funeral for me too?
+¿A mí también me harías
+un gran entierro?
 
 377
 00:29:36,329 --> 00:29:39,332
-Fool! I'm not putting on
-a funeral for you.
+¡Tonto! No voy a hacerte un entierro.
 
 378
 00:29:40,094 --> 00:29:42,430
-You are not going
-to die before me.
+Tú no vas a morir antes que yo.
 
 379
 00:29:42,755 --> 00:29:45,800
-I don't have to have a funeral for you
-to think of the good times
+No me hace falta enterrarte
+para recordar los buenos ratos,
 
 380
 00:29:45,825 --> 00:29:47,660
-because you are always a good boy.
+porque tú siempre eres un buen chico.
 
 381
 00:29:51,848 --> 00:29:52,657
@@ -1685,498 +1649,492 @@ Raiga.
 
 382
 00:29:53,282 --> 00:29:54,282
-What is it?
+¿Qué pasa?
 
 383
 00:29:55,978 --> 00:29:59,565
-They're coming.
-They'll show up anytime now.
+Vienen.
+Aparecerán en cualquier momento.
 
 384
 00:30:00,348 --> 00:30:05,228
-Yeah... I'm excited to see
-what kind of help he sought.
+Sí... Tengo ganas de ver
+qué ayuda ha encontrado.
 
 385
 00:30:07,864 --> 00:30:10,950
-Okay! Let's save the guy.
+¡Vale! Vamos a salvarlo.
 
 386
 00:30:11,929 --> 00:30:13,191
-Let's do it, Neji.
+Hagámoslo, Neji.
 
 387
 00:30:13,700 --> 00:30:14,449
-Okay.
+Vale.
 
 388
 00:30:16,338 --> 00:30:17,082
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 389
 00:30:25,548 --> 00:30:27,717
-It's all right. He's still alive.
+Tranquilos. Sigue vivo.
 
 390
 00:30:28,649 --> 00:30:30,201
-If we can get rid of
-the guys around him,
+Si nos libramos de los de alrededor,
 
 391
 00:30:30,649 --> 00:30:31,804
-we can save him.
+podremos salvarlo.
 
 392
 00:30:32,141 --> 00:30:34,811
-Okay! Let's get rid
-of them quickly!
+¡Vale! ¡Quitémoslos de en medio rápido!
 
 393
 00:30:34,989 --> 00:30:35,802
-Yeah!
+¡Sí!
 
 394
 00:30:35,962 --> 00:30:37,226
-Okay, let's go!
+¡Vale, vamos!
 
 395
 00:30:41,221 --> 00:30:43,747
-No! Let me out!
+¡No! ¡Sacadme!
 
 396
 00:30:58,915 --> 00:30:59,843
-An enemy attack!
+¡Nos atacan!
 
 397
 00:31:07,048 --> 00:31:07,985
-You...!
+¡Tú...!
 
 398
 00:31:08,466 --> 00:31:10,718
-Tenten, you take the right!
+¡Tenten, tú por la derecha!
 
 399
 00:31:10,912 --> 00:31:11,912
-Okay!
+¡Vale!
 
 400
 00:31:24,808 --> 00:31:25,976
-<i>Gentle Fist!</i>
+<i>¡Técnica blanda!</i>
 
 401
 00:31:32,365 --> 00:31:33,700
-<i>Shadow Clone Jutsu!</i>
+<i>¡Técnica de Clones de Sombra!</i>
 
 402
 00:31:38,204 --> 00:31:40,665
-Na-ru-to...
+¡Na! ¡Ru! ¡To!
 
 403
 00:31:43,501 --> 00:31:45,044
-Uzumaki Barrage!
+¡Gran Golpe Cuádruple de Naruto Uzumaki!
 
 404
 00:31:51,884 --> 00:31:53,886
-That's the way!
+¡Así se hace!
 
 405
 00:31:54,345 --> 00:31:55,388
-- Watch out!
-- Huh?
+- ¡Cuidado!
+- ¿Eh?
 
 406
 00:31:55,888 --> 00:31:56,931
-There are three more!
+¡Hay tres más!
 
 407
 00:32:03,730 --> 00:32:07,191
-Here comes the Leaf Village's
-handsome devil, Rock Lee!
+¡Aquí viene Rock Lee,
+la Bella Bestia Verde de la Hoja!
 
 408
 00:32:08,294 --> 00:32:10,088
-I found the last one!
+¡He encontrado al último!
 
 409
 00:32:17,867 --> 00:32:18,867
-You are...
+Tú eres...
 
 410
 00:32:19,454 --> 00:32:21,205
-Who is this guy?
+¿Quién es este?
 
 411
 00:32:21,539 --> 00:32:22,539
-Well...
+Bueno...
 
 412
 00:32:23,278 --> 00:32:25,114
-This is Karashi.
+Es Karashi.
 
 413
 00:32:26,625 --> 00:32:28,423
-The one Grandma Sansho
-was talking about...
+El chico del que hablaba
+la abuela Sansho...
 
 414
 00:32:28,801 --> 00:32:30,938
-This is Karashi?
+¿Este es Karashi?
 
 415
 00:32:34,115 --> 00:32:37,410
-Karashi, was it your own decision
-to join the Kurosuki Family...
+Karashi, ¿decidiste tú solo
+unirte a la familia Kurosuki...
 
 416
 00:32:37,472 --> 00:32:39,807
-just like Grandma Sansho said it was?
+como nos contó la abuela Sansho?
 
 417
 00:32:40,371 --> 00:32:42,268
-So what if it was?
+¿Y qué si fue así?
 
 418
 00:32:42,339 --> 00:32:43,590
-What?!
+¡¿Qué?!
 
 419
 00:32:43,735 --> 00:32:46,321
-Lord Raiga is great!
+¡Raiga-sama es increíble!
 
 420
 00:32:46,731 --> 00:32:49,358
-He overthrew the corrupt magistrate
-of the Katabami Gold Mine,
+Echó al magistrado corrupto
+de la mina de oro de Katabami
 
 421
 00:32:49,482 --> 00:32:51,469
-and he liberated everybody
-from the village!
+¡y liberó a todos los de la villa!
 
 422
 00:32:52,236 --> 00:32:54,864
-Karashi, did you know that
+Karashi, ¿sabías que
 
 423
 00:32:55,079 --> 00:32:59,786
-Grandma Sansho worries about you
-everyday while cooking curry?
+la abuela Sansho se preocupa por ti
+todos los días mientras prepara el curry?
 
 424
 00:32:59,871 --> 00:33:02,666
-Naruto, leave things to me here.
+Naruto, deja que me ocupe yo de esto.
 
 425
 00:33:04,499 --> 00:33:09,962
-Karashi, you saved my life
-with your curry of life.
+Karashi, me salvaste la vida
+con tu Curry de la Vida.
 
 426
 00:33:10,757 --> 00:33:13,468
-If you can make such
-a wonderful curry,
+Si sabes preparar
+un curry tan maravilloso,
 
 427
 00:33:13,561 --> 00:33:16,647
-how can you serve a man
-who has no respect for life?!
+¡¿cómo puedes servir a un hombre
+que no respeta la vida?!
 
 428
 00:33:17,126 --> 00:33:17,910
-Why?
+¿Por qué?
 
 429
 00:33:19,160 --> 00:33:22,413
-Nobody cares to compliment me
-even if I can make that curry.
+Por muy bien que me salga el curry,
+a nadie se le ocurre felicitarme.
 
 430
 00:33:23,267 --> 00:33:25,520
-As a man born in this world,
+Ya que he nacido hombre,
 
 431
 00:33:25,603 --> 00:33:28,773
-I should gain more power and
-try to take over the world!
+¡debería hacerme más fuerte
+e intentar conquistar el mundo!
 
 432
 00:33:29,248 --> 00:33:33,199
-Instead of rotting away in that shop
-that no one ever goes to.
+En vez de pudrirme en ese local
+al que no va nunca nadie.
 
 433
 00:33:33,224 --> 00:33:36,561
-What? I can't take this anymore!
+¡¿Qué?! ¡Ya no aguanto más!
 
 434
 00:33:44,747 --> 00:33:45,747
-Lee!
+¡Lee!
 
 435
 00:33:46,928 --> 00:33:53,977
-Karashi, not only did you and
-Grandma Sansho's curry save my life...
+Karashi, tu curry y el de la abuela Sansho
+me salvaron la vida...
 
 436
 00:33:54,683 --> 00:33:57,580
-But you also taught me that
-if you make it from the heart,
+Y también me enseñasteis que,
+si lo haces de corazón,
 
 437
 00:33:57,605 --> 00:34:00,012
-just one serving of curry
-could save lives,
+un solo plato de curry puede salvar vidas,
 
 438
 00:34:00,638 --> 00:34:06,269
-and that even someone like me could
-achieve anything if I just work hard enough.
+y que hasta alguien como yo
+puede lograr lo que sea si se esfuerza.
 
 439
 00:34:08,715 --> 00:34:13,094
-You looked much stronger
-and dignified then than you do now.
+Entonces parecías mucho más fuerte
+y digno que ahora.
 
 440
 00:34:17,104 --> 00:34:23,068
-Please promise me...
-Please get out of the Kurosuki Family!
+Prométemelo, por favor...
+¡Sal de la familia Kurosuki!
 
 441
 00:34:28,163 --> 00:34:29,289
-You're right...
+Tienes razón...
 
 442
 00:34:29,765 --> 00:34:31,767
-I'm sorry... I'm so sorry!
+Lo siento... ¡Lo siento muchísimo!
 
 443
 00:34:33,296 --> 00:34:35,339
-Oh, I'm so relieved.
+Uf, qué alivio.
 
 444
 00:34:35,847 --> 00:34:39,184
-Hey! Please get me out of here.
+¡Eh! Sacadme de aquí, por favor.
 
 445
 00:34:39,302 --> 00:34:41,429
-It's dark and I can't breathe.
+Está oscuro y no puedo respirar.
 
 446
 00:34:41,596 --> 00:34:43,139
-Oh yeah!
+¡Ah, sí!
 
 447
 00:34:43,264 --> 00:34:46,086
-We almost forgot about Rokusuke.
+Casi nos olvidamos de Rokusuke.
 
 448
 00:34:51,689 --> 00:34:53,941
-Mmm? You guys...
+¿Mmm? Vosotros...
 
 449
 00:34:54,034 --> 00:34:56,328
-Sorry to keep you waiting.
-It's all right now.
+Perdona por la espera.
+Ya estás a salvo.
 
 450
 00:34:57,625 --> 00:35:00,295
-I'm sorry. Thinking that maybe
+Lo siento. Pensé que quizá
 
 451
 00:35:00,394 --> 00:35:02,688
-I could still save my friend
-who got buried alive...
+todavía podría salvar a mi amigo,
+al que habían enterrado vivo...
 
 452
 00:35:02,942 --> 00:35:04,942
-I just couldn't stay still.
+No pude quedarme de brazos cruzados.
 
 453
 00:35:05,761 --> 00:35:08,050
-Yeah, I understand.
+Sí, lo entiendo.
 
 454
 00:35:11,250 --> 00:35:13,197
-Neji, what is it?
+Neji, ¿qué pasa?
 
 455
 00:35:24,804 --> 00:35:25,930
-What is this?
+¿Qué es esto?
 
 456
 00:35:26,577 --> 00:35:28,454
-This ominous presence...
+Esta presencia tan siniestra...
 
 457
 00:35:32,025 --> 00:35:33,898
-Hey Neji, what is it?
+Eh, Neji, ¿qué pasa?
 
 458
 00:35:34,357 --> 00:35:37,818
-We are being watched.
-It's probably Raiga.
+Nos están vigilando.
+Seguramente sea Raiga.
 
 459
 00:35:38,152 --> 00:35:38,786
-What?
+¿Qué?
 
 460
 00:35:39,369 --> 00:35:40,620
-From the top of that cliff...
+Desde lo alto de ese precipicio...
 
 461
 00:35:41,120 --> 00:35:43,066
-Okay. Let's go!
+¡Bien! ¡Vamos!
 
 462
 00:35:43,676 --> 00:35:46,346
-Karashi, please take care of Rokusuke.
+Karashi, ocúpate de Rokusuke, por favor.
 
 463
 00:35:46,576 --> 00:35:47,577
-All right.
+De acuerdo.
 
 464
 00:35:56,791 --> 00:35:57,792
-No one's here.
+No hay nadie.
 
 465
 00:35:58,588 --> 00:36:00,256
-Where did he go?
+¿Adónde ha ido?
 
 466
 00:36:04,720 --> 00:36:06,514
-Mmm? What is that?
+¿Mmm? ¿Qué es eso?
 
 467
 00:36:12,020 --> 00:36:13,521
-This mist...
+Esta niebla...
 
 468
 00:36:18,693 --> 00:36:21,862
-<i>Ninja Art: Hidden Mist Jutsu!</i>
+<i>¡Arte ninja: Técnica del Banco de Niebla!</i>
 
 469
 00:36:22,380 --> 00:36:25,049
-Neji, try to find the enemy
-with your Byakugan.
+Neji, intenta localizar al enemigo
+con tu Byakugan.
 
 470
 00:36:25,074 --> 00:36:26,643
-I've been trying...!
+¡En eso estoy...!
 
 471
 00:36:35,334 --> 00:36:37,753
-I... can't see a thing!
+¡No... veo nada!
 
 472
 00:36:38,337 --> 00:36:41,048
-That's impossible.
-Even Neji's Byakugan
+Imposible. ¡Si ni el Byakugan de Neji,
 
 473
 00:36:41,173 --> 00:36:45,344
-with its 360-degree vision is useless!
+con su visión de 360 grados, sirve de nada!
 
 474
 00:36:46,178 --> 00:36:47,722
-What's going on?
+¿Qué está pasando?
 
 475
 00:36:48,047 --> 00:36:51,181
-There shouldn't be a jutsu
-that can defeat the Byakugan!
+¡No debería haber ninguna técnica
+capaz de vencer al Byakugan!
 
 476
 00:37:06,153 --> 00:37:07,863
-What do you think, Ranmaru?
+¿Qué te parece, Ranmaru?
 
 477
 00:37:09,201 --> 00:37:10,411
-It's amazing...
+Es increíble...
 
 478
 00:37:10,536 --> 00:37:14,290
-One of them can see
-the chakra network itself.
+Uno de ellos puede ver
+hasta los meridianos de chakra.
 
 479
 00:37:15,249 --> 00:37:18,210
-He probably has some sort
-of Kekkei Genkai power.
+Probablemente tenga algún Kekkei Genkai.
 
 480
 00:37:18,688 --> 00:37:19,897
-He can see us?
+¿Puede vernos?
 
 481
 00:37:20,588 --> 00:37:24,258
-It's all right,
-my power is superior to his...
+No pasa nada,
+mi poder es superior al suyo...
 
 482
 00:37:25,257 --> 00:37:26,801
-So, what are you going to do?
+Entonces, ¿qué vas a hacer?
 
 483
 00:37:27,199 --> 00:37:32,079
-Everybody in the Katabami
-Gold Mine is depending on me.
+Todo el mundo en la mina de oro
+de Katabami cuenta conmigo.
 
 484
 00:37:33,701 --> 00:37:37,579
-I am the one who must maintain
-peace in this village.
+Soy yo quien tiene que mantener
+la paz en esta villa.
 
 485
 00:37:38,731 --> 00:37:40,024
-Are you going to hold a funeral?
+¿Vas a celebrar un entierro?
 
 486
 00:37:40,232 --> 00:37:46,155
-No, even if I hold a funeral,
-I have no memories of them.
+No. Aunque lo celebrara,
+no tengo ningún recuerdo de ellos.
 
 487
 00:37:46,920 --> 00:37:49,757
-I'll just get rid of them!
+¡Me limitaré a quitarlos de en medio!
 
 488
 00:37:50,606 --> 00:37:54,040
-Watch,
-<i>Ninja Art: Lightning Fang!</i>
+Mira.
+<i>¡Arte ninja: Colmillo de Relámpago!</i> {COLMILLORAYO}
 
 489
 00:38:04,799 --> 00:38:06,425
-Wh-What is it?!
+¡¿Q-Qué es eso?!
 
 490
 00:38:10,888 --> 00:38:14,767
-Lighting, strike!
+¡Que caiga el rayo!
 
 491
 00:38:38,040 --> 00:38:41,544
-They blew up...
-They blew up and died!
+Han saltado por los aires...
+¡Han saltado por los aires y han muerto!
 
 492
 00:38:44,213 --> 00:38:46,048
-As I expected, I'm not sad.
+Como esperaba, no estoy triste.
 
 493
 00:38:46,513 --> 00:38:49,015
-I suppose you can't hold a proper
-funeral when you feel nothing...
+Supongo que no puedes celebrar
+un buen entierro si no sientes nada...
 
 494
 00:38:55,412 --> 00:38:57,122
-Four of them are still alive.
+Cuatro siguen vivos.
 
 495
 00:38:57,977 --> 00:39:01,188
-Can't be! After being hit
-by my Lightning Fang...
+¡No puede ser! ¡Si les ha alcanzado
+mi Colmillo de Relámpago...!
 
 496
 00:39:02,289 --> 00:39:03,289
@@ -2184,177 +2142,176 @@ No...
 
 497
 00:39:03,607 --> 00:39:06,068
-If you say so, it has to be true.
+Si tú lo dices, tiene que ser verdad.
 
 498
 00:39:06,861 --> 00:39:08,487
-He's going to be a problem...
+Ese va a dar problemas...
 
 499
 00:39:13,617 --> 00:39:18,372
-<i>The enemy was nearby...
-But I couldn't see anything.</i>
+<i>El enemigo estaba cerca...
+Pero no he podido ver nada.</i>
 
 500
 00:39:20,374 --> 00:39:21,374
-<i>It's strange...</i>
+<i>Qué raro...</i>
 
 501
 00:39:22,210 --> 00:39:24,658
-<i>Even if it's the Hidden Mist Jutsu,</i>
+<i>Aunque sea la Técnica del Banco de Niebla,</i>
 
 502
 00:39:24,683 --> 00:39:26,797
-<i>my Byakugan should be able
-to see through it.</i>
+<i>mi Byakugan debería poder
+ver a través de ella.</i>
 
 503
 00:39:28,477 --> 00:39:29,266
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 504
 00:39:30,759 --> 00:39:31,759
-For sure this time...
+Esta vez, seguro...
 
 505
 00:39:35,764 --> 00:39:36,764
-I can see it!
+¡Ya lo veo!
 
 506
 00:39:37,391 --> 00:39:39,393
-Two targets, 52 degrees to the southwest!
+¡Dos objetivos, a 52 grados al suroeste!
 
 507
 00:39:41,562 --> 00:39:44,273
-Three targets, 12 degrees to the southeast!
+¡Tres objetivos, a 12 grados al sureste!
 
 508
 00:39:46,192 --> 00:39:48,569
-One target, 8 degrees to the southeast!
+¡Un objetivo, a 8 grados al sureste!
 
 509
 00:39:50,196 --> 00:39:53,532
-Another target at 24 degrees
-to the northwest!
+¡Otro a 24 grados al noroeste!
 
 510
 00:39:58,510 --> 00:40:00,053
-<i>Shadow Clone Jutsu!</i>
+<i>¡Técnica de Clones de Sombra!</i>
 
 511
 00:40:02,541 --> 00:40:03,541
-Let's go!
+¡Vamos!
 
 512
 00:40:05,878 --> 00:40:07,379
-<i>Leaf Hurricane!</i>
+<i>¡Remolino de la Hoja!</i>
 
 513
 00:40:12,259 --> 00:40:13,259
-<i>No way!</i>
+<i>¡No puede ser!</i>
 
 514
 00:40:18,599 --> 00:40:19,599
-<i>Why?!</i>
+<i>¡¿Por qué?!</i>
 
 515
 00:40:25,424 --> 00:40:28,859
-Uzumaki Barrage!
+¡Gran Golpe Cuádruple de Naruto Uzumaki!
 
 516
 00:40:30,480 --> 00:40:31,820
-I missed!
+¡He fallado!
 
 517
 00:40:32,863 --> 00:40:34,657
-H-Help me!
+¡A-Ayuda!
 
 518
 00:40:37,034 --> 00:40:38,034
-Bushy Brow?
+¿Cejudo?
 
 519
 00:40:39,328 --> 00:40:41,288
-Th-The enemy disappeared!
+¡E-El enemigo ha desaparecido!
 
 520
 00:40:52,424 --> 00:40:55,844
-<i>It can't be...
-False images with chakra networks?</i>
+<i>No puede ser...
+¿Ilusiones con meridianos de chakra?</i>
 
 521
 00:40:58,802 --> 00:41:02,726
-One at the middle of the cliff,
-one at the bottom of the cliff,
+Uno a media altura del precipicio,
+otro abajo,
 
 522
 00:41:03,006 --> 00:41:05,646
-one on the right, one on the left.
+uno a la derecha y otro a la izquierda.
 
 523
 00:41:06,438 --> 00:41:08,357
-We can't hold funerals,
+No podemos hacerles un entierro,
 
 524
 00:41:08,582 --> 00:41:11,652
-but I'll take care of them
-without a trace.
+pero me ocuparé de que no quede ni rastro.
 
 525
 00:41:16,006 --> 00:41:19,034
-<i>Thunder Funeral: Banquet of Lightning!</i>
+<i>¡Funeral del Trueno:
+Banquete de Relámpagos! {FUNERALTRUENO}</i>
 
 526
 00:41:34,147 --> 00:41:36,191
-The corpses are warm.
+Los cadáveres están calientes.
 
 527
 00:41:38,119 --> 00:41:40,788
-We're strong... you and me.
+Somos fuertes... Tú y yo.
 
 528
 00:41:42,391 --> 00:41:43,726
-No, it's you.
+No, lo eres tú.
 
 529
 00:41:44,476 --> 00:41:49,857
-Ranmaru, you're strong.
-With you, I'm also strong.
+Ranmaru, eres fuerte.
+Contigo yo también lo soy.
 
 530
 00:41:50,330 --> 00:41:54,862
-Wait... They aren't dead yet.
-They're just unconscious.
+Espera... Aún no están muertos.
+Solo están inconscientes.
 
 531
 00:41:55,706 --> 00:41:57,541
-They're stubborn.
+Son duros de pelar.
 
 532
 00:41:58,169 --> 00:42:01,702
-Alright, if frying them doesn't work,
-then we'll chop them to pieces.
+Bueno, si no basta con achicharrarlos,
+los haremos picadillo.
 
 533
 00:42:03,662 --> 00:42:06,915
-Flesh and even bone...
-I'll crush them nicely.
+Carne, huesos...
+Lo trituraré todo a conciencia.
 
 534
 00:42:12,212 --> 00:42:13,547
-Ranmaru...! Are you all right?!
+¡Ranmaru...! ¡¿Estás bien?!
 
 535
 00:42:18,844 --> 00:42:21,055
-Hang in there, Ranmaru!
+¡Aguanta, Ranmaru!
 
 536
 00:42:21,513 --> 00:42:22,513
-Ranmaru...!
+¡Ranmaru...!
 
 537
 00:42:24,449 --> 00:42:25,449
-I'm okay.
+Estoy bien.
 
 538
 00:42:27,603 --> 00:42:28,603
@@ -2362,116 +2319,113 @@ Raiga...
 
 539
 00:42:29,563 --> 00:42:31,940
-This person... is still unconscious.
+Esta persona... sigue inconsciente.
 
 540
 00:42:32,590 --> 00:42:33,591
-What did you say?
+¿Qué has dicho?
 
 541
 00:42:37,071 --> 00:42:38,364
-It's amazing...
+Es increíble...
 
 542
 00:42:38,781 --> 00:42:41,283
-He's fighting
-with only muscle memory.
+Lucha por pura memoria muscular.
 
 543
 00:42:41,950 --> 00:42:45,120
-What a fine face.
-It's seared into my very soul.
+Qué cara tan noble.
+Se me ha grabado en el alma.
 
 544
 00:42:46,379 --> 00:42:48,706
-Let's hold a funeral for him...
+Celebremos su entierro...
 
 545
 00:42:49,124 --> 00:42:51,710
-I am sure it will be one
-that will make me cry!
+¡Seguro que me hará llorar!
 
 546
 00:42:52,127 --> 00:42:53,127
-From the right!
+¡Por la derecha!
 
 547
 00:42:53,796 --> 00:42:54,797
-What's with this guy...?
+¿Qué le pasa a este tío...?
 
 548
 00:42:55,130 --> 00:42:56,840
-He's hard to read his moves...
+No consigo anticipar sus movimientos...
 
 549
 00:42:57,299 --> 00:43:00,135
-But for your sake, Raiga,
-I'll do my best.
+Pero por ti, Raiga, haré lo que pueda.
 
 550
 00:43:01,345 --> 00:43:02,638
-Together, okay!
+Juntos, ¿vale?
 
 551
 00:43:03,023 --> 00:43:03,524
-Left!
+¡Izquierda!
 
 552
 00:43:03,597 --> 00:43:04,181
-Right!
+¡Derecha!
 
 553
 00:43:04,264 --> 00:43:05,849
-From the front! Jump! Now!
+¡De frente! ¡Salta! ¡Ahora!
 
 554
 00:43:09,978 --> 00:43:12,439
-You... you... you!
+¡Tú... Tú... Tú!
 
 555
 00:43:13,866 --> 00:43:14,367
-What?
+¿Qué?
 
 556
 00:43:14,592 --> 00:43:16,886
-How is this guy... still moving?
+¿Cómo es que este tío... sigue moviéndose?
 
 557
 00:43:31,291 --> 00:43:32,334
-B-Bushy Brows...
+C-Cejudo...
 
 558
 00:43:41,468 --> 00:43:44,471
 <i>Lee...
-Could he have lost consciousness...?</i>
+¿Habrá perdido el conocimiento...?</i>
 
 559
 00:43:45,305 --> 00:43:46,598
-Tenten! Neji!
+¡Tenten! ¡Neji!
 
 560
 00:43:55,292 --> 00:43:57,002
-Raiga! Turn around!
+¡Raiga! ¡Date la vuelta!
 
 561
 00:43:58,121 --> 00:44:00,039
-What? That voice just now...?
+¿Qué? ¿Esa voz de ahora...?
 
 562
 00:44:03,615 --> 00:44:04,032
-Wha—?!
+¡¿Qué?!
 
 563
 00:44:04,324 --> 00:44:05,534
-Raiga!
+¡Raiga!
 
 564
 00:44:05,958 --> 00:44:06,958
-Ranmaru!
+¡Ranmaru!
 
 565
 00:44:08,735 --> 00:44:09,444
-This is...
+Esto es...
 
 566
 00:44:09,586 --> 00:44:10,586
@@ -2479,16 +2433,16 @@ Neji...
 
 567
 00:44:10,789 --> 00:44:11,789
-Ranmaru!
+¡Ranmaru!
 
 568
 00:44:11,905 --> 00:44:12,905
-Move!
+¡Aparta!
 
 569
 00:44:15,043 --> 00:44:18,714
-Huh? Somehow... it felt like
-I was fighting in my dreams...
+¿Eh? Ha sido como si...
+estuviera luchando en sueños...
 
 570
 00:44:21,216 --> 00:44:22,259
@@ -2496,11 +2450,11 @@ Ranmaru...
 
 571
 00:44:26,818 --> 00:44:27,903
-You!
+¡Tú!
 
 572
 00:44:32,895 --> 00:44:35,439
-Heh! Naruto Uzumaki arrives!
+¡Je! ¡Ha llegado Naruto Uzumaki!
 
 573
 00:44:36,231 --> 00:44:37,231
@@ -2508,207 +2462,204 @@ Naruto...
 
 574
 00:44:37,453 --> 00:44:39,580
-Just die already...
+Muérete de una vez...
 
 575
 00:44:39,735 --> 00:44:42,905
-Hey! I have something
-I want to ask you!
+¡Eh! ¡Tengo que preguntarte algo!
 
 576
 00:44:43,322 --> 00:44:46,742
-You... I heard you're one of
-the Seven Ninja Swordsmen of the Mist.
+Tú... Me han dicho que eres uno
+de los Siete Espadachines de la Niebla.
 
 577
 00:44:51,181 --> 00:44:52,581
-So what if I was?!
+¡¿Y qué si lo fui?!
 
 578
 00:44:53,207 --> 00:44:55,147
-You know Zabuza, right?!
+¡¿Conoces a Zabuza?!
 
 579
 00:44:55,172 --> 00:44:57,194
-You also know...
-someone called Kisame, right?!
+Y también conoces a...
+un tal Kisame, ¿verdad?
 
 580
 00:44:58,253 --> 00:45:03,175
-I despise them!
-I don't want to remember them!
+¡Los desprecio!
+¡No quiero recordarlos!
 
 581
 00:45:03,467 --> 00:45:05,177
-I hate you too!
+¡A ti también te odio!
 
 582
 00:45:06,220 --> 00:45:06,887
-Then!
+¡Entonces!
 
 583
 00:45:06,912 --> 00:45:08,872
-Then I'll make you talk by force!
+¡Entonces te haré hablar por las malas!
 
 584
 00:45:12,684 --> 00:45:13,684
-A clone?!
+¡¿Un clon?!
 
 585
 00:45:14,686 --> 00:45:17,189
-You... You're weaker
-than you were a moment ago.
+Tú... Eres más débil que hace un momento.
 
 586
 00:45:21,193 --> 00:45:22,194
-Wh-What...?
+¿Q-Qué...?
 
 587
 00:45:22,282 --> 00:45:23,617
-<i>Lightning Ball!</i>
+<i>¡Bola de Relámpago! {BOLARELAMPAGO}</i>
 
 588
 00:45:32,955 --> 00:45:33,955
-Damn...
+Mierda...
 
 589
 00:45:33,980 --> 00:45:36,167
-Huh, you are tough...
+Vaya, sí que eres duro...
 
 590
 00:45:37,555 --> 00:45:38,890
-<i>Lightning Ball!</i>
+<i>¡Bola de Relámpago!</i>
 
 591
 00:45:46,218 --> 00:45:47,218
-Naruto!
+¡Naruto!
 
 592
 00:45:55,720 --> 00:45:58,556
-It's not... working at all.
+No me está... haciendo nada.
 
 593
 00:46:02,511 --> 00:46:06,015
-I'm not going to
-remember your smile!
+¡No pienso recordar tu sonrisa!
 
 594
 00:46:06,304 --> 00:46:07,304
-Die!
+¡Muere!
 
 595
 00:46:10,578 --> 00:46:12,496
-Ranmaru... where are you?
+Ranmaru... ¿Dónde estás?
 
 596
 00:46:14,454 --> 00:46:16,665
-What's in this bag...?
+¿Qué hay en esta bolsa...?
 
 597
 00:46:18,458 --> 00:46:19,458
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 598
 00:46:26,493 --> 00:46:27,536
-There's... someone...
+Hay... alguien...
 
 599
 00:46:32,306 --> 00:46:33,306
-Could it be?
+¿Es posible?
 
 600
 00:46:42,774 --> 00:46:46,153
-This powder...
-was it obscuring their chakra networks?
+Este polvo...
+¿Ocultaba sus meridianos de chakra?
 
 601
 00:46:51,950 --> 00:46:54,244
-It's even creating the chakra network!
+¡Hasta está creando meridianos de chakra!
 
 602
 00:47:01,960 --> 00:47:03,670
-Naruto!
-Do the Shadow Clone Jutsu!
+¡Naruto!
+¡Usa la Técnica de Clones de Sombra!
 
 603
 00:47:05,369 --> 00:47:07,829
-But he saw all the shadow clones...
+Pero antes veía todos los clones...
 
 604
 00:47:08,175 --> 00:47:11,178
-Don't worry.
-His eyes are right here!
+No te preocupes.
+¡Tengo aquí sus ojos!
 
 605
 00:47:12,895 --> 00:47:16,508
-Ranmaru! I'm going to come save you
-after I defeat this guy!
+¡Ranmaru! ¡Iré a rescatarte
+cuando haya derrotado a este!
 
 606
 00:47:17,958 --> 00:47:19,501
-<i>Shadow Clone Jutsu!</i>
+<i>¡Técnica de Clones de Sombra!</i>
 
 607
 00:47:22,522 --> 00:47:24,232
-Bring it on!
+¡Vamos, ataca!
 
 608
 00:47:26,610 --> 00:47:27,861
-<i>Lightning Ball!</i>
+<i>¡Bola de Relámpago!</i>
 
 609
 00:47:28,987 --> 00:47:31,990
-What? Was that last one just a lucky shot?
+¿Qué? ¿Antes acertaste de pura suerte?
 
 610
 00:47:32,699 --> 00:47:36,328
-Stop messing around.
-All I have to do is defeat you all, right?
+Dejad el numerito.
+Solo tengo que venceros a todos, ¿no?
 
 611
 00:47:37,079 --> 00:47:38,372
-Let's go!
+¡Vamos!
 
 612
 00:47:41,083 --> 00:47:42,334
-We're not done yet!
+¡Aún no hemos acabado!
 
 613
 00:47:42,626 --> 00:47:43,669
-You...
+Malditos...
 
 614
 00:47:45,837 --> 00:47:47,547
-<i>At this rate... my chakra will...</i>
+<i>A este paso... se me va a acabar el chakra...</i>
 
 615
 00:47:49,216 --> 00:47:52,135
-<i>The mist...
-The Hidden Mist Jutsu is fading away...</i>
+<i>La niebla...
+La Técnica del Banco de Niebla se disipa...</i>
 
 616
 00:47:52,219 --> 00:47:54,429
-<i>Damn it! I'll finish them all at once!</i>
+<i>¡Mierda! ¡Me los cargaré a todos de golpe!</i>
 
 617
 00:47:56,223 --> 00:47:57,223
-Damn it!
+¡Mierda!
 
 618
 00:48:02,562 --> 00:48:04,022
-I'm not going to let you get away!
+¡No voy a dejar que te escapes!
 
 619
 00:48:07,567 --> 00:48:08,735
-Wait!
+¡Espera!
 
 620
 00:48:09,903 --> 00:48:11,571
-<i>Ninja Art: Boulder Avalanche</i>
+<i>¡Arte ninja: Avalancha de Rocas! {AVALANCHAPIEDRAS}</i>
 
 621
 00:48:17,577 --> 00:48:18,577
-Naruto!
+¡Naruto!
 
 622
 00:48:22,499 --> 00:48:23,499
@@ -2716,377 +2667,368 @@ Naruto...
 
 623
 00:48:31,004 --> 00:48:31,838
-Did you see that?!
+¡¿Habéis visto eso?!
 
 624
 00:48:31,925 --> 00:48:33,093
-Yeah, I saw it!
+¡Sí, lo he visto!
 
 625
 00:48:34,219 --> 00:48:35,762
-Prepare yourself!
+¡Prepárate!
 
 626
 00:48:36,263 --> 00:48:37,263
-Stop it!
+¡Para!
 
 627
 00:48:40,580 --> 00:48:41,685
-I can't stop!
+¡No puedo parar!
 
 628
 00:48:51,778 --> 00:48:53,363
-I... did it.
+Lo... conseguí.
 
 629
 00:48:55,782 --> 00:48:57,701
-This is Raiga's eye...?
+¿Este es el ojo de Raiga...?
 
 630
 00:49:00,328 --> 00:49:02,330
-Such a big eyeball!
+¡Vaya pedazo de ojo!
 
 631
 00:49:02,355 --> 00:49:03,355
-Huh?
+¿Eh?
 
 632
 00:49:03,402 --> 00:49:05,070
-Idiot...
-It's a human being!
+Idiota... ¡Es una persona!
 
 633
 00:49:10,297 --> 00:49:10,889
-Huh?!
+¡¿Eh?!
 
 634
 00:49:12,799 --> 00:49:14,092
-In my dream...
+En mi sueño...
 
 635
 00:49:14,176 --> 00:49:17,345
-I guess you were the one
-I was fighting against.
+Supongo que tú eras mi rival.
 
 636
 00:49:17,580 --> 00:49:20,792
-It wasn't me...
-It was Raiga and me together...
+No era yo solo...
+Éramos Raiga y yo, juntos...
 
 637
 00:49:21,475 --> 00:49:22,303
-Together...?
+¿Juntos...?
 
 638
 00:49:23,101 --> 00:49:25,854
-Always... since back then...
+Siempre... Desde entonces...
 
 639
 00:50:00,138 --> 00:50:04,768
-Don't act like you're asleep.
-You are going to die...
+No te hagas el dormido.
+Vas a morir...
 
 640
 00:50:06,429 --> 00:50:07,429
-Don't move!
+¡No te muevas!
 
 641
 00:50:08,146 --> 00:50:12,288
-There is a spy in this village
-who snuck into the Hidden Mist Village...
+En esta villa hay un espía
+que se coló en la Villa Oculta de la Niebla...
 
 642
 00:50:12,313 --> 00:50:15,316
-We came to kill those guys, but...
+Vinimos a matar a esos tipos, pero...
 
 643
 00:50:16,055 --> 00:50:22,395
-I lost track of who I was supposed to kill.
-So, I just started killing randomly...
+Perdí la pista del que debía matar
+y empecé a matar al azar...
 
 644
 00:50:25,412 --> 00:50:28,415
-Wh-What are you saying?
+¿Q-Qué estás diciendo?
 
 645
 00:50:32,379 --> 00:50:35,173
-It's fine...
-If I am going to be killed by you.
+No pasa nada...
+Si me matas tú.
 
 646
 00:50:35,843 --> 00:50:39,638
-Huh...?
-Why is it fine for me to kill you...?
+¿Eh...?
+¿Cómo que no pasa nada si te mato...?
 
 647
 00:50:40,676 --> 00:50:43,470
-You were... always crying...
+Tú... Siempre estabas llorando...
 
 648
 00:50:44,182 --> 00:50:46,476
-Huh? Me... cry?
+¿Eh? ¿Yo... llorar?
 
 649
 00:50:47,894 --> 00:50:52,190
-In your heart... you were searching
-for a reason to live.
+En el fondo... estabas buscando
+un motivo para vivir.
 
 650
 00:50:54,442 --> 00:50:57,737
-I was always watching... you.
+Siempre te estaba... observando.
 
 651
 00:50:59,823 --> 00:51:01,741
-What... are you?
+¿Qué... eres?
 
 652
 00:51:03,342 --> 00:51:07,554
-I am the same as you...
-living is painful.
+Soy como tú...
+Vivir me duele.
 
 653
 00:51:08,081 --> 00:51:10,125
-I don't understand
-the meaning of living.
+No entiendo qué sentido tiene vivir.
 
 654
 00:51:11,543 --> 00:51:13,545
-Because of my sickness,
-I couldn't go outside...
+Por mi enfermedad,
+no podía salir...
 
 655
 00:51:13,964 --> 00:51:15,841
-Shunned by everyone,
+Me daban todos de lado,
 
 656
 00:51:15,922 --> 00:51:18,758
-all I could do was to take
-a peek of the world from this blanket...
+y no podía más que asomarme al mundo
+desde debajo de esta manta...
 
 657
 00:51:20,093 --> 00:51:21,928
-But... if with my death,
+Pero... si con mi muerte
 
 658
 00:51:21,953 --> 00:51:27,000
-if you are able to feel
-the meaning of life even a little...
+puedes descubrir, aunque sea un poco,
+lo que significa vivir...
 
 659
 00:51:31,062 --> 00:51:32,981
-My life was not needed
-from the beginning.
+Mi vida no le hacía falta a nadie
+desde el principio.
 
 660
 00:51:36,693 --> 00:51:37,693
-Please...
+Por favor...
 
 661
 00:51:40,670 --> 00:51:43,089
-Are you... alone?
+¿Estás... solo?
 
 662
 00:51:47,733 --> 00:51:48,733
-Come with me.
+Ven conmigo.
 
 663
 00:51:51,333 --> 00:51:55,795
-From now on,
-you and I are two as one.
+A partir de ahora,
+tú y yo seremos uno solo.
 
 664
 00:52:02,135 --> 00:52:06,306
-From that day on,
-I became Raiga's eyes and ears.
+Desde ese día, empecé a ser
+los ojos y los oídos de Raiga.
 
 665
 00:52:10,850 --> 00:52:14,020
-Raiga became my hands and feet.
+Raiga se convirtió en mis manos y mis pies.
 
 666
 00:52:18,735 --> 00:52:21,321
-The outside world that I dashed
-into for the very first time...
+El mundo exterior, al que salí
+por primera vez...
 
 667
 00:52:21,363 --> 00:52:26,660
-it was filled with things
-I had never seen or heard before.
+estaba lleno de cosas
+que nunca había visto ni oído.
 
 668
 00:52:27,995 --> 00:52:29,205
-It was fun.
+Me divertía.
 
 669
 00:52:34,413 --> 00:52:37,207
-Whenever and wherever,
-I was with Raiga.
+Fuera donde fuera, a cualquier hora,
+estaba con Raiga.
 
 670
 00:52:38,296 --> 00:52:39,756
-No matter when it was,
+Pasara lo que pasara,
 
 671
 00:52:39,781 --> 00:52:42,451
-there wasn't a time
-that we were separated.
+no nos separábamos nunca.
 
 672
 00:53:10,787 --> 00:53:16,418
-We were trying to find the meaning of life
-by living for each other.
+Intentábamos encontrarle sentido
+a la vida viviendo el uno para el otro.
 
 673
 00:53:17,051 --> 00:53:19,846
-We were convinced that was
-our reason for living.
+Estábamos convencidos
+de que esa era nuestra razón de vivir.
 
 674
 00:53:29,551 --> 00:53:30,551
-That's why...
+Por eso...
 
 675
 00:53:30,838 --> 00:53:33,336
-If Raiga is not around,
+si Raiga no está,
 
 676
 00:53:34,384 --> 00:53:37,188
-I no longer have the power
-to live by myself.
+ya no tengo fuerzas para vivir solo.
 
 677
 00:53:38,398 --> 00:53:40,567
-I've lost the purpose to live...
+He perdido mi razón de vivir...
 
 678
 00:53:43,361 --> 00:53:46,072
-<i>Do you have someone
-precious to you?</i>
+<i>¿Hay alguien a quien quieras mucho?</i>
 
 679
 00:53:47,365 --> 00:53:49,784
-<i>I want to protect
-someone important to me...</i>
+<i>Quiero proteger a alguien
+que me importa...</i>
 
 680
 00:53:50,243 --> 00:53:54,372
-<i>I want to make his dream come true,
-and that's my dream.</i>
+<i>Quiero que cumpla su sueño.
+Ese es mi sueño.</i>
 
 681
 00:53:55,915 --> 00:53:58,209
-I no longer need to live.
+Ya no tengo por qué seguir vivo.
 
 682
 00:54:01,671 --> 00:54:04,841
-Don't say such stupid things.
+No digas tonterías.
 
 683
 00:54:05,550 --> 00:54:07,469
-<i>What are you doing?</i>
+<i>¿Qué estás haciendo?</i>
 
 684
 00:54:10,276 --> 00:54:12,737
-<i>Now, quickly.</i>
+<i>Vamos, rápido.</i>
 
 685
 00:54:14,414 --> 00:54:16,249
-Why are you hesitating...?
+¿Por qué dudas...?
 
 686
 00:54:17,228 --> 00:54:21,066
-With no arms or legs,
-I have no way to resist.
+Sin poder mover los brazos ni las piernas,
+no tengo forma de resistirme.
 
 687
 00:54:25,236 --> 00:54:27,614
-You should carry out your mission...
+Deberíais cumplir vuestra misión...
 
 688
 00:54:28,665 --> 00:54:30,250
-Hurry and deliver your finishing blow.
+Daos prisa y rematadme.
 
 689
 00:54:34,646 --> 00:54:38,734
-Our mission is to drive the
-Kurosuki Family out of this village...
+Nuestra misión es echar
+a la familia Kurosuki de la villa...
 
 690
 00:54:39,876 --> 00:54:43,963
-Without Raiga, he cannot be
-of any threat to this village.
+Sin Raiga, no supone ninguna amenaza
+para este lugar.
 
 691
 00:54:47,748 --> 00:54:49,500
-The problem right now is that
+El problema ahora es que
 
 692
 00:54:49,728 --> 00:54:52,263
-the Kurosuki Family members
-have lost their leadership.
+los de la familia Kurosuki
+se han quedado sin jefe.
 
 693
 00:54:53,346 --> 00:54:56,474
-With their leader gone,
-there's no telling what they'll do.
+Y sin su jefe, a saber qué harán.
 
 694
 00:55:02,315 --> 00:55:05,443
-For this mission...
-this is the finishing touch.
+La misión...
+termina cuando nos ocupemos de ellos.
 
 695
 00:55:07,737 --> 00:55:11,950
-Yeah, but what are we
-going to do with him?
+Ya, pero ¿qué hacemos con él?
 
 696
 00:55:21,133 --> 00:55:23,552
-Is he a villain worth tying up?
+¿Es un criminal al que debamos atar?
 
 697
 00:55:24,087 --> 00:55:25,588
-No, he is not.
+No, no lo es.
 
 698
 00:55:26,017 --> 00:55:28,269
-He might kill himself, right?
+Podría matarse, ¿no?
 
 699
 00:55:29,843 --> 00:55:33,054
-Once the mission is over,
-we will come save you right away...
+En cuanto acabe la misión,
+vendremos a buscarte...
 
 700
 00:55:39,811 --> 00:55:41,688
-A chakra sealing tag?
+¿Un sello para bloquear el chakra?
 
 701
 00:55:42,320 --> 00:55:45,448
-We can't help it.
-He is an enemy, after all...
+No queda otra.
+Al fin y al cabo, es un enemigo...
 
 702
 00:55:46,695 --> 00:55:51,200
-We should assume he has other jutsu.
-Just in case!
+Puede que sepa otras técnicas.
+¡Por si acaso!
 
 703
 00:56:08,171 --> 00:56:09,589
-Hey...
+Oye...
 
 704
 00:56:11,488 --> 00:56:12,572
-Here they come!
+¡Ahí vienen!
 
 705
 00:56:12,719 --> 00:56:14,679
-Naruto! Don't come...
+¡Naruto! ¡No vengas...!
 
 706
 00:56:15,349 --> 00:56:17,184
-If you value your life,
-be quiet.
+Si aprecias tu vida, cállate.
 
 707
 00:56:17,932 --> 00:56:18,933
@@ -3094,753 +3036,745 @@ Karashi...
 
 708
 00:56:19,200 --> 00:56:21,702
-I heard that you were deeply sorry
-for your actions...!
+He oído que estabas muy arrepentido
+de lo que habías hecho...
 
 709
 00:56:22,770 --> 00:56:25,899
-How can I go back to the curry shop
-with no shame?!
+¡¿Cómo voy a volver al local de curry
+sin morirme de vergüenza?!
 
 710
 00:56:27,932 --> 00:56:28,932
-Now!
+¡Ahora!
 
 711
 00:56:57,682 --> 00:56:58,682
-Did you see that?!
+¡¿Lo habéis visto?!
 
 712
 00:56:58,814 --> 00:57:03,318
-Even without Master Raiga,
-the Kurosuki Family is eternal!
+¡Aunque no esté Raiga-sama,
+la familia Kurosuki es eterna!
 
 713
 00:57:05,364 --> 00:57:07,867
-Hey... what are you looking for?
+Eh... ¿Qué buscas?
 
 714
 00:57:08,142 --> 00:57:11,020
-Isn't it obvious? The brats!
+¿No es evidente? ¡A los mocosos!
 
 715
 00:57:11,747 --> 00:57:13,332
-Are you referring to us?
+¿Os referís a nosotros?
 
 716
 00:57:13,689 --> 00:57:14,226
-What?!
+¡¿Qué?!
 
 717
 00:57:21,677 --> 00:57:23,137
-What you crushed were our forms
+Lo que habéis aplastado eran copias
 
 718
 00:57:23,331 --> 00:57:26,334
-made by the Shadow Clone Jutsu
-and the Transformation Jutsu.
+hechas con la Técnica de Clones de Sombra
+y la Técnica de Transformación.
 
 719
 00:57:26,947 --> 00:57:28,198
-Take formation!
+¡En formación!
 
 720
 00:57:31,063 --> 00:57:33,191
-<i>Ninja Art: Black Tornado!</i>
+<i>¡Arte ninja: Tornado Negro! {TORNADONEGRO}</i>
 
 721
 00:57:40,040 --> 00:57:40,653
-Wha?
+¿Qué?
 
 722
 00:58:27,196 --> 00:58:28,281
-Those were also made by
+¡Esos también se hicieron con
 
 723
 00:58:28,306 --> 00:58:30,346
-the Shadow Clone Jutsu
-and the Transformation Jutsu!
+la Técnica de Clones de Sombra
+y la Técnica de Transformación!
 
 724
 00:58:33,430 --> 00:58:34,931
-We saw through everything!
+¡Hemos visto venir todo vuestro plan!
 
 725
 00:58:35,320 --> 00:58:36,321
-Here I go.
+Allá voy.
 
 726
 00:58:58,301 --> 00:59:00,219
-<i>Leaf Hurricane!</i>
+<i>¡Remolino de la Hoja!</i>
 
 727
 00:59:07,930 --> 00:59:08,930
-Disperse!
+¡Dispersaos!
 
 728
 00:59:16,694 --> 00:59:17,694
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 729
 00:59:27,705 --> 00:59:29,457
-<i>2 Palms! 4 Palms!</i>
+<i>¡Dos signos! ¡Cuatro signos!</i>
 
 730
 00:59:29,540 --> 00:59:30,291
-<i>8 Palms!</i>
+<i>¡Ocho signos!</i>
 
 731
 00:59:30,541 --> 00:59:31,541
-<i>16 Palms!</i>
+<i>¡Dieciséis signos!</i>
 
 732
 00:59:35,046 --> 00:59:36,130
-<i>32 Palms!</i>
+<i>¡Treinta y dos signos!</i>
 
 733
 00:59:37,548 --> 00:59:39,300
-<i>8 Trigrams 64 Palms!</i>
+<i>¡64 signos hakke!</i>
 
 734
 00:59:42,387 --> 00:59:45,723
-Here I come!
-<i>Shadow Clone Jutsu!</i>
+¡Allá voy!
+<i>¡Técnica de Clones de Sombra!</i>
 
 735
 00:59:52,065 --> 00:59:54,275
-<i>Clone Spinning Axe Kick!</i>
+<i>¡Patada de Hacha Giratoria de Clones! {PATADAHACHA}</i>
 
 736
 00:59:57,828 --> 00:59:59,205
-Huh?! Oww...
+¡¿Eh?! ¡Ay...!
 
 737
 01:00:01,406 --> 01:00:02,490
-It's already over...
+Ya se ha acabado...
 
 738
 01:00:02,740 --> 01:00:04,485
-What?! Not fair!
+¡¿Qué?! ¡No es justo!
 
 739
 01:00:04,832 --> 01:00:07,820
-Man! You could've saved
-some for me!
+¡Jo! ¡Me podíais haber dejado alguno!
 
 740
 01:00:08,257 --> 01:00:11,344
-Just when I thought
-I'd try the new jutsu!
+¡Y yo que quería probar
+mi nueva técnica!
 
 741
 01:00:16,003 --> 01:00:19,924
-Man, you never learn, do you!
+¡Jo, no aprendes nunca!
 
 742
 01:00:20,232 --> 01:00:22,610
-Karashi, are you prepared?
+Karashi, ¿estás preparado?
 
 743
 01:00:23,505 --> 01:00:24,673
-I was just kidding!
+¡Solo era una broma!
 
 744
 01:00:24,989 --> 01:00:27,325
-How dare you torment us!
+¡Cómo te atreves a hacérnoslo pasar así!
 
 745
 01:00:27,597 --> 01:00:29,477
-You really think we'll let this go
-as a joke?
+¿De verdad crees que nos vamos a tomar
+esto a broma?
 
 746
 01:00:29,778 --> 01:00:33,198
-I couldn't help it! If I didn't listen,
+¡No tenía otra opción!
+Si no obedecía,
 
 747
 01:00:33,312 --> 01:00:35,773
-I would have gotten killed
-by the Kurosuki family.
+la familia Kurosuki me habría matado.
 
 748
 01:00:36,243 --> 01:00:37,953
-In place of the Kurosuki family,
+Pues en lugar de la familia Kurosuki,
 
 749
 01:00:37,978 --> 01:00:40,480
-I'll crack your head
-with this hammer!
+¡te voy a abrir la cabeza con este martillo!
 
 750
 01:00:40,640 --> 01:00:41,640
-Yeah! Yeah!
+- ¡Sí!
+- ¡Sí!
 
 751
 01:00:43,264 --> 01:00:44,264
-I'm sorry...
+Lo siento...
 
 752
 01:00:45,450 --> 01:00:46,659
-Please move, Lee!
+¡Apártate, por favor, Lee!
 
 753
 01:00:47,201 --> 01:00:50,288
-Please hit me until
-you guys are satisfied.
+Pegadme a mí hasta que os quedéis a gusto.
 
 754
 01:00:50,455 --> 01:00:51,789
-Why you?
+¿Por qué a ti?
 
 755
 01:00:52,505 --> 01:00:55,752
-It's partly my responsibility
+En parte es culpa mía
 
 756
 01:00:56,263 --> 01:01:00,173
-that the once kind-hearted Karashi
-went and joined a gang.
+que Karashi, que tenía tan buen corazón,
+acabara en una banda.
 
 757
 01:01:01,340 --> 01:01:02,467
-Yours?
+¿Tuya?
 
 758
 01:01:02,842 --> 01:01:04,135
-Because of me,
+Por mi culpa,
 
 759
 01:01:04,218 --> 01:01:06,471
-he got the impression
-that power is everything.
+se creyó que la fuerza lo era todo.
 
 760
 01:01:06,864 --> 01:01:08,449
-Right, that's right!
+¡Eso, eso es!
 
 761
 01:01:08,695 --> 01:01:10,989
-Though I knew that it's a bad thing,
-I just had to...
+Aunque sabía que estaba mal,
+no tuve más remedio que...
 
 762
 01:01:11,225 --> 01:01:12,477
-You be quiet!
+¡Tú cállate!
 
 763
 01:01:13,289 --> 01:01:15,500
-Karashi is still inexperienced.
+A Karashi todavía le falta experiencia.
 
 764
 01:01:15,768 --> 01:01:20,022
-But he has skills to make curry
-that can save people's lives.
+Pero sabe preparar un curry
+que puede salvar vidas.
 
 765
 01:01:20,479 --> 01:01:24,066
-Please give Karashi the opportunity
-to make amends by making curry.
+Por favor, dadle la oportunidad
+de enmendarse cocinando.
 
 766
 01:01:24,516 --> 01:01:30,480
-If Karashi goes astray again,
-then I will...!
+¡Si Karashi vuelve a torcerse, yo...!
 
 767
 01:01:33,122 --> 01:01:35,458
-Punish him with my fists!
+¡Lo castigaré con mis puños!
 
 768
 01:01:38,169 --> 01:01:41,059
-Everyone, what do you think
+A ver, ¿qué os parece
 
 769
 01:01:41,084 --> 01:01:43,795
-about letting Lee and Grandma Sansho
-take care of this situation...
+si dejamos que Lee y la abuela Sansho
+se ocupen de esto...?
 
 770
 01:01:46,480 --> 01:01:49,655
-After all, he was just
-an underling of the Kurosuki family.
+Al fin y al cabo era un mandado
+de la familia Kurosuki.
 
 771
 01:01:49,680 --> 01:01:53,017
-It's not like he directly
-attacked us or anything...
+Tampoco fue él quien nos atacó
+directamente...
 
 772
 01:01:53,518 --> 01:01:58,022
-Let's have Lee educate him harshly...
+Dejemos que Lee le enseñe
+a base de disciplina...
 
 773
 01:01:59,023 --> 01:02:00,107
-In that case...
+En ese caso...
 
 774
 01:02:05,370 --> 01:02:06,704
-Thank you very much!
+¡Muchas gracias!
 
 775
 01:02:06,993 --> 01:02:08,829
-Th-Thank you...
+G-Gracias...
 
 776
 01:02:09,274 --> 01:02:11,902
-And with this, our mission is complete.
+Y con esto, la misión ha terminado.
 
 777
 01:02:12,237 --> 01:02:13,697
-No, not yet...
+No, todavía no...
 
 778
 01:02:13,997 --> 01:02:14,533
-Huh?
+¿Eh?
 
 779
 01:02:33,914 --> 01:02:34,914
-Are you all right?
+¿Estás bien?
 
 780
 01:02:36,227 --> 01:02:38,729
-What's the point of being all right?
+¿Y de qué me sirve estar bien?
 
 781
 01:02:39,507 --> 01:02:41,663
-I can't live alone.
+No puedo vivir solo.
 
 782
 01:02:42,132 --> 01:02:43,842
-Don't say that!
+¡No digas eso!
 
 783
 01:02:44,068 --> 01:02:45,945
-Why don't we just leave this weakling
-behind!
+¡Dejemos atrás a este enclenque
+de una vez!
 
 784
 01:02:46,151 --> 01:02:48,404
-Everyone has to live alone!
+¡Cada uno tiene que vivir por sí mismo!
 
 785
 01:02:48,829 --> 01:02:52,333
-But don't you need friends
-who can help you and stuff...?
+Pero ¿no hacen falta amigos
+que te ayuden y eso...?
 
 786
 01:02:52,553 --> 01:02:56,807
-I'm talking about the basics!
-I hate people who are indecisive!
+¡Hablo de lo básico!
+¡No aguanto a los indecisos!
 
 787
 01:02:58,057 --> 01:03:00,518
-I was frail from the time I was born.
+Fui un niño débil desde que nací.
 
 788
 01:03:01,210 --> 01:03:05,256
-That shabby cabin was
-the entire world for me.
+Esa cabaña destartalada
+era todo mi mundo.
 
 789
 01:03:10,131 --> 01:03:12,383
-I have no memory of my parents...
+No recuerdo a mis padres...
 
 790
 01:03:12,678 --> 01:03:14,847
-I survived only by
-the small amount of food
+Sobrevivía con la poca comida
 
 791
 01:03:14,872 --> 01:03:18,751
-that the villagers sometimes
-brought me...
+que a veces me traía
+la gente de la villa...
 
 792
 01:03:22,356 --> 01:03:27,278
-But even someone like me
-had a power that no one else did.
+Pero hasta alguien como yo
+tenía un poder que nadie más tenía.
 
 793
 01:03:47,538 --> 01:03:48,538
-Here you go.
+Toma.
 
 794
 01:03:50,066 --> 01:03:51,066
-Thank you...
+Gracias...
 
 795
 01:03:51,779 --> 01:03:54,990
-Is your leg okay?
-The one you cut with the scythe?
+¿Cómo tienes la pierna?
+La que te cortaste con la guadaña.
 
 796
 01:03:55,393 --> 01:03:57,604
-D-Did I tell you that story?!
+¡¿T-Te hablé de eso?!
 
 797
 01:03:58,184 --> 01:04:00,478
-No... I kind of found out...
+No... Por así decirlo, me enteré...
 
 798
 01:04:01,841 --> 01:04:06,429
-How? No one else besides me
-came today or yesterday, right?
+¿Cómo? Aparte de mí no vino nadie
+ni hoy ni ayer, ¿verdad?
 
 799
 01:04:07,238 --> 01:04:09,365
-No, I just saw it from here...
+No. Lo vi desde aquí...
 
 800
 01:04:11,746 --> 01:04:12,789
-Scary!
+¡Qué miedo!
 
 801
 01:04:13,803 --> 01:04:17,470
-As time went by everyone began
-to fear me since I had the power
+Con el tiempo empezaron a temerme
 
 802
 01:04:17,495 --> 01:04:20,776
-to know what was happening outside
-even from my room.
+porque hasta desde mi habitación
+sabía lo que ocurría fuera.
 
 803
 01:04:23,876 --> 01:04:25,002
-<i>Did you know?!</i>
+<i>¡¿Lo sabías?!</i>
 
 804
 01:04:25,294 --> 01:04:28,130
-<i>I heard that Ranmaru has
-the ability to see everything...</i>
+<i>He oído que Ranmaru
+es capaz de verlo todo...</i>
 
 805
 01:04:28,381 --> 01:04:31,133
-<i>Were we being spied on every day?</i>
+<i>¿Nos espiaba todos los días?</i>
 
 806
 01:04:33,928 --> 01:04:35,429
-Get out of the village!
+¡Lárgate de la villa!
 
 807
 01:04:35,763 --> 01:04:37,181
-You monster!
+¡Monstruo!
 
 808
 01:04:37,961 --> 01:04:41,506
-And so I had no more visitors...
+Y así dejaron de visitarme...
 
 809
 01:04:41,693 --> 01:04:43,570
-All I could do was to wait to die.
+No podía hacer más que esperar la muerte.
 
 810
 01:04:45,147 --> 01:04:48,234
-That's when Raiga saved me...
+Entonces me salvó Raiga...
 
 811
 01:04:54,443 --> 01:04:56,778
-I see. What a bitter past.
+Ya veo. Qué pasado tan amargo.
 
 812
 01:04:57,995 --> 01:04:58,995
-Yes, it is.
+Sí.
 
 813
 01:04:59,526 --> 01:05:00,526
-Hmm...
+Mmm...
 
 814
 01:05:00,926 --> 01:05:05,848
-Raiga took me out to
-the unknown world.
+Raiga me llevó a un mundo
+que no conocía.
 
 815
 01:05:11,212 --> 01:05:13,756
-<i>Ranmaru, try opening your eyes...</i>
+<i>Ranmaru, intenta abrir los ojos...</i>
 
 816
 01:05:16,961 --> 01:05:22,175
-<i>This is the outside world where
-we'll be living from now on... okay?</i>
+<i>Este es el mundo de fuera.
+Viviremos aquí a partir de ahora, ¿vale?</i>
 
 817
 01:05:23,144 --> 01:05:24,144
-<i>Okay...</i>
+<i>Vale...</i>
 
 818
 01:05:27,398 --> 01:05:32,069
-If Raiga isn't here,
-it's the same as losing my body.
+Si Raiga no está,
+es como si me faltara el cuerpo.
 
 819
 01:05:33,195 --> 01:05:35,201
-Perhaps Raiga became known
+Puede que Raiga se hiciera famoso
 
 820
 01:05:35,226 --> 01:05:38,403
-as one of the
-Seven Ninja Swordsmen of the Mist
+como uno de los Siete Espadachines
+de la Niebla
 
 821
 01:05:38,752 --> 01:05:41,560
-because he was able
-to borrow your power.
+porque pudo servirse de tu poder.
 
 822
 01:05:42,246 --> 01:05:44,665
-It seems like you two
-helped each other to live...
+Parece que os ayudabais a vivir
+el uno al otro...
 
 823
 01:05:45,458 --> 01:05:46,458
-Yes.
+Sí.
 
 824
 01:05:46,751 --> 01:05:48,169
-That's not true!
+¡Eso no es verdad!
 
 825
 01:05:48,370 --> 01:05:51,540
-You were being used for
-Raiga's evil deeds!
+¡Raiga te utilizaba
+para hacer daño a la gente!
 
 826
 01:05:52,798 --> 01:05:55,926
-I might have been... used...
+Puede que me utilizara...
 
 827
 01:05:57,011 --> 01:06:03,476
-But good or evil doesn't matter to me.
-I was just his senses...
+Pero me da igual si era para bien o para mal.
+Yo solo era sus ojos y sus oídos...
 
 828
 01:06:04,332 --> 01:06:07,627
-Then that won't mean
-that you're really living!
+¡Pero eso no es vivir de verdad!
 
 829
 01:06:08,272 --> 01:06:08,887
-Huh?
+¿Eh?
 
 830
 01:06:09,515 --> 01:06:13,144
-See, you have to do your best
-to live from now on!
+¡Escucha!
+¡Ahora te toca esforzarte por vivir!
 
 831
 01:06:13,569 --> 01:06:17,615
-First, eat the Curry of Life
-and get your strength back!
+¡Para empezar, come Curry de la Vida
+y recupera las fuerzas!
 
 832
 01:06:17,801 --> 01:06:20,053
-That's right!
-You will get nourishment.
+¡Eso es!
+¡Te alimentará!
 
 833
 01:06:20,781 --> 01:06:24,201
-Won't that just make him sicker?
+¿No le va a sentar aún peor?
 
 834
 01:06:24,997 --> 01:06:27,708
-Naruto, you can't eat it either, right?
+Naruto, tú tampoco puedes comerlo, ¿no?
 
 835
 01:06:27,900 --> 01:06:30,903
-Actually, the more I eat it,
+Pues cuanto más lo como,
 
 836
 01:06:30,947 --> 01:06:34,117
-the more energized my body feels...
+más energía noto en el cuerpo...
 
 837
 01:06:34,578 --> 01:06:37,581
-That curry saved my life, you know!
+¡Ese curry me salvó la vida, ya lo sabes!
 
 838
 01:06:41,192 --> 01:06:43,319
-Until the day you're able
-to walk alone,
+Hasta que puedas andar por ti mismo,
 
 839
 01:06:43,474 --> 01:06:45,392
-I will become your body!
+¡yo seré tu cuerpo!
 
 840
 01:06:45,643 --> 01:06:46,643
-Okay?
+¿Vale?
 
 841
 01:06:47,999 --> 01:06:50,209
-I have one favor to ask...
+Tengo que pediros un favor...
 
 842
 01:06:50,523 --> 01:06:51,207
-Huh?
+¿Eh?
 
 843
 01:07:06,831 --> 01:07:07,831
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 844
 01:07:19,269 --> 01:07:22,189
-As I expected...
-I can no longer see life in Raiga.
+Lo que me temía...
+Ya no veo signos de vida en Raiga.
 
 845
 01:07:22,331 --> 01:07:23,791
-Can you see, Ranmaru?
+¿Lo ves, Ranmaru?
 
 846
 01:07:26,016 --> 01:07:26,679
-Yes.
+Sí.
 
 847
 01:07:32,795 --> 01:07:33,796
-Is this okay?
+¿Te vale así?
 
 848
 01:07:34,175 --> 01:07:35,175
-Yes...
+Sí...
 
 849
 01:07:36,318 --> 01:07:38,737
-Let's go... The mission is complete.
+Vámonos... La misión ha terminado.
 
 850
 01:07:48,985 --> 01:07:50,138
-Hey!
+¡Eh!
 
 851
 01:07:54,126 --> 01:07:54,710
-What?
+¿Qué?
 
 852
 01:07:54,920 --> 01:07:55,920
-That's!
+¡Son...!
 
 853
 01:07:58,424 --> 01:08:01,218
-One, two, one, two.
+Uno, dos, uno, dos.
 
 854
 01:08:01,837 --> 01:08:02,921
-Grandma Sansho!
+¡Abuela Sansho!
 
 855
 01:08:03,556 --> 01:08:08,185
-What's all this ruckus?!
-Dust will go into the curry.
+¡¿A qué viene tanto jaleo?!
+Se va a llenar de polvo el curry.
 
 856
 01:08:08,655 --> 01:08:11,282
-L-Lee and the others came back!
+¡H-Han vuelto Lee y los demás!
 
 857
 01:08:11,537 --> 01:08:13,789
-K-Karashi is with them!
+¡V-Vienen con Karashi!
 
 858
 01:08:14,578 --> 01:08:16,872
-Is it worth the ruckus?
+¿Y para eso tanto alboroto?
 
 859
 01:08:17,693 --> 01:08:20,779
-Grandma, aren't you happy?
+Abuela, ¿no te alegras?
 
 860
 01:08:21,026 --> 01:08:23,571
-One, two... One, two...
+Uno, dos... Uno, dos...
 
 861
 01:08:24,935 --> 01:08:26,811
-Your snot will go in!
+¡Van a caer mocos en el curry!
 
 862
 01:08:29,600 --> 01:08:31,768
-Grandma Sansho! I'm back!
+¡Abuela Sansho! ¡Ya he vuelto!
 
 863
 01:08:34,708 --> 01:08:36,335
-Karashi is here too!
+¡Karashi también está aquí!
 
 864
 01:08:44,136 --> 01:08:47,264
-M-Mom, sorry!
-Please forgive me!
+¡M-Mamá, lo siento!
+¡Perdóname, por favor!
 
 865
 01:08:48,224 --> 01:08:49,809
-Please forgive him...
+Perdónalo, por favor...
 
 866
 01:08:50,115 --> 01:08:52,117
-He says he'll devote himself
-from now on,
+Dice que a partir de ahora
+se va a esforzar
 
 867
 01:08:52,188 --> 01:08:56,025
-and train to take over
-the Curry of Life Shop, so please...
+y prepararse para llevar el local
+del Curry de la Vida, así que, por favor...
 
 868
 01:09:01,695 --> 01:09:03,989
-First you have to eat...
+Primero hay que comer...
 
 869
 01:09:04,286 --> 01:09:04,959
-Huh...
+Ah...
 
 870
 01:09:07,134 --> 01:09:08,927
-Wow, it looks good!
+¡Hala, qué buena pinta!
 
 871
 01:09:09,161 --> 01:09:11,789
-If you're not going to eat, I will!
+¡Si no te lo vas a comer, me lo como yo!
 
 872
 01:09:12,290 --> 01:09:15,177
-I've prepared some for each of you...
+He preparado un plato para cada uno...
 
 873
 01:09:15,855 --> 01:09:19,442
-Oh my, that's a very pale child.
+Ay, qué pálido está ese niño.
 
 874
 01:09:19,673 --> 01:09:22,801
-Yeah, can you prepare
-some for him too?
+Sí, ¿puedes preparar también para él?
 
 875
 01:09:23,172 --> 01:09:24,423
-Especially mild...
+Con muy poco picante...
 
 876
 01:09:25,307 --> 01:09:27,392
-I prefer mild too...
+Yo también lo prefiero suave...
 
 877
 01:09:28,084 --> 01:09:29,085
-Oh my...
+Ay, madre...
 
 878
 01:09:35,771 --> 01:09:37,690
-Mom... thanks for the food!
+Mamá... ¡Gracias por la comida!
 
 879
 01:09:41,255 --> 01:09:44,467
-This is the "Punishment x300" curry...
+Este es el curry «Castigo x300»... {CURRCASTIGO}
 
 880
 01:09:48,242 --> 01:09:50,160
-It's spicy, it's spicy...
+¡Cómo pica, cómo pica...!
 
 881
 01:09:50,386 --> 01:09:53,055
-But it's good! It's good, Mom!
+¡Pero está bueno!
+¡Está bueno, mamá!
 
 882
 01:09:58,402 --> 01:10:01,155
-Here, I have some for everybody!
+¡Tomad, hay para todos!
 
