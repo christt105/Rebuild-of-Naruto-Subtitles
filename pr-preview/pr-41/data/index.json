@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:59:54.384920+00:00",
+  "generated_at": "2026-12-08T22:00:02.950753+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -279,8 +279,8 @@
       "title_en": "Curry of Life",
       "title_es": "El Curry de la Vida",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #41",
       "cue_count": 882,
       "translated_count": 871,
       "unresolved_tags": [
