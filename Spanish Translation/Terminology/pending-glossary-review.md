@@ -273,3 +273,19 @@ Rendered «Ataque Absoluto Definitivo: Lanza de Shukaku». The local Planeta OCR
 ### `{JIRAIYAGALANTE}` - The Tale of Jiraiya the Gallant (S02E04, cue 1029)
 
 Rendered «El relato de Jiraiya el Galante». Jiraiya presents it as his own life story. The local Planeta OCR index did not return the title or epithet under «relato de Jiraiya el Galante» or «Jiraiya el Galante».
+
+### `{REYCARACOLAS}` - Conch King (S02E05, cue 485)
+
+Rendered «Rey de las Caracolas» for Kandachi's summon. Local Planeta OCR searches for «rey de las caracolas», «rey caracola» and «Kandachi» did not identify this creature.
+
+### `{LATICARACOLA}` - Conch Whip (S02E05, cue 487)
+
+Rendered «Arte ninja: Látigo de Caracola». The local Planeta OCR index did not return this move under «látigo de caracola».
+
+### `{LANZACARACOLA}` - Conch Spear (S02E05, cue 523)
+
+Rendered «Lanza de Caracola». The local Planeta OCR index did not return this move under «lanza de caracola».
+
+### `{PRISIONNIEBLA}` - Water Style Genjutsu: Mystic Fog Prison (S02E05, cue 577)
+
+Rendered «Genjutsu acuático: Prisión de Niebla Mística». The Planeta OCR results for the proposed name and «prisión de la niebla» did not identify Kandachi's genjutsu.

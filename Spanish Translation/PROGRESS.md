@@ -27,7 +27,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | PR abierta | PR #40 |
 | S02E03 | Curry of Life | El Curry de la Vida | Naruto Gaiden | PR abierta | PR #41 |
 | S02E04 | Ultimate Weapon | Arma Definitiva | Naruto Gaiden | PR abierta | PR #43 |
-| S02E05 | Departure | La Partida | Naruto Gaiden | Pendiente |  |
+| S02E05 | Departure | La Partida | Naruto Gaiden | PR abierta | PR #44 |
 | S03E01 | Obito Uchiha | Obito Uchiha | Kakashi Gaiden | Pendiente |  |
 | S03E02 | Kakashi ANBU Days | Los Días de Kakashi en el ANBU | Kakashi Gaiden | Pendiente |  |
 | S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | Pendiente |  |
