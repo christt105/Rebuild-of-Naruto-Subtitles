@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:18:28.098783+00:00",
+  "generated_at": "2026-12-09T08:19:31.073240+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -500,8 +500,8 @@
       "title_en": "Impending Menace",
       "title_es": "Amenaza Inminente",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #61",
       "cue_count": 1537,
       "translated_count": 1520,
       "unresolved_tags": [
