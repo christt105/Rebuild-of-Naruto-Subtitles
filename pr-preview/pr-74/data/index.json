@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:57:42.301070+00:00",
+  "generated_at": "2026-12-09T17:57:50.524380+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -631,8 +631,8 @@
       "title_en": "Fated Battle",
       "title_es": "Batalla del Destino",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #74",
       "cue_count": 850,
       "translated_count": 841,
       "unresolved_tags": [
