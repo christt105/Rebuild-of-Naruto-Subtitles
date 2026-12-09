@@ -2351,7 +2351,7 @@ con Shikamaru y los demás,</i>
 
 544
 00:47:35,381 --> 00:47:36,632
-<i>¡Destrucción Mental...! {MENTEDEST}</i>
+<i>¡Confusión Mental...!</i>
 
 545
 00:47:38,951 --> 00:47:39,637
