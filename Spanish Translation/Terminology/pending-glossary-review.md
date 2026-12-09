@@ -405,3 +405,67 @@ Rendered «Don de los Sabios» for the monks' special power. Searches for «don 
 ### `{RAIGOMANOS}` - Raigo: Thousand-Hand Strike (S04E09, cues 356-357)
 
 Rendered «Raigo: Golpe de las Mil Manos» for Chiriku's technique. No corresponding entry was found under «Raigo», «raigō», «golpe de las mil manos», «mil manos», «muerte de las mil manos», «senju satsu» or «senjusatsu».
+
+### `{PRISIONCRISTAL}` - Crystal Prison (S04E11, cue 406)
+
+Rendered «Prisión de Cristal». Searches for «prisión de cristal», «prisión cristalina» and «prisión de jade» did not verify the green crystal technique Guren uses against the prisoners.
+
+### `{PISTOLAGUA}` - Water Pistol (S04E11, cue 587)
+
+Rendered «Pistola de Agua» for Gamariki's technique. Searches for «Gamariki», «pistola de agua», «disparo de agua» and «mizudeppō» did not confirm the name. The «chorro de agua» matches in official guide vol. 3, OCR pp. 321 and 327, describe other users' techniques.
+
+### `{BESOAMOR}` - Love Smack (S04E11, cues 614, 623-624)
+
+Rendered «Beso de Amor» for Gamariki's move. Searches for «Gamariki», «bofetada de amor», «bofetón de amor», «lengüetazo de amor» and «beso de amor» did not verify the technique.
+
+### `{TECNICACRISTAL}` - Crystal Style (S04E11, cue 931)
+
+Rendered «técnica de cristal» as the class of ninjutsu and as the prefix for named techniques. «Técnica de cristal», «elemento cristal», «cristalización», «shôton» and «Guren» did not yield an equivalent entry. The Guren entry in official guide vol. 4, OCR p. 189, is for another character.
+
+### `{CAPULLOINSECTOS}` - Secret Jutsu: Insect Cocoon (S04E11, cue 1255)
+
+Rendered «Técnica secreta: Capullo de Insectos». «Capullo de insectos», «capullo de insecto» and «incubación de insectos» did not identify Shino's technique.
+
+### `{JADEOCTOGONAL}` - Octangular Jade Crystal (S04E11, cue 1551)
+
+Rendered «Cristal de Jade Octogonal» for the seed crystal. Searches for «cristal de jade octogonal», «cristal octogonal» and «cristal de jade» found no equivalent.
+
+### `{FORMACIONHAKKE}` - 8 Trigrams Octagonal Formation (S04E11, cue 1552)
+
+Rendered «Formación Octogonal de los Signos Hakke». Neither «formación octogonal» nor «ocho trigramas» confirmed the formation. Manga vol. 29, OCR p. 182, supports keeping «hakke» in related terminology.
+
+### `{LABERINTOJADE}` - Jade Crystal Labyrinth (S04E11, cue 1555)
+
+Rendered «Técnica de cristal: Laberinto de Jade». Searches for «laberinto de jade», «laberinto de cristal» and «suishō» did not verify Guren's barrier.
+
+### `{ESPEJOJADE}` - Jade Crystal Mirror (S04E11, cue 1579)
+
+Rendered «Técnica de cristal: Espejo de Jade». Searches for «espejo de jade» and «espejo de cristal» yielded no equivalent.
+
+### `{CLONESJADE}` - Jade Crystal Clone Jutsu (S04E11, cue 1581)
+
+Rendered «Técnica de Clones de Cristal de Jade». Searches for «clon de jade» and «clon de cristal» did not verify the technique.
+
+### `{HOJAJADE}` - Jade Crystal Blade (S04E11, cue 1587)
+
+Rendered «Técnica de cristal: Hoja de Jade». Searches for «hoja de jade» and «hoja de cristal» found no corresponding weapon technique.
+
+### `{HAKKE32}` - Gentle Fist: 8 Trigrams 32 Palms (S04E11, cue 1607)
+
+Rendered «Técnica blanda: 32 signos hakke» by analogy with the glossary's verified «64 signos hakke». Searches for «treinta y dos palmas», «32 palmas» and «32 signos hakke» did not verify Hinata's shorter sequence in Planeta.
+
+### `{PRISIONJADE}` - Jade Crystal Prison (S04E11, cue 1613)
+
+Rendered «Técnica de cristal: Prisión de Cristal de Jade» for the named technique used on Hinata. «Prisión de cristal de jade», «prisión de cristal» and «prisión de jade» did not identify it. The English distinguishes it from the Crystal Prison used on the prisoners.
+
+### `{PISTOLASAPO}` - Wind Style: Toad Water Pistol (S04E11, cues 1675 and 1702)
+
+Rendered «Técnica de viento: Pistola de Agua del Sapo», retaining the wording of Gamariki's move. Searches for «pistola de agua del sapo», «chorro de agua del sapo» and «pistola de agua» did not verify Naruto and Gamatatsu's combined technique.
+
+### `{DRAGONCRISTAL}` - Burst Crystal Falling Dragon (S04E11, cue 1706)
+
+Rendered «Técnica de cristal: Descenso del Dragón Estallante». Searches for «dragón de cristal», «descenso del dragón de cristal» and «suishō» did not yield a matching technique.
+
+### `{COLUMNAJADE}` - Jade Crystal Hexagonal Column (S04E11, cue 1936)
+
+Rendered «Técnica de cristal: Columna Hexagonal de Jade». Searches for «columna hexagonal de cristal», «columna de jade», «pilar hexagonal de cristal» and «rokkaku shū» did not verify the name.
