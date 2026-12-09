@@ -1,0 +1,6834 @@
+{
+  "code": "S03E03",
+  "title_en": "Kakashi Team 7",
+  "title_es": "Kakashi y el Equipo 7",
+  "season": "Kakashi Gaiden",
+  "status": "Fusionado",
+  "notes": "PR #49, PR #52",
+  "en_path": "Rebuild of Naruto - Subtitles/Season 03 - Kakashi Gaiden/Rebuild of Naruto - S03E03 - Kakashi Team 7 [1080p][AV1].en.srt",
+  "es_path": "Spanish Translation/Subtitles/Season 03 - Kakashi Gaiden/Rebuild of Naruto - S03E03 - Kakashi y el Equipo 7 [1080p][AV1].es.srt",
+  "cues": [
+    {
+      "index": 1,
+      "start": "00:00:09,843",
+      "end": "00:00:11,608",
+      "en": "Hey, Kakashi!",
+      "es": "¡Eh, Kakashi!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 2,
+      "start": "00:00:12,265",
+      "end": "00:00:14,222",
+      "en": "Come join us for\nsome sweet dumplings!",
+      "es": "¡Ven a comer unos dango dulces\ncon nosotros!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 3,
+      "start": "00:00:20,199",
+      "end": "00:00:22,201",
+      "en": "<i>Me? A Jonin leader\nin charge of Genin?</i>",
+      "es": "<i>¿Yo? ¿Un Jonin al mando de Genin?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 4,
+      "start": "00:00:26,947",
+      "end": "00:00:27,948",
+      "en": "<i>Minato-sensei...</i>",
+      "es": "<i>Minato-sensei...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 5,
+      "start": "00:00:29,222",
+      "end": "00:00:30,408",
+      "en": "You're late, Obito!",
+      "es": "¡Llegas tarde, Obito!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 6,
+      "start": "00:00:31,159",
+      "end": "00:00:34,009",
+      "en": "You're finally here...\nYou must be Obito.",
+      "es": "Por fin llegas...\nTú debes de ser Obito.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 7,
+      "start": "00:00:34,285",
+      "end": "00:00:35,411",
+      "en": "We've been waiting for you.",
+      "es": "Te estábamos esperando.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 8,
+      "start": "00:00:36,890",
+      "end": "00:00:37,596",
+      "en": "Barely made it...",
+      "es": "Por los pelos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 9,
+      "start": "00:00:37,948",
+      "end": "00:00:39,324",
+      "en": "You're really late.",
+      "es": "Llegas tardísimo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 10,
+      "start": "00:00:39,635",
+      "end": "00:00:43,431",
+      "en": "We already finished our introductions.\nNow it's just you!",
+      "es": "Ya nos hemos presentado todos.\n¡Solo faltas tú!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 11,
+      "start": "00:00:45,374",
+      "end": "00:00:47,008",
+      "en": "I'm going to be the Hokage!",
+      "es": "¡Voy a ser Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 12,
+      "start": "00:00:47,568",
+      "end": "00:00:48,898",
+      "en": "My name's Obito Uchiha!",
+      "es": "¡Me llamo Obito Uchiha!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 13,
+      "start": "00:00:49,160",
+      "end": "00:00:51,359",
+      "en": "For my face on the Hokage Rock,",
+      "es": "Cuando esculpáis mi cara\nen la roca de los Hokage,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 14,
+      "start": "00:00:51,578",
+      "end": "00:00:55,946",
+      "en": "make sure my trademark goggles and\nSharingan are nicely carved out!",
+      "es": "¡aseguraos de que se vean bien\nmis gafas y mi Sharingan!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 15,
+      "start": "00:00:57,376",
+      "end": "00:01:00,379",
+      "en": "So I can glare down on all\nthe neighboring lands!",
+      "es": "¡Así podré mirar de arriba abajo\na todos los países vecinos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 16,
+      "start": "00:01:02,170",
+      "end": "00:01:05,689",
+      "en": "I'll scare the hell out of them\nwith my Sharingan stare...",
+      "es": "Los acojonaré con mi mirada de Sharingan...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 17,
+      "start": "00:01:05,714",
+      "end": "00:01:07,953",
+      "en": "and no one will\ndare attack our village!",
+      "es": "¡y nadie se atreverá a atacar nuestra villa!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 18,
+      "start": "00:01:08,275",
+      "end": "00:01:10,516",
+      "en": "Save the instructions for\nwhen you actually become Hokage",
+      "es": "Guárdate las instrucciones\npara cuando seas Hokage",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 19,
+      "start": "00:01:10,541",
+      "end": "00:01:12,155",
+      "en": "and activate your Sharingan.",
+      "es": "y despiertes el Sharingan.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 20,
+      "start": "00:01:12,845",
+      "end": "00:01:15,383",
+      "en": "Besides, how can they carve the Sharingan\nif you're wearing goggles?",
+      "es": "Además, ¿cómo van a esculpir el Sharingan\nsi llevas gafas?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 21,
+      "start": "00:01:15,643",
+      "end": "00:01:18,271",
+      "en": "They can carve it out over my goggles!",
+      "es": "¡Pueden esculpirlo por encima de las gafas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 22,
+      "start": "00:01:18,649",
+      "end": "00:01:21,360",
+      "en": "Then it will look like your eyeballs\nare popping out.",
+      "es": "Entonces parecerá que se te salen los ojos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 23,
+      "start": "00:01:24,426",
+      "end": "00:01:29,064",
+      "en": "Anyway... I'm happy that someone on\nthis team shares my dream.",
+      "es": "En fin... Me alegra que alguien\ndel equipo comparta mi sueño.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 24,
+      "start": "00:01:29,361",
+      "end": "00:01:31,502",
+      "en": "I'm Minato.\nFrom today, I'll be your Jonin leader.",
+      "es": "Soy Minato. Desde hoy seré\nel Jonin a vuestro cargo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 25,
+      "start": "00:01:31,594",
+      "end": "00:01:32,275",
+      "en": "I'm glad to meet you!",
+      "es": "¡Encantado de conocerte!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 26,
+      "start": "00:01:32,474",
+      "end": "00:01:33,475",
+      "en": "Yeah!",
+      "es": "¡Sí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 27,
+      "start": "00:01:35,607",
+      "end": "00:01:38,318",
+      "en": "All right, let's have\nour first practice together.",
+      "es": "Bueno, vamos a hacer\nel primer entrenamiento juntos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 28,
+      "start": "00:01:38,977",
+      "end": "00:01:40,061",
+      "en": "Y-Yes!",
+      "es": "¡S-Sí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 29,
+      "start": "00:01:40,732",
+      "end": "00:01:44,027",
+      "en": "In this training session,\nI want to see your teamwork.",
+      "es": "En este entrenamiento\nquiero ver cómo trabajáis en equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 30,
+      "start": "00:01:46,807",
+      "end": "00:01:48,029",
+      "en": "Teamwork?",
+      "es": "¿En equipo?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 31,
+      "start": "00:01:48,827",
+      "end": "00:01:52,372",
+      "en": "Take these two bells from me,\nand the exercise will be over.",
+      "es": "Quitadme estos dos cascabeles\ny habrá terminado el ejercicio.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 32,
+      "start": "00:01:52,991",
+      "end": "00:01:53,823",
+      "en": "Simple, right?",
+      "es": "Sencillo, ¿verdad?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 33,
+      "start": "00:01:54,630",
+      "end": "00:01:56,548",
+      "en": "Two bells mean...",
+      "es": "Dos cascabeles... Eso significa...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 34,
+      "start": "00:01:57,687",
+      "end": "00:01:58,697",
+      "en": "Exactly.",
+      "es": "Exacto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 35,
+      "start": "00:01:59,870",
+      "end": "00:02:01,289",
+      "en": "Huh? What does it mean?",
+      "es": "¿Eh? ¿Qué significa?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 36,
+      "start": "00:02:06,217",
+      "end": "00:02:09,053",
+      "en": "One of us will be dropped from the team.",
+      "es": "Uno de nosotros se quedará fuera del equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 37,
+      "start": "00:02:09,225",
+      "end": "00:02:10,226",
+      "en": "What?!",
+      "es": "¡¿Qué?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 38,
+      "start": "00:02:10,839",
+      "end": "00:02:12,041",
+      "en": "Good observation.",
+      "es": "Bien observado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 39,
+      "start": "00:02:12,697",
+      "end": "00:02:14,407",
+      "en": "Okay... Let's start.",
+      "es": "Muy bien... Empecemos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 40,
+      "start": "00:02:17,107",
+      "end": "00:02:20,319",
+      "en": "I'm your Jonin leader, Hatake...",
+      "es": "Soy el Jonin que os dirige. Hatake...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 41,
+      "start": "00:02:20,344",
+      "end": "00:02:21,841",
+      "en": "Kakashi-sensei, right?",
+      "es": "Kakashi-sensei, ¿verdad?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 42,
+      "start": "00:02:22,287",
+      "end": "00:02:24,581",
+      "en": "Never mind the formalities...",
+      "es": "Dejemos las formalidades...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 43,
+      "start": "00:02:24,669",
+      "end": "00:02:26,129",
+      "en": "Let's just get started!",
+      "es": "¡Vamos a empezar!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 44,
+      "start": "00:02:27,382",
+      "end": "00:02:29,249",
+      "en": "What you're going to do...",
+      "es": "Lo que vais a hacer...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 45,
+      "start": "00:02:29,681",
+      "end": "00:02:31,780",
+      "en": "has a failure rate of 66%.",
+      "es": "tiene un 66 % de probabilidades de fracaso.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 46,
+      "start": "00:02:31,805",
+      "end": "00:02:36,018",
+      "en": "<i>During that practice,\nI wasn't even thinking of teamwork.</i>",
+      "es": "<i>Durante aquel ejercicio\nno pensaba en trabajar en equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 47,
+      "start": "00:02:37,933",
+      "end": "00:02:41,645",
+      "en": "<i>And Minato-sensei didn't\neven see through it.</i>",
+      "es": "<i>Y Minato-sensei ni siquiera\nse dio cuenta.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 48,
+      "start": "00:02:43,296",
+      "end": "00:02:44,547",
+      "en": "You all pass!",
+      "es": "¡Habéis aprobado los tres!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 49,
+      "start": "00:02:49,786",
+      "end": "00:02:52,105",
+      "en": "Let's strengthen our teamwork even more!",
+      "es": "¡Sigamos mejorando\nnuestro trabajo en equipo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 50,
+      "start": "00:02:52,473",
+      "end": "00:02:53,474",
+      "en": "– Right!\n– Yes!",
+      "es": "- ¡Vale!\n- ¡Sí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 51,
+      "start": "00:03:00,207",
+      "end": "00:03:05,129",
+      "en": "In other words, one of you will definitely\nbe sent back to the Academy.",
+      "es": "Es decir, uno de vosotros\nvolverá a la Academia seguro.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 52,
+      "start": "00:03:06,675",
+      "end": "00:03:09,303",
+      "en": "<i>It's no wonder Minato-sensei\ndidn't notice.</i>",
+      "es": "<i>No me extraña que Minato-sensei\nno se diera cuenta.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 53,
+      "start": "00:03:09,690",
+      "end": "00:03:14,111",
+      "en": "<i>I pretended to work with the team\nand used the other two as bait.</i>",
+      "es": "<i>Fingí trabajar en equipo\ny usé a los otros dos como cebo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 54,
+      "start": "00:03:20,806",
+      "end": "00:03:23,225",
+      "en": "<i>I know he's giving us a break...</i>",
+      "es": "<i>Ya sé que está conteniéndose...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 55,
+      "start": "00:03:23,877",
+      "end": "00:03:26,183",
+      "en": "<i>But Minato-sensei is way too skilled.</i>",
+      "es": "<i>Pero Minato-sensei es demasiado bueno.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 56,
+      "start": "00:03:26,798",
+      "end": "00:03:28,474",
+      "en": "<i>There's no way I can do it alone.</i>",
+      "es": "<i>No hay forma de que pueda yo solo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 57,
+      "start": "00:03:28,534",
+      "end": "00:03:29,535",
+      "en": "Close!",
+      "es": "¡Casi!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 58,
+      "start": "00:03:30,335",
+      "end": "00:03:31,336",
+      "en": "Whoa...",
+      "es": "Hala...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 59,
+      "start": "00:03:32,221",
+      "end": "00:03:35,224",
+      "en": "You'll never get it\nat the rate you're going.",
+      "es": "A este paso no lo conseguirás nunca.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 60,
+      "start": "00:03:36,194",
+      "end": "00:03:37,195",
+      "en": "<i>I knew it.</i>",
+      "es": "<i>Lo sabía.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 61,
+      "start": "00:03:38,131",
+      "end": "00:03:41,384",
+      "en": "<i>Minato-sensei is holding back\nbased on our skill levels!</i>",
+      "es": "<i>¡Minato-sensei se contiene\nsegún el nivel de cada uno!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 62,
+      "start": "00:03:43,014",
+      "end": "00:03:45,350",
+      "en": "<i>Compared to how he is\nagainst Obito and Rin...</i>",
+      "es": "<i>Comparado con cómo pelea\ncon Obito y Rin...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 63,
+      "start": "00:03:48,745",
+      "end": "00:03:52,874",
+      "en": "<i>With me,\nhe doesn't ease up as much.</i>",
+      "es": "<i>conmigo no se contiene tanto.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 64,
+      "start": "00:03:54,991",
+      "end": "00:03:58,203",
+      "en": "<i>At this rate,\nI'm definitely not getting a bell.</i>",
+      "es": "<i>A este paso, no voy a conseguir\nni un cascabel.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 65,
+      "start": "00:03:59,519",
+      "end": "00:04:01,354",
+      "en": "<i>In order to complete this mission...</i>",
+      "es": "<i>Para cumplir la misión...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 66,
+      "start": "00:04:02,289",
+      "end": "00:04:03,790",
+      "en": "Obito! Rin!",
+      "es": "¡Obito! ¡Rin!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 67,
+      "start": "00:04:06,566",
+      "end": "00:04:08,944",
+      "en": "The first formation we learned\nat the Academy!",
+      "es": "¡La primera formación\nque aprendimos en la Academia!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 68,
+      "start": "00:04:09,130",
+      "end": "00:04:09,707",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 69,
+      "start": "00:04:09,854",
+      "end": "00:04:14,984",
+      "en": "I doubt a simple formation like that\nwould work against Minato-sensei.",
+      "es": "Dudo que algo tan básico funcione\ncontra Minato-sensei.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 70,
+      "start": "00:04:15,426",
+      "end": "00:04:16,298",
+      "en": "Just do it!",
+      "es": "¡Hacedlo y punto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 71,
+      "start": "00:04:18,100",
+      "end": "00:04:19,893",
+      "en": "I guess it's worth a try.",
+      "es": "Supongo que vale la pena intentarlo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 72,
+      "start": "00:04:20,493",
+      "end": "00:04:22,746",
+      "en": "It's better than doing nothing...",
+      "es": "Mejor que no hacer nada...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 73,
+      "start": "00:04:23,254",
+      "end": "00:04:25,590",
+      "en": "Okay, I'm in!",
+      "es": "¡Vale, me apunto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 74,
+      "start": "00:04:30,551",
+      "end": "00:04:31,552",
+      "en": "Here we go!",
+      "es": "¡Allá vamos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 75,
+      "start": "00:04:31,601",
+      "end": "00:04:32,602",
+      "en": "– Yeah!\n– Right!",
+      "es": "- ¡Sí!\n- ¡Vale!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 76,
+      "start": "00:04:36,596",
+      "end": "00:04:39,056",
+      "en": "<i>I see only one opening\nwith Minato-sensei.</i>",
+      "es": "<i>Solo veo un hueco en la defensa\nde Minato-sensei.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 77,
+      "start": "00:04:40,019",
+      "end": "00:04:43,648",
+      "en": "<i>If I use these two to trap him,\nwe have a chance!</i>",
+      "es": "<i>¡Si uso a estos dos para acorralarlo,\ntendremos una oportunidad!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 78,
+      "start": "00:04:49,948",
+      "end": "00:04:51,658",
+      "en": "Okay, let's start",
+      "es": "Bien, empecemos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 79,
+      "start": "00:05:01,141",
+      "end": "00:05:03,101",
+      "en": "<i>That wasn't teamwork.</i>",
+      "es": "<i>Eso no era trabajar en equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 80,
+      "start": "00:05:03,611",
+      "end": "00:05:05,907",
+      "en": "<i>Back then, if only\nMinato-sensei had seen</i>",
+      "es": "<i>Ojalá Minato-sensei se hubiera dado cuenta</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 81,
+      "start": "00:05:05,932",
+      "end": "00:05:09,060",
+      "en": "<i>that something was missing\nin our teamwork...</i>",
+      "es": "<i>de que nos faltaba algo\npara trabajar en equipo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 82,
+      "start": "00:05:17,246",
+      "end": "00:05:19,255",
+      "en": "Thanks for letting me get the bell first!",
+      "es": "¡Gracias por dejarme coger\nel cascabel primero!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 83,
+      "start": "00:05:19,737",
+      "end": "00:05:21,921",
+      "en": "Looks like you're going\nto be left behind!",
+      "es": "¡Parece que te vas a quedar atrás!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 84,
+      "start": "00:05:22,384",
+      "end": "00:05:23,317",
+      "en": "<i>No...</i>",
+      "es": "<i>No...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 85,
+      "start": "00:05:23,800",
+      "end": "00:05:28,388",
+      "en": "<i>That wasn't... Minato-sensei's fault!</i>",
+      "es": "<i>¡Eso no fue culpa de Minato-sensei!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 86,
+      "start": "00:05:32,446",
+      "end": "00:05:36,867",
+      "en": "<i>I'm just trying to pass the buck,\nand running away from the truth...</i>",
+      "es": "<i>Solo intento echarle la culpa a otro\ny huir de la verdad...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 87,
+      "start": "00:05:38,032",
+      "end": "00:05:39,117",
+      "en": "<i>That's why...</i>",
+      "es": "<i>Por eso...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 88,
+      "start": "00:05:41,527",
+      "end": "00:05:43,027",
+      "en": "<i>with these guys...</i>",
+      "es": "<i>con estos chicos...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 89,
+      "start": "00:05:44,976",
+      "end": "00:05:47,312",
+      "en": "<i>I'm going to make sure\ntheir teamwork is solid.</i>",
+      "es": "<i>me aseguraré de que sepan\ntrabajar en equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 90,
+      "start": "00:05:50,370",
+      "end": "00:05:51,788",
+      "en": "You're so clumsy...",
+      "es": "Qué torpe eres...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 91,
+      "start": "00:05:52,533",
+      "end": "00:05:54,389",
+      "en": "You're a disgrace.",
+      "es": "Das vergüenza.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 92,
+      "start": "00:05:54,766",
+      "end": "00:05:57,519",
+      "en": "Huh?! Speak for yourself!",
+      "es": "¡¿Eh?! ¡Mira quién habla!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 93,
+      "start": "00:05:57,959",
+      "end": "00:06:00,918",
+      "en": "Damn it... Of all the luck...",
+      "es": "Mierda... Menuda suerte la mía...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 94,
+      "start": "00:06:01,329",
+      "end": "00:06:04,006",
+      "en": "To be stuck on a team with someone like you.",
+      "es": "Me ha tocado en un equipo contigo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 95,
+      "start": "00:06:04,440",
+      "end": "00:06:05,566",
+      "en": "Say that again!",
+      "es": "¡Repítelo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 96,
+      "start": "00:06:07,265",
+      "end": "00:06:08,433",
+      "en": "This is hilarious.",
+      "es": "Qué risa.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 97,
+      "start": "00:06:08,638",
+      "end": "00:06:10,890",
+      "en": "You guys are so ridiculous!",
+      "es": "¡Sois ridículos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 98,
+      "start": "00:06:13,292",
+      "end": "00:06:16,295",
+      "en": "You know, I just had a great idea.",
+      "es": "Oye, se me acaba de ocurrir algo genial.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 99,
+      "start": "00:06:16,564",
+      "end": "00:06:20,610",
+      "en": "What a coincidence. Me too.",
+      "es": "Qué casualidad. A mí también.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 100,
+      "start": "00:06:21,523",
+      "end": "00:06:22,565",
+      "en": "Me too!",
+      "es": "¡Y a mí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 101,
+      "start": "00:06:22,905",
+      "end": "00:06:25,860",
+      "en": "We don't want to give our Sensei\na hard time...",
+      "es": "No queremos darle problemas\nal sensei...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 102,
+      "start": "00:06:25,994",
+      "end": "00:06:29,114",
+      "en": "I agree! So I...",
+      "es": "¡Estoy de acuerdo! Así que yo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 103,
+      "start": "00:06:29,139",
+      "end": "00:06:30,349",
+      "en": "– will...\n– decide...",
+      "es": "- Voy a...\n- decidir...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 104,
+      "start": "00:06:30,973",
+      "end": "00:06:32,693",
+      "en": "- ... who drops out!\n- ... who drops out!",
+      "es": "- ¡quién se queda fuera!\n- ¡quién se queda fuera!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 105,
+      "start": "00:06:34,519",
+      "end": "00:06:35,645",
+      "en": "<i>You guys.</i>",
+      "es": "<i>Estos chicos...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 106,
+      "start": "00:06:49,072",
+      "end": "00:06:49,676",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 107,
+      "start": "00:06:50,054",
+      "end": "00:06:52,055",
+      "en": "You all fail!",
+      "es": "¡Habéis suspendido los tres!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 108,
+      "start": "00:06:56,578",
+      "end": "00:06:58,913",
+      "en": "You're going back to the Academy.",
+      "es": "Volvéis a la Academia.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 109,
+      "start": "00:07:02,793",
+      "end": "00:07:05,421",
+      "en": "<i>That frozen gaze...</i>",
+      "es": "<i>Esa mirada helada...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 110,
+      "start": "00:07:08,397",
+      "end": "00:07:13,485",
+      "en": "<i>It's darkness itself...\nHis darkness hasn't been dispelled yet.</i>",
+      "es": "<i>Es la oscuridad misma...\nTodavía lleva esa oscuridad dentro.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 111,
+      "start": "00:07:15,690",
+      "end": "00:07:20,695",
+      "en": "<i>More time is necessary...</i>",
+      "es": "<i>Necesita más tiempo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 112,
+      "start": "00:07:40,512",
+      "end": "00:07:43,223",
+      "en": "Rin... Obito...",
+      "es": "Rin... Obito...",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 113,
+      "start": "00:07:43,993",
+      "end": "00:07:44,994",
+      "en": "I know.",
+      "es": "Lo sé.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 114,
+      "start": "00:07:45,544",
+      "end": "00:07:49,798",
+      "en": "I have no intention of making people\nwho don't work as a team into shinobi...",
+      "es": "No pienso convertir en shinobi a quienes\nno sepan trabajar en equipo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 115,
+      "start": "00:07:53,249",
+      "end": "00:07:56,085",
+      "en": "No matter what anyone says...",
+      "es": "Digan lo que digan...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 116,
+      "start": "00:08:01,856",
+      "end": "00:08:02,856",
+      "en": "Now then...",
+      "es": "Bueno, pues...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 117,
+      "start": "00:08:03,299",
+      "end": "00:08:06,176",
+      "en": "How will this year turn out...?",
+      "es": "¿Qué pasará este año...?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 118,
+      "start": "00:08:17,232",
+      "end": "00:08:20,652",
+      "en": "Keep it up and you'll end up back\nat the academy!",
+      "es": "¡Como sigáis así,\nacabaréis de vuelta en la Academia!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 119,
+      "start": "00:08:22,388",
+      "end": "00:08:24,474",
+      "en": "I'm in the spring of youth\nat full power!",
+      "es": "¡Estoy en la flor de la juventud\ny voy a por todas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 120,
+      "start": "00:08:25,721",
+      "end": "00:08:27,023",
+      "en": "No wonder he's a Jonin.",
+      "es": "Se nota que es Jonin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 121,
+      "start": "00:08:27,705",
+      "end": "00:08:29,926",
+      "en": "He dodges my taijutsu\nwith such ease.",
+      "es": "Esquiva mi taijutsu con toda facilidad.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 122,
+      "start": "00:08:30,188",
+      "end": "00:08:34,322",
+      "en": "I thought graduating from\nthe academy made us Genin.",
+      "es": "Pensaba que al graduarnos\nen la Academia ya éramos Genin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 123,
+      "start": "00:08:34,808",
+      "end": "00:08:37,769",
+      "en": "Failing now is too embarrassing!",
+      "es": "¡Suspender ahora sería vergonzoso!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 124,
+      "start": "00:08:40,477",
+      "end": "00:08:42,164",
+      "en": "<i>Severe Leaf Hurricane!</i>",
+      "es": "<i>¡Gran Remolino de la Hoja!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 125,
+      "start": "00:08:50,705",
+      "end": "00:08:51,797",
+      "en": "Giving up already?",
+      "es": "¿Ya te rindes?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 126,
+      "start": "00:08:51,960",
+      "end": "00:08:53,045",
+      "en": "I'm not giving up!",
+      "es": "¡No me rindo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 127,
+      "start": "00:08:53,699",
+      "end": "00:08:57,161",
+      "en": "My dream is to become a great shinobi\nthrough taijutsu alone!",
+      "es": "¡Mi sueño es ser un gran shinobi\nusando solo el taijutsu!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 128,
+      "start": "00:08:57,592",
+      "end": "00:09:00,765",
+      "en": "I cannot... abandon my dream!",
+      "es": "¡No puedo... renunciar a mi sueño!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 129,
+      "start": "00:09:02,219",
+      "end": "00:09:03,512",
+      "en": "That's ridiculous...",
+      "es": "Qué tontería...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 130,
+      "start": "00:09:04,224",
+      "end": "00:09:05,228",
+      "en": "But...",
+      "es": "Pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 131,
+      "start": "00:09:05,581",
+      "end": "00:09:08,397",
+      "en": "I'm not throwing in the towel either!",
+      "es": "¡Yo tampoco voy a tirar la toalla!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 132,
+      "start": "00:09:08,648",
+      "end": "00:09:09,649",
+      "en": "That's right!",
+      "es": "¡Eso es!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 133,
+      "start": "00:09:10,680",
+      "end": "00:09:13,432",
+      "en": "I'm that close to becoming\nthe kunoichi I've always admired!",
+      "es": "¡Estoy a un paso de ser\nla kunoichi que siempre he admirado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 134,
+      "start": "00:09:14,408",
+      "end": "00:09:16,911",
+      "en": "No way am I calling it quits!",
+      "es": "¡No pienso dejarlo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 135,
+      "start": "00:09:19,382",
+      "end": "00:09:20,967",
+      "en": "Now you're talking, guys!",
+      "es": "¡Así se habla, chicos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 136,
+      "start": "00:09:21,501",
+      "end": "00:09:23,674",
+      "en": "That's how youth should be!",
+      "es": "¡Así se vive la juventud!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 137,
+      "start": "00:09:24,993",
+      "end": "00:09:28,489",
+      "en": "Even if you've used up\nevery ounce of your energy...",
+      "es": "Aunque hayáis gastado\nhasta la última gota de energía...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 138,
+      "start": "00:09:28,514",
+      "end": "00:09:30,177",
+      "en": "suck it up and push through it!",
+      "es": "¡aguantad y seguid adelante!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 139,
+      "start": "00:09:31,449",
+      "end": "00:09:34,994",
+      "en": "Hit me with all your might!",
+      "es": "¡Atacadme con todas vuestras fuerzas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 140,
+      "start": "00:09:42,259",
+      "end": "00:09:44,455",
+      "en": "– Here we come!\n– Here we come!",
+      "es": "- ¡Allá vamos!\n- ¡Allá vamos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 141,
+      "start": "00:09:49,821",
+      "end": "00:09:52,198",
+      "en": "The three of you...",
+      "es": "Los tres...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 142,
+      "start": "00:09:53,120",
+      "end": "00:09:55,285",
+      "en": "... all pass!",
+      "es": "¡habéis aprobado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 143,
+      "start": "00:09:55,886",
+      "end": "00:09:57,388",
+      "en": "Yes! I did it!",
+      "es": "¡Bien! ¡Lo he conseguido!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 144,
+      "start": "00:09:58,044",
+      "end": "00:10:00,000",
+      "en": "I did it!",
+      "es": "¡Lo he conseguido!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 145,
+      "start": "00:10:02,419",
+      "end": "00:10:04,964",
+      "en": "I-I can't breathe...!",
+      "es": "¡N-No puedo respirar...!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 146,
+      "start": "00:10:12,023",
+      "end": "00:10:14,525",
+      "en": "I'm so happy we all made it!",
+      "es": "¡Qué alegría que hayamos aprobado todos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 147,
+      "start": "00:10:15,103",
+      "end": "00:10:17,981",
+      "en": "I wasn't about to fail\nafter coming this far.",
+      "es": "No pensaba suspender\ndespués de llegar tan lejos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 148,
+      "start": "00:10:18,691",
+      "end": "00:10:19,692",
+      "en": "But...",
+      "es": "Pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 149,
+      "start": "00:10:20,000",
+      "end": "00:10:22,798",
+      "en": "Thank goodness we didn't get\nthat Sensei everyone talks about.",
+      "es": "Menos mal que no nos ha tocado\nese sensei del que habla todo el mundo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 150,
+      "start": "00:10:24,209",
+      "end": "00:10:29,034",
+      "en": "You mean that Jonin who sent the three\nbefore us back to the academy?",
+      "es": "¿El Jonin que mandó de vuelta\na la Academia a los tres de antes?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 151,
+      "start": "00:10:29,670",
+      "end": "00:10:30,289",
+      "en": "Uh-huh.",
+      "es": "Ajá.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 152,
+      "start": "00:10:30,700",
+      "end": "00:10:32,869",
+      "en": "Luck has nothing to do\nwith real strength.",
+      "es": "La fuerza de verdad\nno tiene nada que ver con la suerte.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 153,
+      "start": "00:10:34,008",
+      "end": "00:10:36,636",
+      "en": "Those guys just weren't\ngood enough.",
+      "es": "Esos no daban la talla.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 154,
+      "start": "00:10:37,116",
+      "end": "00:10:38,993",
+      "en": "That's not what I heard.",
+      "es": "No es eso lo que he oído.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 155,
+      "start": "00:10:39,396",
+      "end": "00:10:44,359",
+      "en": "It was about what's even more important\nthan a shinobi's strength or something...",
+      "es": "Era algo aún más importante\nque la fuerza de un shinobi, o algo así...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 156,
+      "start": "00:10:44,937",
+      "end": "00:10:46,313",
+      "en": "And what is that?",
+      "es": "¿Y qué es?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 157,
+      "start": "00:10:46,873",
+      "end": "00:10:50,710",
+      "en": "Is it some kind of\nsuper-lethal-one-hit technique?",
+      "es": "¿Alguna técnica supermortal\nque acaba contigo de un golpe?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 158,
+      "start": "00:10:51,020",
+      "end": "00:10:55,511",
+      "en": "But who does he think he is\nto make up his own criteria?",
+      "es": "¿Pero quién se cree que es\npara inventarse sus propios criterios?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 159,
+      "start": "00:10:58,921",
+      "end": "00:10:59,922",
+      "en": "<i>Kakashi...</i>",
+      "es": "<i>Kakashi...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 160,
+      "start": "00:11:03,212",
+      "end": "00:11:05,465",
+      "en": "Are you sure about this, Big Brother?",
+      "es": "¿Estás seguro, hermano?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 161,
+      "start": "00:11:05,983",
+      "end": "00:11:08,652",
+      "en": "Maybe we shouldn't eat the bento lunches...",
+      "es": "Igual no deberíamos comernos los bentos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 162,
+      "start": "00:11:09,382",
+      "end": "00:11:13,553",
+      "en": "Look, have I ever been wrong?",
+      "es": "A ver, ¿me he equivocado alguna vez?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 163,
+      "start": "00:11:23,743",
+      "end": "00:11:26,579",
+      "en": "But Kakashi-sensei's not here.",
+      "es": "Pero Kakashi-sensei no está aquí.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 164,
+      "start": "00:11:27,177",
+      "end": "00:11:28,345",
+      "en": "Quit nitpicking!",
+      "es": "¡No saques pegas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 165,
+      "start": "00:11:28,825",
+      "end": "00:11:32,287",
+      "en": "You two, just listen and follow the rules!",
+      "es": "¡Vosotros dos escuchad\ny seguid las reglas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 166,
+      "start": "00:11:53,640",
+      "end": "00:11:54,641",
+      "en": "Kakashi-sensei...!",
+      "es": "¡Kakashi-sensei...!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 167,
+      "start": "00:11:56,183",
+      "end": "00:12:00,562",
+      "en": "I've failed, but my little brothers\nfollowed the rules!",
+      "es": "Yo he suspendido,\n¡pero mis hermanos siguieron las reglas!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 168,
+      "start": "00:12:01,304",
+      "end": "00:12:02,601",
+      "en": "The three of you...",
+      "es": "Los tres...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 169,
+      "start": "00:12:04,401",
+      "end": "00:12:06,570",
+      "en": "Each of you obeyed my orders.",
+      "es": "habéis obedecido mis órdenes.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 170,
+      "start": "00:12:07,823",
+      "end": "00:12:08,824",
+      "en": "You stuck to the rules.",
+      "es": "Habéis seguido las reglas.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 171,
+      "start": "00:12:09,627",
+      "end": "00:12:14,173",
+      "en": "But you ignored the most\nimportant thing for a shinobi...",
+      "es": "Pero habéis pasado por alto\nlo más importante para un shinobi...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 172,
+      "start": "00:12:15,197",
+      "end": "00:12:16,202",
+      "en": "What is that?!",
+      "es": "¡¿Qué es?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 173,
+      "start": "00:12:16,227",
+      "end": "00:12:17,478",
+      "en": "You grey-haired...!",
+      "es": "¡Viejo canoso...!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 174,
+      "start": "00:12:20,834",
+      "end": "00:12:23,921",
+      "en": "You're all going back to\nthe Academy to figure it out.",
+      "es": "Volveréis los tres a la Academia\npara averiguarlo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 175,
+      "start": "00:12:28,855",
+      "end": "00:12:30,954",
+      "en": "Passing on the Chunin Exam?",
+      "es": "¿Renunciar al examen de Chunin?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 176,
+      "start": "00:12:31,584",
+      "end": "00:12:34,401",
+      "en": "That's unusually cautious of you, Guy.",
+      "es": "Qué prudente estás, Guy. No es propio de ti.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 177,
+      "start": "00:12:35,495",
+      "end": "00:12:36,496",
+      "en": "Yeah...",
+      "es": "Ya...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 178,
+      "start": "00:12:39,550",
+      "end": "00:12:41,552",
+      "en": "Huh? The Chunin Exam?",
+      "es": "¿Eh? ¿El examen de Chunin?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 179,
+      "start": "00:12:42,403",
+      "end": "00:12:43,404",
+      "en": "Yes.",
+      "es": "Sí.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 180,
+      "start": "00:12:43,429",
+      "end": "00:12:46,307",
+      "en": "The way the system works is,\nif you complete over eight missions...",
+      "es": "El sistema funciona así.\nSi completáis más de ocho misiones...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 181,
+      "start": "00:12:46,675",
+      "end": "00:12:49,220",
+      "en": "you qualify to participate\nin the Chunin Exam.",
+      "es": "podéis presentaros al examen de Chunin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 182,
+      "start": "00:12:49,550",
+      "end": "00:12:53,930",
+      "en": "There haven't been rookies\nin the Chunin Exam lately...",
+      "es": "Últimamente no se presenta\nningún novato al examen...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 183,
+      "start": "00:12:54,698",
+      "end": "00:12:56,408",
+      "en": "Would you like to go for it?",
+      "es": "¿Queréis intentarlo?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 184,
+      "start": "00:12:56,932",
+      "end": "00:12:57,933",
+      "en": "Uh...!",
+      "es": "Eh...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 185,
+      "start": "00:12:59,310",
+      "end": "00:13:01,521",
+      "en": "Huh? What's wrong, Lee?",
+      "es": "¿Eh? ¿Qué pasa, Lee?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 186,
+      "start": "00:13:02,178",
+      "end": "00:13:08,059",
+      "en": "Well... I'd like to test myself\nto see how strong I am...",
+      "es": "Bueno... Me gustaría ponerme a prueba\ny ver hasta dónde llego...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 187,
+      "start": "00:13:09,287",
+      "end": "00:13:10,747",
+      "en": "I do have that desire...",
+      "es": "Ganas no me faltan...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 188,
+      "start": "00:13:11,549",
+      "end": "00:13:12,232",
+      "en": "But...",
+      "es": "Pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 189,
+      "start": "00:13:12,575",
+      "end": "00:13:13,909",
+      "en": "But what?",
+      "es": "¿Pero qué?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 190,
+      "start": "00:13:14,616",
+      "end": "00:13:17,772",
+      "en": "I don't deserve to take the test\nat my present level.",
+      "es": "Tal y como estoy,\nno merezco presentarme.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 191,
+      "start": "00:13:17,986",
+      "end": "00:13:20,196",
+      "en": "I know my own ability best!",
+      "es": "¡Nadie conoce mis capacidades mejor que yo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 192,
+      "start": "00:13:22,010",
+      "end": "00:13:23,344",
+      "en": "What about you, Neji?",
+      "es": "¿Y tú, Neji?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 193,
+      "start": "00:13:25,192",
+      "end": "00:13:26,443",
+      "en": "I'll pass on it too.",
+      "es": "Yo tampoco me presentaré.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 194,
+      "start": "00:13:26,988",
+      "end": "00:13:27,948",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 195,
+      "start": "00:13:28,229",
+      "end": "00:13:31,107",
+      "en": "Neji, you'd make it to Chunin\nin no time!",
+      "es": "¡Neji, tú te harías Chunin enseguida!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 196,
+      "start": "00:13:31,911",
+      "end": "00:13:34,218",
+      "en": "That's why there's no point\nin rushing.",
+      "es": "Por eso no tengo ninguna prisa.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 197,
+      "start": "00:13:34,650",
+      "end": "00:13:37,069",
+      "en": "I see. And you, Tenten?",
+      "es": "Ya veo. ¿Y tú, Tenten?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 198,
+      "start": "00:13:37,637",
+      "end": "00:13:39,084",
+      "en": "Then I'll pass too!",
+      "es": "¡Pues yo tampoco me presento!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 199,
+      "start": "00:13:39,427",
+      "end": "00:13:43,765",
+      "en": "Let's train hard and take\nthe next exams together!",
+      "es": "¡Entrenemos a fondo\ny presentémonos juntos al próximo examen!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 200,
+      "start": "00:13:44,218",
+      "end": "00:13:45,219",
+      "en": "You guys!",
+      "es": "¡Chicos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 201,
+      "start": "00:13:45,485",
+      "end": "00:13:47,028",
+      "en": "<i>You guys...</i>",
+      "es": "<i>Vosotros...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 202,
+      "start": "00:13:50,022",
+      "end": "00:13:54,693",
+      "en": "Having students like you\nmakes me very happy!",
+      "es": "¡Qué feliz me hace tener alumnos como vosotros!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 203,
+      "start": "00:13:56,961",
+      "end": "00:13:59,448",
+      "en": "Dumplings! Another order\nof dumplings, please!",
+      "es": "¡Dango! ¡Otra ración de dango, por favor!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 204,
+      "start": "00:14:00,094",
+      "end": "00:14:01,134",
+      "en": "Coming right up!",
+      "es": "¡Marchando!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 205,
+      "start": "00:14:01,555",
+      "end": "00:14:04,813",
+      "en": "I don't get it...\nBut this is so like you.",
+      "es": "No lo entiendo...\nPero es muy propio de ti.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 206,
+      "start": "00:14:05,394",
+      "end": "00:14:10,482",
+      "en": "By the way, what's it like being\nin charge of fresh Academy graduates?",
+      "es": "Por cierto, ¿qué tal eso de encargarte\nde los recién graduados de la Academia?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 207,
+      "start": "00:14:10,840",
+      "end": "00:14:13,798",
+      "en": "That's right. This is your first time.",
+      "es": "Es verdad. Es tu primera vez.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 208,
+      "start": "00:14:15,511",
+      "end": "00:14:16,297",
+      "en": "Hmm?",
+      "es": "¿Mmm?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 209,
+      "start": "00:14:16,532",
+      "end": "00:14:17,741",
+      "en": "Hey, Kakashi!",
+      "es": "¡Eh, Kakashi!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 210,
+      "start": "00:14:18,065",
+      "end": "00:14:21,443",
+      "en": "Come join us for some\nsweet dumplings!",
+      "es": "¡Ven a comer unos dango dulces\ncon nosotros!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 211,
+      "start": "00:14:27,521",
+      "end": "00:14:28,694",
+      "en": "What's with him?",
+      "es": "¿Qué le pasa?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 212,
+      "start": "00:14:29,773",
+      "end": "00:14:32,985",
+      "en": "His eyes are as cold as ever...\nlike he never left the ANBU.",
+      "es": "Tiene la mirada fría de siempre...\nComo si siguiera en el ANBU.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 213,
+      "start": "00:14:33,696",
+      "end": "00:14:36,407",
+      "en": "He failed every one of them again.",
+      "es": "Los ha suspendido a todos otra vez.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 214,
+      "start": "00:14:36,853",
+      "end": "00:14:38,768",
+      "en": "That's not such a big deal.",
+      "es": "Tampoco es para tanto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 215,
+      "start": "00:14:39,245",
+      "end": "00:14:44,751",
+      "en": "No, but the darkness in\nKakashi's heart is a problem.",
+      "es": "No, el problema es la oscuridad\nque lleva Kakashi dentro.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 216,
+      "start": "00:14:45,857",
+      "end": "00:14:47,483",
+      "en": "He's still carrying that around...",
+      "es": "Todavía la arrastra...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 217,
+      "start": "00:14:49,256",
+      "end": "00:14:52,426",
+      "en": "They were my classmates too.\nAnd I grieved as well, but...",
+      "es": "También eran mis compañeros de clase.\nY yo también lo pasé mal, pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 218,
+      "start": "00:14:53,192",
+      "end": "00:14:55,407",
+      "en": "You've got to get over it...",
+      "es": "Hay que superarlo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 219,
+      "start": "00:14:56,285",
+      "end": "00:14:57,286",
+      "en": "I know...",
+      "es": "Lo sé...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 220,
+      "start": "00:14:59,198",
+      "end": "00:15:04,119",
+      "en": "I knew that the depressing atmosphere of\nthe ANBU would turn him more sullen.",
+      "es": "Sabía que el ambiente del ANBU\nlo volvería aún más taciturno.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 221,
+      "start": "00:15:05,285",
+      "end": "00:15:06,096",
+      "en": "Lord Third!",
+      "es": "¡Señor Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 222,
+      "start": "00:15:06,254",
+      "end": "00:15:08,757",
+      "en": "The ANBU isn't for someone\nlike Kakashi!",
+      "es": "¡El ANBU no es para alguien como Kakashi!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 223,
+      "start": "00:15:09,387",
+      "end": "00:15:12,304",
+      "en": "I know it isn't my place\nto say this, Lord Third!",
+      "es": "¡Sé que no me corresponde decirlo,\nseñor Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 224,
+      "start": "00:15:13,150",
+      "end": "00:15:14,044",
+      "en": "But...",
+      "es": "Pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 225,
+      "start": "00:15:14,443",
+      "end": "00:15:18,613",
+      "en": "We've lost too many of our friends...!",
+      "es": "¡Hemos perdido a demasiados amigos...!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 226,
+      "start": "00:15:19,787",
+      "end": "00:15:23,833",
+      "en": "Watching Kakashi...\nIt's as though he's in a hurry to die...",
+      "es": "Viendo a Kakashi...\nParece que tiene prisa por morir...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 227,
+      "start": "00:15:24,197",
+      "end": "00:15:28,952",
+      "en": "That's why... we came up with this idea\nto put him in charge of the Genin...",
+      "es": "Por eso se nos ocurrió\nponerlo al mando de los Genin...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 228,
+      "start": "00:15:29,863",
+      "end": "00:15:33,742",
+      "en": "If he has subordinates to look after,\nwe're sure he'll change...",
+      "es": "Si tiene alumnos de los que ocuparse,\nseguro que cambia...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 229,
+      "start": "00:15:34,481",
+      "end": "00:15:37,859",
+      "en": "Hmm... You think so too?",
+      "es": "Mmm... ¿Vosotros también lo pensáis?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 230,
+      "start": "00:15:38,680",
+      "end": "00:15:39,495",
+      "en": "So then...?!",
+      "es": "¡¿Entonces...?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 231,
+      "start": "00:15:42,057",
+      "end": "00:15:44,746",
+      "en": "Maybe we shouldn't have interfered...",
+      "es": "Quizá no debimos meternos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 232,
+      "start": "00:15:45,784",
+      "end": "00:15:48,806",
+      "en": "We each thought that rather\nthan being in the ANBU,",
+      "es": "Todos pensamos que le iría mejor",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 233,
+      "start": "00:15:49,250",
+      "end": "00:15:55,256",
+      "en": "being in charge of young future shinobi\nheld more promise for him, but...",
+      "es": "a cargo de unos futuros shinobi\nque en el ANBU, pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 234,
+      "start": "00:15:55,930",
+      "end": "00:15:56,706",
+      "en": "Lord Third!",
+      "es": "¡Señor Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 235,
+      "start": "00:15:56,935",
+      "end": "00:15:57,936",
+      "en": "Lord Third?",
+      "es": "¿Señor Hokage?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 236,
+      "start": "00:15:59,008",
+      "end": "00:16:00,009",
+      "en": "Lord Third?!",
+      "es": "¡¿Señor Hokage?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 237,
+      "start": "00:16:01,301",
+      "end": "00:16:04,179",
+      "en": "At ease, finish your tea.",
+      "es": "Tranquilos. Terminaos el té.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 238,
+      "start": "00:16:05,066",
+      "end": "00:16:07,199",
+      "en": "In fact, I'll have a cup too.",
+      "es": "De hecho, yo también me tomaré una taza.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 239,
+      "start": "00:16:14,065",
+      "end": "00:16:15,274",
+      "en": "I see...",
+      "es": "Ya veo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 240,
+      "start": "00:16:17,914",
+      "end": "00:16:19,253",
+      "en": "What's so funny?",
+      "es": "¿Qué tiene tanta gracia?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 241,
+      "start": "00:16:19,701",
+      "end": "00:16:22,194",
+      "en": "You always treat us like we're kids...",
+      "es": "Siempre nos tratas como si fuéramos críos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 242,
+      "start": "00:16:22,219",
+      "end": "00:16:22,786",
+      "en": "Asuma!",
+      "es": "¡Asuma!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 243,
+      "start": "00:16:23,352",
+      "end": "00:16:26,124",
+      "en": "Oh... Forgive me for laughing.",
+      "es": "Ah... Perdonad que me ría.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 244,
+      "start": "00:16:26,586",
+      "end": "00:16:30,304",
+      "en": "I must admit that I do treat you\nlike children.",
+      "es": "Reconozco que os trato como a niños.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 245,
+      "start": "00:16:39,737",
+      "end": "00:16:40,821",
+      "en": "<i>Minato-sensei...</i>",
+      "es": "<i>Minato-sensei...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 246,
+      "start": "00:16:41,607",
+      "end": "00:16:43,793",
+      "en": "<i>Is my way wrong...?</i>",
+      "es": "<i>¿Me estoy equivocando?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 247,
+      "start": "00:16:47,218",
+      "end": "00:16:49,303",
+      "en": "– Kakashi-sensei!\n– Kakashi-sensei!",
+      "es": "- ¡Kakashi-sensei!\n- ¡Kakashi-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 248,
+      "start": "00:16:49,629",
+      "end": "00:16:50,630",
+      "en": "Y-Yes?",
+      "es": "¿S-Sí?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 249,
+      "start": "00:16:50,963",
+      "end": "00:16:52,600",
+      "en": "– Good morning, sir!\n– Good morning, sir!",
+      "es": "- ¡Buenos días!\n- ¡Buenos días!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 250,
+      "start": "00:16:56,401",
+      "end": "00:16:57,444",
+      "en": "Kakashi-sensei!",
+      "es": "¡Kakashi-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 251,
+      "start": "00:16:57,858",
+      "end": "00:17:01,622",
+      "en": "We're in charge of\nacademy discipline now!",
+      "es": "¡Ahora nos encargamos\nde la disciplina en la Academia!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 252,
+      "start": "00:17:02,196",
+      "end": "00:17:04,907",
+      "en": "We realized everything starts\nwith a proper greeting!",
+      "es": "¡Nos hemos dado cuenta de que\ntodo empieza por saludar como es debido!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 253,
+      "start": "00:17:05,549",
+      "end": "00:17:08,213",
+      "en": "That greeting was spot on!",
+      "es": "¡Ese saludo ha sido impecable!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 254,
+      "start": "00:17:08,780",
+      "end": "00:17:10,823",
+      "en": "Keep it up!",
+      "es": "¡Seguid así!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 255,
+      "start": "00:17:11,156",
+      "end": "00:17:12,431",
+      "en": "– Yes!\n– Yes!",
+      "es": "- ¡Sí!\n- ¡Sí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 256,
+      "start": "00:17:12,574",
+      "end": "00:17:13,783",
+      "en": "Please excuse us!",
+      "es": "¡Con su permiso!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 257,
+      "start": "00:17:14,197",
+      "end": "00:17:15,323",
+      "en": "– Excuse us!\n– Excuse us!",
+      "es": "- ¡Con su permiso!\n- ¡Con su permiso!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 258,
+      "start": "00:17:15,902",
+      "end": "00:17:17,528",
+      "en": "– Excuse us!\n– Excuse us!",
+      "es": "- ¡Con su permiso!\n- ¡Con su permiso!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 259,
+      "start": "00:17:19,319",
+      "end": "00:17:23,407",
+      "en": "<i>Who cares about greetings?\nLet's get started.</i>",
+      "es": "<i>¿A quién le importan los saludos?\nVamos a empezar.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 260,
+      "start": "00:17:24,254",
+      "end": "00:17:25,797",
+      "en": "<i>Those guys, huh...</i>",
+      "es": "<i>Ah, aquellos chicos...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 261,
+      "start": "00:17:27,070",
+      "end": "00:17:28,415",
+      "en": "It's Kakashi-sensei!",
+      "es": "¡Es Kakashi-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 262,
+      "start": "00:17:30,850",
+      "end": "00:17:31,628",
+      "en": "It's you!",
+      "es": "¡Sois vosotros!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 263,
+      "start": "00:17:36,414",
+      "end": "00:17:38,082",
+      "en": "– Thank you very much!\n– Thank you very much!",
+      "es": "- ¡Muchas gracias!\n- ¡Muchas gracias!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 264,
+      "start": "00:17:38,178",
+      "end": "00:17:39,721",
+      "en": "Wh-What?!",
+      "es": "¡¿Q-Qué?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 265,
+      "start": "00:17:40,517",
+      "end": "00:17:44,523",
+      "en": "Thank you for failing\nus in that practice...",
+      "es": "Gracias a que nos suspendió\nen aquel ejercicio...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 266,
+      "start": "00:17:45,097",
+      "end": "00:17:46,785",
+      "en": "we were able to change!",
+      "es": "¡hemos podido cambiar!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 267,
+      "start": "00:17:47,728",
+      "end": "00:17:48,315",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 268,
+      "start": "00:17:48,771",
+      "end": "00:17:51,316",
+      "en": "We always depended\non our big brother...",
+      "es": "Siempre dependíamos\nde nuestro hermano mayor...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 269,
+      "start": "00:17:51,596",
+      "end": "00:17:53,751",
+      "en": "and never stood up for ourselves...",
+      "es": "y nunca decidíamos por nuestra cuenta...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 270,
+      "start": "00:17:54,367",
+      "end": "00:17:58,704",
+      "en": "Actually, that time, we wanted to\nshare our lunch with him!",
+      "es": "En realidad, aquel día queríamos\ncompartir la comida con él.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 271,
+      "start": "00:17:59,321",
+      "end": "00:18:03,056",
+      "en": "After the practice, we realized\nthat we should've spoken up",
+      "es": "Después del ejercicio nos dimos cuenta\nde que debimos hablar",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 272,
+      "start": "00:18:03,081",
+      "end": "00:18:05,024",
+      "en": "and told you how we felt. Right?",
+      "es": "y decirle cómo nos sentíamos. ¿Verdad?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 273,
+      "start": "00:18:05,287",
+      "end": "00:18:05,871",
+      "en": "Yeah...",
+      "es": "Sí...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 274,
+      "start": "00:18:06,364",
+      "end": "00:18:11,744",
+      "en": "I thought I was helping them,\nbut I was stifling them instead.",
+      "es": "Creía que los ayudaba,\npero no los dejaba crecer.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 275,
+      "start": "00:18:12,431",
+      "end": "00:18:14,267",
+      "en": "I learned a lesson too.",
+      "es": "Yo también aprendí la lección.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 276,
+      "start": "00:18:15,928",
+      "end": "00:18:16,971",
+      "en": "– And so...!\n– And so...!",
+      "es": "- ¡Y por eso...!\n- ¡Y por eso...!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 277,
+      "start": "00:18:17,355",
+      "end": "00:18:20,795",
+      "en": "– We're so grateful to you, Kakashi-sensei!\n– We're so grateful to you, Kakashi-sensei!",
+      "es": "- ¡Gracias, Kakashi-sensei!\n- ¡Gracias, Kakashi-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 278,
+      "start": "00:18:23,142",
+      "end": "00:18:25,769",
+      "en": "<i>Grateful... to me...?</i>",
+      "es": "<i>¿Agradecidos... conmigo...?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 279,
+      "start": "00:18:26,454",
+      "end": "00:18:29,258",
+      "en": "A teacher trains his students...",
+      "es": "Un maestro enseña a sus alumnos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 280,
+      "start": "00:18:29,578",
+      "end": "00:18:31,826",
+      "en": "and at the same time,\nlearns from them.",
+      "es": "y al mismo tiempo aprende de ellos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 281,
+      "start": "00:18:32,292",
+      "end": "00:18:36,795",
+      "en": "Only through mutual respect\nand growth...",
+      "es": "Solo si os respetáis\ny crecéis juntos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 282,
+      "start": "00:18:37,286",
+      "end": "00:18:40,144",
+      "en": "can you foster\na true teacher-pupil relationship.",
+      "es": "podréis forjar una relación de verdad\nentre maestro y alumno.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 283,
+      "start": "00:18:40,497",
+      "end": "00:18:46,002",
+      "en": "It is my hope that you will nurture\nsuch a relationship with your pupils.",
+      "es": "Espero que cultivéis esa relación\ncon vuestros alumnos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 284,
+      "start": "00:18:46,907",
+      "end": "00:18:50,327",
+      "en": "Of course, I wish it for Kakashi as well.",
+      "es": "Por supuesto, también se lo deseo a Kakashi.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 285,
+      "start": "00:18:51,189",
+      "end": "00:18:52,022",
+      "en": "Lord Third!",
+      "es": "¡Señor Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 286,
+      "start": "00:18:52,454",
+      "end": "00:18:53,830",
+      "en": "Is that...",
+      "es": "¿Eso es...?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 287,
+      "start": "00:18:54,752",
+      "end": "00:18:57,702",
+      "en": "Oh... it's still very secret.",
+      "es": "Ah... Todavía es un secreto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 288,
+      "start": "00:18:58,494",
+      "end": "00:19:01,263",
+      "en": "But this is the list of\nacademy graduates",
+      "es": "Pero esta es la lista de los graduados\nde la Academia",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 289,
+      "start": "00:19:01,288",
+      "end": "00:19:03,134",
+      "en": "who will be under Kakashi's tutelage.",
+      "es": "que estarán a cargo de Kakashi.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 290,
+      "start": "00:19:03,769",
+      "end": "00:19:06,715",
+      "en": "I'm sure it's a group of\nhighly individualistic kids.",
+      "es": "Seguro que son chicos\ncon muchísima personalidad.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 291,
+      "start": "00:19:13,327",
+      "end": "00:19:17,140",
+      "en": "Regarding the next group of Genin\nthat you'll be in charge of...",
+      "es": "Sobre el próximo grupo de Genin\nque vas a dirigir...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 292,
+      "start": "00:19:17,235",
+      "end": "00:19:18,695",
+      "en": "Me? Again?",
+      "es": "¿Yo? ¿Otra vez?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 293,
+      "start": "00:19:19,053",
+      "end": "00:19:21,055",
+      "en": "Now don't look so upset.",
+      "es": "Venga, no pongas esa cara.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 294,
+      "start": "00:19:21,796",
+      "end": "00:19:23,547",
+      "en": "Guy has already formed his squad",
+      "es": "Guy ya ha formado su equipo",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 295,
+      "start": "00:19:23,572",
+      "end": "00:19:25,907",
+      "en": "and has gone out on missions\nwith them.",
+      "es": "y ha salido de misión con ellos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 296,
+      "start": "00:19:26,271",
+      "end": "00:19:29,608",
+      "en": "Aren't you eager to set out with\nyour own apprentices?",
+      "es": "¿No tienes ganas de salir\ncon tus propios alumnos?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 297,
+      "start": "00:19:30,428",
+      "end": "00:19:31,248",
+      "en": "Well...",
+      "es": "Bueno...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 298,
+      "start": "00:19:31,855",
+      "end": "00:19:37,778",
+      "en": "I'm sure this new batch of Genin\nwill hold your interest.",
+      "es": "Seguro que estos Genin\nte resultan interesantes.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 299,
+      "start": "00:19:42,413",
+      "end": "00:19:43,229",
+      "en": "Where are we?",
+      "es": "¿Dónde estamos?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 300,
+      "start": "00:19:44,358",
+      "end": "00:19:46,235",
+      "en": "This is Naruto Uzumaki's house.",
+      "es": "Esta es la casa de Naruto Uzumaki.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 301,
+      "start": "00:19:47,402",
+      "end": "00:19:48,904",
+      "en": "Lord Fourth's orphan.",
+      "es": "El huérfano del Cuarto Hokage.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 302,
+      "start": "00:19:50,405",
+      "end": "00:19:51,698",
+      "en": "So that child is a Genin.",
+      "es": "Así que ese niño es Genin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 303,
+      "start": "00:19:53,713",
+      "end": "00:19:56,007",
+      "en": "Are you a little interested now?",
+      "es": "¿Te interesa un poco más ahora?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 304,
+      "start": "00:19:59,050",
+      "end": "00:20:00,844",
+      "en": "So this is where Naruto lives.",
+      "es": "Así que aquí vive Naruto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 305,
+      "start": "00:20:01,970",
+      "end": "00:20:02,971",
+      "en": "Yes.",
+      "es": "Sí.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 306,
+      "start": "00:20:09,424",
+      "end": "00:20:13,387",
+      "en": "<i>This milk is way past\nits expiration date.</i>",
+      "es": "<i>Esta leche está caducadísima.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 307,
+      "start": "00:20:17,557",
+      "end": "00:20:21,103",
+      "en": "<i>Minato-sensei was so meticulous.\nI can't believe this is his son.</i>",
+      "es": "<i>Minato-sensei era tan meticuloso...\nNo me creo que este sea su hijo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 308,
+      "start": "00:20:21,971",
+      "end": "00:20:23,824",
+      "en": "He's a bit of a fool,",
+      "es": "Es un poco bobo,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 309,
+      "start": "00:20:23,962",
+      "end": "00:20:26,339",
+      "en": "but it would be best if\nyou looked after him.",
+      "es": "pero será mejor que cuides de él.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 310,
+      "start": "00:20:26,540",
+      "end": "00:20:28,334",
+      "en": "You have good instincts.",
+      "es": "Tienes buen instinto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 311,
+      "start": "00:20:29,679",
+      "end": "00:20:34,601",
+      "en": "That Uchiha boy, Sasuke, is\nalso on your squad.",
+      "es": "Ese chico del clan Uchiha, Sasuke,\ntambién está en tu equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 312,
+      "start": "00:20:36,807",
+      "end": "00:20:38,141",
+      "en": "I wish you the best of luck.",
+      "es": "Te deseo mucha suerte.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 313,
+      "start": "00:20:39,588",
+      "end": "00:20:40,301",
+      "en": "Understood.",
+      "es": "Entendido.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 314,
+      "start": "00:20:41,475",
+      "end": "00:20:44,145",
+      "en": "<i>What have I gotten myself into?</i>",
+      "es": "<i>¿En qué me he metido?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 315,
+      "start": "00:20:48,255",
+      "end": "00:20:49,812",
+      "en": "Next up is a kunoichi...",
+      "es": "La siguiente es una kunoichi...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 316,
+      "start": "00:20:57,456",
+      "end": "00:21:00,834",
+      "en": "Welcome, Lord Third!\nAnd Kakashi-sensei as well!",
+      "es": "¡Bienvenidos, señor Hokage\ny Kakashi-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 317,
+      "start": "00:21:00,899",
+      "end": "00:21:03,137",
+      "en": "Our Sakura, will be under\nyour supervision!",
+      "es": "¡Nuestra Sakura va a estar\nbajo su tutela!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 318,
+      "start": "00:21:03,488",
+      "end": "00:21:05,156",
+      "en": "Come in and have some tea!",
+      "es": "¡Pasen a tomar el té!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 319,
+      "start": "00:21:05,181",
+      "end": "00:21:07,016",
+      "en": "I'll hurry and get it ready-tea!",
+      "es": "¡Lo preparo en un instan-té!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 320,
+      "start": "00:21:09,481",
+      "end": "00:21:10,815",
+      "en": "I couldn't resist saying that!",
+      "es": "¡No he podido resistirme!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 321,
+      "start": "00:21:10,840",
+      "end": "00:21:14,044",
+      "en": "Oh, stop! You're so silly!",
+      "es": "¡Anda, calla! ¡Qué tonto eres!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 322,
+      "start": "00:21:18,265",
+      "end": "00:21:21,018",
+      "en": "I'm here unofficially.",
+      "es": "He venido de manera extraoficial.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 323,
+      "start": "00:21:21,425",
+      "end": "00:21:24,224",
+      "en": "So if I accept an invitation for tea\nat a student's home,",
+      "es": "Si acepto tomar el té\nen casa de una alumna,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 324,
+      "start": "00:21:24,249",
+      "end": "00:21:27,961",
+      "en": "other parents might frown upon it.",
+      "es": "a otros padres podría sentarles mal.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 325,
+      "start": "00:21:28,103",
+      "end": "00:21:30,397",
+      "en": "Oh, please don't be so formal.",
+      "es": "Por favor, no hace falta\ntanta formalidad.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 326,
+      "start": "00:21:30,422",
+      "end": "00:21:31,586",
+      "en": "Yes! Thanks to you,",
+      "es": "¡Eso es! Gracias a usted,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 327,
+      "start": "00:21:31,611",
+      "end": "00:21:34,801",
+      "en": "we live in peace and have nothing\nto worry about, Lord Hokage!",
+      "es": "vivimos en paz y no tenemos\nde qué preocuparnos, señor Hokage.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 328,
+      "start": "00:21:35,114",
+      "end": "00:21:37,671",
+      "en": "No one would dare complain.",
+      "es": "Nadie se atrevería a quejarse.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 329,
+      "start": "00:21:37,999",
+      "end": "00:21:39,405",
+      "en": "Please, you too, Kakashi-sensei!",
+      "es": "¡Usted también, Kakashi-sensei, por favor!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 330,
+      "start": "00:21:39,971",
+      "end": "00:21:43,368",
+      "en": "After all, you're going to be\nour daughter's sensei.",
+      "es": "Al fin y al cabo,\nva a ser el sensei de nuestra hija.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 331,
+      "start": "00:21:43,643",
+      "end": "00:21:45,395",
+      "en": "So please come in!",
+      "es": "¡Así que pasen, por favor!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 332,
+      "start": "00:21:45,668",
+      "end": "00:21:47,795",
+      "en": "<i>This is really not looking good...</i>",
+      "es": "<i>Esto no pinta nada bien...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 333,
+      "start": "00:21:53,362",
+      "end": "00:21:56,235",
+      "en": "The last one is... Sasuke Uchiha's house.",
+      "es": "Y la última... La casa de Sasuke Uchiha.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 334,
+      "start": "00:22:02,232",
+      "end": "00:22:06,486",
+      "en": "At one time, the Uchiha lived in\na special autonomous district.",
+      "es": "En su día, los Uchiha vivían\nen un distrito autónomo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 335,
+      "start": "00:22:06,771",
+      "end": "00:22:08,424",
+      "en": "Now, only Sasuke remains...",
+      "es": "Ahora solo queda Sasuke...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 336,
+      "start": "00:22:13,068",
+      "end": "00:22:17,466",
+      "en": "Sasuke's father Fugaku Uchiha\nwas very strict.",
+      "es": "Su padre, Fugaku Uchiha,\nera muy estricto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 337,
+      "start": "00:22:17,819",
+      "end": "00:22:19,801",
+      "en": "Seems the boy is very disciplined.",
+      "es": "Parece que el chico es muy disciplinado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 338,
+      "start": "00:22:24,288",
+      "end": "00:22:27,299",
+      "en": "His older brother Itachi was\nvery meticulous as well.",
+      "es": "Su hermano mayor, Itachi,\ntambién era muy meticuloso.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 339,
+      "start": "00:22:27,896",
+      "end": "00:22:29,523",
+      "en": "Yes, I remember.",
+      "es": "Sí, me acuerdo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 340,
+      "start": "00:22:29,701",
+      "end": "00:22:32,495",
+      "en": "I assigned him under you.",
+      "es": "Lo puse a tus órdenes.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 341,
+      "start": "00:22:33,293",
+      "end": "00:22:35,159",
+      "en": "Look after the younger one as well",
+      "es": "Cuida también del pequeño.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 342,
+      "start": "00:22:35,625",
+      "end": "00:22:39,205",
+      "en": "I'm asking in place of\ntheir father, Fugaku.",
+      "es": "Te lo pido en nombre de su padre, Fugaku.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 343,
+      "start": "00:22:39,658",
+      "end": "00:22:43,203",
+      "en": "I didn't have to teach Itachi a thing.",
+      "es": "No tuve que enseñarle nada a Itachi.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 344,
+      "start": "00:22:43,917",
+      "end": "00:22:47,379",
+      "en": "His Sharingan was far\nmore effective than mine.",
+      "es": "Su Sharingan funcionaba mucho mejor\nque el mío.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 345,
+      "start": "00:22:49,555",
+      "end": "00:22:53,997",
+      "en": "Regardless, you are the only\nLeaf shinobi who possesses a Sharingan.",
+      "es": "En cualquier caso, eres el único shinobi\nde la Hoja que posee un Sharingan.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 346,
+      "start": "00:22:54,530",
+      "end": "00:22:58,284",
+      "en": "We don't know yet if Sasuke\nwill be able to activate his...",
+      "es": "Aún no sabemos si Sasuke\npodrá despertar el suyo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 347,
+      "start": "00:22:58,683",
+      "end": "00:23:01,689",
+      "en": "but if he does,\nyou must be there for him.",
+      "es": "pero si lo consigue,\ntendrás que estar ahí para él.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 348,
+      "start": "00:23:02,187",
+      "end": "00:23:02,808",
+      "en": "Yes...",
+      "es": "Sí...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 349,
+      "start": "00:23:09,735",
+      "end": "00:23:11,246",
+      "en": "<i>Obito, you—!</i>",
+      "es": "<i>¡Obito, tú...!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 350,
+      "start": "00:23:20,715",
+      "end": "00:23:21,716",
+      "en": "<i>This is where...</i>",
+      "es": "<i>Aquí es donde...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 351,
+      "start": "00:23:22,630",
+      "end": "00:23:24,424",
+      "en": "<i>I'll protect my friends!</i>",
+      "es": "<i>¡Protegeré a mis amigos!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 352,
+      "start": "00:23:26,485",
+      "end": "00:23:27,486",
+      "en": "<i>Obito...</i>",
+      "es": "<i>Obito...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 353,
+      "start": "00:23:34,707",
+      "end": "00:23:35,958",
+      "en": "<i>Kakashi...</i>",
+      "es": "<i>Kakashi...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 354,
+      "start": "00:23:53,857",
+      "end": "00:23:54,899",
+      "en": "<i>Rin...</i>",
+      "es": "<i>Rin...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 355,
+      "start": "00:23:57,713",
+      "end": "00:24:00,299",
+      "en": "The shadow of tragedy\ntrails this eye.",
+      "es": "La sombra de la tragedia\npersigue a este ojo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 356,
+      "start": "00:24:02,818",
+      "end": "00:24:06,613",
+      "en": "It might be best not to activate\nthe Sharingan at all.",
+      "es": "Quizá sea mejor\nno despertar el Sharingan.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 357,
+      "start": "00:24:07,584",
+      "end": "00:24:08,585",
+      "en": "But...",
+      "es": "Pero...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 358,
+      "start": "00:24:10,587",
+      "end": "00:24:13,548",
+      "en": "But for better or for worse,",
+      "es": "Pero, para bien o para mal,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 359,
+      "start": "00:24:14,425",
+      "end": "00:24:17,514",
+      "en": "this eye is tied to my feelings\nfor my comrades.",
+      "es": "este ojo está ligado a lo que siento\npor mis compañeros.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 360,
+      "start": "00:24:18,220",
+      "end": "00:24:19,595",
+      "en": "If one thinks that there is a downside",
+      "es": "Si uno cree que sentir algo así\ntiene su lado malo,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 361,
+      "start": "00:24:19,620",
+      "end": "00:24:22,118",
+      "en": "to having these kinds of feelings...\nthat it attracts tragedy...",
+      "es": "que atrae la tragedia...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 362,
+      "start": "00:24:22,687",
+      "end": "00:24:25,455",
+      "en": "then I must see to it that\nthey treasure their comrades,",
+      "es": "tendré que asegurarme de que\nvaloren a sus compañeros",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 363,
+      "start": "00:24:25,480",
+      "end": "00:24:27,774",
+      "en": "in order to prevent that\nfrom happening.",
+      "es": "para evitar que eso ocurra.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 364,
+      "start": "00:24:31,149",
+      "end": "00:24:35,319",
+      "en": "It seems your judging criteria\nremains unchanged this year.",
+      "es": "Parece que este año\nsigues juzgándolos con el mismo criterio.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 365,
+      "start": "00:24:39,413",
+      "end": "00:24:40,186",
+      "en": "<i>Still...</i>",
+      "es": "<i>Aun así...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 366,
+      "start": "00:24:40,516",
+      "end": "00:24:42,935",
+      "en": "<i>This room is quite a contrast\nfrom Naruto's.</i>",
+      "es": "<i>Qué distinta es esta habitación\nde la de Naruto.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 367,
+      "start": "00:24:46,431",
+      "end": "00:24:47,849",
+      "en": "We've been waiting for you.",
+      "es": "Te estábamos esperando.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 368,
+      "start": "00:24:48,022",
+      "end": "00:24:51,442",
+      "en": "It should not have taken you this long\nto designate team leaders.",
+      "es": "No deberías haber tardado tanto\nen asignar los jefes de equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 369,
+      "start": "00:24:55,774",
+      "end": "00:24:59,527",
+      "en": "I was showing Naruto's apartment\nto Kakashi.",
+      "es": "Estaba enseñándole a Kakashi\nel piso de Naruto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 370,
+      "start": "00:25:00,347",
+      "end": "00:25:01,473",
+      "en": "About that...",
+      "es": "Sobre eso...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 371,
+      "start": "00:25:01,879",
+      "end": "00:25:05,341",
+      "en": "Naruto Uzumaki and Sasuke Uchiha\nare on the same team?!",
+      "es": "¡¿Naruto Uzumaki y Sasuke Uchiha\nvan en el mismo equipo?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 372,
+      "start": "00:25:05,449",
+      "end": "00:25:08,618",
+      "en": "Furthermore, I hear that you've placed\nKakashi Hatake in charge of them.",
+      "es": "Y encima he oído que has puesto\na Kakashi Hatake al mando.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 373,
+      "start": "00:25:09,312",
+      "end": "00:25:11,998",
+      "en": "Yes. I think he's right for the job.",
+      "es": "Sí. Creo que es el adecuado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 374,
+      "start": "00:25:12,238",
+      "end": "00:25:14,881",
+      "en": "It doesn't matter if\nhe's right for the job!",
+      "es": "¡Da igual que sea el adecuado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 375,
+      "start": "00:25:15,429",
+      "end": "00:25:16,878",
+      "en": "What do you plan to do if\nNaruto is on a mission",
+      "es": "¿Qué piensas hacer si Naruto\nestá en una misión",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 376,
+      "start": "00:25:17,159",
+      "end": "00:25:21,956",
+      "en": "and that thing inside of him goes wild?",
+      "es": "y lo que lleva dentro se descontrola?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 377,
+      "start": "00:25:22,468",
+      "end": "00:25:23,969",
+      "en": "That's not all.",
+      "es": "Y hay más.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 378,
+      "start": "00:25:24,553",
+      "end": "00:25:27,273",
+      "en": "There is the danger that he might\nbe the target of outsiders as well.",
+      "es": "También existe el riesgo\nde que gente de fuera vaya a por él.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 379,
+      "start": "00:25:28,040",
+      "end": "00:25:31,669",
+      "en": "Shouldn't we confine Naruto\nwithin the village?",
+      "es": "¿No deberíamos confinar a Naruto\ndentro de la villa?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 380,
+      "start": "00:25:32,476",
+      "end": "00:25:35,885",
+      "en": "Furthermore, you teamed Naruto up\nwith Sasuke.",
+      "es": "Y, además, has puesto a Naruto\ncon Sasuke.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 381,
+      "start": "00:25:42,291",
+      "end": "00:25:46,654",
+      "en": "<i>Are you plotting to give the Uchiha\ncontrol over the Nine-Tails?</i>",
+      "es": "<i>¿Pretendes dar a los Uchiha\nel control del Kyubi?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 382,
+      "start": "00:25:47,724",
+      "end": "00:25:50,101",
+      "en": "<i>Good idea, Hiruzen.</i>",
+      "es": "<i>Buena idea, Hiruzen.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 383,
+      "start": "00:25:52,764",
+      "end": "00:25:58,243",
+      "en": "Next is Team 7. Sakura Haruno.\nNaruto Uzumaki!",
+      "es": "Ahora, el Equipo 7.\nSakura Haruno. ¡Naruto Uzumaki!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 384,
+      "start": "00:25:58,509",
+      "end": "00:25:59,738",
+      "en": "All right!",
+      "es": "¡Bien!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 385,
+      "start": "00:26:00,434",
+      "end": "00:26:01,810",
+      "en": "And Sasuke Uchiha.",
+      "es": "Y Sasuke Uchiha.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 386,
+      "start": "00:26:02,121",
+      "end": "00:26:03,563",
+      "en": "Cha!",
+      "es": "¡Mierda!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 387,
+      "start": "00:26:04,008",
+      "end": "00:26:05,260",
+      "en": "Iruka-sensei!",
+      "es": "¡Iruka-sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 388,
+      "start": "00:26:05,568",
+      "end": "00:26:10,225",
+      "en": "I'm totally brilliant! So why am I\non the same team as him?!",
+      "es": "¡Yo soy un genio!\n¡¿Por qué me toca con ese?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 389,
+      "start": "00:26:10,801",
+      "end": "00:26:15,192",
+      "en": "Sasuke graduated with\nthe best scores of all 27 graduates.",
+      "es": "Sasuke se graduó con las mejores\nnotas de los 27 alumnos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 390,
+      "start": "00:26:15,880",
+      "end": "00:26:18,007",
+      "en": "Naruto, you were the worst!",
+      "es": "¡Naruto, tú quedaste el último!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 391,
+      "start": "00:26:18,460",
+      "end": "00:26:23,089",
+      "en": "This is to balance out the strengths\nof the teams.",
+      "es": "Es para equilibrar la fuerza\nde los equipos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 392,
+      "start": "00:26:27,642",
+      "end": "00:26:31,813",
+      "en": "Try not to get in the way, loser!",
+      "es": "Procura no estorbar, pringado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 393,
+      "start": "00:26:33,038",
+      "end": "00:26:34,664",
+      "en": "What was that?!",
+      "es": "¡¿Qué has dicho?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 394,
+      "start": "00:26:34,761",
+      "end": "00:26:36,430",
+      "en": "Hey, Naruto!",
+      "es": "¡Eh, Naruto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 395,
+      "start": "00:26:36,927",
+      "end": "00:26:38,429",
+      "en": "Cut it out!",
+      "es": "¡Ya basta!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 396,
+      "start": "00:26:39,549",
+      "end": "00:26:43,563",
+      "en": "Ouch! Ow ow ow!\nOuch, stop Sakura, stop!",
+      "es": "¡Ay! ¡Ay, ay, ay!\n¡Para, Sakura, para!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 397,
+      "start": "00:27:16,586",
+      "end": "00:27:18,922",
+      "en": "<i>So that one was Naruto.</i>",
+      "es": "<i>Así que aquel era Naruto.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 398,
+      "start": "00:27:21,794",
+      "end": "00:27:25,798",
+      "en": "Sakura, there's something\nI want to ask you.",
+      "es": "Sakura, quiero preguntarte una cosa.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 399,
+      "start": "00:27:26,140",
+      "end": "00:27:26,716",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 400,
+      "start": "00:27:26,982",
+      "end": "00:27:30,319",
+      "en": "Oh! Well... What do you think of Naruto?",
+      "es": "Ah, bueno... ¿Qué piensas de Naruto?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 401,
+      "start": "00:27:30,703",
+      "end": "00:27:31,704",
+      "en": "Naruto?",
+      "es": "¿Naruto?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 402,
+      "start": "00:27:34,430",
+      "end": "00:27:37,339",
+      "en": "He's always interfering with my love life.",
+      "es": "Siempre se mete en mi vida amorosa.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 403,
+      "start": "00:27:38,503",
+      "end": "00:27:41,006",
+      "en": "He enjoys making me suffer.",
+      "es": "Disfruta haciéndome sufrir.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 404,
+      "start": "00:27:42,465",
+      "end": "00:27:45,510",
+      "en": "Naruto doesn't understand\nanything about me.",
+      "es": "Naruto no entiende nada de mí.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 405,
+      "start": "00:27:45,926",
+      "end": "00:27:46,969",
+      "en": "He's just annoying.",
+      "es": "Es un pesado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 406,
+      "start": "00:27:49,730",
+      "end": "00:27:54,234",
+      "en": "I just... want you to accept me.",
+      "es": "Yo solo... quiero que me aceptes.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 407,
+      "start": "00:27:55,379",
+      "end": "00:27:57,047",
+      "en": "I'm desperate.",
+      "es": "Me muero de ganas.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 408,
+      "start": "00:27:58,148",
+      "end": "00:28:01,146",
+      "en": "I'd do anything for you to accept me.",
+      "es": "Haría lo que fuera para que me aceptaras.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 409,
+      "start": "00:28:02,394",
+      "end": "00:28:04,354",
+      "en": "That's because I love you, Sasuke.",
+      "es": "Es porque te quiero, Sasuke.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 410,
+      "start": "00:28:06,146",
+      "end": "00:28:08,960",
+      "en": "<i>S-Sakura... I...</i>",
+      "es": "<i>S-Sakura... Yo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 411,
+      "start": "00:28:20,292",
+      "end": "00:28:21,252",
+      "en": "Sasuke?",
+      "es": "¿Sasuke?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 412,
+      "start": "00:28:21,682",
+      "end": "00:28:23,475",
+      "en": "I-I'll be right back.",
+      "es": "A-Ahora mismo vuelvo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 413,
+      "start": "00:28:25,799",
+      "end": "00:28:27,384",
+      "en": "<i>That look on his face...</i>",
+      "es": "<i>Esa cara...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 414,
+      "start": "00:28:29,706",
+      "end": "00:28:31,625",
+      "en": "<i>I'll bet he drank it.</i>",
+      "es": "<i>Seguro que se la ha bebido.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 415,
+      "start": "00:28:34,813",
+      "end": "00:28:36,549",
+      "en": "<i>I won't be able to make it!</i>",
+      "es": "<i>¡No voy a llegar!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 416,
+      "start": "00:28:39,541",
+      "end": "00:28:40,876",
+      "en": "That was close.",
+      "es": "Por poco.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 417,
+      "start": "00:28:41,333",
+      "end": "00:28:42,012",
+      "en": "Oh!",
+      "es": "¡Ah!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 418,
+      "start": "00:28:42,548",
+      "end": "00:28:46,635",
+      "en": "Honestly! You're so shy, Sasuke.",
+      "es": "¡De verdad! ¡Qué tímido eres, Sasuke!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 419,
+      "start": "00:28:47,270",
+      "end": "00:28:51,357",
+      "en": "Are you ready now? I'm all ready!",
+      "es": "¿Ya estás listo? ¡Yo estoy lista!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 420,
+      "start": "00:28:52,360",
+      "end": "00:28:55,906",
+      "en": "It's almost time.\nWhere is Naruto?",
+      "es": "Ya casi es la hora.\n¿Dónde está Naruto?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 421,
+      "start": "00:28:56,738",
+      "end": "00:28:59,532",
+      "en": "Oh there you go again,\nchanging the subject like that.",
+      "es": "Ya estás cambiando de tema otra vez.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 422,
+      "start": "00:28:59,949",
+      "end": "00:29:01,992",
+      "en": "Never mind Naruto!",
+      "es": "¡Olvídate de Naruto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 423,
+      "start": "00:29:02,368",
+      "end": "00:29:04,871",
+      "en": "He's always picking fights with you!",
+      "es": "¡No hace más que buscarte pelea!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 424,
+      "start": "00:29:05,330",
+      "end": "00:29:08,708",
+      "en": "It's probably because\nhe's never been raised properly!",
+      "es": "¡Seguro que es porque\nno le han educado como es debido!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 425,
+      "start": "00:29:09,688",
+      "end": "00:29:12,482",
+      "en": "He doesn't have any parents, you know!",
+      "es": "¡No tiene padres, sabes!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 426,
+      "start": "00:29:13,095",
+      "end": "00:29:15,972",
+      "en": "That's why he always gets\nto do whatever he wants!",
+      "es": "¡Por eso siempre se sale con la suya!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 427,
+      "start": "00:29:16,502",
+      "end": "00:29:19,922",
+      "en": "If I tried to do that,\nmy parents would get mad at me!",
+      "es": "¡Si yo hiciera eso,\nmis padres se enfadarían conmigo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 428,
+      "start": "00:29:20,823",
+      "end": "00:29:25,828",
+      "en": "He's lucky to be alone.\nNo parents to pester him.",
+      "es": "Tiene suerte de estar solo.\nNo tiene padres que le den la lata.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 429,
+      "start": "00:29:26,071",
+      "end": "00:29:28,663",
+      "en": "That's why he gets to be\nas selfish as he is.",
+      "es": "Por eso puede ser tan egoísta.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 430,
+      "start": "00:29:29,864",
+      "end": "00:29:30,800",
+      "en": "Loneliness...",
+      "es": "La soledad...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 431,
+      "start": "00:29:31,036",
+      "end": "00:29:31,706",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 432,
+      "start": "00:29:32,152",
+      "end": "00:29:35,039",
+      "en": "It's far worse than feeling sad\nbecause your parents scolded you!",
+      "es": "¡Es mucho peor que ponerse triste\nporque tus padres te hayan regañado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 433,
+      "start": "00:29:37,700",
+      "end": "00:29:40,874",
+      "en": "Wh-What's wrong?\nWhat's this about?",
+      "es": "¿Q-Qué pasa? ¿A qué viene eso?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 434,
+      "start": "00:29:43,019",
+      "end": "00:29:45,107",
+      "en": "You're annoying.",
+      "es": "Eres una pesada.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 435,
+      "start": "00:29:56,589",
+      "end": "00:29:57,674",
+      "en": "Hey!",
+      "es": "¡Eh!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 436,
+      "start": "00:29:59,148",
+      "end": "00:30:00,695",
+      "en": "Why are you here?!",
+      "es": "¡¿Por qué estás aquí?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 437,
+      "start": "00:30:01,135",
+      "end": "00:30:04,097",
+      "en": "We ninja have something called\nan Escape Jutsu.",
+      "es": "Los ninjas tenemos una cosa\nque se llama Técnica del Escapismo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 438,
+      "start": "00:30:04,820",
+      "end": "00:30:06,864",
+      "en": "Remember that, loser.",
+      "es": "Acuérdate, pringado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 439,
+      "start": "00:30:07,084",
+      "end": "00:30:09,920",
+      "en": "Why... you...",
+      "es": "Pero tú...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 440,
+      "start": "00:30:24,995",
+      "end": "00:30:25,996",
+      "en": "<i>Sakura?</i>",
+      "es": "<i>¿Sakura?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 441,
+      "start": "00:30:27,155",
+      "end": "00:30:29,991",
+      "en": "<i>Sasuke's words seem to have\nhurt her pretty badly.</i>",
+      "es": "<i>Parece que las palabras de Sasuke\nle han hecho mucho daño.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 442,
+      "start": "00:30:31,993",
+      "end": "00:30:34,704",
+      "en": "<i>I wonder if this is what Naruto felt like.</i>",
+      "es": "<i>Me pregunto si Naruto se sintió igual.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 443,
+      "start": "00:30:36,348",
+      "end": "00:30:39,315",
+      "en": "<i>Sakura's really depressed.</i>",
+      "es": "<i>Sakura está muy triste.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 444,
+      "start": "00:30:41,426",
+      "end": "00:30:42,916",
+      "en": "<i>Sasuke!</i>",
+      "es": "<i>¡Sasuke!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 445,
+      "start": "00:30:45,512",
+      "end": "00:30:48,098",
+      "en": "<i>Naruto... He doesn't understand at all.</i>",
+      "es": "<i>Naruto... No se entera de nada.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 446,
+      "start": "00:30:49,127",
+      "end": "00:30:51,698",
+      "en": "Hey, Sasuke!",
+      "es": "¡Eh, Sasuke!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 447,
+      "start": "00:30:59,402",
+      "end": "00:31:02,488",
+      "en": "You said something mean\nto Sakura, didn't you?!",
+      "es": "Le has dicho algo cruel a Sakura, ¿verdad?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 448,
+      "start": "00:31:04,465",
+      "end": "00:31:05,336",
+      "en": "Not really.",
+      "es": "No especialmente.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 449,
+      "start": "00:31:05,530",
+      "end": "00:31:09,868",
+      "en": "Liar! If you didn't, there's no way\nthat she'd get that depressed!",
+      "es": "¡Mentira! ¡Si no,\nno estaría tan triste!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 450,
+      "start": "00:31:12,498",
+      "end": "00:31:18,713",
+      "en": "I hate to admit it, but Sakura's desperate\nto be accepted by you!",
+      "es": "Me fastidia admitirlo,\n¡pero Sakura se muere por que la aceptes!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 451,
+      "start": "00:31:20,601",
+      "end": "00:31:21,602",
+      "en": "Like I'd care.",
+      "es": "Como si me importara.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 452,
+      "start": "00:31:21,949",
+      "end": "00:31:24,702",
+      "en": "Wh-What?!",
+      "es": "¡¿Q-Qué?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 453,
+      "start": "00:31:26,115",
+      "end": "00:31:27,803",
+      "en": "Bastard!",
+      "es": "¡Cabrón!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 454,
+      "start": "00:31:30,810",
+      "end": "00:31:33,279",
+      "en": "<i>Oh, my... There they go.</i>",
+      "es": "<i>Madre mía... Ya están otra vez.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 455,
+      "start": "00:31:34,195",
+      "end": "00:31:35,280",
+      "en": "What are you doing?",
+      "es": "¿Qué haces?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 456,
+      "start": "00:31:37,579",
+      "end": "00:31:41,524",
+      "en": "I'm going to hit you\nfor Sakura's sake.",
+      "es": "Voy a pegarte por Sakura.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 457,
+      "start": "00:31:42,193",
+      "end": "00:31:43,652",
+      "en": "<i>Shadow Clone Jutsu!</i>",
+      "es": "<i>¡Técnica de Clones de Sombra!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 458,
+      "start": "00:31:56,803",
+      "end": "00:31:59,014",
+      "en": "What's wrong?\nAren't you going to come at me?",
+      "es": "¿Qué pasa? ¿No vas a atacarme?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 459,
+      "start": "00:32:02,204",
+      "end": "00:32:04,467",
+      "en": "What?! Shoot! Let go!",
+      "es": "¡¿Qué?! ¡Mierda! ¡Suéltame!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 460,
+      "start": "00:32:04,624",
+      "end": "00:32:07,222",
+      "en": "All right! You fell for it!",
+      "es": "¡Bien! ¡Has caído!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 461,
+      "start": "00:32:07,802",
+      "end": "00:32:09,363",
+      "en": "Take this!",
+      "es": "¡Toma!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 462,
+      "start": "00:32:09,388",
+      "end": "00:32:10,395",
+      "en": "You've got the wrong one!",
+      "es": "¡Te has equivocado de Naruto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 463,
+      "start": "00:32:15,815",
+      "end": "00:32:17,855",
+      "en": "Hey, don't you think that was\na little too much?",
+      "es": "Eh, ¿no crees que te has pasado un poco?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 464,
+      "start": "00:32:19,298",
+      "end": "00:32:20,917",
+      "en": "I got careless.",
+      "es": "Me he descuidado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 465,
+      "start": "00:32:20,962",
+      "end": "00:32:23,172",
+      "en": "Wait a minute,\nhow did you get there?!",
+      "es": "Un momento, ¿cómo has llegado ahí?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 466,
+      "start": "00:32:24,431",
+      "end": "00:32:25,363",
+      "en": "Hey! Get back here!",
+      "es": "¡Eh! ¡Vuelve aquí!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 467,
+      "start": "00:32:27,508",
+      "end": "00:32:29,208",
+      "en": "You're annoying too.",
+      "es": "Tú también eres un pesado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 468,
+      "start": "00:32:40,796",
+      "end": "00:32:44,633",
+      "en": "<i>Damn it... I've got to do something\nabout Sasuke's quick movements.</i>",
+      "es": "<i>Mierda... Tengo que hacer algo\ncon lo rápido que se mueve Sasuke.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 469,
+      "start": "00:32:44,970",
+      "end": "00:32:47,723",
+      "en": "<i>In that case,\nI'll use my trump card!</i>",
+      "es": "<i>¡En ese caso,\nusaré mi as en la manga!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 470,
+      "start": "00:32:50,903",
+      "end": "00:32:52,960",
+      "en": "<i>That sign...\nAnother Shadow Clone Jutsu?</i>",
+      "es": "<i>Ese sello...\n¿Otra Técnica de Clones de Sombra?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 471,
+      "start": "00:32:54,139",
+      "end": "00:32:55,724",
+      "en": "<i>Sexy Jutsu!</i>",
+      "es": "<i>¡Jutsu Sexy!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 472,
+      "start": "00:32:59,584",
+      "end": "00:33:01,301",
+      "en": "Sasuke!",
+      "es": "¡Sasuke!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 473,
+      "start": "00:33:04,239",
+      "end": "00:33:07,447",
+      "en": "<i>Sasuke is so shocked he's speechless!</i>",
+      "es": "<i>¡Sasuke se ha quedado de piedra!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 474,
+      "start": "00:33:07,767",
+      "end": "00:33:09,400",
+      "en": "I've got you!",
+      "es": "¡Te tengo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 475,
+      "start": "00:33:11,402",
+      "end": "00:33:12,987",
+      "en": "That hurts!",
+      "es": "¡Qué daño!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 476,
+      "start": "00:33:14,515",
+      "end": "00:33:18,728",
+      "en": "Ow ow ow... ow!",
+      "es": "¡Ay, ay, ay... Ay!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 477,
+      "start": "00:33:19,552",
+      "end": "00:33:21,744",
+      "en": "Hey, Sasuke! We're not finished yet!",
+      "es": "¡Eh, Sasuke! ¡Todavía no hemos acabado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 478,
+      "start": "00:33:21,769",
+      "end": "00:33:22,522",
+      "en": "Naruto!",
+      "es": "¡Naruto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 479,
+      "start": "00:33:22,547",
+      "end": "00:33:24,089",
+      "en": "Huh? Sakura...",
+      "es": "¿Eh? Sakura...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 480,
+      "start": "00:33:24,477",
+      "end": "00:33:25,728",
+      "en": "We're meeting in the classroom.",
+      "es": "Hemos quedado en clase.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 481,
+      "start": "00:33:26,109",
+      "end": "00:33:28,069",
+      "en": "Oh... Wait up.",
+      "es": "Ah... Espera.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 482,
+      "start": "00:33:32,407",
+      "end": "00:33:36,244",
+      "en": "<i>They're amusing,\nbut they lack teamwork.</i>",
+      "es": "<i>Son entretenidos,\npero no saben trabajar en equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 483,
+      "start": "00:33:39,227",
+      "end": "00:33:42,432",
+      "en": "<i>I don't think they can pass my test.</i>",
+      "es": "<i>No creo que pasen mi prueba.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 484,
+      "start": "00:33:46,017",
+      "end": "00:33:47,018",
+      "en": "Why?",
+      "es": "¿Por qué?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 485,
+      "start": "00:33:47,373",
+      "end": "00:33:48,374",
+      "en": "Why what?",
+      "es": "¿Por qué qué?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 486,
+      "start": "00:33:48,988",
+      "end": "00:33:51,991",
+      "en": "Why did you put me in charge\nof those three?",
+      "es": "¿Por qué me has puesto al mando\nde esos tres?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 487,
+      "start": "00:33:55,942",
+      "end": "00:34:02,365",
+      "en": "Well, there's a hopeless fool, a skilled\nprodigy, and a clever kunoichi...",
+      "es": "Pues hay un zoquete sin remedio,\nun prodigio y una kunoichi muy lista...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 488,
+      "start": "00:34:03,285",
+      "end": "00:34:05,599",
+      "en": "I'd say it's much like\nMinato's old team.",
+      "es": "Yo diría que se parece mucho\nal antiguo equipo de Minato.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 489,
+      "start": "00:34:06,402",
+      "end": "00:34:08,279",
+      "en": "S-So you chose me on purpose?!",
+      "es": "¡¿A-Así que me has escogido a propósito?!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 490,
+      "start": "00:34:09,080",
+      "end": "00:34:11,856",
+      "en": "Listen, Kakashi, I am the Hokage.",
+      "es": "Escucha, Kakashi. Soy el Hokage.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 491,
+      "start": "00:34:12,423",
+      "end": "00:34:14,392",
+      "en": "I would never base\nmy personnel decisions",
+      "es": "Jamás tomaría decisiones sobre los equipos",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 492,
+      "start": "00:34:14,417",
+      "end": "00:34:15,543",
+      "en": "on personal preference!",
+      "es": "¡por preferencias personales!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 493,
+      "start": "00:34:15,904",
+      "end": "00:34:17,313",
+      "en": "It's all about the right man\nfor the right job...",
+      "es": "Se trata de elegir a la persona\nadecuada para cada puesto...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 494,
+      "start": "00:34:17,338",
+      "end": "00:34:20,508",
+      "en": "I carefully consider each of\nthese assignments...",
+      "es": "Estudio cada una de estas asignaciones\ncon mucho cuidado...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 495,
+      "start": "00:34:21,657",
+      "end": "00:34:25,714",
+      "en": "Separately from what the teachers\nat the Academy believe.",
+      "es": "por separado de lo que opinen\nlos profesores de la Academia.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 496,
+      "start": "00:34:26,334",
+      "end": "00:34:28,711",
+      "en": "Sasuke and Naruto will be\non the same squad?",
+      "es": "¿Sasuke y Naruto en el mismo equipo?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 497,
+      "start": "00:34:29,204",
+      "end": "00:34:30,057",
+      "en": "That's brilliant!",
+      "es": "¡Es una idea genial!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 498,
+      "start": "00:34:30,472",
+      "end": "00:34:33,587",
+      "en": "Sasuke graduated at the top of\nhis class out of 27 students...",
+      "es": "Sasuke se graduó el primero\nde los 27 alumnos de su clase...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 499,
+      "start": "00:34:34,106",
+      "end": "00:34:35,613",
+      "en": "Whereas Naruto was last in class.",
+      "es": "Y Naruto quedó el último.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 500,
+      "start": "00:34:36,223",
+      "end": "00:34:38,851",
+      "en": "It seems you did that to keep\nthe squad balanced!",
+      "es": "Parece que así has querido\nequilibrar el equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 501,
+      "start": "00:34:43,464",
+      "end": "00:34:45,884",
+      "en": "These are times when\na squad's composition greatly affects",
+      "es": "En estos tiempos, la composición\nde un equipo influye mucho",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 502,
+      "start": "00:34:46,523",
+      "end": "00:34:50,633",
+      "en": "shinobi and their actions,\nand subsequently, their success rate.",
+      "es": "en lo que hacen los shinobi\ny en su probabilidad de éxito.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 503,
+      "start": "00:34:50,658",
+      "end": "00:34:54,463",
+      "en": "It is the duty of those who govern",
+      "es": "Es deber de quienes gobiernan",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 504,
+      "start": "00:34:54,488",
+      "end": "00:34:56,891",
+      "en": "to maintain special teams that\npossess a variety of skills.",
+      "es": "contar con equipos especiales\ncon habilidades variadas.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 505,
+      "start": "00:34:58,391",
+      "end": "00:35:01,408",
+      "en": "For example, Guy's team that\nwas formed last year.",
+      "es": "Por ejemplo, el equipo de Guy\nque se formó el año pasado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 506,
+      "start": "00:35:03,370",
+      "end": "00:35:05,130",
+      "en": "It certainly doesn't\nhave the kind of balance",
+      "es": "Desde luego, no tiene\nel tipo de equilibrio",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 507,
+      "start": "00:35:05,155",
+      "end": "00:35:06,755",
+      "en": "the instructors at\nthe Academy recommend.",
+      "es": "que recomiendan\nlos instructores de la Academia.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 508,
+      "start": "00:35:07,112",
+      "end": "00:35:10,615",
+      "en": "It's a squad that specializes largely\nin taijutsu.",
+      "es": "Es un equipo especializado en taijutsu.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 509,
+      "start": "00:35:11,445",
+      "end": "00:35:12,187",
+      "en": "You're right.",
+      "es": "Tienes razón.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 510,
+      "start": "00:35:12,447",
+      "end": "00:35:15,242",
+      "en": "This year, they have really\ncome into their own.",
+      "es": "Este año han demostrado\nde lo que son capaces.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 511,
+      "start": "00:35:17,471",
+      "end": "00:35:18,928",
+      "en": "I also intend to organize",
+      "es": "También me propongo organizar",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 512,
+      "start": "00:35:18,953",
+      "end": "00:35:21,873",
+      "en": "specialty military squads\nthat utilize Secret Ninjutsu.",
+      "es": "escuadrones especializados\nque dominen ninjutsu secreto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 513,
+      "start": "00:35:24,101",
+      "end": "00:35:25,393",
+      "en": "From that perspective,",
+      "es": "Desde ese punto de vista,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 514,
+      "start": "00:35:25,628",
+      "end": "00:35:27,985",
+      "en": "Naruto is the Jinchuriki\nof the Nine-Tails...",
+      "es": "Naruto es el Jinchūriki del Kyubi...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 515,
+      "start": "00:35:28,010",
+      "end": "00:35:32,014",
+      "en": "and Sasuke has the potential\nto activate the Sharingan...",
+      "es": "y Sasuke podría despertar el Sharingan...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 516,
+      "start": "00:35:32,705",
+      "end": "00:35:33,873",
+      "en": "As I mentioned earlier,",
+      "es": "Como ya te he dicho,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 517,
+      "start": "00:35:34,498",
+      "end": "00:35:39,003",
+      "en": "you are the only one who can\nadvise Sasuke with his Sharingan.",
+      "es": "tú eres el único que puede orientar\na Sasuke con el Sharingan.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 518,
+      "start": "00:35:41,201",
+      "end": "00:35:43,098",
+      "en": "<i>Looking ahead, it is imperative</i>",
+      "es": "<i>De cara al futuro, es imprescindible</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 519,
+      "start": "00:35:43,123",
+      "end": "00:35:48,300",
+      "en": "<i>that Sasuke awaken his Sharingan\nthat can control the Nine-Tails...</i>",
+      "es": "<i>que Sasuke despierte el Sharingan\npara poder controlar al Kyubi...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 520,
+      "start": "00:35:48,866",
+      "end": "00:35:51,917",
+      "en": "<i>That night's tragedy\nmust never happen again.</i>",
+      "es": "<i>La tragedia de aquella noche\nno debe repetirse jamás.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 521,
+      "start": "00:35:52,700",
+      "end": "00:35:54,577",
+      "en": "I understand that those two are special.",
+      "es": "Entiendo que esos dos sean especiales.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 522,
+      "start": "00:35:55,389",
+      "end": "00:35:57,475",
+      "en": "But what about the girl Sakura?",
+      "es": "Pero ¿y Sakura?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 523,
+      "start": "00:35:58,868",
+      "end": "00:36:03,432",
+      "en": "Well, I believe she has\nthe potential to be a good kunoichi.",
+      "es": "Bueno, creo que tiene potencial\npara ser una buena kunoichi.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 524,
+      "start": "00:36:03,456",
+      "end": "00:36:07,293",
+      "en": "Right now, she's average. However...",
+      "es": "Ahora mismo está en la media.\nSin embargo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 525,
+      "start": "00:36:20,107",
+      "end": "00:36:21,859",
+      "en": "<i>Shuriken Shadow Clone Jutsu!</i>",
+      "es": "<i>¡Multiplicación de Shuriken!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 526,
+      "start": "00:36:24,408",
+      "end": "00:36:28,329",
+      "en": "<i>He's already picked up\none of my jutsu!</i>",
+      "es": "<i>¡Ya ha aprendido una de mis técnicas!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 527,
+      "start": "00:36:31,257",
+      "end": "00:36:32,675",
+      "en": "Good one, Orochimaru!",
+      "es": "¡Bien hecho, Orochimaru!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 528,
+      "start": "00:36:38,267",
+      "end": "00:36:39,317",
+      "en": "I can do that too!",
+      "es": "¡Yo también sé hacerlo!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 529,
+      "start": "00:36:39,775",
+      "end": "00:36:42,028",
+      "en": "What? You too, Jiraiya?",
+      "es": "¿Qué? ¿Tú también, Jiraiya?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 530,
+      "start": "00:36:48,364",
+      "end": "00:36:50,199",
+      "en": "<i>Shu... Shuriken...</i>",
+      "es": "<i>Shu... Shuriken...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 531,
+      "start": "00:36:51,158",
+      "end": "00:36:53,077",
+      "en": "<i>Whatever Jutsu...!</i>",
+      "es": "<i>¡Técnica de lo que sea...!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 532,
+      "start": "00:36:57,776",
+      "end": "00:37:00,196",
+      "en": "Talent attracts people...",
+      "es": "El talento resulta atractivo...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 533,
+      "start": "00:37:00,280",
+      "end": "00:37:02,490",
+      "en": "A boy chases a girl...",
+      "es": "Un chico va detrás de una chica...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 534,
+      "start": "00:37:02,660",
+      "end": "00:37:04,566",
+      "en": "And rivalry matures both...",
+      "es": "Y la rivalidad hace que ambos maduren...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 535,
+      "start": "00:37:04,591",
+      "end": "00:37:06,129",
+      "en": "So they say.",
+      "es": "O eso dicen.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 536,
+      "start": "00:37:08,110",
+      "end": "00:37:09,158",
+      "en": "Go get 'em!",
+      "es": "¡A por ellos!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 537,
+      "start": "00:37:09,183",
+      "end": "00:37:10,105",
+      "en": "Do it!",
+      "es": "¡Venga!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 538,
+      "start": "00:37:15,056",
+      "end": "00:37:18,351",
+      "en": "So you've even considered how\nthe squad will develop?",
+      "es": "¿Así que hasta has pensado\nen cómo evolucionará el equipo?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 539,
+      "start": "00:37:18,873",
+      "end": "00:37:20,291",
+      "en": "That's right.",
+      "es": "Exacto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 540,
+      "start": "00:37:23,216",
+      "end": "00:37:24,318",
+      "en": "<i>Without a doubt...</i>",
+      "es": "<i>Sin duda...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 541,
+      "start": "00:37:24,818",
+      "end": "00:37:28,405",
+      "en": "<i>Obito was desperate for Rin\nto acknowledge him.</i>",
+      "es": "<i>Obito se moría de ganas\nde que Rin lo reconociera.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 542,
+      "start": "00:37:29,711",
+      "end": "00:37:30,380",
+      "en": "<i>But...</i>",
+      "es": "<i>Pero...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 543,
+      "start": "00:37:33,003",
+      "end": "00:37:34,843",
+      "en": "I understand your logic\nbehind this Lord Third.",
+      "es": "Entiendo su razonamiento, señor Hokage.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 544,
+      "start": "00:37:35,365",
+      "end": "00:37:40,499",
+      "en": "But... I've failed twice with the squads\nyou assigned me.",
+      "es": "Pero ya he fallado dos veces\ncon los equipos que me ha asignado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 545,
+      "start": "00:37:41,951",
+      "end": "00:37:45,747",
+      "en": "I don't think I'm cut out\nto be a Jonin leader.",
+      "es": "No creo que sirva para dirigir\nun equipo de Genin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 546,
+      "start": "00:37:46,299",
+      "end": "00:37:49,302",
+      "en": "Did you fail them because of\nyour own personal feelings?",
+      "es": "¿Los suspendiste por motivos personales?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 547,
+      "start": "00:37:49,884",
+      "end": "00:37:50,604",
+      "en": "No...",
+      "es": "No...",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 548,
+      "start": "00:37:52,445",
+      "end": "00:37:54,650",
+      "en": "It was unfortunate for them.",
+      "es": "Fue una pena para ellos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 549,
+      "start": "00:37:54,985",
+      "end": "00:37:57,000",
+      "en": "But this is the strict world of shinobi.",
+      "es": "Pero el mundo shinobi es muy duro.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 550,
+      "start": "00:37:57,164",
+      "end": "00:38:00,529",
+      "en": "It's better that they learn this\nwhen they're young.",
+      "es": "Mejor que lo aprendan de jóvenes.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 551,
+      "start": "00:38:00,948",
+      "end": "00:38:05,067",
+      "en": "Ultimately, this will prove to be\na valuable lesson for them.",
+      "es": "Al final, les servirá de lección.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 552,
+      "start": "00:38:05,340",
+      "end": "00:38:09,052",
+      "en": "But it wasn't planned.\nIt just happened to work out.",
+      "es": "Pero yo no lo planeé.\nHa dado la casualidad de que salió bien.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 553,
+      "start": "00:38:09,115",
+      "end": "00:38:10,405",
+      "en": "Perhaps.",
+      "es": "Quizá.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 554,
+      "start": "00:38:11,250",
+      "end": "00:38:14,295",
+      "en": "But I had faith that\nit would work out.",
+      "es": "Pero yo confiaba en que saldría bien.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 555,
+      "start": "00:38:14,753",
+      "end": "00:38:17,047",
+      "en": "I trusted you.",
+      "es": "Confiaba en ti.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 556,
+      "start": "00:38:17,756",
+      "end": "00:38:18,799",
+      "en": "Lord Third...",
+      "es": "Señor Hokage...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 557,
+      "start": "00:38:19,337",
+      "end": "00:38:21,255",
+      "en": "It was the same with Minato too.",
+      "es": "Con Minato pasó lo mismo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 558,
+      "start": "00:38:21,847",
+      "end": "00:38:22,848",
+      "en": "Minato-sensei?",
+      "es": "¿Minato-sensei?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 559,
+      "start": "00:38:28,084",
+      "end": "00:38:30,295",
+      "en": "Judging from only\nthe practice reports,",
+      "es": "A juzgar solo por los informes\ndel ejercicio,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 560,
+      "start": "00:38:30,628",
+      "end": "00:38:33,935",
+      "en": "it would seem that\nKakashi acted arbitrarily.",
+      "es": "parece que Kakashi actuó a su antojo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 561,
+      "start": "00:38:34,240",
+      "end": "00:38:36,117",
+      "en": "Kakashi is leagues ahead\nof the other graduates",
+      "es": "Kakashi está a años luz\nde los demás recién graduados",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 562,
+      "start": "00:38:36,142",
+      "end": "00:38:38,311",
+      "en": "in terms of skill and intelligence.",
+      "es": "en habilidad e inteligencia.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 563,
+      "start": "00:38:39,171",
+      "end": "00:38:42,341",
+      "en": "It's exciting just thinking about\nthis Genin's development.",
+      "es": "Solo de pensar en lo que puede\nllegar a ser este Genin...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 564,
+      "start": "00:38:43,132",
+      "end": "00:38:47,553",
+      "en": "Perhaps due to the incident\nwith Sakumo, he's very headstrong.",
+      "es": "Puede que por lo que pasó con Sakumo\nsea tan cabezota.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 565,
+      "start": "00:38:48,200",
+      "end": "00:38:52,037",
+      "en": "But I have faith that he'll realize\nthe importance of teamwork.",
+      "es": "Pero confío en que se dará cuenta\nde lo importante que es el equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 566,
+      "start": "00:38:53,051",
+      "end": "00:38:54,261",
+      "en": "Faith, huh?",
+      "es": "¿Confías en él, eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 567,
+      "start": "00:38:55,127",
+      "end": "00:38:56,921",
+      "en": "Yes, you're right.",
+      "es": "Sí, tienes razón.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 568,
+      "start": "00:38:57,999",
+      "end": "00:39:01,794",
+      "en": "Then I'll put my faith in yours.",
+      "es": "Entonces yo confiaré en tu criterio.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 569,
+      "start": "00:39:04,614",
+      "end": "00:39:06,492",
+      "en": "<i>Minato-sensei knew all along</i>",
+      "es": "<i>Minato-sensei sabía desde el principio</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 570,
+      "start": "00:39:07,320",
+      "end": "00:39:09,408",
+      "en": "<i>about my selfish and\nshallow strategy.</i>",
+      "es": "<i>que mi estrategia era egoísta\ny superficial.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 571,
+      "start": "00:39:10,392",
+      "end": "00:39:13,909",
+      "en": "<i>But he had faith that one day,\nI would realize it...</i>",
+      "es": "<i>Pero confiaba en que algún día\nme daría cuenta...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 572,
+      "start": "00:39:18,508",
+      "end": "00:39:20,811",
+      "en": "To believe in one's student\nand to watch over them...",
+      "es": "Confiar en tus alumnos\ny velar por ellos...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 573,
+      "start": "00:39:20,836",
+      "end": "00:39:23,381",
+      "en": "is also part of being a teacher.",
+      "es": "también forma parte de ser maestro.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 574,
+      "start": "00:39:35,221",
+      "end": "00:39:40,117",
+      "en": "<i>Father... I spent my life denying you...</i>",
+      "es": "<i>Padre... Me he pasado la vida\nrenegando de ti...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 575,
+      "start": "00:39:41,761",
+      "end": "00:39:45,056",
+      "en": "<i>I believe that the White Fang\nwas a true hero.</i>",
+      "es": "<i>Yo creo que el Colmillo Blanco\nfue un héroe de verdad.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 576,
+      "start": "00:39:47,858",
+      "end": "00:39:50,277",
+      "en": "<i>Sure, in the world of ninja,</i>",
+      "es": "<i>Es verdad que en el mundo shinobi</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 577,
+      "start": "00:39:50,534",
+      "end": "00:39:54,205",
+      "en": "<i>one who breaks the rules and\nregulations is regarded as trash.</i>",
+      "es": "<i>a quienes se saltan las reglas\ny las normas se los considera escoria.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 578,
+      "start": "00:39:55,084",
+      "end": "00:40:01,299",
+      "en": "<i>But... those who abandon their comrades\nare worse than trash!</i>",
+      "es": "<i>Pero los que abandonan a sus compañeros\nson peor que la escoria.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 579,
+      "start": "00:40:16,611",
+      "end": "00:40:17,388",
+      "en": "<i>But...</i>",
+      "es": "<i>Pero...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 580,
+      "start": "00:40:18,380",
+      "end": "00:40:24,469",
+      "en": "<i>I can't repeat that tragedy again\nwith a new generation.</i>",
+      "es": "<i>No puedo dejar que esa tragedia\nse repita con otra generación.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 581,
+      "start": "00:40:35,819",
+      "end": "00:40:37,946",
+      "en": "Are you going to be our Sensei?",
+      "es": "¿Vas a ser nuestro sensei?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 582,
+      "start": "00:40:38,182",
+      "end": "00:40:39,721",
+      "en": "I'm Naruto Uzumaki!",
+      "es": "¡Soy Naruto Uzumaki!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 583,
+      "start": "00:40:39,746",
+      "end": "00:40:41,372",
+      "en": "And I'm going to be the Hokage!",
+      "es": "¡Y voy a ser Hokage!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 584,
+      "start": "00:40:43,358",
+      "end": "00:40:47,091",
+      "en": "Shikamaru Nara, Choji Akimichi,\nIno Yamanaka!",
+      "es": "¡Shikamaru Nara, Choji Akimichi,\nIno Yamanaka!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 585,
+      "start": "00:40:47,469",
+      "end": "00:40:48,207",
+      "en": "- Yes, sir!\n- Yes, sir!",
+      "es": "- ¡Sí, señor!\n- ¡Sí, señor!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 586,
+      "start": "00:40:48,630",
+      "end": "00:40:52,259",
+      "en": "I'm the Jonin leader of\nyour squad, Asuma Sarutobi.",
+      "es": "Soy Asuma Sarutobi,\nel Jonin a cargo de vuestro equipo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 587,
+      "start": "00:40:52,910",
+      "end": "00:40:54,412",
+      "en": "We're going to have a meeting now.",
+      "es": "Ahora vamos a reunirnos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 588,
+      "start": "00:40:55,457",
+      "end": "00:40:56,066",
+      "en": "Follow me.",
+      "es": "Seguidme.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 589,
+      "start": "00:40:58,026",
+      "end": "00:40:58,837",
+      "en": "See ya!",
+      "es": "¡Hasta luego!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 590,
+      "start": "00:40:59,137",
+      "end": "00:40:59,918",
+      "en": "So long!",
+      "es": "¡Adiós!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 591,
+      "start": "00:41:00,390",
+      "end": "00:41:02,017",
+      "en": "See you again, Sasuke!",
+      "es": "¡Hasta luego, Sasuke!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 592,
+      "start": "00:41:02,558",
+      "end": "00:41:04,167",
+      "en": "Get lost, Ino Pig!",
+      "es": "¡Lárgate, Ino-cerda! {INOCERDA}",
+      "translated": true,
+      "tags": [
+        "INOCERDA"
+      ],
+      "es_prev": "¡Lárgate, Ino, cacho guarra!"
+    },
+    {
+      "index": 593,
+      "start": "00:41:06,396",
+      "end": "00:41:09,816",
+      "en": "What? He's their sensei?",
+      "es": "¿Qué? ¿Ese es su sensei?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 594,
+      "start": "00:41:10,325",
+      "end": "00:41:12,948",
+      "en": "Well, the next one will be ours!",
+      "es": "Bueno, ¡el siguiente será el nuestro!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 595,
+      "start": "00:41:13,288",
+      "end": "00:41:16,374",
+      "en": "Nope, it'll be our sensei next!",
+      "es": "¡No, ahora toca nuestro sensei!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 596,
+      "start": "00:41:16,627",
+      "end": "00:41:17,836",
+      "en": "Right, Akamaru?",
+      "es": "¿Verdad, Akamaru?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 597,
+      "start": "00:41:24,027",
+      "end": "00:41:27,781",
+      "en": "Kiba Inuzuka, Shino Aburame,\nHinata Hyuga...",
+      "es": "Kiba Inuzuka, Shino Aburame,\nHinata Hyuga...",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 598,
+      "start": "00:41:29,399",
+      "end": "00:41:32,013",
+      "en": "I'm Yuhi Kurenai and\nI'll be your leader.",
+      "es": "Soy Yuhi Kurenai\ny estaré a vuestro cargo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 599,
+      "start": "00:41:32,980",
+      "end": "00:41:33,737",
+      "en": "Nice to meet you all.",
+      "es": "Encantada de conoceros.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 600,
+      "start": "00:41:37,007",
+      "end": "00:41:40,110",
+      "en": "Looks like the leftover squad\ngets the leftover sensei!",
+      "es": "¡Vaya! ¡Al equipo que sobra\nle toca el sensei que sobra!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 601,
+      "start": "00:41:45,963",
+      "end": "00:41:47,176",
+      "en": "- He's late!\n- He's late!",
+      "es": "- ¡Llega tarde!\n- ¡Llega tarde!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 602,
+      "start": "00:41:53,205",
+      "end": "00:41:55,707",
+      "en": "Have you been waiting for me, Tenzo?",
+      "es": "¿Me estabas esperando, Tenzo?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 603,
+      "start": "00:41:59,775",
+      "end": "00:42:02,612",
+      "en": "Stop calling me \"Tenzo,\" Senpai.",
+      "es": "Deja de llamarme «Tenzo», senpai.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 604,
+      "start": "00:42:03,525",
+      "end": "00:42:06,319",
+      "en": "Then drop the \"senpai.\"",
+      "es": "Entonces deja de llamarme «senpai».",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 605,
+      "start": "00:42:06,956",
+      "end": "00:42:08,666",
+      "en": "You'll always be my Senpai.",
+      "es": "Siempre serás mi senpai.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 606,
+      "start": "00:42:09,131",
+      "end": "00:42:12,384",
+      "en": "That will never change,\neven if you're no longer ANBU.",
+      "es": "Eso no cambiará nunca,\naunque ya no estés en el ANBU.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 607,
+      "start": "00:42:12,905",
+      "end": "00:42:14,186",
+      "en": "So what do you want?",
+      "es": "Y bien, ¿qué quieres?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 608,
+      "start": "00:42:14,492",
+      "end": "00:42:15,817",
+      "en": "I've heard the rumors",
+      "es": "He oído rumores",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 609,
+      "start": "00:42:15,973",
+      "end": "00:42:18,177",
+      "en": "that it's been very difficult\ntrying to find my replacement.",
+      "es": "de que está costando mucho\nencontrar a mi sustituto.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 610,
+      "start": "00:42:19,252",
+      "end": "00:42:22,992",
+      "en": "Or did you come all this way\nto laugh at me, the Genin babysitter?",
+      "es": "¿O has venido hasta aquí a reírte de mí\nporque ahora hago de niñera de Genin?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 611,
+      "start": "00:42:23,870",
+      "end": "00:42:24,871",
+      "en": "Not at all!",
+      "es": "¡En absoluto!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 612,
+      "start": "00:42:25,345",
+      "end": "00:42:27,197",
+      "en": "But that was such a long time ago.",
+      "es": "Pero de eso hace ya muchísimo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 613,
+      "start": "00:42:27,401",
+      "end": "00:42:29,317",
+      "en": "You haven't changed a bit, Senpai.",
+      "es": "No has cambiado nada, senpai.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 614,
+      "start": "00:42:30,537",
+      "end": "00:42:32,623",
+      "en": "Sorry, but I'm busy today.",
+      "es": "Perdona, pero hoy estoy ocupado.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 615,
+      "start": "00:42:33,336",
+      "end": "00:42:35,046",
+      "en": "I can't stand around and chat.",
+      "es": "No puedo quedarme de charla.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 616,
+      "start": "00:42:38,084",
+      "end": "00:42:41,504",
+      "en": "It's way past the time you were\nsupposed to meet your Genin.",
+      "es": "Hace rato que tendrías que haberte\nreunido con tus Genin.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 617,
+      "start": "00:42:43,536",
+      "end": "00:42:45,037",
+      "en": "Well, see you later.",
+      "es": "Bueno, hasta luego.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 618,
+      "start": "00:42:50,126",
+      "end": "00:42:54,088",
+      "en": "\"See you later,\" huh?\nMaybe he did change a little.",
+      "es": "¿«Hasta luego»?\nIgual sí que ha cambiado un poco.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 619,
+      "start": "00:42:55,043",
+      "end": "00:42:57,438",
+      "en": "For someone who was fixated\non the past and present...",
+      "es": "Con lo anclado que estaba\nen el pasado y en el presente...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 620,
+      "start": "00:42:57,463",
+      "end": "00:42:59,131",
+      "en": "to hear him say, \"see you later.\"",
+      "es": "y ahora me dice «hasta luego».",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 621,
+      "start": "00:43:14,305",
+      "end": "00:43:15,723",
+      "en": "<i>A silly prank...</i>",
+      "es": "<i>Una broma tonta...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 622,
+      "start": "00:43:16,319",
+      "end": "00:43:19,364",
+      "en": "<i>Still, if this prank was\nthe result of teamwork...</i>",
+      "es": "<i>Aun así, si han hecho esta broma\ntrabajando en equipo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 623,
+      "start": "00:43:21,441",
+      "end": "00:43:23,151",
+      "en": "He fell for it!",
+      "es": "¡Ha picado!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 624,
+      "start": "00:43:23,528",
+      "end": "00:43:24,946",
+      "en": "<i>So Naruto's the culprit.</i>",
+      "es": "<i>Así que el culpable es Naruto.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 625,
+      "start": "00:43:25,604",
+      "end": "00:43:29,446",
+      "en": "I'm so sorry, Sensei.\nI tried to stop him, but Naruto...",
+      "es": "Lo siento mucho, sensei.\nIntenté detenerlo, pero Naruto...",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 626,
+      "start": "00:43:30,039",
+      "end": "00:43:32,876",
+      "en": "<i>Sakura makes excuses and\ntries to protect herself...</i>",
+      "es": "<i>Sakura se excusa\npara cubrirse las espaldas...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 627,
+      "start": "00:43:34,730",
+      "end": "00:43:36,482",
+      "en": "<i>Sasuke minds his own business...</i>",
+      "es": "<i>Sasuke va a lo suyo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 628,
+      "start": "00:43:36,775",
+      "end": "00:43:39,058",
+      "en": "<i>He probably doesn't consider them comrades.</i>",
+      "es": "<i>Seguramente no los considera sus compañeros.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 629,
+      "start": "00:43:39,879",
+      "end": "00:43:41,839",
+      "en": "<i>There's not even a shred of teamwork...</i>",
+      "es": "<i>No hay ni rastro de trabajo en equipo...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 630,
+      "start": "00:43:43,305",
+      "end": "00:43:45,223",
+      "en": "There are two bells here.",
+      "es": "Aquí hay dos cascabeles.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 631,
+      "start": "00:43:45,660",
+      "end": "00:43:48,329",
+      "en": "Your task is to take these bells away\nfrom me by noon.",
+      "es": "Vuestra tarea es quitármelos\nantes del mediodía.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 632,
+      "start": "00:43:49,225",
+      "end": "00:43:53,438",
+      "en": "The one who fails to take\na bell gets no lunch.",
+      "es": "Quien no consiga un cascabel\nse queda sin comer.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 633,
+      "start": "00:43:54,773",
+      "end": "00:43:58,069",
+      "en": "<i>This exercise is to try\nto split the team.</i>",
+      "es": "<i>El ejercicio busca separar al equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 634,
+      "start": "00:43:58,546",
+      "end": "00:43:59,663",
+      "en": "<i>I hope you figure it out.</i>",
+      "es": "<i>Espero que os deis cuenta.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 635,
+      "start": "00:44:00,570",
+      "end": "00:44:04,179",
+      "en": "And failing the exercise means\nfailing the mission.",
+      "es": "Si suspendéis el ejercicio,\nhabréis fallado la misión.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 636,
+      "start": "00:44:04,800",
+      "end": "00:44:05,717",
+      "en": "In other words, at the very least,",
+      "es": "Es decir, por lo menos",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 637,
+      "start": "00:44:05,854",
+      "end": "00:44:10,150",
+      "en": "one of you will be returning\nto the Academy.",
+      "es": "uno de vosotros volverá a la Academia.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 638,
+      "start": "00:44:12,985",
+      "end": "00:44:14,153",
+      "en": "Let's get started.",
+      "es": "Empecemos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 639,
+      "start": "00:44:14,584",
+      "end": "00:44:16,920",
+      "en": "Ready... Start!",
+      "es": "Preparados... ¡Ya!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 640,
+      "start": "00:44:17,868",
+      "end": "00:44:20,037",
+      "en": "<i>Considering the prank\nin the classroom...</i>",
+      "es": "<i>Viendo la broma de clase...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 641,
+      "start": "00:44:20,257",
+      "end": "00:44:22,885",
+      "en": "<i>I doubt that they'll work\nas a team to attack me.</i>",
+      "es": "<i>dudo que me ataquen en equipo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 642,
+      "start": "00:44:32,183",
+      "end": "00:44:33,184",
+      "en": "<i>I knew it.</i>",
+      "es": "<i>Lo sabía.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 643,
+      "start": "00:44:37,982",
+      "end": "00:44:39,025",
+      "en": "Well, guys!",
+      "es": "Bueno, chicos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 644,
+      "start": "00:44:40,443",
+      "end": "00:44:42,582",
+      "en": "I'm going to give you\none more chance.",
+      "es": "Voy a daros otra oportunidad.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 645,
+      "start": "00:44:43,398",
+      "end": "00:44:46,902",
+      "en": "However, the afternoon scramble\nfor the bells will be much more difficult.",
+      "es": "Pero por la tarde será mucho más difícil\nhacerse con los cascabeles.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 646,
+      "start": "00:44:47,309",
+      "end": "00:44:49,353",
+      "en": "If you accept the challenge,\neat your lunch.",
+      "es": "Si aceptáis el reto, comed.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 647,
+      "start": "00:44:49,524",
+      "end": "00:44:52,545",
+      "en": "However, don't let Naruto eat.",
+      "es": "Eso sí, no dejéis que Naruto coma.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 648,
+      "start": "00:44:52,570",
+      "end": "00:44:53,070",
+      "en": "Huh?",
+      "es": "¿Eh?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 649,
+      "start": "00:44:53,623",
+      "end": "00:44:55,048",
+      "en": "That's your punishment\nfor breaking the rules",
+      "es": "Es tu castigo por saltarte las reglas",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 650,
+      "start": "00:44:55,073",
+      "end": "00:44:56,825",
+      "en": "and attempting to eat lunch alone.",
+      "es": "e intentar comerte la comida tú solo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 651,
+      "start": "00:44:57,418",
+      "end": "00:44:59,195",
+      "en": "If you give Naruto any food,",
+      "es": "Si le dais algo de comer a Naruto,",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 652,
+      "start": "00:44:59,579",
+      "end": "00:45:02,191",
+      "en": "you will be\nimmediately disqualified.",
+      "es": "quedáis descalificados inmediatamente.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 653,
+      "start": "00:45:04,228",
+      "end": "00:45:05,897",
+      "en": "I am the law here.",
+      "es": "Aquí la ley soy yo.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 654,
+      "start": "00:45:06,675",
+      "end": "00:45:07,926",
+      "en": "Understand?",
+      "es": "¿Entendido?",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 655,
+      "start": "00:45:18,185",
+      "end": "00:45:20,452",
+      "en": "<i>Minato-sensei had faith in me...</i>",
+      "es": "<i>Minato-sensei confió en mí...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 656,
+      "start": "00:45:21,420",
+      "end": "00:45:23,631",
+      "en": "<i>So should I have faith in them too?</i>",
+      "es": "<i>¿También debería confiar yo en ellos?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 657,
+      "start": "00:45:25,321",
+      "end": "00:45:28,491",
+      "en": "<i>But what if I'm wrong\nto begin with?</i>",
+      "es": "<i>Pero ¿y si me equivoco desde el principio?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 658,
+      "start": "00:45:29,301",
+      "end": "00:45:32,304",
+      "en": "<i>Don't you have any kindness\nin your heart?</i>",
+      "es": "<i>¿No tienes ni una pizca de bondad?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 659,
+      "start": "00:45:32,732",
+      "end": "00:45:35,507",
+      "en": "<i>All you ever think about are\nrules, rules, rules! It's annoying!</i>",
+      "es": "<i>¡Solo piensas en reglas, reglas y reglas!\n¡Qué pesado!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 660,
+      "start": "00:45:36,359",
+      "end": "00:45:37,973",
+      "en": "<i>That's right.</i>",
+      "es": "<i>Es verdad.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 661,
+      "start": "00:45:38,784",
+      "end": "00:45:42,174",
+      "en": "<i>I'm still trying to stick to my rules...</i>",
+      "es": "<i>Sigo intentando aferrarme a mis reglas...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 662,
+      "start": "00:45:43,133",
+      "end": "00:45:45,719",
+      "en": "<i>Come on, let's go, Captain.</i>",
+      "es": "<i>Vamos, vámonos, capitán.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 663,
+      "start": "00:45:50,243",
+      "end": "00:45:51,049",
+      "en": "<i>Obito...</i>",
+      "es": "<i>Obito...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 664,
+      "start": "00:45:51,854",
+      "end": "00:45:56,150",
+      "en": "<i>For the sake of the team,\nyou walked over to me that day...</i>",
+      "es": "<i>Por el bien del equipo,\naquel día te acercaste a mí...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 665,
+      "start": "00:45:57,264",
+      "end": "00:46:02,478",
+      "en": "<i>If only I had accepted\nthe friendship you extended...</i>",
+      "es": "<i>Ojalá hubiera aceptado\nla amistad que me ofrecías...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 666,
+      "start": "00:46:04,001",
+      "end": "00:46:06,393",
+      "en": "<i>If I had embraced\nthat little sign you gave me...</i>",
+      "es": "<i>Ojalá hubiera aceptado\naquel pequeño gesto...</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 667,
+      "start": "00:46:07,291",
+      "end": "00:46:08,292",
+      "en": "Here.",
+      "es": "Toma.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 668,
+      "start": "00:46:24,128",
+      "end": "00:46:26,213",
+      "en": "<i>Obito, did you see that?</i>",
+      "es": "<i>Obito, ¿has visto eso?</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 669,
+      "start": "00:46:27,552",
+      "end": "00:46:31,068",
+      "en": "<i>I'll never forget you or Rin.</i>",
+      "es": "<i>Nunca me olvidaré de ti ni de Rin.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 670,
+      "start": "00:46:34,693",
+      "end": "00:46:35,474",
+      "en": "<i>Kakashi.</i>",
+      "es": "<i>Kakashi.</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 671,
+      "start": "00:46:36,637",
+      "end": "00:46:37,476",
+      "en": "<i>Kakashi.</i>",
+      "es": "<i>Kakashi.</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 672,
+      "start": "00:46:38,836",
+      "end": "00:46:39,674",
+      "en": "<i>Kakashi.</i>",
+      "es": "<i>Kakashi.</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 673,
+      "start": "00:46:53,301",
+      "end": "00:46:54,970",
+      "en": "You!",
+      "es": "¡Vosotros!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 674,
+      "start": "00:46:57,110",
+      "end": "00:46:58,111",
+      "en": "Pass.",
+      "es": "Aprobados.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 675,
+      "start": "00:46:59,358",
+      "end": "00:47:04,104",
+      "en": "<i>But I think... it's time to move forward\nwith these new comrades.</i>",
+      "es": "<i>Pero creo que... ha llegado la hora de seguir\nadelante con estos nuevos compañeros.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 676,
+      "start": "00:47:04,773",
+      "end": "00:47:07,567",
+      "en": "<i>Naruto, Sasuke, Sakura...</i>",
+      "es": "<i>Naruto, Sasuke, Sakura...</i>",
+      "translated": false,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 677,
+      "start": "00:47:08,303",
+      "end": "00:47:10,075",
+      "en": "<i>I'm going to believe in you.</i>",
+      "es": "<i>Voy a confiar en vosotros.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 678,
+      "start": "00:47:10,834",
+      "end": "00:47:14,337",
+      "en": "<i>And Obito, Rin...\nI'll make a promise.</i>",
+      "es": "<i>Y a vosotros, Obito, Rin...\nOs prometo algo.</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 679,
+      "start": "00:47:15,318",
+      "end": "00:47:19,209",
+      "en": "<i>I'll believe in my comrades\nand I'll never let them die!</i>",
+      "es": "<i>¡Confiaré en mis compañeros\ny jamás dejaré que mueran!</i>",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 680,
+      "start": "00:47:19,765",
+      "end": "00:47:23,060",
+      "en": "That ends the survival exercise.\nYou all pass.",
+      "es": "Aquí acaba la prueba de supervivencia.\nHabéis aprobado todos.",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 681,
+      "start": "00:47:23,434",
+      "end": "00:47:25,864",
+      "en": "Team 7 will start its mission tomorrow!",
+      "es": "¡El Equipo 7 empezará su misión mañana!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    },
+    {
+      "index": 682,
+      "start": "00:47:28,490",
+      "end": "00:47:32,536",
+      "en": "Huh?! Hey, untie me!",
+      "es": "¡¿Eh?! ¡Eh, desatadme!",
+      "translated": true,
+      "tags": [],
+      "es_prev": null
+    }
+  ]
+}
