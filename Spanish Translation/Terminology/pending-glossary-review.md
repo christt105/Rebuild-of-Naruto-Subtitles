@@ -487,3 +487,19 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{CUATROTIBURONES}` - Water Style: Four Shark Shower (S04E15, cue 81)
+
+Rendered as «Técnica acuática: Lluvia de Cuatro Tiburones». The official technique indexes match different shark attacks, including «Cinco tiburones hambrientos» (official guide vol. 4, OCR p. 319). Searches for «cuatro tiburones», «lluvia tiburones» and «shisame» did not verify this move.
+
+### `{BLOQUEOTOBI}` - Ninja Art: Blockade Jutsu (S04E15, cue 314)
+
+Rendered as «Arte ninja: Técnica del Bloqueo», Tobi's declaration while obstructing the Leaf team. No Planeta OCR match for «bloqueo tobi», «técnica del bloqueo» or «técnica bloqueo».
+
+### `{MACHACATOPOS}` - Ninja Art: Whack-A-Mole Jutsu (S04E15, cue 322)
+
+Rendered as «Arte ninja: Técnica del Machacatopos» to keep the arcade-game joke and the line about who does the hitting. No Planeta OCR match for «técnica golpear topos», «tataki mogura», «tobi topo» or «golpea al topo». The guide's «ocultación del topo» (vol. 3, OCR p. 339) is a separate earth technique.
+
+### `{LAGARTOGORGUERA}` - Hidden Jutsu: Frill-Necked Lizard (S04E15, cues 693 and 695)
+
+Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a counterattack but stops at a visual gag. No Planeta OCR match for «lagarto de gorguera», «lagarto collar», «lagarto tobi» or «eri maki tokage».
