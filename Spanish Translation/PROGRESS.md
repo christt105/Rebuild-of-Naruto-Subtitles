@@ -42,7 +42,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E09 | Impending Menace | Amenaza Inminente | Naruto Shippuden | Pendiente |  |
 | S04E10 | King | Rey | Naruto Shippuden | Pendiente |  |
 | S04E11 | The Child | El Niño | Naruto Shippuden | Pendiente |  |
-| S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | Pendiente |  |
+| S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | PR abierta | PR #64 |
 | S04E13 | A Place to Return To | Un Lugar al que Volver | Naruto Shippuden | Pendiente |  |
 | S04E14 | Hebi | Hebi | Naruto Shippuden | Pendiente |  |
 | S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | Pendiente |  |
