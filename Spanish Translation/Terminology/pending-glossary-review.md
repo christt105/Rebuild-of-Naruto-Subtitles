@@ -535,3 +535,19 @@ Carries over «Pistola de Agua del Sapo» from S04E11 and S04E12. The Planeta OC
 ### `{BOMBASFUEGOSAPO}` - Wind Style: Toad Flame Bombs (S04E13, cue 1135)
 
 Rendered «Técnica de viento: Bombas de Fuego del Sapo». Searches for «bombas de fuego del sapo» and «bombas ígneas del sapo» had no match. The official guide vol. 2, OCR p. 203, identifies Jiraiya and Gamabunta's separate fire technique, Llamas Aceitosas del Sapo.
+
+### `{TRANSFPARCIAL}` - Partial Transformation (S04E14, cue 519)
+
+Rendered as «Transformación Parcial» for Sasuke's selective use of the Sello Maldito. Searches for «transformación parcial» and «transformación jugo» did not verify this name in the Planeta OCR.
+
+### `{DUOZOMBI}` - Zombie Combo (S04E14, cue 740)
+
+Rendered as «Dúo Zombi», Tobi's nickname for Hidan and Kakuzu. No Planeta OCR match for «dúo zombi», «dúo zombis», «pareja zombi» or «dúo inmortal».
+
+### `{LADRIDOBULL}` - Big Bark Bull (S04E14, cue 922)
+
+Rendered as «Bull, el Gran Ladrador». Official guide vol. 4, OCR p. 129, identifies the eight ninja dogs as a group but does not verify this epithet. Searches for «Bull», «gran ladrido» and «gran ladrido bull» gave no match.
+
+### `{DRAGONC}` - C2 Dragon (S04E14, cue 1130)
+
+Rendered as «Dragón C2». Manga vol. 39, OCR pp. 145 and 153, confirms the C2 designation in this fight. Searches for «dragón C2», «C2 dragón» and «dragón nivel C» did not verify the full name.
