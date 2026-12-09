@@ -303,3 +303,12 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{DEMONDES}` - Demon Desert (S04E01)
+The Sand's site for the second Chunin Exam test. Rendered «Desierto de los Demonios», tagged on first mention at cue 111. Searches for «desierto del demonio», «desierto de los demonios», «desierto demoníaco» and «desierto infernal» in the Planeta manga and guides did not identify this anime location.
+
+### `{LETRASARENA}` - Sand Letters (S04E01)
+Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena», tagged on first mention at cue 730 and repeated at cue 903. Searches for «letras de arena», «escritura de arena» and terms combining «arena», «escribir» and «examen» in the Planeta manga and guides did not identify the technique.
+
+### `{REMCASCADA}` - Hidden Waterfall Hurricane (S04E01)
+Fuu's move during the giant scorpion encounter at cue 1258. Rendered «Remolino de la Cascada», following the glossary's «Remolino de la Hoja» for Leaf Hurricane. Searches for «huracán de la cascada», «torbellino de la cascada» and «remolino de la cascada» in the Planeta manga and guides did not identify Fuu's technique.
