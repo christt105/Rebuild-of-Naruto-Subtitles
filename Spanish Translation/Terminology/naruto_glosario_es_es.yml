@@ -1334,9 +1334,9 @@
   verified: true
 
 - japanese: "Dai kamaitachi no jutsu"
-  english: "Cyclone Scythe Jutsu"
+  english: "Cyclone Scythe Jutsu / Wind Style: Cyclone Scythe"
   spanish_es: "Técnica de las Grandes Espirales Guadaña"
-  source: "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR p. 326. Review code: {E16HOZ}."
+  source: "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR pp. 326 and 339. Temari repeats her S01E16 call in S02E04 and adds the wind prefix at the waterfall. Review codes: {E16HOZ}, {HOZCICLON}."
   verified: true
 
 - japanese: "Kiri kiri mai"
@@ -1415,4 +1415,16 @@
   english: "Great Toad Sage of Mount Myoboku / Toad Mountain Sage / Toad Sage (Jiraiya)"
   spanish_es: "Gama, el Sapo de las Montañas / el ermitaño Gama-Sennin"
   source: "Manga vol. 11, OCR p. 10 (printed p. 8), names both titles in Jiraiya's entrance. Manga vol. 17, OCR p. 67, confirms monte Myóboku. The official guide vol. 3, OCR p. 84, identifies Ogama Sennin as a different character. Review code: {MYOBOKU}."
+  verified: true
+
+- japanese: ""
+  english: "The Tale of Jiraiya the Gallant"
+  spanish_es: "Las crónicas del gran Jiraiya"
+  source: "Official guide vol. 4, OCR p. 338, gives the full title and identifies the work as Jiraiya’s life story. Manga vol. 42, OCR p. 64, preserves the opening words. Review code: {JIRAIYAGALANTE}."
+  verified: true
+
+- japanese: "Retsudo tenshō"
+  english: "Earth Style: Earthquake Slam"
+  spanish_es: "Técnica terrestre: Giro rompetierra"
+  source: "Manga vol. 27, OCR p. 183, distinguishes Giro rompetierra (printed p. 174) from Destrucción de la Gruta (printed p. 156). Official guide vol. 2, OCR p. 261, describes the Stone ninja using the palm strike together. The subtitle retains the spoken earth prefix. Review code: {SACUDIDASISMICA}."
   verified: true

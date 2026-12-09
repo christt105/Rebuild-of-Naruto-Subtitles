@@ -24,6 +24,8 @@ Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cer
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.
 
+S02E04 (cue 1083) and S03E03 (cue 592) reuse the nickname. Manga vol. 7, OCR p. 58, captures «Frentuda» in their exchange but cuts off the end of Sakura’s retort. The hits for «cerdita» describe Tsunade’s pig (official guide vol. 2, OCR p. 115).
+
 ### `{PAWENC}` - Paw Encyclopedia (S01E05)
 English "Paw Encyclopedia", the book of cat paw prints Sasuke and Itachi compiled. Translated literally as "Enciclopedia de Patas". The official Spain rendering is unknown. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-filler content not covered by the manga.
 
@@ -96,220 +98,208 @@ Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, des
 
 ### `{NUDOMARIPOSA}` - Reverse butterfly knot (S02E01, cue 24)
 
-Rendered as «nudo ninja de mariposa invertida». The local Planeta OCR index did not return this knot under «mariposa invertida».
+Rendered as «nudo ninja de mariposa invertida». No Planeta OCR match for «mariposa invertida», «nudo mariposa» or «nudo ninja».
 
 ### `{ZANBATOFUMA}` - Fuma Ninja Blade Zanbato (S02E01, cue 319)
 
-Rendered as «Zanbato, espada ninja de los Fuma», retaining the weapon name from the English subtitle. The local Planeta OCR index did not return the weapon under «Zanbato», «Zambato» or «Fuma» with «espada».
+Rendered as «Zanbato, espada ninja de los Fuma», retaining the weapon name from the English subtitle. No Planeta OCR match for «zanbato», «zambato» or «espada fuma».
 
 ### `{TERRTELARANA}` - Spider Web Area (S02E01, cue 446)
 
-Rendered as «Territorio de la Telaraña». The Planeta guide index uses that name for a comparable technique credited to Kidomaru. The local OCR result does not establish that Jigumo's technique has the same official rendering.
+Rendered as «Territorio de la Telaraña». Official guide vol. 2, OCR p. 214, describes a web that detects intruders. The guide index (vol. 3, OCR p. 336) supplies «Territorio de la telaraña», but neither page identifies Jigumo.
 
 ### `{VENTRILOQUIA}` - Ventriloquism Jutsu (S02E01, cue 450)
 
-Rendered as «Técnica de Ventriloquia». The technique conceals the caster's location by making his voice sound from multiple directions. The local Planeta OCR index did not return a named technique under «ventriloquia».
+Rendered as «Técnica de Ventriloquia». The technique conceals the caster's location by making his voice sound from multiple directions. No Planeta OCR match for «ventriloquia» or «ventrílocuo».
 
 ### `{HORMIGALEON}` - Ant Lion Jutsu (S02E01, cue 469)
 
-Rendered as «Técnica de la Hormiga León». The local Planeta OCR result for «hormiga león» describes another trap by analogy to the insect.
+Rendered as «Técnica de la Hormiga León». Official guide vol. 2, OCR p. 220, compares Gaara’s sand trap to a «hormiga león». The comparison does not name this earth technique.
 
 ### `{EFIMERA}` - Kagero Ninja Art: Ephemera (S02E01, cue 670)
 
-Rendered as «Arte ninja de Kagero: Efímera». «Efímera» is the insect in Kagero's earlier speech. The local Planeta OCR index returned the ordinary adjective and no named technique.
+Rendered as «Arte ninja de Kagero: Efímera». «Efímera» is the insect in Kagero's earlier speech. Official guide vol. 1, OCR p. 94, uses «efímera» as an adjective. No match for Kagero’s insect-themed attack.
 
 ### `{LLAMASBRUMA}` - Fire Style: Misty Flames Dance Jutsu (S02E01, cue 978)
 
-Rendered as «Técnica ígnea: Danza de las Llamas Brumosas». The local Planeta OCR index did not establish the technique name under «llamas brumosas», «Kasumi Enbu» or the combination of «danza» and «niebla».
+Rendered as «Técnica ígnea: Danza de las Llamas Brumosas». «Danza» and «niebla» occur in the same multi-entry indexes. Neither «llamas brumosas» nor «Kasumi Enbu» identified the fire technique.
 
 ### `{MARIONETACADAVER}` - Corpse Puppet Jutsu (S02E01, cue 1136)
 
-Rendered as «Arte ninja: Técnica de la Marioneta de Cadáver». It sustains Arashi's composite body. The local Planeta OCR index did not return this name under «marioneta de cadáver».
+Rendered as «Arte ninja: Técnica de la Marioneta de Cadáver». It sustains Arashi's composite body. No Planeta OCR match for «marioneta cadáver», «marioneta cadáveres» or «arashi marioneta».
 
 ### `{MANDALA}` - Fuma Ninja Art: Spell of the Mandala (S02E01, cue 1182)
 
-Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shrinking chakra cage. The local Planeta OCR index did not return the technique under «mandala».
+Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shrinking chakra cage. «Mandala» had no hit. «Mandara» matched the verb mandar in official guide vol. 4, OCR p. 255.
 
 ### `{BIKOCHU}` - Bikochu (S02E02, cue 167)
 
-Keeps «bikochu» as in the Spanish episode title and uses it unchanged in the plural. The local Planeta OCR index did not return «bikochu» or «bikōchū».
+Keeps «bikochu» as in the Spanish episode title and uses it unchanged in the plural. No Planeta OCR match for «bikochu», «bikōchū» or «escarabajo rastreador».
 
 ### `{INVOCINSECTOS}` - Insect Summoning Jutsu (S02E02, cue 440)
 
-Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. The local Planeta OCR index did not return the full technique name.
+Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru».
 
 ### `{MIEL}` - Honey Jutsu (S02E02, cue 562)
 
-Rendered as «Arte ninja: Técnica de la Miel». The local Planeta OCR index did not return a named technique for the Kamizuru attack under «técnica de la miel».
+Rendered as «Arte ninja: Técnica de la Miel». Manga vol. 8, OCR p. 31, uses «miel» in a comparison. No Kamizuru technique was identified.
 
 ### `{LIBROKAMIZURU}` - Book of Secrets (S02E02, cue 647)
 
-Rendered as «Libro de los Secretos». This is the hidden book of the Kamizuru clan's founder. The local Planeta OCR index did not return a named book under «libro de los secretos».
+Rendered as «Libro de los Secretos». This is the hidden book of the Kamizuru clan's founder. No Planeta OCR match for «libro secretos» or «pergamino kamizuru».
 
 ### `{MUROINSECTOS}` - Wall of Insects Jutsu (S02E02, cue 733)
 
-Rendered as «Técnica del Muro de Insectos». The local Planeta OCR index did not return this wall under «muro de insectos».
+Rendered as «Técnica del Muro de Insectos». «Muro» or «barrera» with «insectos» retrieves technique indexes, including official guide vol. 3, OCR pp. 339-340, where the words belong to separate entries.
 
 ### `{MILAGUIJONES}` - 1000 Bee Stingers Jutsu (S02E02, cue 754)
 
-Rendered as «Técnica de los Mil Aguijones». The local Planeta OCR index did not return the attack under «mil aguijones».
+Rendered as «Técnica de los Mil Aguijones». No Planeta OCR match for «mil aguijones» or «aguijones abejas».
 
 ### `{ABEJASEXPLOSIVAS}` - Bee Bombs Jutsu (S02E02, cue 958)
 
-Rendered as «Técnica de las Abejas Explosivas». The local Planeta OCR index did not return the technique under «abejas explosivas» or «bombas de abeja».
+Rendered as «Técnica de las Abejas Explosivas». No Planeta OCR match for «abejas explosivas», «bombas abeja» or «abejas bomba».
 
 ### `{ENJAMBREABEJAS}` - Bee Swarm Jutsu (S02E02, cue 960)
 
-Rendered as «Técnica del Enjambre de Abejas». The local Planeta OCR index did not return a named technique under «enjambre de abejas».
+Rendered as «Técnica del Enjambre de Abejas». No Planeta OCR match for «enjambre abejas» or «técnica enjambre».
 
 ### `{HAKKEPROTECCION}` - Protective 8 Trigrams 64 Palms (S02E02, cue 963)
 
-Rendered as «64 signos hakke de protección», following the glossary's wording for the related 64-sign technique. The local Planeta OCR index did not return Hinata's distinct defensive variant under «signos hakke de protección», «palmas protectoras» or «Shugo Hakke».
+Rendered as «64 signos hakke de protección», following the glossary's wording for the related 64-sign technique. Official guide vol. 3, OCR p. 339, lists «64 signos hakke». The protection variant used by Hinata is unconfirmed.
 
 ### `{PAISPANTANOS}` - Land of Swamps (S02E03, cue 34)
 
-Rendered as «País de los Pantanos». Searches for «país de los pantanos», «país del pantano» and «Chichiyasu» in the local Planeta OCR index did not establish the country name.
+Rendered as «País de los Pantanos». Manga vol. 19, OCR p. 179, discusses «Pantano del Más Allá», a technique. No match for the country or Chichiyasu.
 
 ### `{HAVETONI}` - Have toni Channel (S02E03, cue 41)
 
-Rendered as «canal de Have Toni». The English spelling is irregular and there is no corresponding hit for «Have toni» in the local Planeta OCR index.
+Rendered as «canal de Have Toni». The spelling in the English subtitle is irregular. No Planeta OCR match for «have toni», «habetoni» or «habatobi».
 
 ### `{MINAKATABAMI}` - Katabami Gold Mine (S02E03, cue 61)
 
-Rendered as «mina de oro de Katabami». The local Planeta OCR index did not return this location under «Katabami».
+Rendered as «mina de oro de Katabami». No Planeta OCR match for «katabami» or «mina oro».
 
 ### `{CURRVIDA}` - Curry of Life (S02E03, cue 190)
 
-Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode title. The restaurant is the «local del Curry de la Vida». The local Planeta OCR index did not return a match for the dish or restaurant.
+Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode title. The restaurant is the «local del Curry de la Vida». The hits for «curry» with «vida» are author columns in manga vols. 8 (OCR p. 28) and 23 (OCR p. 161). They do not identify Sansho’s dish.
 
 ### `{COLMILLORAYO}` - Lightning Fang (S02E03, cue 488)
 
-Rendered as «Colmillo de Relámpago». The local Planeta OCR index did not confirm Raiga's attack under «colmillo de relámpago», «colmillos de rayo» or «Kaminari no Kiba».
+Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga».
 
 ### `{FUNERALTRUENO}` - Thunder Funeral: Banquet of Lightning (S02E03, cue 525)
 
-Rendered as «Funeral del Trueno: Banquete de Relámpagos». The local Planeta OCR index did not return these names.
+Rendered as «Funeral del Trueno: Banquete de Relámpagos». No Planeta OCR match for «funeral trueno», «banquete relámpagos» or «banquete rayo».
 
 ### `{BOLARELAMPAGO}` - Lightning Ball (S02E03, cue 587)
 
-Rendered as «Bola de Relámpago». The local Planeta OCR index did not confirm Raiga's attack under «esfera de relámpago», «bola de rayo» or «Raiga» with «relámpago».
+Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack.
 
 ### `{AVALANCHAPIEDRAS}` - Boulder Avalanche (S02E03, cue 620)
 
-Rendered as «Avalancha de Rocas». The local Planeta OCR index did not return the attack under that name.
+Rendered as «Avalancha de Rocas». No Planeta OCR match for «avalancha rocas», «avalancha piedras» or «alud rocas».
 
 ### `{TORNADONEGRO}` - Black Tornado (S02E03, cue 720)
 
-Rendered as «Tornado Negro». The local Planeta OCR index did not return a named technique under «tornado negro» or «Kuroi Tatsumaki».
+Rendered as «Tornado Negro». No Planeta OCR match for «tornado negro», «torbellino negro» or «kuroi tatsumaki».
 
 ### `{PATADAHACHA}` - Clone Spinning Axe Kick (S02E03, cue 735)
 
-Rendered as «Patada de Hacha Giratoria de Clones». The local Planeta OCR index did not return this move under «patada de hacha giratoria».
+Rendered as «Patada de Hacha Giratoria de Clones». No Planeta OCR match for «patada hacha» or «patada giratoria clones».
 
 ### `{CURRCASTIGO}` - Punishment x300 curry (S02E03, cue 879)
 
-Rendered as «curry Castigo x300», retaining Sansho's joke about the spice level. The local Planeta OCR index did not return a match for «castigo» with «curry».
+Rendered as «curry Castigo x300», retaining Sansho's joke about the spice level. Official guide vol. 2, OCR p. 166, mentions moderately spicy curry among a character’s favourite foods. No match for Sansho’s punishment curry.
 
 ### `{VILLAARTESANOS}` - Village of Artisans (S02E04, cue 5)
 
-Rendered «Villa de los Artesanos» following the project's village naming convention. Neither the Spanish phrase nor «Takumi» with «villa» identified this place in the local Planeta OCR index.
+Rendered «Villa de los Artesanos» following the project's village naming convention. No Planeta OCR match for «villa artesanos», «aldea artesanos» or «takumi».
 
 ### `{JABALINACUERDA}` - Rope javelin (S02E04, cue 101)
 
-Rendered «jabalina con cuerda» for Matsuri's weapon. The local Planeta OCR search did not return this name.
+Rendered «jabalina con cuerda» for Matsuri's weapon. No Planeta OCR match for «jabalina cuerda», «jabalina», «johyo», «jôhyô» or «dardo cuerda».
 
 ### `{CELESTIALES}` - Four Celestials (S02E04, cue 129)
 
-Rendered «Cuatro Celestiales». The local Planeta OCR index did not return this group.
+Rendered «Cuatro Celestiales». No Planeta OCR match for «cuatro celestiales», «cuatro celestes» or «shiten shonin».
 
 ### `{ESCAMAINVERTIDA}` - Reverse Scale Position / Formation (S02E04, cues 257 and 499)
 
-Rendered «posición de la Escama Invertida» and «Formación de la Escama Invertida» for the location and technique respectively. The local Planeta OCR index did not return «escama invertida».
+Rendered «posición de la Escama Invertida» and «Formación de la Escama Invertida» for the location and technique respectively. No Planeta OCR match for «escama invertida» or «escama inversa».
 
 ### `{ESPADASKUJAKU}` - Flying Kujaku Double Edge Sword (S02E04, cue 271)
 
-Rendered «Espadas Voladoras de Doble Filo de Kujaku» and shortened where the source shortens it. The local Planeta OCR index did not identify this pair of swords under «espadas voladoras de doble filo» or «Kujaku».
-
-### `{HOZCICLON}` - Cyclone Scythe Jutsu (S02E04, cue 294)
-
-Rendered «Técnica de la Hoz del Ciclón». The local Planeta OCR search did not return «hoz del ciclón». The guide lists several comparable Temari techniques, including «Espirales guadaña». The source uses «Cyclone» here and «Wind Scythe» for the existing `{HOZVIENTO}` entry, so the two uses are tracked pending identification.
+Rendered «Espadas Voladoras de Doble Filo de Kujaku» and shortened where the source shortens it. No Planeta OCR match for «espadas voladoras», «espada kujaku» or «espadas kujaku».
 
 ### `{CORTEVIENTO}` - Wind Slash (S02E04, cue 295)
 
-Rendered «Corte de Viento» for Kujaku's counterattack. The Planeta guide index lists «Técnica de viento: corte de viento» but the available OCR does not identify it as Kujaku's move. The similarly named «Filo del viento» is described as Baki's attack.
+Rendered «Corte de Viento» for Kujaku's counterattack. The official guide vol. 3 index (OCR p. 339) lists «Técnica de viento: corte de viento». It does not identify Kujaku. «Filo del viento» belongs to Baki (guide vol. 1, OCR p. 173).
 
 ### `{ESPADAOSCURA}` - Dragon Eye: Fang Release: Dark Sword (S02E04, cue 311)
 
-Rendered «Ojo del Dragón: Liberación del Colmillo: Espada Oscura», with the shorter name where the source shortens it. Local Planeta OCR hits for «ojo del dragón» did not describe this sword, and «espada oscura» with «colmillo» did not return a match.
+Rendered «Ojo del Dragón: Liberación del Colmillo: Espada Oscura», with the shorter name where the source shortens it. «Ojo» with «dragón» returns lists of techniques, including manga vol. 16, OCR p. 193. No matching sword under «espada oscura» or «espada negra».
 
 ### `{DRAGONMARINO}` - Wind Style: Great Sea Dragon (S02E04, cue 379)
 
-Rendered «Técnica de viento: Gran Dragón Marino». The local Planeta OCR index did not confirm the name under «dragón marino».
+Rendered «Técnica de viento: Gran Dragón Marino». The broad search for «dragón» with «mar» returned unrelated passages. No result for «dragón marino».
 
 ### `{INVERSIONVIENTO}` - Wind Reversal (S02E04, cue 385)
 
-Rendered «Inversión del Viento». The local Planeta OCR index did not return this name.
+Rendered «Inversión del Viento». Manga vol. 46, OCR p. 184, contains «inversión» and «viento» in separate terminology notes. No matching technique.
 
 ### `{ARMADURAKUJAKU}` - Infinite Kujaku Armor (S02E04, cue 480)
 
-Rendered «Armadura Infinita de Kujaku». The local Planeta OCR results for «Kujaku» concerned other terms, and «armadura infinita» did not return a match.
+Rendered «Armadura Infinita de Kujaku». No Planeta OCR match for «armadura infinita» or «armadura kujaku».
 
 ### `{VENDAVALKUJAKU}` - Kujaku Hurricane / Hurricane Formation (S02E04, cues 693 and 941)
 
-Rendered «Vendaval de Kujaku» and «Kujaku: Formación del Vendaval». The local Planeta OCR index did not confirm either under «vendaval de Kujaku», «torbellino de Kujaku» or «formación del vendaval».
+Rendered «Vendaval de Kujaku» and «Kujaku: Formación del Vendaval». No Planeta OCR match for «vendaval kujaku», «torbellino kujaku» or «formación vendaval».
 
 ### `{VORTICEVIENTO}` - Vortex Wind (S02E04, cue 797)
 
-Rendered «Vórtice de Viento». The local Planeta OCR index did not identify Seimei's attack under «vórtice de viento» or «torbellino de viento».
+Rendered «Vórtice de Viento». No Planeta OCR match for «vórtice viento» or «torbellino viento».
 
 ### `{PROYECTILESSOLIDOS}` - Solid Blanks (S02E04, cue 831)
 
-Rendered «Proyectiles Sólidos», interpreting the unusual English label as the name of Seimei's projectile attack. The local Planeta OCR search did not return this name.
+Rendered «Proyectiles Sólidos», interpreting the unusual English label as the name of Seimei's projectile attack. No Planeta OCR match for «proyectiles sólidos», «balas sólidas» or «seimei».
 
 ### `{LANZASHUKAKU}` - Ultimate Absolute Attack: Shukaku's Pike (S02E04, cues 951-952)
 
-Rendered «Ataque Absoluto Definitivo: Lanza de Shukaku». The local Planeta OCR index did not return the attack under «lanza de Shukaku», «ataque supremo» or the combination of «lanza» and «Shukaku».
-
-### `{JIRAIYAGALANTE}` - The Tale of Jiraiya the Gallant (S02E04, cue 1029)
-
-Rendered «El relato de Jiraiya el Galante». Jiraiya presents it as his own life story. The local Planeta OCR index did not return the title or epithet under «relato de Jiraiya el Galante» or «Jiraiya el Galante».
+Rendered «Ataque Absoluto Definitivo: Lanza de Shukaku». Official guide vol. 4, OCR p. 319, indexes Shukaku’s shield. The spear and its attack prefix have no corresponding entry in the searches.
 
 ### `{REYCARACOLAS}` - Conch King (S02E05, cue 485)
 
-Rendered «Rey de las Caracolas» for Kandachi's summon. Local Planeta OCR searches for «rey de las caracolas», «rey caracola» and «Kandachi» did not identify this creature.
+Rendered «Rey de las Caracolas» for Kandachi's summon. No Planeta OCR match for «rey caracolas», «rey caracola» or «kandachi».
 
 ### `{LATICARACOLA}` - Conch Whip (S02E05, cue 487)
 
-Rendered «Arte ninja: Látigo de Caracola». The local Planeta OCR index did not return this move under «látigo de caracola».
+Rendered «Arte ninja: Látigo de Caracola». No Planeta OCR match for «látigo caracola» or «látigo concha».
 
 ### `{LANZACARACOLA}` - Conch Spear (S02E05, cue 523)
 
-Rendered «Lanza de Caracola». The local Planeta OCR index did not return this move under «lanza de caracola».
+Rendered «Lanza de Caracola». No Planeta OCR match for «lanza caracola» or «lanza concha».
 
 ### `{PRISIONNIEBLA}` - Water Style Genjutsu: Mystic Fog Prison (S02E05, cue 577)
 
-Rendered «Genjutsu acuático: Prisión de Niebla Mística». The Planeta OCR results for the proposed name and «prisión de la niebla» did not identify Kandachi's genjutsu.
+Rendered «Genjutsu acuático: Prisión de Niebla Mística». «Prisión» with «niebla» finds indexes containing separate entries for mist and prison techniques. No match identifies Kandachi or his illusion.
 
 ### `{OLABARRO}` - Earth Style: Mud Wave Jutsu (S03E01, cue 30)
 
-Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-technique prefix. The local Planeta OCR index did not identify Kakashi's school-contest move under «ola de barro», «onda de barro» or «ola de fango».
-
-### `{SACUDIDASISMICA}` - Earth Style: Earthquake Slam (S03E01, cue 1089)
-
-Rendered «Técnica terrestre: Sacudida Sísmica». The local Planeta OCR index did not identify this second collapse under «sacudida sísmica», «impacto sísmico», «temblor» with «Kakko» or «terremoto» with «Kakashi». The earlier cave collapse corresponds to the manga's «Destrucción de la Gruta».
+Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-technique prefix. Manga vol. 16, OCR p. 192, lists «Mega onda sonora» and «Muro de barro» separately. No match for the school exercise under «ola de barro», «ola de fango» or «corriente de fango».
 
 ### `{MORIRSHINOBI}` - How a Shinobi Should Die (S03E02, cue 130)
 
-Rendered «Cómo debe morir un shinobi». This is the title read from Kakashi's book. Searches for «cómo debe morir un shinobi», «cómo debe morir un ninja» and «muerte de un ninja» in the local Planeta OCR index did not identify this book.
+Rendered «Cómo debe morir un shinobi». This is the title read from Kakashi's book. Official guide vol. 4, OCR p. 338, defines «Forma de morir» as a view of life and death. It gives no book title.
 
 ### `{KAKASHIFRIO}` - Cold-Blooded Kakashi (S03E02, cue 217)
 
-Rendered «Kakashi el de Sangre Fría». The local Planeta OCR searches for «Kakashi» with «sangre fría» and «Kakashi el frío» did not verify this epithet.
+Rendered «Kakashi el de Sangre Fría». «Kakashi» with «sangre fría», «frío» or «despiadado» did not verify the nickname used during his ANBU years.
 
 ### `{KAKASHIAMIGOS}` - Friend-Killer Kakashi (S03E02, cue 857)
 
-Rendered «Kakashi, el que mata a sus amigos». Searches for «mataamigos», «mató a su amiga» and «asesino de sus amigos» with «Kakashi» did not establish an official equivalent in the local Planeta OCR index.
+Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «matacompañeros» or «asesino de sus compañeros». Hits for Kakashi and his friends do not give the epithet.
 
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
-Rendered «Derrumbe de Rocas». The local Planeta OCR index did not identify the Prajñá pair's attack under «derrumbe de rocas», «derrumbamiento de rocas» or «caída de rocas». The guide's «Destrucción de la Gruta» names a similar technique that causes a cave to collapse.
+Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.

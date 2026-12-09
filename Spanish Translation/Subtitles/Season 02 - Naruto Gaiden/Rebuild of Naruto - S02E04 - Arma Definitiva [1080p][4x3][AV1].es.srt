@@ -1272,7 +1272,7 @@ Tu rival soy yo.
 
 294
 00:23:33,695 --> 00:23:35,322
-<i>¡Técnica de la Hoz del Ciclón! {HOZCICLON}</i>
+<i>¡Técnica de las Grandes Espirales Guadaña!</i>
 
 295
 00:23:40,669 --> 00:23:41,669
@@ -2530,7 +2530,7 @@ No lo sabrás hasta que lo intentes, ¿no?
 
 587
 00:50:14,312 --> 00:50:16,314
-<i>¡Técnica de viento: Hoz del Ciclón!</i>
+<i>¡Técnica de viento: Grandes Espirales Guadaña!</i>
 
 588
 00:50:17,769 --> 00:50:18,769
@@ -4431,7 +4431,7 @@ Estoy escribiendo sobre mi vida.
 1029
 01:26:25,935 --> 01:26:28,675
 Se titula
-«El relato de Jiraiya el Galante». {JIRAIYAGALANTE}
+«Las crónicas del gran Jiraiya».
 
 1030
 01:26:28,989 --> 01:26:30,089

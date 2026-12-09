@@ -4663,7 +4663,7 @@ No pasa nada... Idos...
 
 1089
 01:12:57,847 --> 01:13:00,016
-<i>¡Técnica terrestre: Sacudida Sísmica! {SACUDIDASISMICA}</i>
+<i>¡Técnica terrestre: Giro rompetierra!</i>
 
 1090
 01:13:04,732 --> 01:13:06,275
