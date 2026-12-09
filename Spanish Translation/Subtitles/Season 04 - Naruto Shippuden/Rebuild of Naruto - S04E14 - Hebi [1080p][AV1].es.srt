@@ -2250,8 +2250,8 @@ Si es un hombre, lo mataré.
 
 519
 00:49:07,266 --> 00:49:11,270
-¡Hay que tener mucha maña
-para usar la Transformación Parcial! {TRANSFPARCIAL}
+¡Qué maña tienes para alterar
+partes de tu cuerpo!
 
 520
 00:49:14,794 --> 00:49:16,963
@@ -3191,7 +3191,8 @@ de matarlo nosotros mismos.</i>
 
 740
 01:05:09,607 --> 01:05:13,333
-<i>tanto como al Dúo Zombi. {DUOZOMBI}</i>
+<i>tanto como a esa pareja
+de muertos vivientes.</i>
 
 741
 01:05:13,627 --> 01:05:15,504
@@ -3975,7 +3976,7 @@ que puede detectar al enemigo.
 
 922
 01:16:48,446 --> 01:16:50,699
-Y con Bull, el Gran Ladrador. {LADRIDOBULL}
+Y con Buru, que ladra muy fuerte.
 
 923
 01:16:52,909 --> 01:16:55,328
@@ -4859,8 +4860,8 @@ Al final no era para tanto...
 
 1130
 01:34:41,185 --> 01:34:47,066
-¡Tachán! Una de las obras más famosas
-de mi senpai, ¡el Dragón C2! {DRAGONC}
+¡Tachán! Una de las obras maestras
+de mi senpai: ¡el dragón de nivel C2!
 
 1131
 01:34:49,902 --> 01:34:51,570

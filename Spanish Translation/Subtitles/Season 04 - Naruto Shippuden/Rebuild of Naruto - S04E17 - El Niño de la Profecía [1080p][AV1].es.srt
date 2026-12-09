@@ -685,8 +685,7 @@ Tal como estoy ahora,
 
 157
 00:12:16,211 --> 00:12:18,630
-no hay manera de que sepa guiar
-a quien va a ser un revolucionario...
+no sabría guiar a un futuro revolucionario...
 
 158
 00:12:18,686 --> 00:12:21,939
@@ -2163,7 +2162,7 @@ No es suficiente.
 
 497
 00:36:56,237 --> 00:36:58,281
-<i>¡Técnica acuática: Olas Revueltas!</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 498
 00:37:00,464 --> 00:37:01,674

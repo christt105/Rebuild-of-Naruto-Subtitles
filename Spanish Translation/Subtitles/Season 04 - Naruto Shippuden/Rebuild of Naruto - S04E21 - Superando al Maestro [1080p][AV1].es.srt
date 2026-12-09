@@ -999,8 +999,8 @@ Sí. Coge eso y vete ya.
 
 230
 00:17:18,454 --> 00:17:23,083
-Los del cuerpo de criptografía {CRIPTOHOJA}
-no trabajan a estas horas.
+El equipo de desencriptación
+no trabaja a estas horas.
 
 231
 00:17:23,431 --> 00:17:25,808
@@ -3328,8 +3328,8 @@ podemos con más!
 
 768
 00:51:52,067 --> 00:51:54,945
-¡Esto no es una partida
-de aporrear topos!
+¡No estamos jugando
+a darle al topo!
 
 769
 00:51:54,986 --> 00:51:56,279
@@ -3698,7 +3698,7 @@ Deberías leerla.
 
 852
 00:57:42,950 --> 00:57:45,278
-Relatos de... un ninja con agallas. {NINJAAGALLAS}
+Leyenda... de un par de narices.
 
 853
 00:57:49,424 --> 00:57:51,426

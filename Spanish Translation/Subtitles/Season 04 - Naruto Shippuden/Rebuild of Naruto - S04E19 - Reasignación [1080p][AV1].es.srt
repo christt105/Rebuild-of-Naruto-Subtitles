@@ -1704,7 +1704,7 @@ Ahora toca esta técnica.
 
 393
 00:32:44,831 --> 00:32:46,875
-<i>¡Técnica acuática: Olas Furiosas! {OLASFURIOSAS}</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 394
 00:32:52,686 --> 00:32:53,604
@@ -1721,7 +1721,7 @@ no puedes ser mi alumna.
 
 397
 00:32:59,686 --> 00:33:01,604
-<i>¡Técnica acuática: Olas Furiosas!</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 398
 00:33:04,134 --> 00:33:05,177
@@ -1729,7 +1729,7 @@ no puedes ser mi alumna.
 
 399
 00:33:05,274 --> 00:33:06,943
-<i>¡Técnica acuática: Olas Furiosas!</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 400
 00:33:09,175 --> 00:33:10,718
@@ -1762,7 +1762,7 @@ No te lo tomes a mal...
 
 407
 00:33:26,949 --> 00:33:28,784
-<i>¡Técnica acuática: Olas Furiosas!</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 408
 00:33:38,099 --> 00:33:40,893
@@ -2378,7 +2378,7 @@ Te encontré, chiquilla.
 
 553
 00:45:03,322 --> 00:45:05,074
-<i>¡Técnica acuática: Olas Furiosas!</i>
+<i>¡Técnica acuática: Olas revueltas!</i>
 
 554
 00:45:12,915 --> 00:45:16,168
@@ -2490,11 +2490,11 @@ y, cuando vine corriendo, ya...
 
 579
 00:47:02,027 --> 00:47:04,112
-De acuerdo. Le ayudaré a buscarla.
+De acuerdo. Os ayudaré a buscarla.
 
 580
 00:47:04,301 --> 00:47:06,136
-Dígame dónde han mirado ya.
+¿Por dónde habéis buscado ya?
 
 581
 00:47:07,074 --> 00:47:11,203
@@ -2507,8 +2507,8 @@ empezado a buscar.
 
 583
 00:47:14,623 --> 00:47:16,583
-¿¡Por qué no se han puesto
-a buscarla enseguida!?
+¿Por qué no os habéis puesto
+a buscarla enseguida?
 
 584
 00:47:17,167 --> 00:47:20,587
@@ -2521,8 +2521,8 @@ Sí... pero...
 
 586
 00:47:26,009 --> 00:47:30,514
-¿¡Qué les pasa!?
-¿¡No es una de ustedes!?
+¡¿Qué os pasa?!
+¡¿Acaso no es de los vuestros?!
 
 587
 00:47:30,514 --> 00:47:31,807
@@ -3345,7 +3345,7 @@ a esa chica.
 
 778
 01:02:13,901 --> 01:02:15,235
-Les ruego que nos la devuelvan.
+Os ruego que nos la devolváis.
 
 779
 01:02:17,525 --> 01:02:19,277
@@ -3353,13 +3353,12 @@ Les ruego que nos la devuelvan.
 
 780
 01:02:20,241 --> 01:02:23,787
-Ustedes son de los ANBU
-de la Villa Oculta de la Niebla,
+Sois de los ANBU
+de la Villa Oculta de la Niebla
 
 781
 01:02:24,449 --> 01:02:26,451
-y al que buscan
-es a este hombre, ¿verdad?
+y buscáis a este hombre, ¿verdad?
 
 782
 01:02:27,082 --> 01:02:30,377
@@ -3398,12 +3397,12 @@ no vienen a por ella?
 
 790
 01:02:58,004 --> 01:03:01,007
-Ella no tiene nada que ver con ustedes.
-Suéltenla, por favor.
+Ella no tiene nada que ver con vosotros.
+Soltadla, por favor.
 
 791
 01:03:01,611 --> 01:03:04,781
-Se la cambiaremos por él.
+Os la cambiaremos por él.
 
 792
 01:03:09,582 --> 01:03:10,583
@@ -3424,8 +3423,8 @@ mucho cariño a este hombre.
 
 796
 01:03:17,460 --> 01:03:21,589
-Si se lo entregamos,
-seguro que los seguirá.
+Si os lo entregamos,
+seguro que irá tras vosotros.
 
 797
 01:03:22,209 --> 01:03:24,086
@@ -3433,7 +3432,7 @@ Entonces tendremos un problema.
 
 798
 01:03:24,759 --> 01:03:26,552
-Así que no podemos entregárselo.
+Así que no podemos entregároslo.
 
 799
 01:03:26,928 --> 01:03:28,971
@@ -3513,7 +3512,7 @@ Vosotros dos, quedaos aquí.
 
 817
 01:05:18,039 --> 01:05:20,975
-Bien. Hasta que terminen su misión,
+Bien. Hasta que terminéis vuestra misión,
 
 818
 01:05:21,187 --> 01:05:23,961

@@ -271,7 +271,7 @@ y descubrirlo... vosotros mismos.
 
 62
 00:05:31,271 --> 00:05:35,400
-A un chunin se le confían
+A un Chunin se le confían
 a menudo documentos secretos.
 
 63
@@ -2348,7 +2348,7 @@ Sustitución.
 
 543
 00:44:00,733 --> 00:44:04,529
-Siendo como eres una jonin especial
+Siendo como eres una Jonin especial
 de la Villa.
 
 544
@@ -4965,7 +4965,7 @@ Esto es inusual.
 
 1155
 01:25:01,843 --> 01:25:03,887
-Esos chicos no son de nivel genin.
+Esos chicos no son de nivel Genin.
 
 1156
 01:25:04,554 --> 01:25:08,349
@@ -5033,7 +5033,7 @@ Incluso yo...
 
 1171
 01:26:03,738 --> 01:26:06,658
-No, cualquiera de los otros chunin...
+No, cualquiera de los otros Chunin...
 
 1172
 01:26:07,075 --> 01:26:10,203

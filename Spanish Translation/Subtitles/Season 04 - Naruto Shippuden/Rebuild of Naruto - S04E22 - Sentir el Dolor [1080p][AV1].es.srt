@@ -2116,7 +2116,7 @@ Los ANBU y yo nos encargamos.
 498
 00:44:53,023 --> 00:44:55,359
 De momento, iremos
-a la División de Cifrado.
+a la sala de códigos.
 
 499
 00:44:56,026 --> 00:45:00,280
@@ -2133,7 +2133,7 @@ Entendido...
 
 502
 00:45:07,246 --> 00:45:09,123
-<i>Vamos a la División de Cifrado.</i>
+<i>Vamos a la sala de códigos.</i>
 
 503
 00:45:22,344 --> 00:45:24,179
@@ -4145,7 +4145,7 @@ Has agotado tu poder de ermitaño.
 975
 01:25:25,956 --> 01:25:30,635
 <i>Incluso en modo ermitaño,
-mi límite son dos Rasen-Shuriken.</i>
+mi límite son dos Rasen shuriken.</i>
 
 976
 01:25:31,209 --> 01:25:32,877
@@ -4223,7 +4223,7 @@ A Naruto se le ocurrió su propia solución.
 994
 01:26:36,691 --> 01:26:39,068
 ¡No quiero que os alcance
-mi Rasen-Shuriken!
+mi Rasen shuriken!
 
 995
 01:26:44,449 --> 01:26:46,201
@@ -4237,7 +4237,7 @@ dos veces más.</i>
 997
 01:26:53,416 --> 01:26:57,045
 <i>¡Eso me da para otros cuatro
-Rasen-Shuriken!</i>
+Rasen shuriken!</i>
 
 998
 01:26:57,861 --> 01:27:00,322

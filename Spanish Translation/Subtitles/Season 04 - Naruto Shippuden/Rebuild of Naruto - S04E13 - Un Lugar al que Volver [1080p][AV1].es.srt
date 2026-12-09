@@ -4547,8 +4547,8 @@ Tendré que detenerlo.
 
 1061
 01:29:19,812 --> 01:29:22,857
-Y no puedo usar el
-Elemento Viento: Rasen-Shuriken.
+Y no puedo usar la técnica de viento:
+Rasen shuriken.
 
 1062
 01:29:25,943 --> 01:29:27,987

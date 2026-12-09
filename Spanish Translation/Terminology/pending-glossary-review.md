@@ -432,6 +432,8 @@ Rendered «Técnica de cristal: Prisión de Cristal de Jade» for the named tech
 
 Rendered «Técnica de viento: Pistola de Agua del Sapo», retaining the wording of Gamariki's move. Searches for «pistola de agua del sapo», «chorro de agua del sapo» and «pistola de agua» did not verify Naruto and Gamatatsu's combined technique.
 
+S04E13, cues 1067, 1074, 1109 and 1113: Carries over «Pistola de Agua del Sapo» from S04E11 and S04E12. The Planeta OCR search for «pistola de agua del sapo» had no match.
+
 ### `{DRAGONCRISTAL}` - Burst Crystal Falling Dragon (S04E11, cue 1706)
 
 Rendered «Técnica de cristal: Descenso del Dragón Estallante». Searches for «dragón de cristal», «descenso del dragón de cristal» and «suishō» did not yield a matching technique.
@@ -460,6 +462,8 @@ Rendered «Shuriken Hexagonal de Cristal: Danza Salvaje». «Danza de shuriken d
 
 Rendered «Barrera de Sellado de las Cuatro Esquinas». Uses «Búsqueda», «Sujeción» and «Cierre» for its stages. Searches for «barrera de sellado de las cuatro esquinas», «barrera de los cuatro puntos», «barrera de las cuatro esquinas», «sellado de cuatro esquinas» and «shihō fūjin» gave no equivalent.
 
+S04E13, cues 19 and 546-548: Carries over «Barrera de Sellado de las Cuatro Esquinas» and «Sujeción» from S04E12. The Planeta OCR search for «barrera de sellado de las cuatro esquinas» had no match.
+
 ### `{PRISIONHUMO}` - Vanishing Smoke Prison (S04E12, cues 1214 and 1268)
 
 Rendered «Prisión de Humo Evanescente». «Prisión de humo», «humo evanescente» and «humo disipador» did not identify Kigiri's move.
@@ -480,6 +484,8 @@ Rendered «Arte ninja: Descarga de Tinta». «Descarga de tinta», «corriente d
 
 Rendered «Técnica de cristal: Fruto Carmesí». Searches for «fruto carmesí», «fruta carmesí» and «fruto escarlata» did not identify Guren's protective shell.
 
+S04E13, cue 994: Carries over «Técnica de cristal: Fruto Carmesí» from S04E12. The Planeta OCR search for «fruto carmesí» had no match.
+
 ### `{VIDAMUERTE}` - Chakra Points: Life and Death (S04E12, cue 1822)
 
 Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for chakra points. «Puntos de chakra vida y muerte» and «puntos vitales de vida y muerte» found no equivalent. «Vida y muerte» yielded unrelated references.
@@ -487,10 +493,6 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
-
-### `{BARRERACUATRO}` - Four-Corner Sealing Barrier (S04E13, cues 19 and 546-548)
-
-Carries over «Barrera de Sellado de las Cuatro Esquinas» and «Sujeción» from S04E12. The Planeta OCR search for «barrera de sellado de las cuatro esquinas» had no match.
 
 ### `{SHURIKENCRISTAL}` - Crystal Style: Hexagonal Shuriken (S04E13, cue 345)
 
@@ -502,7 +504,7 @@ Rendered «Esfera de Humo Oscuro». Searches for «esfera de humo oscuro» and �
 
 ### `{DRAGONHUMO}` - Smoke Dragon (S04E13, cues 384, 704 and 791)
 
-Rendered «Dragón de Humo». The Planeta OCR search for «dragón de humo» returned an index with separate entries for fire dragons and smoke bombs.
+Rendered «Dragón de Humo». The Planeta OCR search for «dragón de humo» returned an index with separate entries for fire dragons and smoke bombs. The index hit in manga vol. 16, archive p. 193, lists separate techniques.
 
 ### `{ESCUDOACUATICO}` - Water Shield Shot (S04E13, cues 564 and 661)
 
@@ -518,67 +520,35 @@ Rendered «Prisión Inmovilizadora de Humo». Searches for «prisión de humo» 
 
 ### `{MANOOLAS}` - Water Style: Hand of Waves (S04E13, cue 795)
 
-Rendered «Técnica acuática: Mano de las Olas». Searches for «mano de las olas», «escupitajo de agua» and «mizurappa» had no match. «Brazo robusto de agua» belongs to Suigetsu (Planeta official guide vol. 4, OCR p. 271).
+Rendered «Técnica acuática: Mano de las Olas». Searches for «mano de las olas», «escupitajo de agua» and «mizurappa» had no match. «Brazo robusto de agua» belongs to Suigetsu (Planeta official guide vol. 4, OCR p. 271). Additional searches for «suihachi» and «mano de olas» yielded no entry. The notes in manga vol. 41, archive p. 184, identify Mizu rappa, which is called Raging Waves in the English subtitles.
 
 ### `{FORMACIONHUSO}` - Spindle Formation (S04E13, cue 804)
 
-Rendered «Formación de Huso». Searches for «formación de huso», «huso insectos» and «torbellino de insectos» had no match.
-
-### `{FRUTOCARMESI}` - Crimson Fruit (S04E13, cue 994)
-
-Carries over «Técnica de cristal: Fruto Carmesí» from S04E12. The Planeta OCR search for «fruto carmesí» had no match.
-
-### `{PISTOLASAPO}` - Toad Water Pistol (S04E13, cues 1067, 1074, 1109 and 1113)
-
-Carries over «Pistola de Agua del Sapo» from S04E11 and S04E12. The Planeta OCR search for «pistola de agua del sapo» had no match.
+Rendered «Formación de Huso». Searches for «formación de huso», «huso insectos» and «torbellino de insectos» had no match. The «huso» hit in manga vol. 10, archive p. 70, does not identify this insect formation.
 
 ### `{BOMBASFUEGOSAPO}` - Wind Style: Toad Flame Bombs (S04E13, cue 1135)
 
 Rendered «Técnica de viento: Bombas de Fuego del Sapo». Searches for «bombas de fuego del sapo» and «bombas ígneas del sapo» had no match. The official guide vol. 2, OCR p. 203, identifies Jiraiya and Gamabunta's separate fire technique, Llamas Aceitosas del Sapo.
 
-### `{TRANSFPARCIAL}` - Partial Transformation (S04E14, cue 519)
-
-Rendered as «Transformación Parcial» for Sasuke's selective use of the Sello Maldito. Searches for «transformación parcial» and «transformación jugo» did not verify this name in the Planeta OCR.
-
-### `{DUOZOMBI}` - Zombie Combo (S04E14, cue 740)
-
-Rendered as «Dúo Zombi», Tobi's nickname for Hidan and Kakuzu. No Planeta OCR match for «dúo zombi», «dúo zombis», «pareja zombi» or «dúo inmortal».
-
-### `{LADRIDOBULL}` - Big Bark Bull (S04E14, cue 922)
-
-Rendered as «Bull, el Gran Ladrador». Official guide vol. 4, OCR p. 129, identifies the eight ninja dogs as a group but does not verify this epithet. Searches for «Bull», «gran ladrido» and «gran ladrido bull» gave no match.
-
-### `{DRAGONC}` - C2 Dragon (S04E14, cue 1130)
-
-Rendered as «Dragón C2». Manga vol. 39, OCR pp. 145 and 153, confirms the C2 designation in this fight. Searches for «dragón C2», «C2 dragón» and «dragón nivel C» did not verify the full name.
-
 ### `{CUATROTIBURONES}` - Water Style: Four Shark Shower (S04E15, cue 81)
 
-Rendered as «Técnica acuática: Lluvia de Cuatro Tiburones». The official technique indexes match different shark attacks, including «Cinco tiburones hambrientos» (official guide vol. 4, OCR p. 319). Searches for «cuatro tiburones», «lluvia tiburones» and «shisame» did not verify this move.
+Rendered as «Técnica acuática: Lluvia de Cuatro Tiburones». The official technique indexes match different shark attacks, including «Cinco tiburones hambrientos» (official guide vol. 4, OCR p. 319). Searches for «cuatro tiburones», «lluvia tiburones» and «shisame» did not verify this move. Manga vol. 42, archive pp. 16-18, shows the meeting between Kisame and Suigetsu. It does not name a four-shark attack there.
 
 ### `{BLOQUEOTOBI}` - Ninja Art: Blockade Jutsu (S04E15, cue 314)
 
-Rendered as «Arte ninja: Técnica del Bloqueo», Tobi's declaration while obstructing the Leaf team. No Planeta OCR match for «bloqueo tobi», «técnica del bloqueo» or «técnica bloqueo».
+Rendered as «Arte ninja: Técnica del Bloqueo», Tobi's declaration while obstructing the Leaf team. No Planeta OCR match for «bloqueo tobi», «técnica del bloqueo» or «técnica bloqueo». Manga vol. 42, archive pp. 19-22, shows the encounter and the Rasengan passing through Tobi, without giving this name.
 
 ### `{MACHACATOPOS}` - Ninja Art: Whack-A-Mole Jutsu (S04E15, cue 322)
 
-Rendered as «Arte ninja: Técnica del Machacatopos» to keep the arcade-game joke and the line about who does the hitting. No Planeta OCR match for «técnica golpear topos», «tataki mogura», «tobi topo» or «golpea al topo». The guide's «ocultación del topo» (vol. 3, OCR p. 339) is a separate earth technique.
+Rendered as «Arte ninja: Técnica de darle al topo» to keep the arcade-game joke and the line about who does the hitting. No Planeta OCR match for «técnica golpear topos», «tataki mogura», «tobi topo» or «golpea al topo». The guide's «ocultación del topo» (vol. 3, OCR p. 339) is a separate earth technique. Manga vol. 44, archive p. 182, calls the game «darle al topo» during Naruto’s training, as in S04E21 cue 768. This establishes the joke but supplies no formal name for Tobi’s technique.
 
 ### `{LAGARTOGORGUERA}` - Hidden Jutsu: Frill-Necked Lizard (S04E15, cues 693 and 695)
 
-Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a counterattack but stops at a visual gag. No Planeta OCR match for «lagarto de gorguera», «lagarto collar», «lagarto tobi» or «eri maki tokage».
-
-### `{TRANSFBIJU}` - Tailed Beast Transformation (S04E16, cue 767)
-
-Rendered «Transformación en Bijū» when Killer Bee takes his full Eight-Tails form. Planeta OCR searches for «transformación en bijú» and «transformación bijū» did not verify this callout. The official guide vol. 3, OCR p. 336, lists «sello de liberación del bijú» separately.
+Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a counterattack but stops at a visual gag. No Planeta OCR match for «lagarto de gorguera», «lagarto collar», «lagarto tobi» or «eri maki tokage». Manga vol. 43, archive pp. 86-88, follows the Leaf formation and Kakashi’s explanation of Tobi’s evasion. Searches for «lagarto de collar» and «gorguera» did not verify the gag.
 
 ### `{CARASAPO}` - Water in a Frog's Face (S04E17, cue 478)
 
-Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name.
-
-### `{OLASFURIOSAS}` - Water Style: Raging Waves (S04E19, cue 393)
-
-Rendered as «Técnica acuática: Olas Furiosas» for the water technique Utakata demonstrates and Hotaru learns. Searches for «olas furiosas», «olas violentas», «olas turbulentas» and «mizurappa» found no matching entry in the Planeta manga or guides.
+Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name. The search for «agua en la cara» also yielded no name for the exercise.
 
 ### `{FLORACIDA}` - Acid Flower (S04E19, cue 605)
 
@@ -586,7 +556,7 @@ Rendered as «Flor Ácida» for the bandits' attack. Searches for «flor ácida�
 
 ### `{KIRISAME}` - Hidden Jutsu: Kirisame (S04E19, cue 699)
 
-Rendered as «Técnica oculta: Kirisame». Retains the name the ANBU use for the rain that consumes chakra. Searches for «kirisame» and «llovizna chakra» found no matching entry in the Planeta manga or guides.
+Rendered as «Técnica oculta: Kirisame». Retains the name the ANBU use for the rain that consumes chakra. Searches for «kirisame» and «llovizna chakra» found no matching entry in the Planeta manga or guides. Official guide vol. 4, archive p. 226, describes the rain used for surveillance in the Rain Village.
 
 ### `{LATIGOAGUA}` - Water Style: Water Whip (S04E19, cue 707)
 
@@ -602,7 +572,7 @@ Retains «dokudami» as the plant name used in the dialogue. Searches for «doku
 
 ### `{SEPARACION}` - Severing Jutsu (S04E20, cues 220 and 288)
 
-Rendered «Técnica de Separación» for the ritual that removes the forbidden technique from Hotaru. The Planeta OCR search for «técnica de separación» did not verify it. The guide index entry for «técnica de escisión» does not identify Hotaru or the Tsuchigumo ritual.
+Rendered «Técnica de Separación» for the ritual that removes the forbidden technique from Hotaru. The Planeta OCR search for «técnica de separación» did not verify it. The guide index entry for «técnica de escisión» does not identify Hotaru or the Tsuchigumo ritual. Official guide vol. 4, archive p. 292, discusses the chakra of the earth, a different technique.
 
 ### `{MUGENHOUYO}` - Multi-Mugenhouyo (S04E20, cue 359)
 
@@ -623,14 +593,6 @@ Rendered «Bomba de Burbujas» for Utakata’s explosive attack. The Planeta OCR
 ### `{FURIATSUCHIGUMO}` - Fury Jutsu (S04E20, cue 754)
 
 Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Planeta OCR search returned an index mentioning «técnica ermitaña: furia blanca», with no matching name for the Tsuchigumo technique.
-
-### `{CRIPTOHOJA}` - Cipher Corps (S04E21, cue 230)
-
-Rendered «cuerpo de criptografía» for the Leaf’s unit that handles the coded message. Official guide vol. 3, OCR p. 212, describes Shiho’s superior and his work decrypting messages without confirming the unit’s name. Searches for «cuerpo de criptografía», «departamento de descifrado» and «unidad de descifrado» gave no matching name.
-
-### `{NINJAAGALLAS}` - Tales of a Gutsy Ninja (S04E21, cue 852)
-
-Rendered «Relatos de un ninja con agallas» for Jiraiya’s first novel. Official guide vol. 4, OCR pp. 24 and 164, describes the novel and the protagonist who never gives up, but does not give the title in those passages. No matching title was found under «relatos de un ninja», «ninja con agallas» or «dokonjō».
 
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 

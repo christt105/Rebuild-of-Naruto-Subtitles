@@ -1371,7 +1371,7 @@ ay, ay, ay, ay! ¡To...!
 
 322
 00:25:23,715 --> 00:25:26,760
-<i>¡Arte ninja: Técnica del Machacatopos! {MACHACATOPOS}</i>
+<i>¡Arte ninja: Técnica de darle al topo! {MACHACATOPOS}</i>
 
 323
 00:25:26,844 --> 00:25:29,889

@@ -1810,7 +1810,7 @@ Kakashi...
 412
 00:32:30,118 --> 00:32:32,036
 Además, aquí solo se están
-reuniendo jonin...
+reuniendo Jonin...
 
 413
 00:32:32,408 --> 00:32:34,953
@@ -3670,7 +3670,7 @@ si sabes lo que te conviene.
 
 836
 01:04:03,506 --> 01:04:06,050
-Nuestro jefe fue chunin
+Nuestro jefe fue Chunin
 de la Villa Oculta de la Piedra,
 
 837
