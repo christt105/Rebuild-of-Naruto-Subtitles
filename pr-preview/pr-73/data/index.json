@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:57:33.419868+00:00",
+  "generated_at": "2026-12-09T17:57:43.346946+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -679,8 +679,8 @@
       "title_en": "Reassignment",
       "title_es": "Reasignación",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #73",
       "cue_count": 979,
       "translated_count": 969,
       "unresolved_tags": [
