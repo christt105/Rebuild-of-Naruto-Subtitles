@@ -93,3 +93,39 @@ Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p.
 Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
+
+### `{DEMONDES}` - Demon Desert (S04E01)
+The Sand's site for the second Chunin Exam test. Rendered «Desierto de los Demonios», tagged on first mention at cue 111. Searches for «desierto del demonio», «desierto de los demonios», «desierto demoníaco» and «desierto infernal» in the Planeta manga and guides did not identify this anime location.
+
+### `{FOSACASCADA}` - Sand Waterfall Pit (S04E02)
+The desert pit that traps Team Guy. Rendered «Fosa de la Cascada de Arena» (cue 224). Planeta searches for «fosa de la cascada de arena» and «pozo» with «cascada de arena» found no equivalent for the location.
+
+### `{HURACANARENA}` - Sandstorm Hurricane (S04E02)
+The Sand entrants' genjutsu-inducing storm (cue 413). Rendered «Técnica de viento: Huracán de Arena». Planeta searches for sandstorms and «huracán de arena» found no equivalent. The official guide vol. 2, OCR p. 267, names a different storm that causes physical damage.
+
+### `{PUNOSILENTE}` - Silent Fist (S04E02)
+Shira's silent taijutsu (cue 640). Rendered «Puño Silencioso». Searches for «puño silencioso», «puño del silencio» and «puño sigiloso» in the Planeta manga and guides found no equivalent.
+
+### `{SIETERESP}` - Seven Heavenly Breaths (S04E02)
+Shira's breathing technique (cue 736). Rendered «Siete Respiraciones Celestiales». Planeta searches for «siete respiraciones celestiales», «siete alientos celestiales» and «siete respiraciones» found no equivalent.
+
+### `{CONFETI}` - Unsealing Jutsu: Confetti Storm (S04E02)
+Ajisai's unsealed paper storm (cue 847). Rendered «Liberación de sello: Tormenta de Confeti». Planeta searches for «tormenta de confeti» and «ventisca de papel» found no equivalent for Ajisai's technique.
+
+### `{PUERTALLUVIA}` - Gate of Rainwater (S04E02)
+Ajisai's summoning (cue 944). Rendered «Puerta de la Lluvia». Planeta searches for «puerta de agua de lluvia» and «puerta de la lluvia» found no equivalent.
+
+### `{LLOVIZNA}` - Hidden Drizzle Jutsu (S04E02)
+The Rain team's water technique (cue 958). Rendered «Técnica acuática: Llovizna Oculta». The Planeta index gives the prefix «Técnica acuática», but searches for «llovizna oculta» found no equivalent for the full name.
+
+### `{LLUVIAAGUJAS}` - Senbon Rainstorm (S04E02)
+The paired attacks at cue 966. Rendered «Lluvia de Agujas», using the established rendering of senbon. Searches for «lluvia de agujas», «tormenta de agujas» and «lluvia torrencial de agujas» found no match for this exchange in the Planeta manga or guides.
+
+### `{CAIDAHOJA}` - Leaf Drop (S04E02)
+The Leaf strike at cue 969. Rendered «Caída de la Hoja». Planeta searches for «caída de la hoja», «caída de hoja» and «golpe descendente de la hoja» found no equivalent for the technique.
+
+### `{TRANSPROLLO}` - Transportation Technique (S04E02)
+The summoning variant that stores or draws items using a scroll (cue 1034). Rendered «Técnica de Transporte». Searches for «técnica de transporte», «técnica de traslado» and Tenten's use of scrolls found no matching Planeta name.
+
+### `{SELLALMACEN}` - Enclosing Jutsu (S04E02)
+The specific call used to store debris at cue 1267. Rendered «Técnica de Almacenamiento». The reverse operation uses «Liberación de sello». Planeta searches for «técnica de encierro», «técnica de almacenamiento» and storing weapons in scrolls found no equivalent.
