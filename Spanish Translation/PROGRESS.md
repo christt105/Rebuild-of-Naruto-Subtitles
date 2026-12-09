@@ -45,7 +45,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | Fusionado | PR #64, PR #66 |
 | S04E13 | A Place to Return To | Un Lugar al que Volver | Naruto Shippuden | Pendiente |  |
 | S04E14 | Hebi | Hebi | Naruto Shippuden | Pendiente |  |
-| S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | Pendiente |  |
+| S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | PR abierta | PR #74 |
 | S04E16 | Taka | Taka | Naruto Shippuden | Pendiente |  |
 | S04E17 | The Child of Prophecy | El Niño de la Profecía | Naruto Shippuden | Pendiente |  |
 | S04E18 | The Man Who Became God | El Hombre que se Convirtió en Dios | Naruto Shippuden | Pendiente |  |
