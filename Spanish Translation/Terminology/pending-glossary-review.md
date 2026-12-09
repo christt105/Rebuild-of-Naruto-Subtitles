@@ -303,3 +303,27 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{SEPARACION}` - Severing Jutsu (S04E20, cues 220 and 288)
+
+Rendered «Técnica de Separación» for the ritual that removes the forbidden technique from Hotaru. The Planeta OCR search for «técnica de separación» did not verify it. The guide index entry for «técnica de escisión» does not identify Hotaru or the Tsuchigumo ritual.
+
+### `{MUGENHOUYO}` - Multi-Mugenhouyo (S04E20, cue 359)
+
+Rendered «Mugenhouyo Múltiple», keeping the name as spelled in the English subtitle. No matching Planeta OCR hits for «Mugenhouyo» or «Mugen Hoyo».
+
+### `{ATADURAVERBAL}` - Wordbind Jutsu (S04E20, cue 527 and subsequent uses)
+
+Rendered «Técnica de Atadura Verbal», with the individual commands translated as spoken. No Planeta OCR hits identify Shiranami’s technique under «atadura de palabras» or «atadura verbal». Manga vol. 52, OCR p. 201, names Yamato’s separate binding technique.
+
+### `{GRANEXPLOSION}` - Tsuchigumo Style: Forbidden Jutsu Release / Great Explosion (S04E20, cues 567–568)
+
+Rendered «Estilo Tsuchigumo: Liberación de la técnica prohibida» and «Gran Explosión» for Shiranami’s invocation. No Planeta OCR hits identify either call in this ritual. «Gran explosión de la copia» in official guide vol. 2, OCR p. 271, names a different technique.
+
+### `{BOMBABURBUJAS}` - Bubble Bomb (S04E20, cue 721)
+
+Rendered «Bomba de Burbujas» for Utakata’s explosive attack. The Planeta OCR searches for «bomba de burbujas» and «bombas de burbujas» gave no matching name for this attack.
+
+### `{FURIATSUCHIGUMO}` - Fury Jutsu (S04E20, cue 754)
+
+Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Planeta OCR search returned an index mentioning «técnica ermitaña: furia blanca», with no matching name for the Tsuchigumo technique.
