@@ -487,3 +487,7 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{CARASAPO}` - Water in a Frog's Face (S04E17, cue 478)
+
+Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name.
