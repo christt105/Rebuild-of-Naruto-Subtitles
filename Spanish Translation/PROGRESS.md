@@ -23,14 +23,14 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S01E15 | Sasuke Retrieval Squad | Escuadrón de Recuperación de Sasuke | Naruto | Fusionado | PR #35, PR #42 |
 | S01E16 | Miscalculation | Error de Cálculo | Naruto | Fusionado | PR #37, PR #42 |
 | S01E17 | Broken Bond | Vínculo Roto | Naruto | Fusionado | PR #36, PR #42 |
-| S02E01 | Land of Rice Fields | El País del Arroz | Naruto Gaiden | PR abierta | PR #39 |
-| S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | PR abierta | PR #40 |
-| S02E03 | Curry of Life | El Curry de la Vida | Naruto Gaiden | PR abierta | PR #41 |
-| S02E04 | Ultimate Weapon | Arma Definitiva | Naruto Gaiden | PR abierta | PR #43 |
-| S02E05 | Departure | La Partida | Naruto Gaiden | PR abierta | PR #44 |
-| S03E01 | Obito Uchiha | Obito Uchiha | Kakashi Gaiden | PR abierta | PR #46 |
-| S03E02 | Kakashi ANBU Days | Los Días de Kakashi en el ANBU | Kakashi Gaiden | PR abierta | PR #48 |
-| S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | PR abierta | PR #49 |
+| S02E01 | Land of Rice Fields | El País del Arroz | Naruto Gaiden | Fusionado | PR #39, PR #52 |
+| S02E02 | Search for the Bikochu | La Búsqueda del Bikochu | Naruto Gaiden | Fusionado | PR #40, PR #52 |
+| S02E03 | Curry of Life | El Curry de la Vida | Naruto Gaiden | Fusionado | PR #41, PR #52 |
+| S02E04 | Ultimate Weapon | Arma Definitiva | Naruto Gaiden | Fusionado | PR #43, PR #52 |
+| S02E05 | Departure | La Partida | Naruto Gaiden | Fusionado | PR #44, PR #52 |
+| S03E01 | Obito Uchiha | Obito Uchiha | Kakashi Gaiden | Fusionado | PR #46, PR #52 |
+| S03E02 | Kakashi ANBU Days | Los Días de Kakashi en el ANBU | Kakashi Gaiden | Fusionado | PR #48, PR #52 |
+| S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | Fusionado | PR #49, PR #52 |
 | S04E01 | The First Test | La Primera Prueba | Naruto Shippuden | Pendiente |  |
 | S04E02 | The Second Test | La Segunda Prueba | Naruto Shippuden | Pendiente |  |
 | S04E03 | Conclusion | Conclusión | Naruto Shippuden | Pendiente |  |
