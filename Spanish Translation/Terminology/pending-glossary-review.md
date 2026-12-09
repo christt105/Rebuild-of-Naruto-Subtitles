@@ -571,3 +571,7 @@ Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a co
 ### `{TRANSFBIJU}` - Tailed Beast Transformation (S04E16, cue 767)
 
 Rendered «Transformación en Bijū» when Killer Bee takes his full Eight-Tails form. Planeta OCR searches for «transformación en bijú» and «transformación bijū» did not verify this callout. The official guide vol. 3, OCR p. 336, lists «sello de liberación del bijú» separately.
+
+### `{CARASAPO}` - Water in a Frog's Face (S04E17, cue 478)
+
+Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name.
