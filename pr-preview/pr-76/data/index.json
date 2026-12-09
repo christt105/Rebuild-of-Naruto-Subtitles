@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:59:49.113867+00:00",
+  "generated_at": "2026-12-09T18:00:00.757613+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -727,8 +727,8 @@
       "title_en": "Know Pain",
       "title_es": "Conocer el Dolor",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #76",
       "cue_count": 1063,
       "translated_count": 1029,
       "unresolved_tags": [
