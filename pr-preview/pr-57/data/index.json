@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:51:34.021037+00:00",
+  "generated_at": "2026-12-09T07:52:17.765031+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -452,8 +452,8 @@
       "title_en": "Rescue the Kazekage",
       "title_es": "Rescate al Kazekage",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #57",
       "cue_count": 1185,
       "translated_count": 1162,
       "unresolved_tags": [
