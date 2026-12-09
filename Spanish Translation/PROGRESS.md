@@ -52,7 +52,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E19 | Reassignment | Reasignación | Naruto Shippuden | Pendiente |  |
 | S04E20 | Shattered Bubble | Burbuja Rota | Naruto Shippuden | Pendiente |  |
 | S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | Pendiente |  |
-| S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | Pendiente |  |
+| S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | PR abierta | PR #71 |
 | S04E23 | Know Pain | Conocer el Dolor | Naruto Shippuden | Pendiente |  |
 | S05E01 | The Five Kage | Los Cinco Kage | Naruto Senjou | Pendiente |  |
 | S05E02 | Shinobi of Darkness | Shinobi de la Oscuridad | Naruto Senjou | Pendiente |  |
