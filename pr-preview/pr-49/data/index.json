@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:46:33.736821+00:00",
+  "generated_at": "2026-12-09T02:46:51.926395+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -330,8 +330,8 @@
       "title_en": "Kakashi Team 7",
       "title_es": "Kakashi y el Equipo 7",
       "season": "Kakashi Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #49",
       "cue_count": 682,
       "translated_count": 666,
       "unresolved_tags": [
