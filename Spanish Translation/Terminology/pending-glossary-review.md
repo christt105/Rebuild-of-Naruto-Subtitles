@@ -297,3 +297,19 @@ Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-techni
 ### `{SACUDIDASISMICA}` - Earth Style: Earthquake Slam (S03E01, cue 1089)
 
 Rendered «Técnica terrestre: Sacudida Sísmica». The local Planeta OCR index did not identify this second collapse under «sacudida sísmica», «impacto sísmico», «temblor» with «Kakko» or «terremoto» with «Kakashi». The earlier cave collapse corresponds to the manga's «Destrucción de la Gruta».
+
+### `{MORIRSHINOBI}` - How a Shinobi Should Die (S03E02, cue 130)
+
+Rendered «Cómo debe morir un shinobi». This is the title read from Kakashi's book. Searches for «cómo debe morir un shinobi», «cómo debe morir un ninja» and «muerte de un ninja» in the local Planeta OCR index did not identify this book.
+
+### `{KAKASHIFRIO}` - Cold-Blooded Kakashi (S03E02, cue 217)
+
+Rendered «Kakashi el de Sangre Fría». The local Planeta OCR searches for «Kakashi» with «sangre fría» and «Kakashi el frío» did not verify this epithet.
+
+### `{KAKASHIAMIGOS}` - Friend-Killer Kakashi (S03E02, cue 857)
+
+Rendered «Kakashi, el que mata a sus amigos». Searches for «mataamigos», «mató a su amiga» and «asesino de sus amigos» with «Kakashi» did not establish an official equivalent in the local Planeta OCR index.
+
+### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
+
+Rendered «Derrumbe de Rocas». The local Planeta OCR index did not identify the Prajñá pair's attack under «derrumbe de rocas», «derrumbamiento de rocas» or «caída de rocas». The guide's «Destrucción de la Gruta» names a similar technique that causes a cave to collapse.
