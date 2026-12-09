@@ -31,18 +31,18 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S03E01 | Obito Uchiha | Obito Uchiha | Kakashi Gaiden | Fusionado | PR #46, PR #52 |
 | S03E02 | Kakashi ANBU Days | Los Días de Kakashi en el ANBU | Kakashi Gaiden | Fusionado | PR #48, PR #52 |
 | S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | Fusionado | PR #49, PR #52 |
-| S04E01 | The First Test | La Primera Prueba | Naruto Shippuden | PR abierta | PR #53 |
-| S04E02 | The Second Test | La Segunda Prueba | Naruto Shippuden | PR abierta | PR #54 |
-| S04E03 | Conclusion | Conclusión | Naruto Shippuden | PR abierta | PR #55 |
-| S04E04 | Infiltration | Infiltración | Naruto Shippuden | PR abierta | PR #56 |
-| S04E05 | Rescue the Kazekage | Rescate al Kazekage | Naruto Shippuden | PR abierta | PR #57 |
-| S04E06 | The Puppet Master | El Maestro Titiritero | Naruto Shippuden | PR abierta | PR #58 |
-| S04E07 | The Tenchi Bridge | El Puente Tenchi | Naruto Shippuden | PR abierta | PR #59 |
-| S04E08 | The Secret Mission | La Misión Secreta | Naruto Shippuden | PR abierta | PR #60 |
-| S04E09 | Impending Menace | Amenaza Inminente | Naruto Shippuden | PR abierta | PR #61 |
-| S04E10 | King | Rey | Naruto Shippuden | PR abierta | PR #62 |
-| S04E11 | The Child | El Niño | Naruto Shippuden | PR abierta | PR #63 |
-| S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | PR abierta | PR #64 |
+| S04E01 | The First Test | La Primera Prueba | Naruto Shippuden | Fusionado | PR #53, PR #66 |
+| S04E02 | The Second Test | La Segunda Prueba | Naruto Shippuden | Fusionado | PR #54, PR #66 |
+| S04E03 | Conclusion | Conclusión | Naruto Shippuden | Fusionado | PR #55, PR #66 |
+| S04E04 | Infiltration | Infiltración | Naruto Shippuden | Fusionado | PR #56, PR #66 |
+| S04E05 | Rescue the Kazekage | Rescate al Kazekage | Naruto Shippuden | Fusionado | PR #57, PR #66 |
+| S04E06 | The Puppet Master | El Maestro Titiritero | Naruto Shippuden | Fusionado | PR #58, PR #66 |
+| S04E07 | The Tenchi Bridge | El Puente Tenchi | Naruto Shippuden | Fusionado | PR #59, PR #66 |
+| S04E08 | The Secret Mission | La Misión Secreta | Naruto Shippuden | Fusionado | PR #60, PR #66 |
+| S04E09 | Impending Menace | Amenaza Inminente | Naruto Shippuden | Fusionado | PR #61, PR #66 |
+| S04E10 | King | Rey | Naruto Shippuden | Fusionado | PR #62, PR #66 |
+| S04E11 | The Child | El Niño | Naruto Shippuden | Fusionado | PR #63, PR #66 |
+| S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | Fusionado | PR #64, PR #66 |
 | S04E13 | A Place to Return To | Un Lugar al que Volver | Naruto Shippuden | Pendiente |  |
 | S04E14 | Hebi | Hebi | Naruto Shippuden | Pendiente |  |
 | S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | Pendiente |  |
