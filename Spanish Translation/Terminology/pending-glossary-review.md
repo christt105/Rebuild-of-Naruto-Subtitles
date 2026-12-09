@@ -289,3 +289,11 @@ Rendered «Lanza de Caracola». The local Planeta OCR index did not return this 
 ### `{PRISIONNIEBLA}` - Water Style Genjutsu: Mystic Fog Prison (S02E05, cue 577)
 
 Rendered «Genjutsu acuático: Prisión de Niebla Mística». The Planeta OCR results for the proposed name and «prisión de la niebla» did not identify Kandachi's genjutsu.
+
+### `{OLABARRO}` - Earth Style: Mud Wave Jutsu (S03E01, cue 30)
+
+Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-technique prefix. The local Planeta OCR index did not identify Kakashi's school-contest move under «ola de barro», «onda de barro» or «ola de fango».
+
+### `{SACUDIDASISMICA}` - Earth Style: Earthquake Slam (S03E01, cue 1089)
+
+Rendered «Técnica terrestre: Sacudida Sísmica». The local Planeta OCR index did not identify this second collapse under «sacudida sísmica», «impacto sísmico», «temblor» with «Kakko» or «terremoto» with «Kakashi». The earlier cave collapse corresponds to the manga's «Destrucción de la Gruta».
