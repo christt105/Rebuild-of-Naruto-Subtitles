@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:52:13.307136+00:00",
+  "generated_at": "2026-12-09T17:52:23.300267+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -608,8 +608,8 @@
       "title_en": "The Man Who Became God",
       "title_es": "El Hombre que se Convirtió en Dios",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #69",
       "cue_count": 1125,
       "translated_count": 1120,
       "unresolved_tags": [],
