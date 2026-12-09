@@ -30,7 +30,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S02E05 | Departure | La Partida | Naruto Gaiden | Pendiente |  |
 | S03E01 | Obito Uchiha | Obito Uchiha | Kakashi Gaiden | Pendiente |  |
 | S03E02 | Kakashi ANBU Days | Los Días de Kakashi en el ANBU | Kakashi Gaiden | Pendiente |  |
-| S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | Pendiente |  |
+| S03E03 | Kakashi Team 7 | Kakashi y el Equipo 7 | Kakashi Gaiden | PR abierta | PR #49 |
 | S04E01 | The First Test | La Primera Prueba | Naruto Shippuden | Pendiente |  |
 | S04E02 | The Second Test | La Segunda Prueba | Naruto Shippuden | Pendiente |  |
 | S04E03 | Conclusion | Conclusión | Naruto Shippuden | Pendiente |  |
