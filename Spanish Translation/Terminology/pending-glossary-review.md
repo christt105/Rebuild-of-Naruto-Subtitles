@@ -303,3 +303,7 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{TRANSFBIJU}` - Tailed Beast Transformation (S04E16, cue 767)
+
+Rendered «Transformación en Bijū» when Killer Bee takes his full Eight-Tails form. Planeta OCR searches for «transformación en bijú» and «transformación bijū» did not verify this callout. The official guide vol. 3, OCR p. 336, lists «sello de liberación del bijú» separately.
