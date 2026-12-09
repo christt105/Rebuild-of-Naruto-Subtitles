@@ -567,3 +567,7 @@ Rendered as «Arte ninja: Técnica del Machacatopos» to keep the arcade-game jo
 ### `{LAGARTOGORGUERA}` - Hidden Jutsu: Frill-Necked Lizard (S04E15, cues 693 and 695)
 
 Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a counterattack but stops at a visual gag. No Planeta OCR match for «lagarto de gorguera», «lagarto collar», «lagarto tobi» or «eri maki tokage».
+
+### `{TRANSFBIJU}` - Tailed Beast Transformation (S04E16, cue 767)
+
+Rendered «Transformación en Bijū» when Killer Bee takes his full Eight-Tails form. Planeta OCR searches for «transformación en bijú» and «transformación bijū» did not verify this callout. The official guide vol. 3, OCR p. 336, lists «sello de liberación del bijú» separately.
