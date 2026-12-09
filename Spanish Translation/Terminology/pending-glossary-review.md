@@ -312,3 +312,36 @@ Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena
 
 ### `{REMCASCADA}` - Hidden Waterfall Hurricane (S04E01)
 Fuu's move during the giant scorpion encounter at cue 1258. Rendered «Remolino de la Cascada», following the glossary's «Remolino de la Hoja» for Leaf Hurricane. Searches for «huracán de la cascada», «torbellino de la cascada» and «remolino de la cascada» in the Planeta manga and guides did not identify Fuu's technique.
+
+### `{FOSACASCADA}` - Sand Waterfall Pit (S04E02)
+The desert pit that traps Team Guy. Rendered «Fosa de la Cascada de Arena» (cue 224). Planeta searches for «fosa de la cascada de arena» and «pozo» with «cascada de arena» found no equivalent for the location.
+
+### `{HURACANARENA}` - Sandstorm Hurricane (S04E02)
+The Sand entrants' genjutsu-inducing storm (cue 413). Rendered «Técnica de viento: Huracán de Arena». Planeta searches for sandstorms and «huracán de arena» found no equivalent. The official guide vol. 2, OCR p. 267, names a different storm that causes physical damage.
+
+### `{PUNOSILENTE}` - Silent Fist (S04E02)
+Shira's silent taijutsu (cue 640). Rendered «Puño Silencioso». Searches for «puño silencioso», «puño del silencio» and «puño sigiloso» in the Planeta manga and guides found no equivalent.
+
+### `{SIETERESP}` - Seven Heavenly Breaths (S04E02)
+Shira's breathing technique (cue 736). Rendered «Siete Respiraciones Celestiales». Planeta searches for «siete respiraciones celestiales», «siete alientos celestiales» and «siete respiraciones» found no equivalent.
+
+### `{CONFETI}` - Unsealing Jutsu: Confetti Storm (S04E02)
+Ajisai's unsealed paper storm (cue 847). Rendered «Liberación de sello: Tormenta de Confeti». Planeta searches for «tormenta de confeti» and «ventisca de papel» found no equivalent for Ajisai's technique.
+
+### `{PUERTALLUVIA}` - Gate of Rainwater (S04E02)
+Ajisai's summoning (cue 944). Rendered «Puerta de la Lluvia». Planeta searches for «puerta de agua de lluvia» and «puerta de la lluvia» found no equivalent.
+
+### `{LLOVIZNA}` - Hidden Drizzle Jutsu (S04E02)
+The Rain team's water technique (cue 958). Rendered «Técnica acuática: Llovizna Oculta». The Planeta index gives the prefix «Técnica acuática», but searches for «llovizna oculta» found no equivalent for the full name.
+
+### `{LLUVIAAGUJAS}` - Senbon Rainstorm (S04E02)
+The paired attacks at cue 966. Rendered «Lluvia de Agujas», using the established rendering of senbon. Searches for «lluvia de agujas», «tormenta de agujas» and «lluvia torrencial de agujas» found no match for this exchange in the Planeta manga or guides.
+
+### `{CAIDAHOJA}` - Leaf Drop (S04E02)
+The Leaf strike at cue 969. Rendered «Caída de la Hoja». Planeta searches for «caída de la hoja», «caída de hoja» and «golpe descendente de la hoja» found no equivalent for the technique.
+
+### `{TRANSPROLLO}` - Transportation Technique (S04E02)
+The summoning variant that stores or draws items using a scroll (cue 1034). Rendered «Técnica de Transporte». Searches for «técnica de transporte», «técnica de traslado» and Tenten's use of scrolls found no matching Planeta name.
+
+### `{SELLALMACEN}` - Enclosing Jutsu (S04E02)
+The specific call used to store debris at cue 1267. Rendered «Técnica de Almacenamiento». The reverse operation uses «Liberación de sello». Planeta searches for «técnica de encierro», «técnica de almacenamiento» and storing weapons in scrolls found no equivalent.
