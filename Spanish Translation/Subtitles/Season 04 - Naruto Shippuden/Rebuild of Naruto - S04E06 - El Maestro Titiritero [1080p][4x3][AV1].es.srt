@@ -729,7 +729,7 @@ Tú y yo...
 
 170
 00:16:51,530 --> 00:16:54,032
-Kakashi del Sharingan? {KAKASHISHARINGAN}
+Kakashi del Sharingan?
 
 171
 00:16:57,195 --> 00:16:59,030
@@ -2462,8 +2462,8 @@ Diez.
 
 568
 00:56:14,255 --> 00:56:16,732
-La técnica secreta de la abuela Chiyo,
-los Diez Dedos. {DIEZDEDOS}
+El truco secreto de la abuela Chiyo:
+«Todos los dedos».
 
 569
 00:56:17,836 --> 00:56:19,380
@@ -3928,7 +3928,7 @@ lo que me contó Jiraiya...</i>
 
 913
 01:32:48,290 --> 01:32:49,959
-<i>¿El Manto del Kyubi...? {MANTOKYUBI}</i>
+<i>¿La envoltura del zorro...?</i>
 
 914
 01:33:02,702 --> 01:33:04,579
@@ -3968,11 +3968,11 @@ en el espíritu del Zorro?!
 
 922
 01:33:52,543 --> 01:33:54,837
-Puedes llamarlo Manto del Kyubi.
+Lo llamamos «envoltura del zorro».
 
 923
 01:33:56,418 --> 01:33:59,046
-¿El Manto del Kyubi...?
+¿La envoltura del zorro...?
 
 924
 01:33:59,472 --> 01:34:00,473

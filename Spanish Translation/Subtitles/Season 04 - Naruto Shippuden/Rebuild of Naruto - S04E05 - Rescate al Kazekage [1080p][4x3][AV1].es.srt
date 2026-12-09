@@ -421,7 +421,7 @@ Ah, ¡pero...!
 98
 00:08:09,280 --> 00:08:12,074
 <i>Tendré que hablar con
-los hermanos ancianos... {HERMANOSARENA}</i>
+los dos hermanos...</i>
 
 99
 00:08:13,075 --> 00:08:17,038

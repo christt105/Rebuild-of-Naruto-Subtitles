@@ -549,7 +549,7 @@ Sí...
 127
 00:13:50,298 --> 00:13:55,178
 <i>Kakashi... Esa técnica nueva,
-el Elemento Viento: Rasen-Shuriken...</i>
+la técnica de viento: Rasen shuriken...</i>
 
 128
 00:13:55,203 --> 00:13:56,955
@@ -1298,7 +1298,7 @@ Me lo ha contado Tsunade.
 297
 00:25:03,460 --> 00:25:06,259
 Has perfeccionado
-el Elemento Viento: Rasen-Shuriken...
+la técnica de viento: Rasen shuriken...
 
 298
 00:25:06,630 --> 00:25:08,037
@@ -4947,7 +4947,7 @@ Además, si usas esa técnica nueva...
 1129
 01:29:44,420 --> 01:29:47,882
 No usaré esa técnica...
-el Elemento Viento: Rasen-Shuriken.
+la técnica de viento: Rasen shuriken.
 
 1130
 01:29:48,257 --> 01:29:50,468

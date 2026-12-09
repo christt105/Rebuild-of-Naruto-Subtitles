@@ -3038,7 +3038,7 @@ estoy acabado.</i>
 
 706
 01:13:01,543 --> 01:13:03,754
-<i>¡Elemento Viento: Rasen-Shuriken!</i>
+<i>¡Técnica de viento: Rasen shuriken!</i>
 
 707
 01:13:10,759 --> 01:13:12,552
@@ -3107,7 +3107,7 @@ Es tan propio de Naruto...
 
 722
 01:15:14,359 --> 01:15:16,528
-Como se llamaba Rasen-Shuriken
+Como se llamaba Rasen shuriken
 o algo así,
 
 723
@@ -3126,7 +3126,7 @@ hace muchísimo daño!
 
 726
 01:15:25,771 --> 01:15:27,648
-Se llama Rasen-Shuriken, pero...
+Se llama Rasen shuriken, pero...
 
 727
 01:15:28,190 --> 01:15:30,484
@@ -3921,7 +3921,7 @@ ni se podría imaginar.
 
 910
 01:35:14,291 --> 01:35:17,628
-¿El Elemento Viento: Rasen-Shuriken
+¿La técnica de viento: Rasen shuriken
 es tan potente...?
 
 911
@@ -3980,7 +3980,7 @@ Ya veo...
 923
 01:36:03,525 --> 01:36:07,321
 Kakashi... Esa técnica nueva,
-el Elemento Viento: Rasen-Shuriken...
+la técnica de viento: Rasen shuriken...
 
 924
 01:36:07,582 --> 01:36:09,333

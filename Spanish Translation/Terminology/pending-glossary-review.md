@@ -19,13 +19,6 @@ Free-text explanation of the term/decision, as long as needed.
 
 ---
 
-### `{INOCERDA}` - Ino Pig (apodo que Sakura da a Ino)
-Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.
-
-Rechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.
-
-S02E04 (cue 1083) and S03E03 (cue 592) reuse the nickname. Manga vol. 7, OCR p. 58, captures «Frentuda» in their exchange but cuts off the end of Sakura’s retort. The hits for «cerdita» describe Tsunade’s pig (official guide vol. 2, OCR p. 115).
-
 ### `{PAWENC}` - Paw Encyclopedia (S01E05)
 English "Paw Encyclopedia", the book of cat paw prints Sasuke and Itachi compiled. Translated literally as "Enciclopedia de Patas". The official Spain rendering is unknown. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-filler content not covered by the manga.
 
@@ -308,7 +301,7 @@ Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone 
 The Sand's site for the second Chunin Exam test. Rendered «Desierto de los Demonios», tagged on first mention at cue 111. Searches for «desierto del demonio», «desierto de los demonios», «desierto demoníaco» and «desierto infernal» in the Planeta manga and guides did not identify this anime location.
 
 ### `{LETRASARENA}` - Sand Letters (S04E01)
-Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena», tagged on first mention at cue 730 and repeated at cue 903. Searches for «letras de arena», «escritura de arena» and terms combining «arena», «escribir» and «examen» in the Planeta manga and guides did not identify the technique.
+Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena», tagged on first mention at cue 730 and repeated at cue 903. Searches for «letras de arena», «escritura de arena» and terms combining «arena», «escribir» and «examen» in the Planeta manga and guides did not identify the technique. Official guide vol. 2, archive p. 171, includes the name Sajin but gives no sand-writing technique.
 
 ### `{REMCASCADA}` - Hidden Waterfall Hurricane (S04E01)
 Fuu's move during the giant scorpion encounter at cue 1258. Rendered «Remolino de la Cascada», following the glossary's «Remolino de la Hoja» for Leaf Hurricane. Searches for «huracán de la cascada», «torbellino de la cascada» and «remolino de la cascada» in the Planeta manga and guides did not identify Fuu's technique.
@@ -335,10 +328,10 @@ Ajisai's summoning (cue 944). Rendered «Puerta de la Lluvia». Planeta searches
 The Rain team's water technique (cue 958). Rendered «Técnica acuática: Llovizna Oculta». The Planeta index gives the prefix «Técnica acuática», but searches for «llovizna oculta» found no equivalent for the full name.
 
 ### `{LLUVIAAGUJAS}` - Senbon Rainstorm (S04E02)
-The paired attacks at cue 966. Rendered «Lluvia de Agujas», using the established rendering of senbon. Searches for «lluvia de agujas», «tormenta de agujas» and «lluvia torrencial de agujas» found no match for this exchange in the Planeta manga or guides.
+The paired attacks at cue 966. Rendered «Lluvia de Agujas», using the established rendering of senbon. Searches for «lluvia de agujas», «tormenta de agujas» and «lluvia torrencial de agujas» found no match for this exchange in the Planeta manga or guides. The umbrella technique in official guide vol. 1, archive p. 200, is Tormenta de varillas. The archive does not link that name to this paired attack.
 
 ### `{CAIDAHOJA}` - Leaf Drop (S04E02)
-The Leaf strike at cue 969. Rendered «Caída de la Hoja». Planeta searches for «caída de la hoja», «caída de hoja» and «golpe descendente de la hoja» found no equivalent for the technique.
+The Leaf strike at cue 969. Rendered «Caída de la Hoja». Planeta searches for «caída de la hoja», «caída de hoja» and «golpe descendente de la hoja» found no equivalent for the technique. The hit in manga vol. 13, archive p. 142, refers to the fall of the village.
 
 ### `{TRANSPROLLO}` - Transportation Technique (S04E02)
 The summoning variant that stores or draws items using a scroll (cue 1034). Rendered «Técnica de Transporte». Searches for «técnica de transporte», «técnica de traslado» and Tenten's use of scrolls found no matching Planeta name.
@@ -355,9 +348,6 @@ Rendered «Formación de Arena: Shisa» (cue 100), «Formación de Arena Polariz
 ### `{SAGANKEN}` - Saganken: Sand Stone Fist (S04E03)
 Kouji's enlarged stone fist at cue 119. Rendered «Saganken: Puño de Arenisca». Planeta searches for «saganken» and «puño de arenisca» found no equivalent.
 
-### `{TRANSMEN}` - Mind Transmission Jutsu (S04E03)
-The Yamanaka technique for communicating directly between minds, distinct from Mind Transfer, which sends the user's consciousness into another body. Rendered «Técnica de Transmisión Mental» (first used at cue 230). Searches for «transmisión mental», «comunicación mental», «transmisión de pensamiento», «shindenshin» and Ino's telepathy gave no verified equivalent in the Planeta OCR.
-
 ### `{DHARMASILUETA}` - Dharma Power: Silhouette (S04E03)
 Houichi's shadow technique at cue 712. Rendered «Poder del Dharma: Silueta». Planeta searches for «poder del dharma», «dharma» with «silueta» and the spelling «darma» found no equivalent.
 
@@ -368,7 +358,7 @@ Houichi's extraction technique at cues 725-726 and 805. Rendered «Técnica de S
 Fuu's chakra-thread cocoon at cue 878. Rendered «Arte ninja: Capullo». Planeta searches for «capullo» with «fuu», «arte ninja» and «chakra» found no equivalent for Fuu's technique.
 
 ### `{SHURIKENAGUA}` - Water Style: Water Shuriken (S04E03)
-The attack called at cue 967. Rendered «Técnica acuática: Shuriken de Agua». Planeta searches for «shuriken de agua» and «shuriken acuático» found no verified name for this attack.
+The attack called at cue 967. Rendered «Técnica acuática: Shuriken de Agua». Planeta searches for «shuriken de agua» and «shuriken acuático» found no verified name for this attack. Manga vol. 16, archive p. 136, describes shuriken used as a diversion for a separate water attack.
 
 ### `{METEORITO}` - Deadly Shell Meteorite (S04E03)
 The attack called at cue 968. Rendered «Meteorito de Concha Mortal». No Planeta match for «meteorito de concha», «meteorito de caparazón», «meteorito mortal» or «meteorito» with «matsuri».
@@ -377,34 +367,14 @@ The attack called at cue 968. Rendered «Meteorito de Concha Mortal». No Planet
 Houichi's defensive technique at cue 970. Rendered «Barrera del Dharma: Pilares Celestiales». Planeta searches for «pilares celestiales» and «barrera del dharma» found no equivalent.
 
 ### `{AGUJACHAKRA}` - Gentle Fist: Chakra Point Needle (S04E03)
-Neji's attempt to close a chakra point at cue 1009. Rendered «Técnica blanda: Aguja de Chakra». Planeta searches for «aguja de los puntos de chakra», «agujas de chakra» and combinations of «aguja» and «puntos de chakra» did not verify this particular call.
-
-### `{HERMANOSARENA}` - Elder Siblings (S04E05)
-Baki's collective name for Chiyo and Ebizo at cue 98. Rendered «los hermanos ancianos». Searches for «hermanos ancianos», «hermanos mayores», «hermanos venerables» and combinations with their names found no match in the Planeta OCR. The guide's «hermanos de la Arena» refers to Gaara, Temari and Kankuro.
-
-### `{KAKASHISHARINGAN}` - Sharingan Kakashi (S04E06)
-Deidara's epithet at cue 170. Rendered «Kakashi del Sharingan». Planeta searches for «Kakashi del Sharingan», «Kakashi el del Sharingan» and «Kakashi con Sharingan» found references to the eye without this form of address.
-
-### `{DIEZDEDOS}` - Ten Fingers (S04E06)
-The short label at cue 568 for Chiyo's ability to wield the ten Chikamatsu puppets. Rendered «los Diez Dedos». A Planeta search for «diez dedos» found a description of a puppeteer's skill. Manga vol. 31, OCR p. 179, gives the full technique name but does not confirm this separate label.
+Neji's attempt to close a chakra point at cue 1009. Rendered «Técnica blanda: Aguja de Chakra». Planeta searches for «aguja de los puntos de chakra», «agujas de chakra» and combinations of «aguja» and «puntos de chakra» did not verify this particular call. Official guide vol. 3, archive p. 324, describes a water needle used by Tobirama.
 
 ### `{DIVFARMACIA}` - Pharmaceuticals Division (S04E06)
-The Sand unit Chiyo will consult at cue 743. Rendered «División Farmacéutica». Planeta searches for «división farmacéutica», «departamento farmacéutico» and «división de farmacia» found no equivalent for the unit.
-
-### `{MANTOKYUBI}` - Nine-Tails' Cloak (S04E06)
-The chakra enveloping Naruto starting at cue 913. Rendered «Manto del Kyubi», following the glossary's spelling. Searches for «manto del Kyubi», «manto del zorro», «manto de las nueve colas» and related terms found no Planeta name for this form.
-
-### `{MUROHIERRO}` - Iron Wall Seal (S04E09, cue 308)
-
-Rendered «Sello de la Muralla de Hierro», for the barrier protecting the Temple of Fire. Searches for «sello del muro de hierro», «muro de hierro», «sello de la muralla de hierro» and «sello de hierro» did not identify this barrier in the Planeta OCR.
-
-### `{DONSABIOS}` - Gift of the Sages (S04E09, cues 329-330)
-
-Rendered «Don de los Sabios» for the monks' special power. Searches for «don de los sabios», «don de los ermitaños» and «talento de los sabios» found no equivalent in the Planeta OCR.
+The Sand unit Chiyo will consult at cue 743. Rendered «División Farmacéutica». Planeta searches for «división farmacéutica», «departamento farmacéutico» and «división de farmacia» found no equivalent for the unit. Official guide vol. 4, archive p. 257, mentions preparing medicines. It gives no name for the unit in the Komushi flashback.
 
 ### `{RAIGOMANOS}` - Raigo: Thousand-Hand Strike (S04E09, cues 356-357)
 
-Rendered «Raigo: Golpe de las Mil Manos» for Chiriku's technique. No corresponding entry was found under «Raigo», «raigō», «golpe de las mil manos», «mil manos», «muerte de las mil manos», «senju satsu» or «senjusatsu».
+Rendered «Raigo: Golpe de las Mil Manos» for Chiriku's technique. No corresponding entry was found under «Raigo», «raigō», «golpe de las mil manos», «mil manos», «muerte de las mil manos», «senju satsu» or «senjusatsu». Manga vol. 35, archive pp. 87-90, cuts away from the encounter. The thousand arms in official guide vol. 3, archive p. 267, belong to Hashirama.
 
 ### `{PRISIONCRISTAL}` - Crystal Prison (S04E11, cue 406)
 
@@ -452,7 +422,7 @@ Rendered «Técnica de cristal: Hoja de Jade». Searches for «hoja de jade» an
 
 ### `{HAKKE32}` - Gentle Fist: 8 Trigrams 32 Palms (S04E11, cue 1607)
 
-Rendered «Técnica blanda: 32 signos hakke» by analogy with the glossary's verified «64 signos hakke». Searches for «treinta y dos palmas», «32 palmas» and «32 signos hakke» did not verify Hinata's shorter sequence in Planeta.
+Rendered «Técnica blanda: 32 signos hakke» by analogy with the glossary's verified «64 signos hakke». Searches for «treinta y dos palmas», «32 palmas» and «32 signos hakke» did not verify Hinata's shorter sequence in Planeta. The 32 in the terminology notes on manga vol. 29, archive p. 182, is a page reference. Official guide vol. 1, archive p. 110, identifies the 64-sign technique.
 
 ### `{PRISIONJADE}` - Jade Crystal Prison (S04E11, cue 1613)
 

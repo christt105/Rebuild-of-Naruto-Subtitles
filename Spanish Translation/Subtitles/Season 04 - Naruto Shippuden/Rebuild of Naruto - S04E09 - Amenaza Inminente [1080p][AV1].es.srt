@@ -1325,8 +1325,7 @@ así que es muy posible.
 
 308
 00:21:15,607 --> 00:21:17,609
-¡Han destruido el Sello
-de la Muralla de Hierro! {MUROHIERRO}
+¡Han roto la barrera de sellos!
 
 309
 00:21:17,634 --> 00:21:19,386
@@ -1424,8 +1423,7 @@ dominan un poder especial
 
 330
 00:22:44,722 --> 00:22:46,640
-conocido como el Don de los Sabios.
-{DONSABIOS}
+conocido como el don del ermitaño.
 
 331
 00:22:47,240 --> 00:22:49,701
@@ -4708,7 +4706,7 @@ Sus habilidades son una locura.</i>
 
 1078
 01:15:52,923 --> 01:15:54,591
-<i>Mi Jutsu Costura de Sombras
+<i>Mi sombra cosida
 seguramente no...</i>
 
 1079
@@ -4782,7 +4780,7 @@ Shikamaru, aprovecha un descuido
 1095
 01:16:53,133 --> 01:16:55,260
 e inmoviliza al inmortal
-con tu Jutsu Costura de Sombras.
+con tu sombra cosida.
 
 1096
 01:16:55,569 --> 01:16:56,903
