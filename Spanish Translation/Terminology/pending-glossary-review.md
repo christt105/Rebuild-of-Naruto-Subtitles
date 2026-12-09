@@ -303,3 +303,15 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{KAKASHISHARINGAN}` - Sharingan Kakashi (S04E06)
+Deidara's epithet at cue 170. Rendered «Kakashi del Sharingan». Planeta searches for «Kakashi del Sharingan», «Kakashi el del Sharingan» and «Kakashi con Sharingan» found references to the eye without this form of address.
+
+### `{DIEZDEDOS}` - Ten Fingers (S04E06)
+The short label at cue 568 for Chiyo's ability to wield the ten Chikamatsu puppets. Rendered «los Diez Dedos». A Planeta search for «diez dedos» found a description of a puppeteer's skill. Manga vol. 31, OCR p. 179, gives the full technique name but does not confirm this separate label.
+
+### `{DIVFARMACIA}` - Pharmaceuticals Division (S04E06)
+The Sand unit Chiyo will consult at cue 743. Rendered «División Farmacéutica». Planeta searches for «división farmacéutica», «departamento farmacéutico» and «división de farmacia» found no equivalent for the unit.
+
+### `{MANTOKYUBI}` - Nine-Tails' Cloak (S04E06)
+The chakra enveloping Naruto starting at cue 913. Rendered «Manto del Kyubi», following the glossary's spelling. Searches for «manto del Kyubi», «manto del zorro», «manto de las nueve colas» and related terms found no Planeta name for this form.
