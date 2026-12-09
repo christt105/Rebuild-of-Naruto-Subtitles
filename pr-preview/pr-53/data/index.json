@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:58:32.311097+00:00",
+  "generated_at": "2026-12-09T02:58:43.628519+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -342,8 +342,8 @@
       "title_en": "The First Test",
       "title_es": "La Primera Prueba",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #53",
       "cue_count": 1340,
       "translated_count": 1332,
       "unresolved_tags": [
