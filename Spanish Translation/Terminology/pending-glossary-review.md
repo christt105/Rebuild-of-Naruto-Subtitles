@@ -345,3 +345,36 @@ The summoning variant that stores or draws items using a scroll (cue 1034). Rend
 
 ### `{SELLALMACEN}` - Enclosing Jutsu (S04E02)
 The specific call used to store debris at cue 1267. Rendered «Técnica de Almacenamiento». The reverse operation uses «Liberación de sello». Planeta searches for «técnica de encierro», «técnica de almacenamiento» and storing weapons in scrolls found no equivalent.
+
+### `{ACUATICAMEDICA}` - Ameno's Medical Water Style (S04E03)
+Rendered «Técnica acuática médica: Mosquito de Agua» (cue 9), «Mantis de Agua» (cue 113) and «Medusa de Agua» (cue 199). Planeta searches for the medical water prefix and all three summons found no matching entry for Ameno's techniques.
+
+### `{FORMARARENA}` - Shishio's Sand Formations (S04E03)
+Rendered «Formación de Arena: Shisa» (cue 100), «Formación de Arena Polarizada: Camuflaje de Arena Abrasadora» (cues 137-138) and «Formación de Arena Cegadora: Ruido» (cue 208). Planeta searches for the sand formation prefix, Shisa, sand camouflage and Shishio's noise barrier found no matching entry.
+
+### `{SAGANKEN}` - Saganken: Sand Stone Fist (S04E03)
+Kouji's enlarged stone fist at cue 119. Rendered «Saganken: Puño de Arenisca». Planeta searches for «saganken» and «puño de arenisca» found no equivalent.
+
+### `{TRANSMEN}` - Mind Transmission Jutsu (S04E03)
+The Yamanaka technique for communicating directly between minds, distinct from Mind Transfer, which sends the user's consciousness into another body. Rendered «Técnica de Transmisión Mental» (first used at cue 230). Searches for «transmisión mental», «comunicación mental», «transmisión de pensamiento», «shindenshin» and Ino's telepathy gave no verified equivalent in the Planeta OCR.
+
+### `{DHARMASILUETA}` - Dharma Power: Silhouette (S04E03)
+Houichi's shadow technique at cue 712. Rendered «Poder del Dharma: Silueta». Planeta searches for «poder del dharma», «dharma» with «silueta» and the spelling «darma» found no equivalent.
+
+### `{SELLODHARMA}` - Dharma Sealing Jutsu: Sen no Rikyu (S04E03)
+Houichi's extraction technique at cues 725-726 and 805. Rendered «Técnica de Sellado del Dharma: Sen no Rikyu», retaining the name from the English subtitle. Planeta searches for «sello del dharma», «sen no rikyu» and «sen no rikyū» found no equivalent.
+
+### `{CAPULLOFUU}` - Ninja Art: Cocoon (S04E03)
+Fuu's chakra-thread cocoon at cue 878. Rendered «Arte ninja: Capullo». Planeta searches for «capullo» with «fuu», «arte ninja» and «chakra» found no equivalent for Fuu's technique.
+
+### `{SHURIKENAGUA}` - Water Style: Water Shuriken (S04E03)
+The attack called at cue 967. Rendered «Técnica acuática: Shuriken de Agua». Planeta searches for «shuriken de agua» and «shuriken acuático» found no verified name for this attack.
+
+### `{METEORITO}` - Deadly Shell Meteorite (S04E03)
+The attack called at cue 968. Rendered «Meteorito de Concha Mortal». No Planeta match for «meteorito de concha», «meteorito de caparazón», «meteorito mortal» or «meteorito» with «matsuri».
+
+### `{PILARESDHARMA}` - Dharma Barrier: Celestial Pillars (S04E03)
+Houichi's defensive technique at cue 970. Rendered «Barrera del Dharma: Pilares Celestiales». Planeta searches for «pilares celestiales» and «barrera del dharma» found no equivalent.
+
+### `{AGUJACHAKRA}` - Gentle Fist: Chakra Point Needle (S04E03)
+Neji's attempt to close a chakra point at cue 1009. Rendered «Técnica blanda: Aguja de Chakra». Planeta searches for «aguja de los puntos de chakra», «agujas de chakra» and combinations of «aguja» and «puntos de chakra» did not verify this particular call.
