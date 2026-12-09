@@ -129,3 +129,39 @@ Rendered as «Arte ninja: Técnica de la Marioneta de Cadáver». It sustains Ar
 ### `{MANDALA}` - Fuma Ninja Art: Spell of the Mandala (S02E01, cue 1182)
 
 Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shrinking chakra cage. The local Planeta OCR index did not return the technique under «mandala».
+
+### `{BIKOCHU}` - Bikochu (S02E02, cue 167)
+
+Keeps «bikochu» as in the Spanish episode title and uses it unchanged in the plural. The local Planeta OCR index did not return «bikochu» or «bikōchū».
+
+### `{INVOCINSECTOS}` - Insect Summoning Jutsu (S02E02, cue 440)
+
+Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. The local Planeta OCR index did not return the full technique name.
+
+### `{MIEL}` - Honey Jutsu (S02E02, cue 562)
+
+Rendered as «Arte ninja: Técnica de la Miel». The local Planeta OCR index did not return a named technique for the Kamizuru attack under «técnica de la miel».
+
+### `{LIBROKAMIZURU}` - Book of Secrets (S02E02, cue 647)
+
+Rendered as «Libro de los Secretos». This is the hidden book of the Kamizuru clan's founder. The local Planeta OCR index did not return a named book under «libro de los secretos».
+
+### `{MUROINSECTOS}` - Wall of Insects Jutsu (S02E02, cue 733)
+
+Rendered as «Técnica del Muro de Insectos». The local Planeta OCR index did not return this wall under «muro de insectos».
+
+### `{MILAGUIJONES}` - 1000 Bee Stingers Jutsu (S02E02, cue 754)
+
+Rendered as «Técnica de los Mil Aguijones». The local Planeta OCR index did not return the attack under «mil aguijones».
+
+### `{ABEJASEXPLOSIVAS}` - Bee Bombs Jutsu (S02E02, cue 958)
+
+Rendered as «Técnica de las Abejas Explosivas». The local Planeta OCR index did not return the technique under «abejas explosivas» or «bombas de abeja».
+
+### `{ENJAMBREABEJAS}` - Bee Swarm Jutsu (S02E02, cue 960)
+
+Rendered as «Técnica del Enjambre de Abejas». The local Planeta OCR index did not return a named technique under «enjambre de abejas».
+
+### `{HAKKEPROTECCION}` - Protective 8 Trigrams 64 Palms (S02E02, cue 963)
+
+Rendered as «64 signos hakke de protección», following the glossary's wording for the related 64-sign technique. The local Planeta OCR index did not return Hinata's distinct defensive variant under «signos hakke de protección», «palmas protectoras» or «Shugo Hakke».
