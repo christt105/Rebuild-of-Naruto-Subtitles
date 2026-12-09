@@ -631,3 +631,7 @@ Rendered «cuerpo de criptografía» for the Leaf’s unit that handles the code
 ### `{NINJAAGALLAS}` - Tales of a Gutsy Ninja (S04E21, cue 852)
 
 Rendered «Relatos de un ninja con agallas» for Jiraiya’s first novel. Official guide vol. 4, OCR pp. 24 and 164, describes the novel and the protagonist who never gives up, but does not give the title in those passages. No matching title was found under «relatos de un ninja», «ninja con agallas» or «dokonjō».
+
+### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
+
+Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
