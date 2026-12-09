@@ -1,636 +1,617 @@
 1
 00:00:13,013 --> 00:00:15,140
-What did Lord Jiraiya say?
+¿Qué ha dicho Jiraiya?
 
 2
 00:00:16,016 --> 00:00:18,518
-It seems the training
-is going well.
+Parece que el entrenamiento va bien.
 
 3
 00:00:20,353 --> 00:00:24,858
-The day that brat returns
-may soon be upon us.
+El chaval podría volver
+en cualquier momento.
 
 4
 00:00:35,285 --> 00:00:37,954
-Naruto is a mysterious being...
+Naruto es un caso curioso...
 
 5
 00:00:39,247 --> 00:00:42,625
-He's been away from the village
-for two whole years and yet...
+Lleva dos años enteros
+fuera de la Villa y, aun así...
 
 6
 00:00:58,316 --> 00:01:00,185
-<i>Inuzuka Style:
-Man Beast Transformation Combo!</i>
+<i>¡Transformación Combinada
+Hombre-Bestia de los Inuzuka!</i>
 
 7
 00:01:00,393 --> 00:01:01,728
-<i>Two-Headed Wolf!</i>
+<i>¡Lobo Bicéfalo!</i>
 
 8
 00:01:04,647 --> 00:01:05,857
-<i>Wolf Fang Over Fang!</i>
+<i>¡Colmillos del Lobo!</i>
 
 9
 00:01:09,611 --> 00:01:13,323
-... his presence keeps on growing.
+... cada vez se nota más su presencia.
 
 10
 00:01:20,545 --> 00:01:21,546
-Are you all right?
+¿Estáis bien?
 
 11
 00:01:23,958 --> 00:01:25,752
-I'm at my limit!
+¡No puedo más!
 
 12
 00:01:25,777 --> 00:01:27,278
-Just ten more laps!
+¡Solo diez vueltas más!
 
 13
 00:01:27,754 --> 00:01:30,757
-If you stop now,
-Naruto will laugh at you!
+¡Si paráis ahora, Naruto se reirá
+de vosotros!
 
 14
 00:01:32,425 --> 00:01:36,888
-Everyone seems to keep Naruto
-in their thoughts as they train!
+¡Parece que todos piensan en Naruto
+mientras entrenan!
 
 15
 00:01:53,884 --> 00:01:55,010
-A messenger hawk!
+¡Un halcón mensajero!
 
 16
 00:01:58,910 --> 00:01:59,911
-Where?!
+¿Dónde?
 
 17
 00:02:02,452 --> 00:02:03,373
-Lord Kazekage!
+¡Kazekage!
 
 18
 00:02:03,926 --> 00:02:06,643
-A messenger hawk has arrived
-with a message
+Ha llegado un halcón mensajero
 
 19
 00:02:06,668 --> 00:02:08,670
-from the Hidden Leaf's Fifth Hokage.
+con un mensaje de la Quinta Hokage
+de la Villa Oculta de la Hoja.
 
 20
 00:02:19,301 --> 00:02:21,762
-I was getting tired of waiting.
+Ya me estaba cansando de esperar.
 
 21
 00:02:22,514 --> 00:02:24,391
-You're our welcoming party?
+¿Has venido a recibirnos?
 
 22
 00:02:24,561 --> 00:02:25,854
-Thank you for coming to meet us.
+Gracias por venir a buscarnos.
 
 23
 00:02:26,856 --> 00:02:30,360
-Well, it's a drag,
-but seeing as it's Lord Kazekage...
+Es un rollo, pero tratándose
+del Kazekage...
 
 24
 00:02:31,975 --> 00:02:33,018
-Welcome.
+Bienvenidos.
 
 25
 00:02:41,494 --> 00:02:44,205
-This is the data from
-the Chunin Exam two years ago.
+Estos son los datos del examen
+de Chunin de hace dos años.
 
 26
 00:02:48,701 --> 00:02:50,578
-A total of 153 entrants.
+Se presentaron 153 aspirantes.
 
 27
 00:02:51,171 --> 00:02:53,047
-Information about the entrant's village,
+Los datos sobre sus villas,
 
 28
 00:02:53,131 --> 00:02:55,675
-the three tests for this exam,
-and the qualifying statistics
+las tres pruebas del examen
+y el porcentaje de aprobados
 
 29
 00:02:55,756 --> 00:02:57,716
-are compiled in an easy-to-read format.
+están recogidos en un formato sencillo.
 
 30
 00:02:58,636 --> 00:03:00,972
-But you would know more
-about the reason behind
+Aunque vosotros sabréis mejor
 
 31
 00:03:00,997 --> 00:03:03,166
-the interruption of the final test
-and its chronology.
+por qué se interrumpió la última prueba
+y cómo ocurrió todo.
 
 32
 00:03:04,813 --> 00:03:07,816
-Due to the suspension
-of the last Chunin Exam,
+Como se suspendió el último examen
+de Chunin,
 
 33
 00:03:08,164 --> 00:03:12,275
-the Hidden Leaf would like to
-co-host a Chunin Exam.
+la Villa Oculta de la Hoja propone
+organizar otro conjuntamente.
 
 34
 00:03:12,781 --> 00:03:14,742
-Thanks in part to
-the Hidden Leaf's cooperation,
+Gracias en parte a la ayuda
+de la Villa Oculta de la Hoja,
 
 35
 00:03:14,812 --> 00:03:16,874
-the situation in
-our village has stabilized
+la situación en nuestra Villa
+se ha estabilizado
 
 36
 00:03:16,899 --> 00:03:17,942
-during the last two years...
+durante estos dos años...
 
 37
 00:03:18,448 --> 00:03:19,293
-In particular,
+Sobre todo,
 
 38
 00:03:19,318 --> 00:03:22,373
-our training curriculum
-has been very successful
+nuestro programa de formación
+ha dado muy buen resultado
 
 39
 00:03:22,966 --> 00:03:24,251
-and we have developed more Genin
+y tenemos más Genin
 
 40
 00:03:24,276 --> 00:03:25,943
-who are qualified to take the Chunin Exam.
+preparados para el examen de Chunin.
 
 41
 00:03:26,124 --> 00:03:29,334
-Then you have no objection
-to our sponsoring an event?
+Entonces, ¿no os oponéis
+a que lo organicemos?
 
 42
 00:03:30,251 --> 00:03:33,213
-Before that, Lady Hokage...
-What's your true motive?
+Antes de nada, Hokage...
+¿Qué es lo que buscas en realidad?
 
 43
 00:03:36,299 --> 00:03:37,550
-"True motive?"
+¿Cómo que qué busco?
 
 44
 00:03:39,524 --> 00:03:42,736
-I mean the timing of this thing.
-Why hold the Chunin Exam now?
+¿Por qué ahora?
+¿Por qué celebrar ya el examen?
 
 45
 00:03:43,348 --> 00:03:45,016
-If the reason is lack of personnel...
+Si os falta personal...
 
 46
 00:03:45,211 --> 00:03:47,630
-you could have done this sooner.
+podríais haberlo hecho antes.
 
 47
 00:03:49,713 --> 00:03:50,714
-All right.
+Está bien.
 
 48
 00:03:50,935 --> 00:03:52,395
-I'll be honest.
+Hablaré claro.
 
 49
 00:03:55,269 --> 00:03:57,521
-The first reason is to gauge
-the reactions of
+Lo primero es ver cómo reacciona
 
 50
 00:03:57,692 --> 00:04:00,361
-each of the villages
-within the Five Great Nations.
+cada villa de las cinco grandes naciones.
 
 51
 00:04:00,848 --> 00:04:03,851
-All of whom, on the surface,
-claim to be at peace.
+En apariencia, todas dicen
+que reina la paz.
 
 52
 00:04:05,130 --> 00:04:07,799
-Their response to having
-the combined Chunin Exam
+Su reacción al examen de Chunin conjunto
 
 53
 00:04:07,935 --> 00:04:10,021
-will reveal their true feelings.
+nos dirá lo que piensan de verdad.
 
 54
 00:04:10,617 --> 00:04:13,828
-The second reason is to
-investigate Akatsuki's movements.
+Lo segundo es averiguar
+qué trama Akatsuki.
 
 55
 00:04:14,868 --> 00:04:18,163
-It's said that they seek
-the Tailed Beasts from each village,
+Dicen que van tras los Bijū
+de todas las villas,
 
 56
 00:04:18,466 --> 00:04:21,386
-but they've been awfully quiet
-these past two years.
+pero llevan dos años
+demasiado tranquilos.
 
 57
 00:04:22,136 --> 00:04:25,306
-You want to use the Chunin Exam
-to open the village
+¿Quieres abrir la Villa
+con motivo del examen
 
 58
 00:04:25,348 --> 00:04:29,435
-to create an opportunity
-to lure the Akatsuki out?
+para que Akatsuki salga de su escondite?
 
 59
 00:04:29,795 --> 00:04:33,298
-Yes. The Akatsuki have
-probably grown impatient
+Sí. Seguramente Akatsuki
+ya se ha hartado de esperar
 
 60
 00:04:33,523 --> 00:04:35,900
-and are ready to make a move.
+y está a punto de actuar.
 
 61
 00:04:43,098 --> 00:04:44,725
-This is a risky—
+Es arriesga...
 
 62
 00:04:44,750 --> 00:04:45,751
-Hold on.
+Un momento.
 
 63
 00:04:49,665 --> 00:04:51,209
-This Chunin Exam...
+Este examen de Chunin...
 
 64
 00:04:51,405 --> 00:04:53,824
-The Hidden Sand
-would like to host it,
+La Villa Oculta de la Arena
+quiere organizarlo
 
 65
 00:04:53,901 --> 00:04:55,986
-to coincide with
-my inauguration as Kazekage.
+para que coincida con mi nombramiento
+como Kazekage.
 
 66
 00:04:59,493 --> 00:05:00,744
-That will not do.
+Eso no puede ser.
 
 67
 00:05:00,921 --> 00:05:05,258
-The Hidden Leaf must
-host this Chunin Exam.
+El examen se tiene que celebrar
+en la Villa Oculta de la Hoja.
 
 68
 00:05:05,511 --> 00:05:08,264
-It's so that we may finish
-what we started previously.
+Así podremos acabar
+lo que dejamos a medias.
 
 69
 00:05:08,850 --> 00:05:10,897
-Yes, absolutely.
+Sí, desde luego.
 
 70
 00:05:11,898 --> 00:05:15,276
-The Kazekage can't
-decide this all by himself.
+El Kazekage no puede decidirlo
+por su cuenta.
 
 71
 00:05:15,301 --> 00:05:17,387
-He must consult the village elders.
+Tiene que consultarlo
+con los ancianos de la Villa.
 
 72
 00:05:18,249 --> 00:05:21,294
-Yeah. We need time to contact them.
+Sí. Necesitamos tiempo para hablar
+con ellos.
 
 73
 00:05:21,970 --> 00:05:25,641
-Let's come back to this again
-at the next meeting.
+Volvamos a tratarlo
+en la próxima reunión.
 
 74
 00:05:28,311 --> 00:05:29,812
-Fine.
+De acuerdo.
 
 75
 00:05:31,465 --> 00:05:33,801
-We'll settle this during
-the next meeting.
+Lo resolveremos en la próxima reunión.
 
 76
 00:05:41,649 --> 00:05:44,068
-This is becoming a drag.
+Vaya rollo se está volviendo esto.
 
 77
 00:05:44,712 --> 00:05:48,757
-Yeah. I didn't expect Gaara
-to make such an announcement.
+Sí. No esperaba que Gaara
+saliera con eso.
 
 78
 00:05:49,385 --> 00:05:51,637
-He really didn't tell you anything?
+¿De verdad no te había dicho nada?
 
 79
 00:05:51,891 --> 00:05:53,392
-That came out of nowhere.
+Me ha pillado por sorpresa.
 
 80
 00:05:54,354 --> 00:05:57,899
-Well, he probably
-has his own ideas.
+Supongo que tendrá sus motivos.
 
 81
 00:06:06,903 --> 00:06:07,946
-I leave it to you.
+Lo dejo en tus manos.
 
 82
 00:06:08,910 --> 00:06:12,497
-If the Hokage is right
-and the Akatsuki make their move,
+Si la Hokage tiene razón
+y Akatsuki actúa,
 
 83
 00:06:12,522 --> 00:06:14,565
-you're going to be
-their target, right?
+irán a por ti, ¿verdad?
 
 84
 00:06:15,192 --> 00:06:16,860
-If the enemy wants
-the Tailed Beasts,
+Si el enemigo busca a los Bijū,
 
 85
 00:06:16,991 --> 00:06:19,243
-they'll come for me
-sooner or later.
+tarde o temprano vendrá a por mí.
 
 86
 00:06:19,681 --> 00:06:22,559
-Then I'll just be the bait
-and take them down.
+Entonces haré de cebo
+y acabaré con ellos.
 
 87
 00:06:22,859 --> 00:06:23,965
-What are you saying?!
+¡¿Qué estás diciendo?!
 
 88
 00:06:24,592 --> 00:06:27,136
-The village has welcomed you
-as their new Kazekage
+La Villa te ha aceptado
+como nuevo Kazekage,
 
 89
 00:06:27,220 --> 00:06:29,305
-but things are still unstable!
+¡pero la situación sigue siendo inestable!
 
 90
 00:06:31,099 --> 00:06:32,539
-I'm aware of that.
+Lo sé.
 
 91
 00:06:34,727 --> 00:06:38,022
-I know that some are not happy
-that I have become the Kazekage...
+Sé que a algunos no les gusta
+que yo sea el Kazekage...
 
 92
 00:06:38,106 --> 00:06:42,677
-and would welcome
-an opportunity to kill me.
+y que aprovecharían cualquier ocasión
+para matarme.
 
 93
 00:06:42,702 --> 00:06:45,351
-Then why would you even consider
-hosting the event in our village?!
+¡¿Por qué te planteas entonces
+celebrar el examen en nuestra Villa?!
 
 94
 00:06:45,376 --> 00:06:46,627
-It is precisely why I want
+Precisamente por eso quiero
 
 95
 00:06:46,703 --> 00:06:49,122
-the Chunin Exam in the
-Hidden Sand Village.
+celebrar el examen de Chunin
+en la Villa Oculta de la Arena.
 
 96
 00:06:50,643 --> 00:06:51,644
-You can't be serious!
+¡No puedes hablar en serio!
 
 97
 00:06:52,161 --> 00:06:55,123
-It's not the Akatsuki
-you want to lure out...
+Así que a quien quieres
+hacer salir no es a Akatsuki...
 
 98
 00:06:55,612 --> 00:06:57,364
-But the rebels in the village?
+¿sino a los rebeldes de la Villa?
 
 99
 00:06:59,502 --> 00:07:01,170
-That's just too dangerous.
+Es demasiado peligroso.
 
 100
 00:07:16,093 --> 00:07:18,429
-Regarding the combined
-Chunin Exam under discussion...
+En cuanto al examen de Chunin conjunto
+del que estamos hablando...
 
 101
 00:07:18,782 --> 00:07:19,950
-It is Lord Kazekage's desire
+El Kazekage desea
 
 102
 00:07:19,975 --> 00:07:23,020
-to host this event in
-the Hidden Sand Village.
+que se celebre en la Villa Oculta
+de la Arena.
 
 103
 00:07:23,860 --> 00:07:28,197
-He intends to introduce himself
-to the other nations.
+Tiene intención de presentarse
+ante las demás naciones.
 
 104
 00:07:28,444 --> 00:07:29,949
-Is that wise?
+¿Es prudente?
 
 105
 00:07:30,534 --> 00:07:32,828
-While things have been quiet
-for a while now,
+Aunque llevemos un tiempo tranquilos,
 
 106
 00:07:33,136 --> 00:07:34,846
-it does not change
-the fact that Gaara is
+eso no cambia que Gaara sea
 
 107
 00:07:34,871 --> 00:07:36,956
-"a military weapon to be feared."
+«un arma militar temible».
 
 108
 00:07:37,513 --> 00:07:39,098
-As long as Gaara lives,
+Mientras Gaara viva,
 
 109
 00:07:39,294 --> 00:07:42,506
-this village can never
-be truly at peace.
+esta Villa nunca estará en paz.
 
 110
 00:07:45,631 --> 00:07:48,593
-For the second test of this exam,
-Lord Gaara intends to
+Para la segunda prueba del examen,
+Gaara piensa proponer
 
 111
 00:07:49,051 --> 00:07:53,055
-suggest the Demon Desert
-as a suitable arena.
+el Desierto de los Demonios {DEMONDES}
+como escenario.
 
 112
 00:07:54,015 --> 00:07:58,060
-And we, the Hidden Sand,
-will do our utmost to support him!
+Y la Villa Oculta de la Arena
+lo apoyará en todo lo posible.
 
 113
 00:08:06,068 --> 00:08:08,821
-Yura is on to us.
+Yura sospecha de nosotros.
 
 114
 00:08:08,988 --> 00:08:12,700
-No... everyone is
-uneasy about Gaara.
+No... A todo el mundo le inquieta Gaara.
 
 115
 00:08:13,583 --> 00:08:16,461
-But that's not enough
-to plan a coup d'état.
+Pero eso no basta para dar un golpe.
 
 116
 00:08:17,631 --> 00:08:19,383
-Well, well... my elders...
+Vaya, vaya... Los consejeros.
 
 117
 00:08:20,458 --> 00:08:22,251
-Of all places to find you.
+Qué casualidad encontraros aquí.
 
 118
 00:08:23,169 --> 00:08:24,295
-What do you want?
+¿Qué quieres?
 
 119
 00:08:24,674 --> 00:08:28,187
-We said we are in favor
-of Lord Gaara's plan.
+Ya hemos dicho que estamos
+de acuerdo con el plan de Gaara.
 
 120
 00:08:28,457 --> 00:08:30,918
-Nothing, I just forgot to tell you...
+Nada, es que se me olvidó deciros...
 
 121
 00:08:31,385 --> 00:08:36,599
-Lord Gaara plans to
-personally supervise the test site.
+Gaara piensa supervisar personalmente
+el lugar de la prueba.
 
 122
 00:08:37,805 --> 00:08:40,012
-We'll have to be very careful
-with preparations.
+Habrá que tener mucho cuidado
+con los preparativos.
 
 123
 00:08:40,404 --> 00:08:43,653
-After all, the second test
-is a survival test
+Al fin y al cabo, la segunda prueba
+es de supervivencia
 
 124
 00:08:43,678 --> 00:08:45,346
-and there are always fatalities.
+y siempre hay víctimas.
 
 125
 00:08:47,254 --> 00:08:50,133
-Why who's to say
-nothing will happen
+¿Y quién dice que no le vaya a pasar nada
 
 126
 00:08:50,158 --> 00:08:53,578
-to the supervisor himself,
-Lord Gaara...
+al propio supervisor, a Gaara...?
 
 127
 00:08:56,118 --> 00:08:57,537
-Excuse me...
+Con permiso...
 
 128
 00:09:01,958 --> 00:09:05,044
-So this is the perfect opportunity
-to get rid of the Kazekage
+Así que es la ocasión perfecta
+para deshacerse del Kazekage
 
 129
 00:09:05,069 --> 00:09:07,197
-and make it look purely accidental...
+y que parezca un accidente...
 
 130
 00:09:08,087 --> 00:09:10,089
-But he is a Jinchuriki.
+Pero es un Jinchūriki.
 
 131
 00:09:10,566 --> 00:09:11,609
-There's a way.
+Hay una forma.
 
 132
 00:09:12,494 --> 00:09:15,089
-The first Jinchuriki, Bunpuku,
+El primer Jinchūriki, Bunpuku,
 
 133
 00:09:15,114 --> 00:09:17,932
-was able to temporarily seal
-Shukaku into a teapot.
+pudo sellar temporalmente
+a Shukaku en una tetera.
 
 134
 00:09:17,932 --> 00:09:19,016
-We can use that...
+Podemos aprovecharlo...
 
 135
 00:09:22,520 --> 00:09:24,480
-What is your decision,
-Lady Tsunade?
+¿Qué has decidido, Tsunade?
 
 136
 00:09:28,288 --> 00:09:32,459
-Two years ago, Jiraiya had intel
-that said the Akatsuki would
+Hace dos años, Jiraiya averiguó
+que Akatsuki pretendía
 
 137
 00:09:32,697 --> 00:09:35,533
-target Naruto
-in three or four years.
+ir a por Naruto en tres o cuatro años.
 
 138
 00:09:37,118 --> 00:09:38,971
-And two years have passed...
+Y ya han pasado dos...
 
 139
 00:09:38,996 --> 00:09:42,719
-I'm sure they're itching
-to make a move.
+Seguro que están deseando actuar.
 
 140
 00:09:42,744 --> 00:09:45,330
-You're not going to use Naruto
-as bait, are you?
+No irás a utilizar a Naruto
+de cebo, ¿verdad?
 
 141
 00:09:45,355 --> 00:09:46,023
@@ -638,610 +619,600 @@ No...
 
 142
 00:09:46,919 --> 00:09:49,213
-As the Hokage of the
-Hidden Leaf Village.
+Como Hokage de la Villa Oculta
+de la Hoja,
 
 143
 00:09:49,297 --> 00:09:50,715
-I cannot do such a thing.
+no puedo hacer algo así.
 
 144
 00:09:52,893 --> 00:09:55,646
-Don't tell me... the Kazekage
-will assume that role?
+No me digas que el Kazekage
+va a hacer de cebo.
 
 145
 00:09:57,198 --> 00:09:59,992
-As luck would have it,
-he was the one who proposed it.
+Ha dado la casualidad de que
+lo ha propuesto él mismo.
 
 146
 00:10:00,068 --> 00:10:03,018
-But will the advisors agree?
+¿Pero lo aceptarán los consejeros?
 
 147
 00:10:03,615 --> 00:10:06,899
-I'll placate them
-by suggesting a joint-sponsorship.
+Los apaciguaré proponiendo
+que lo organicemos juntos.
 
 148
 00:10:07,523 --> 00:10:09,317
-We can't negotiate any further.
+No podemos seguir negociando.
 
 149
 00:10:12,486 --> 00:10:15,740
-I looked over the plans
-you submitted...
+He revisado los planes
+que me habéis presentado...
 
 150
 00:10:18,937 --> 00:10:20,188
-What do you think about
+¿Qué os parece que lo organicemos
 
 151
 00:10:20,419 --> 00:10:23,630
-a joint-sponsorship with the Hidden Leaf?
+junto con la Villa Oculta de la Hoja?
 
 152
 00:10:24,558 --> 00:10:26,087
-We'll hold the first test,
-the written one,
+La primera prueba, la escrita,
 
 153
 00:10:26,112 --> 00:10:27,447
-at the Hidden Leaf...
+se celebrará en la Villa de la Hoja...
 
 154
 00:10:28,587 --> 00:10:30,424
-And the Hidden Sand
+Y la Villa Oculta de la Arena
 
 155
 00:10:30,449 --> 00:10:33,285
-will host the site of
-the second test, the survival one.
+acogerá la segunda prueba,
+la de supervivencia.
 
 156
 00:10:37,225 --> 00:10:41,061
-The Forest of Death has
-become too familiar as a test site.
+El Bosque de la Muerte ya está
+muy visto como lugar de examen.
 
 157
 00:10:41,698 --> 00:10:45,077
-I was just thinking a new site
-would be necessary.
+Justo pensaba que nos hacía falta
+un sitio nuevo.
 
 158
 00:10:45,519 --> 00:10:47,730
-Hmm... I agree.
+Mmm... Estoy de acuerdo.
 
 159
 00:10:53,704 --> 00:10:55,831
-We have no objections.
+No tenemos ninguna objeción.
 
 160
 00:11:00,565 --> 00:11:01,608
-All right then...
+Está bien, entonces...
 
 161
 00:11:02,930 --> 00:11:05,057
-We'll meet again at the Chunin Exam.
+Nos veremos en el examen de Chunin.
 
 162
 00:11:05,500 --> 00:11:06,501
-Yeah...
+Sí...
 
 163
 00:11:06,780 --> 00:11:09,533
-Come to us if any trouble arises.
+Si surge algún problema, avisadnos.
 
 164
 00:11:10,000 --> 00:11:12,336
-We'll take care of it, crybaby.
+Nosotros nos encargamos, llorón.
 
 165
 00:11:17,172 --> 00:11:19,675
-Damn it. She doesn't change.
+Joder. No cambia.
 
 166
 00:11:23,282 --> 00:11:26,487
-The Hidden Sound probably
-won't take part this time around...
+La Villa Oculta del Sonido seguramente
+no participe esta vez...
 
 167
 00:11:26,946 --> 00:11:29,555
-So should we just send invitations
+¿Mandamos las invitaciones
 
 168
 00:11:29,635 --> 00:11:31,342
-to everyone else
-from the last time?
+al resto de los que vinieron
+la última vez?
 
 169
 00:11:31,632 --> 00:11:33,676
-Yes. In addition,
-send invitations for
+Sí. Invitad también
 
 170
 00:11:33,912 --> 00:11:36,248
-the introduction of
-the new Kazekage
+a la presentación del nuevo Kazekage
 
 171
 00:11:36,404 --> 00:11:39,001
-to every village within
-the Five Great Nations.
+a todas las villas
+de las cinco grandes naciones.
 
 172
 00:11:39,907 --> 00:11:40,950
-I see...
+Ya veo...
 
 173
 00:11:41,354 --> 00:11:43,231
-Then we can monitor
-each village's response.
+Así podremos ver cómo reacciona
+cada villa.
 
 174
 00:11:43,536 --> 00:11:47,396
-Aside from Akatsuki,
-this is the other reason
+Aparte de Akatsuki,
+ese es el otro motivo
 
 175
 00:11:47,665 --> 00:11:50,251
-for reopening the combined Chunin Exam.
+para volver a celebrar juntos
+el examen de Chunin.
 
 176
 00:11:50,559 --> 00:11:52,478
-Yes, I understand.
+Sí, lo entiendo.
 
 177
 00:12:05,250 --> 00:12:07,711
-Deliver this to every village.
+Llevad esto a todas las villas.
 
 178
 00:12:07,988 --> 00:12:09,988
-It's the invitation to the Chunin Exam.
+Es la invitación al examen de Chunin.
 
 179
 00:12:10,467 --> 00:12:11,225
-– Right!
-– Right!
+– ¡Sí!
+– ¡Sí!
 
 180
 00:12:20,489 --> 00:12:22,074
-We've put out the bait...
+Ya hemos puesto el cebo...
 
 181
 00:12:23,242 --> 00:12:27,037
-Now, let's see how they react.
+Veamos cómo reaccionan.
 
 182
 00:12:51,092 --> 00:12:52,021
-Lady Tsunade.
+Tsunade.
 
 183
 00:12:52,480 --> 00:12:55,733
-The Hidden Sand replied right away...
+La Villa Oculta de la Arena
+ha respondido enseguida...
 
 184
 00:12:57,528 --> 00:12:58,277
-Oh...
+Ah...
 
 185
 00:12:58,928 --> 00:13:02,239
-They'll be sending nine teams...
+Mandarán a nueve equipos...
 27 Genin.
 
 186
 00:13:02,531 --> 00:13:05,257
-Last time,
-they sent 30 in ten teams...
+La última vez mandaron a 30
+en diez equipos...
 
 187
 00:13:05,972 --> 00:13:07,765
-Although that's one team short,
+Aunque sea un equipo menos,
 
 188
 00:13:07,830 --> 00:13:09,623
-considering the Hidden Sand's
-current situation,
+dada la situación actual
+de la Villa Oculta de la Arena,
 
 189
 00:13:09,830 --> 00:13:13,209
-one has to commend them
-for nurturing this many Genin.
+tiene mérito que hayan formado
+a tantos Genin.
 
 190
 00:13:13,384 --> 00:13:14,293
-Yes...
+Sí...
 
 191
 00:13:15,044 --> 00:13:18,798
-Any word from the other villages?
+¿Se sabe algo de las otras villas?
 
 192
 00:13:18,881 --> 00:13:20,424
-No, not yet.
+No, todavía no.
 
 193
 00:13:20,899 --> 00:13:23,881
-How will the other Kage respond?
+¿Cómo responderán los demás Kage?
 
 194
 00:13:26,706 --> 00:13:29,042
-A Chunin Exam, you say?!
+¡¿Un examen de Chunin, dices?!
 
 195
 00:13:31,185 --> 00:13:32,536
-Damn that Princess Tsunade!
+¡Maldita sea la princesa Tsunade!
 
 196
 00:13:32,561 --> 00:13:34,188
-She's getting carried away!
+¡Se está viniendo arriba!
 
 197
 00:13:34,688 --> 00:13:37,441
-She probably coaxed
-the Kazekage into cooperating...
+Seguro que ha camelado
+al Kazekage para que colabore...
 
 198
 00:13:37,525 --> 00:13:40,900
-... and plans to get the jump on us
-within the Five Great Nations.
+... y quiere adelantársenos
+ante las cinco grandes naciones.
 
 199
 00:13:41,612 --> 00:13:42,730
-What will you do?
+¿Qué vas a hacer?
 
 200
 00:13:42,830 --> 00:13:43,939
-Ignore her!
+¡Ignorarla!
 
 201
 00:13:44,406 --> 00:13:45,575
-Just ignore her!
+¡Tú ignórala!
 
 202
 00:13:46,829 --> 00:13:49,331
-Do not mention a word of this,
-or the past, to anyone!
+¡Ni una palabra de esto
+ni de lo que pasó entonces!
 
 203
 00:13:49,874 --> 00:13:52,042
-Especially Bee!
-Do not let him find out!
+¡Y menos a Bee!
+¡Que no se entere!
 
 204
 00:13:52,823 --> 00:13:54,825
-Whenever there
-are events like this,
+Cada vez que se organiza
+algo así,
 
 205
 00:13:55,238 --> 00:13:58,796
-he gets excited about live concerts
-and what not.
+se emociona con lo de dar
+conciertos en directo y demás.
 
 206
 00:13:59,980 --> 00:14:01,923
-Actually, I already told him.
+Pues ya se lo he contado.
 
 207
 00:14:02,174 --> 00:14:02,958
-What?!
+¡¿Qué?!
 
 208
 00:14:03,259 --> 00:14:06,387
-He kept asking questions...
-I'm sorry.
+No paraba de preguntar...
+Lo siento.
 
 209
 00:14:08,389 --> 00:14:09,390
-Bee!
+¡Bee!
 
 210
 00:14:09,564 --> 00:14:10,732
-Where is Bee?!
+¡¿Dónde está Bee?!
 
 211
 00:14:11,767 --> 00:14:12,976
-Don't tell me...
+No me digas...
 
 212
 00:14:13,894 --> 00:14:16,522
-Find Bee immediately
-and bring him here!
+¡Buscad a Bee ahora mismo
+y traedlo aquí!
 
 213
 00:14:17,376 --> 00:14:18,377
-Understood.
+Entendido.
 
 214
 00:14:19,233 --> 00:14:20,484
-This is so dull...
+Menudo aburrimiento...
 
 215
 00:14:22,736 --> 00:14:25,364
-A concert at Hidden Leaf Village...
+Un concierto en la Villa de la Hoja...
 
 216
 00:14:25,739 --> 00:14:28,284
-Tuning up at the Chunin Exam...
+Afinando para el examen de Chunin...
 
 217
 00:14:28,492 --> 00:14:32,618
-Take a lesson from Kin-chan-sensei!
+¡Mira y aprende de Kin-chan-sensei!
 
 218
 00:14:32,643 --> 00:14:33,408
-Yay!
+¡Sí!
 
 219
 00:14:35,374 --> 00:14:37,585
-Bee! Lord Raikage wants to see you!
+¡Bee! ¡El Raikage quiere verte!
 
 220
 00:14:37,668 --> 00:14:38,836
-Please return!
+¡Vuelve, por favor!
 
 221
 00:14:38,861 --> 00:14:40,963
-Fool, ya fool!
+¡Tonto, que eres tonto!
 
 222
 00:14:45,265 --> 00:14:46,925
-What did Lord Raikage say?
+¿Qué ha dicho el Raikage?
 
 223
 00:14:48,095 --> 00:14:51,098
-Unfortunately, they are swamped
-with village business
-bv
+Por desgracia, están desbordados
+con los asuntos de la Villa
+
 224
 00:14:51,181 --> 00:14:53,488
-and don't have enough
-time to prepare.
+y no tienen tiempo de prepararse.
 
 225
 00:14:58,898 --> 00:15:02,735
-Now why would the Hokage
-and Kazekage send a letter?
+¿Por qué habrán enviado una carta
+el Hokage y el Kazekage?
 
 226
 00:15:03,708 --> 00:15:08,588
-Seems they're resuming
-the Chunin Exam...
+Parece que retoman el examen de Chunin...
 
 227
 00:15:10,784 --> 00:15:12,920
-What shall we do?
+¿Qué hacemos?
 
 228
 00:15:13,236 --> 00:15:15,497
-We must consider the matter
-with the Fourth, Yagura...
+Debemos consultarlo con Yagura,
+el Cuarto...
 
 229
 00:15:15,522 --> 00:15:18,509
-I believe we should concentrate
-on rebuilding the village...
+Creo que deberíamos centrarnos
+en reconstruir la Villa...
 
 230
 00:15:19,698 --> 00:15:22,075
-You may have a point.
+Puede que tengas razón.
 
 231
 00:15:22,100 --> 00:15:23,101
-Yes!
+¡Sí!
 
 232
 00:15:23,611 --> 00:15:25,382
-We can't be wasting
-our time participating
+No podemos perder el tiempo
+participando
 
 233
 00:15:25,407 --> 00:15:27,117
-in a ceremony announcing
-the new Kazekage...
+en una ceremonia para presentar
+al nuevo Kazekage...
 
 234
 00:15:28,260 --> 00:15:29,470
-<i>Ceremony...</i>
+<i>¿Una ceremonia...?</i>
 
 235
 00:15:29,828 --> 00:15:32,831
-<i>Can't waste time for
-a ceremony for me?</i>
+<i>¿Ni un minuto para una ceremonia
+en mi honor?</i>
 
 236
 00:15:36,308 --> 00:15:37,935
-Shut up or I'll kill you.
+Cállate o te mato.
 
 237
 00:15:38,383 --> 00:15:39,384
-What?!
+¡¿Qué?!
 
 238
 00:15:40,737 --> 00:15:46,167
-Perhaps we should forego
-the Chunin Exam this time.
+Quizá deberíamos saltarnos
+el examen de Chunin esta vez.
 
 239
 00:15:47,237 --> 00:15:48,656
-Let's do that.
+Hagamos eso.
 
 240
 00:15:51,200 --> 00:15:54,370
-It seems the Hidden Mist
-are tied up as well.
+Parece que en la Villa Oculta
+de la Niebla también andan liados.
 
 241
 00:16:01,746 --> 00:16:04,582
-The Hidden Leaf has
-delivered an invitation
+¡La Villa Oculta de la Hoja
+ha enviado una invitación
 
 242
 00:16:04,607 --> 00:16:08,069
-to the combined Chunin Exam!
+al examen de Chunin conjunto!
 
 243
 00:16:10,103 --> 00:16:12,105
-Their ulterior motive
-is crystal clear!
+¡Está clarísimo lo que traman!
 
 244
 00:16:12,530 --> 00:16:15,199
-They want to test
-the strength of the villages
+¡Quieren tantear la fuerza de las villas
 
 245
 00:16:15,224 --> 00:16:18,613
-and prepare for the next battle!
+y prepararse para la próxima batalla!
 
 246
 00:16:19,580 --> 00:16:22,082
-Just throw it back in their face!
+¡Pues tírasela a la cara!
 
 247
 00:16:22,831 --> 00:16:24,249
-I intend to do so!
+¡Eso pienso hacer!
 
 248
 00:16:27,791 --> 00:16:30,589
-This is what I'll do
-to their invitation!
+¡Esto voy a hacer con su invitación!
 
 249
 00:16:53,264 --> 00:16:55,100
-I want you to go here.
+Quiero que vayas aquí.
 
 250
 00:16:56,833 --> 00:16:58,334
-To the Hidden Rain Village?
+¿A la Villa Oculta de la Lluvia?
 
 251
 00:16:58,803 --> 00:17:01,395
-Yes, the most troublesome spot.
+Sí, al sitio más complicado.
 
 252
 00:17:03,080 --> 00:17:08,019
-As expected, every person
-who enters is investigated,
+Como era de esperar, investigan
+a todo el que entra
 
 253
 00:17:08,692 --> 00:17:11,588
-and they're kept under strict
-surveillance during their stay.
+y lo vigilan de cerca
+durante toda su estancia.
 
 254
 00:17:11,613 --> 00:17:14,283
-Hanzo of the Salamander rules it...
+La gobierna Hanzó de la Salamandra...
 
 255
 00:17:15,077 --> 00:17:16,379
-Yes, so I've heard.
+Sí, eso he oído.
 
 256
 00:17:17,119 --> 00:17:20,336
-Even if I'm carrying an invitation
-to the combined Chunin Exam,
+Aunque lleve una invitación
+al examen de Chunin conjunto,
 
 257
 00:17:20,432 --> 00:17:22,322
-I doubt if they'll
-let me in easily.
+dudo que me dejen entrar así como así.
 
 258
 00:17:23,122 --> 00:17:27,062
-There's domestic instability
-and even rumors of a coup d'état.
+La situación interna es inestable
+y hasta se rumorea que ha habido un golpe.
 
 259
 00:17:27,087 --> 00:17:30,257
-It's so closed off, no one knows
-the true state of things.
+Es una villa tan cerrada
+que nadie sabe qué pasa dentro.
 
 260
 00:17:30,872 --> 00:17:34,250
-While I'm at it, shall I look into
-their internal affairs then?
+Ya que voy, ¿investigo
+sus asuntos internos?
 
 261
 00:17:35,019 --> 00:17:37,688
-Yes, but don't take any chances.
+Sí, pero no te arriesgues.
 
 262
 00:17:57,367 --> 00:17:58,368
-Halt!
+¡Alto!
 
 263
 00:18:03,281 --> 00:18:04,811
-Are you a shinobi
-of the Hidden Leaf?
+¿Eres un ninja de la Villa de la Hoja?
 
 264
 00:18:05,584 --> 00:18:09,296
-Yes, I'm Kakashi Hatake
-of the Hidden Leaf Village.
+Sí, soy Kakashi Hatake,
+de la Villa Oculta de la Hoja.
 
 265
 00:18:09,980 --> 00:18:12,024
-Our Lady Hokage sent me here.
+Me envía nuestra Hokage.
 
 266
 00:18:12,972 --> 00:18:17,559
-I have a joint letter from the Hidden Leaf
-and the Hidden Sand.
+Traigo una carta de la Villa de la Hoja
+y la Villa de la Arena.
 
 267
 00:18:18,050 --> 00:18:19,218
-Then I will accept it.
+En ese caso, dámela.
 
 268
 00:18:19,681 --> 00:18:23,018
-No... I've been ordered to
-present it to your leader,
+No... Tengo órdenes de entregársela
+a vuestro líder,
 
 269
 00:18:23,292 --> 00:18:25,389
-Hanzo of the Salamander himself.
+al propio Hanzó de la Salamandra.
 
 270
 00:18:26,412 --> 00:18:29,566
-Is that a part of your plan
-to get close to Lord Hanzo?!
+¡¿Es un plan para acercarte a Hanzó?!
 
 271
 00:18:31,553 --> 00:18:36,850
-Threatening me is the same as threatening
-the Hidden Leaf and the Hidden Sand...
+Si me amenazas, amenazas
+a las villas de la Hoja y de la Arena...
 
 272
 00:18:37,574 --> 00:18:38,742
-Is that what you really want?
+¿De verdad quieres eso?
 
 273
 00:18:42,879 --> 00:18:43,880
-All right...
+De acuerdo...
 
 274
 00:18:44,110 --> 00:18:45,111
-I'll let them know.
+Voy a avisar.
 
 275
 00:18:54,623 --> 00:18:56,084
-Lord Hanzo will see you now.
+Hanzó te recibirá ahora.
 
 276
 00:18:56,644 --> 00:18:58,944
-Surrender all of your weapons,
-and then enter.
+Entrega todas tus armas antes de entrar.
 
 277
 00:19:00,252 --> 00:19:03,588
-<i>As rumored, the immigration inspections
-are extremely strict.</i>
+<i>Los controles de entrada son muy estrictos,
+tal como se rumoreaba.</i>
 
 278
 00:19:11,996 --> 00:19:14,290
-<i>So his security is airtight.</i>
+<i>Su seguridad es férrea.</i>
 
 279
 00:19:14,862 --> 00:19:16,151
@@ -1249,31 +1220,30 @@ Kakashi Hatake...
 
 280
 00:19:16,224 --> 00:19:17,428
-Nice of you to come.
+Gracias por venir.
 
 281
 00:19:18,250 --> 00:19:21,253
-Put the message you brought
-over there.
+Deja ahí el mensaje que traes.
 
 282
 00:19:48,768 --> 00:19:52,063
-A letter has arrived from Hanzo of
-the Salamander
+Ha llegado una carta
+de Hanzó de la Salamandra,
 
 283
 00:19:52,088 --> 00:19:53,506
-from the Hidden Rain Village.
+de la Villa Oculta de la Lluvia.
 
 284
 00:19:58,812 --> 00:20:04,885
-Oh! He's sending Genin to join
-the Hidden Leaf and the Hidden Sand...
+¡Ah! Va a enviar Genin para que
+se unan a los de la Hoja y de la Arena...
 
 285
 00:20:05,858 --> 00:20:10,654
-Does this repudiate the rumors
-surrounding the Hidden Rain then?
+¿Eso desmiente los rumores
+sobre la Villa de la Lluvia?
 
 286
 00:20:11,079 --> 00:20:11,793
@@ -1281,209 +1251,207 @@ No...
 
 287
 00:20:12,237 --> 00:20:18,966
-Sending Genin could simply be
-a ruse to hide the truth...
+Puede que envíe a los Genin
+como tapadera...
 
 288
 00:20:19,546 --> 00:20:20,385
-Then...
+En ese caso...
 
 289
 00:20:21,501 --> 00:20:26,861
-Keep a close watch on the
-Hidden Rain Genin who are sent here.
+Vigilad de cerca a los Genin
+que envíe la Villa de la Lluvia.
 
 290
 00:20:49,321 --> 00:20:51,991
-I am so bored...
+Me aburro un montón...
 
 291
 00:20:59,185 --> 00:21:01,569
-Fuu! Lord Shibuki wants to see you.
+¡Fuu! Shibuki quiere verte.
 
 292
 00:21:03,567 --> 00:21:06,278
-Oh no! Did I do something?
+¡Uy! ¿He hecho algo?
 
 293
 00:21:15,661 --> 00:21:17,953
-Lord Shibuki, I've brought Fuu.
+Shibuki, he traído a Fuu.
 
 294
 00:21:18,813 --> 00:21:20,075
-Hey, Fuu!
+¡Oye, Fuu!
 
 295
 00:21:22,387 --> 00:21:24,887
-What's up, Chief?!
+¡¿Qué pasa, jefe?!
 
 296
 00:21:25,233 --> 00:21:26,368
-What were you thinking?!
+¡¿En qué estabas pensando?!
 
 297
 00:21:26,905 --> 00:21:28,990
-Requesting an application for
-the Chunin Exam
+¿Le has pedido a la Villa de la Hoja
+que te deje inscribirte
 
 298
 00:21:29,015 --> 00:21:30,558
-from the Hidden Leaf?!
+en el examen de Chunin?
 
 299
 00:21:31,032 --> 00:21:32,161
-Shouldn't I have?
+¿No debía?
 
 300
 00:21:32,327 --> 00:21:35,147
-Then can you recommend me?
+¿Me recomiendas tú, entonces?
 
 301
 00:21:35,557 --> 00:21:36,489
-What?!
+¡¿Qué?!
 
 302
 00:21:37,063 --> 00:21:39,774
-And what will you do if it leaks out
-that you're a Jinchuriki?
+¿Y qué harás si se descubre
+que eres una Jinchūriki?
 
 303
 00:21:41,531 --> 00:21:43,533
-Well then...
-I guess I'll go on my own.
+Pues nada...
+Supongo que iré por mi cuenta.
 
 304
 00:21:43,966 --> 00:21:44,678
-Huh?!
+¡¿Eh?!
 
 305
 00:21:45,098 --> 00:21:46,600
-H-Hey wait!
+¡E-Espera!
 
 306
 00:21:46,847 --> 00:21:47,848
-Wait, Fuu!
+¡Espera, Fuu!
 
 307
 00:21:49,203 --> 00:21:51,789
-I want to see the outside world!
+¡Quiero ver mundo!
 
 308
 00:21:52,164 --> 00:21:55,114
-If you won't acknowledge me,
-I'll just leave the village!
+¡Si no me das permiso,
+me iré de la Villa!
 
 309
 00:21:55,579 --> 00:21:56,941
-A-All right!
+¡V-Vale!
 
 310
 00:21:59,141 --> 00:22:01,936
-You never give up once
-you make up your mind.
+Cuando se te mete algo en la cabeza,
+no hay quien te haga desistir.
 
 311
 00:22:02,030 --> 00:22:03,530
-Will you forgive me?
+¿Me perdonas?
 
 312
 00:22:05,047 --> 00:22:06,870
-Then listen to me.
+Entonces escúchame.
 
 313
 00:22:11,119 --> 00:22:14,166
-The Chunin Exam isn't
-your run-of-the-mill test.
+El examen de Chunin
+no es un examen cualquiera.
 
 314
 00:22:14,875 --> 00:22:16,710
-It's a battle where you
-put your life on the line
+Es una lucha en la que te juegas la vida
 
 315
 00:22:16,752 --> 00:22:18,754
-for your dreams and
-the pride of the village.
+por tus sueños y por el orgullo
+de la Villa.
 
 316
 00:22:19,930 --> 00:22:21,565
-In the past, the Hidden Waterfall Village
+Antes, la Villa Oculta de la Cascada
 
 317
 00:22:21,590 --> 00:22:25,052
-was nowhere near the scale of
-the Hidden Leaf or the Hidden Sand,
+no era ni de lejos tan grande
+como la Hoja o la Arena,
 
 318
 00:22:25,284 --> 00:22:26,379
-but we were feared
+pero nos temían
 
 319
 00:22:26,404 --> 00:22:29,615
-as a shinobi village that produced
-skilled Jonin, one after another.
+porque formábamos a un Jonin
+tras otro, todos muy capaces.
 
 320
 00:22:31,219 --> 00:22:34,681
-That's why, although we are
-not part of the Five Great Nations,
+Por eso, aunque no formamos parte
+de las cinco grandes naciones,
 
 321
 00:22:34,705 --> 00:22:36,249
-we are allotted a Tailed Beast.
+nos asignaron un Bijū.
 
 322
 00:22:37,481 --> 00:22:40,233
-The Chunin Exam is the ideal opportunity
-to make a name for us
+El examen de Chunin es la ocasión
+perfecta para darnos a conocer
 
 323
 00:22:40,275 --> 00:22:42,402
-and impress the Feudal Lords
-who hire shinobi villages,
+e impresionar a los señores feudales
+que contratan a las villas ninja
 
 324
 00:22:42,402 --> 00:22:43,779
-and other shinobi leaders as well.
+y a los otros líderes ninja.
 
 325
 00:22:45,754 --> 00:22:48,796
-It's our chance to restore
-our past glory.
+Es nuestra oportunidad
+de recuperar la gloria de antaño.
 
 326
 00:22:49,774 --> 00:22:51,234
-As long as you're going
-to participate,
+Ya que vas a participar,
 
 327
 00:22:51,259 --> 00:22:53,887
-go out and fight to make
-the Hidden Waterfall Village known.
+lucha para dar a conocer
+a la Villa Oculta de la Cascada.
 
 328
 00:22:54,790 --> 00:22:57,618
-All right! Got it!
+¡Vale! ¡Entendido!
 
 329
 00:22:57,643 --> 00:22:59,478
-I'll rile up a storm!
+¡Voy a armar la de Dios!
 
 330
 00:22:59,503 --> 00:23:00,379
-However!
+¡Pero!
 
 331
 00:23:00,420 --> 00:23:02,255
-Don't let anyone find out...
+Que nadie se entere...
 
 332
 00:23:02,297 --> 00:23:04,007
-... that you are a Jinchuriki...
+... de que eres una Jinchūriki...
 
 333
 00:23:04,997 --> 00:23:06,212
-Okay!
+¡Vale!
 
 334
 00:23:09,284 --> 00:23:10,558
@@ -1491,1574 +1459,1550 @@ Kegon, Yoro...
 
 335
 00:23:11,121 --> 00:23:13,617
-Hide your Jonin status
-and guard Fuu.
+Ocultad que sois Jonin
+y proteged a Fuu.
 
 336
 00:23:13,642 --> 00:23:14,643
-– Right!
-– Right!
+– ¡Sí!
+– ¡Sí!
 
 337
 00:23:17,967 --> 00:23:19,773
-She's beyond my control now.
+Ya no hay quien la controle.
 
 338
 00:23:21,625 --> 00:23:22,592
-Does this mean...
+¿Eso significa
 
 339
 00:23:23,122 --> 00:23:27,793
-the Hidden Waterfall Village will
-send one team of three?
+que la Villa Oculta de la Cascada
+va a enviar a un equipo de tres?
 
 340
 00:23:28,228 --> 00:23:30,856
-It's almost terrifying
-in its brevity,
+Es tan breve que casi da miedo,
 
 341
 00:23:31,785 --> 00:23:34,105
-but it is an official application.
+pero es una solicitud oficial.
 
 342
 00:23:34,845 --> 00:23:37,712
-Let's close
-the application period soon!
+¡Cerremos pronto
+el plazo de inscripción!
 
 343
 00:23:38,158 --> 00:23:38,787
-Oh!
+¡Ah!
 
 344
 00:23:38,812 --> 00:23:39,752
-What is it?
+¿Qué pasa?
 
 345
 00:23:39,777 --> 00:23:43,739
-W-We forgot to call for entrants
-from the Hidden Leaf!
+¡S-Se nos ha olvidado abrir
+la inscripción en la Villa de la Hoja!
 
 346
 00:23:44,046 --> 00:23:45,172
-What?!
+¡¿Qué?!
 
 347
 00:23:52,103 --> 00:23:54,221
-Are you actually going
-to supervise?
+¿De verdad vas a supervisar la prueba?
 
 348
 00:23:55,363 --> 00:23:59,576
-Yes. I'll oversee the finals
-of the second test.
+Sí. Supervisaré la fase final
+de la segunda prueba.
 
 349
 00:24:00,266 --> 00:24:02,393
-It's so that no fatalities
-occur during the test.
+Así no habrá víctimas durante el examen.
 
 350
 00:24:02,965 --> 00:24:05,217
-What will you achieve
-by smoking out the rebels?
+¿Qué vas a ganar haciendo salir
+a los rebeldes?
 
 351
 00:24:05,627 --> 00:24:06,628
-It's not like that...
+No se trata de eso...
 
 352
 00:24:06,845 --> 00:24:07,888
-Then what?
+¿De qué, entonces?
 
 353
 00:24:08,433 --> 00:24:10,435
-Why would you go so far
-as to face danger head on?
+¿Por qué quieres ponerte en peligro?
 
 354
 00:24:12,305 --> 00:24:15,891
-My feelings haven't changed
-from that time.
+Sigo pensando igual que entonces.
 
 355
 00:24:16,288 --> 00:24:19,749
-Don't tell me...
-you want to bond with the rebels?
+No me digas que...
+¿Quieres acercarte a los rebeldes?
 
 356
 00:24:20,770 --> 00:24:21,937
-That's impossible!
+¡Eso es imposible!
 
 357
 00:24:22,586 --> 00:24:26,014
-Even if you're up to it,
-they won't listen!
+¡Por mucho que te esfuerces,
+no te van a escuchar!
 
 358
 00:24:26,370 --> 00:24:27,621
-He is...
+Él...
 
 359
 00:24:28,003 --> 00:24:31,424
-Naruto is working hard,
-to forge bonds with others...
+Naruto se está esforzando
+por estrechar lazos con los demás...
 
 360
 00:24:32,877 --> 00:24:35,004
-So I won't give up either
-until the day comes
+Así que yo tampoco me rendiré
+hasta que llegue el día
 
 361
 00:24:35,405 --> 00:24:39,910
-when I can share suffering,
-sadness, and happiness with others.
+en que pueda compartir con otros
+el dolor, la tristeza y la alegría.
 
 362
 00:24:40,582 --> 00:24:42,543
-I consider this my first test,
+Esta será mi primera prueba
 
 363
 00:24:42,568 --> 00:24:44,904
-as the Kazekage of the Hidden Sand Village.
+como Kazekage de la Villa Oculta
+de la Arena.
 
 364
 00:24:46,639 --> 00:24:50,233
-<i>Once he makes up his mind,
-he won't listen... Damn it!</i>
+<i>En cuanto se le mete algo en la cabeza,
+no escucha... ¡Joder!</i>
 
 365
 00:24:52,873 --> 00:24:55,494
-The Hidden Sand will send
-the same as last time...
+La Villa Oculta de la Arena
+mandará los mismos que la última vez...
 
 366
 00:24:55,535 --> 00:24:57,120
-Nine teams, 27 shinobi.
+Nueve equipos, 27 ninjas.
 
 367
 00:24:57,716 --> 00:24:59,551
-The Hidden Rain will have fifteen.
+La Villa Oculta de la Lluvia
+mandará a quince.
 
 368
 00:24:59,934 --> 00:25:01,686
-And the Hidden Grass is sending six.
+Y la Villa Oculta de la Hierba
+enviará a seis.
 
 369
 00:25:02,268 --> 00:25:04,562
-The Hidden Waterfall sent word
+La Villa Oculta de la Cascada
+nos ha comunicado
 
 370
 00:25:04,587 --> 00:25:06,932
-that they are also sending
-a team of three.
+que también enviará a un equipo de tres.
 
 371
 00:25:08,421 --> 00:25:12,466
-The Hidden Cloud and the Hidden Mist
-sent polite regrets,
+Las villas de la Nube y de la Niebla
+han declinado cortésmente,
 
 372
 00:25:13,220 --> 00:25:16,515
-but our invitation was sent back
-by the Hidden Stone.
+pero la Villa Oculta de la Roca
+nos ha devuelto la invitación.
 
 373
 00:25:17,292 --> 00:25:19,502
-As the host village,
+Como villa anfitriona,
 
 374
 00:25:19,605 --> 00:25:22,334
-we'll have to enter the same number
-as the last exam.
+tendremos que presentar a tantos
+como en el último examen.
 
 375
 00:25:25,661 --> 00:25:28,443
-I want all of you to list
-the Genin under you
+Quiero que hagáis una lista
+de los Genin a vuestro cargo
 
 376
 00:25:28,485 --> 00:25:30,111
-and turn in your recommendations.
+y entreguéis vuestras recomendaciones.
 
 377
 00:25:47,417 --> 00:25:48,793
-Are you stupid?
+¿Tú eres tonto?
 
 378
 00:25:49,003 --> 00:25:50,215
-That's barely cooked.
+Eso está casi crudo.
 
 379
 00:25:51,037 --> 00:25:54,678
-Meat tastes best when
-there's still some red left.
+La carne está más rica
+si aún está algo roja.
 
 380
 00:25:56,697 --> 00:25:58,073
-Hey, Asuma-sensei...
+Oye, Asuma-sensei...
 
 381
 00:25:58,974 --> 00:26:01,268
-So what's going to happen
-to our team
+¿Qué va a pasar con nuestro equipo
 
 382
 00:26:01,309 --> 00:26:02,852
-in the upcoming Chunin Exam?
+en el próximo examen de Chunin?
 
 383
 00:26:03,598 --> 00:26:07,936
-Considering your skills now,
-it's only natural I recommend you.
+Con lo que sabéis hacer ya,
+lo lógico es que os recomiende.
 
 384
 00:26:09,484 --> 00:26:12,571
-But Shikamaru is already
-a Chunin, so he can't enter.
+Pero Shikamaru ya es Chunin
+y no puede presentarse.
 
 385
 00:26:14,894 --> 00:26:17,688
-So we're one member short.
+Así que nos falta uno.
 
 386
 00:26:17,967 --> 00:26:22,180
-Currently, Team Asuma is
-captained by Shikamaru.
+Ahora mismo, Shikamaru
+está al mando del equipo de Asuma.
 
 387
 00:26:23,164 --> 00:26:25,417
-If I'm to find a replacement...
+Si tengo que buscar un sustituto...
 
 388
 00:26:26,343 --> 00:26:27,644
-It's going to be difficult
+Va a ser difícil
 
 389
 00:26:27,669 --> 00:26:30,380
-to be a stand-in just for the Chunin Exam.
+encontrar a alguien solo para el examen.
 
 390
 00:26:30,674 --> 00:26:34,219
-Umm... I have someone in mind.
+Mmm... Se me ocurre alguien.
 
 391
 00:26:36,064 --> 00:26:39,686
-Someone who rivals Shikamaru
-in intelligence?
+¿Alguien tan listo como Shikamaru?
 
 392
 00:26:42,925 --> 00:26:44,551
-Is there anyone like that?
+¿Existe alguien así?
 
 393
 00:26:44,889 --> 00:26:47,267
-She's probably not
-as smart as Shikamaru,
+Puede que no sea tan lista
+como Shikamaru,
 
 394
 00:26:47,650 --> 00:26:50,008
-but she may just
-be tougher than him.
+pero lo mismo es más fuerte que él.
 
 395
 00:26:56,355 --> 00:26:57,604
-You'll be fine now.
+Ya estás bien.
 
 396
 00:27:07,427 --> 00:27:09,596
-Me? Join Team Asuma?
+¿Yo? ¿En el equipo de Asuma?
 
 397
 00:27:10,211 --> 00:27:14,257
-Both Sasuke and Naruto
-are missing from Team 7, right?
+El equipo 7 se ha quedado
+sin Sasuke y Naruto, ¿no?
 
 398
 00:27:14,749 --> 00:27:16,417
-Y-Yeah...
+S-Sí...
 
 399
 00:27:17,516 --> 00:27:19,392
-So you need to join a three-man team
+Pues tienes que unirte
+a un equipo de tres
 
 400
 00:27:19,417 --> 00:27:22,128
-in order to take the Chunin Exam, right?!
+para presentarte al examen de Chunin,
+¿verdad?
 
 401
 00:27:23,291 --> 00:27:24,292
-Yeah...
+Sí...
 
 402
 00:27:24,768 --> 00:27:27,437
-So you'll join, right?
+Entonces, ¿te apuntas?
 
 403
 00:27:28,323 --> 00:27:29,324
-But...
+Pero...
 
 404
 00:27:29,939 --> 00:27:32,734
-I know your strength
-better than anyone.
+Sé mejor que nadie lo fuerte que eres.
 
 405
 00:27:34,682 --> 00:27:36,768
-At the last Chunin Exam...
+En el último examen de Chunin...
 
 406
 00:27:36,901 --> 00:27:38,987
-I got a good taste of your power.
+pude comprobarlo por mí misma.
 
 407
 00:27:43,952 --> 00:27:48,164
-Still... I can't.
-Please find someone else.
+Aun así... No puedo.
+Buscad a otra persona, por favor.
 
 408
 00:27:48,351 --> 00:27:49,519
-Why?!
+¡¿Por qué?!
 
 409
 00:27:49,668 --> 00:27:54,673
-We know that you've trained hard
-under Lady Tsunade for two years.
+Sabemos que llevas dos años
+entrenando a tope con Tsunade.
 
 410
 00:27:55,117 --> 00:27:56,888
-You've grown so much.
+Has mejorado muchísimo.
 
 411
 00:28:00,354 --> 00:28:03,148
-If you're just going to wait
-for Naruto and Sasuke...
+Si te vas a limitar a esperar
+a Naruto y Sasuke...
 
 412
 00:28:03,361 --> 00:28:04,557
-If you do that,
+Si haces eso,
 
 413
 00:28:04,714 --> 00:28:06,835
-you'll never be able to seize the
-opportunities that come your way!
+¡nunca podrás aprovechar las oportunidades
+que se te presenten!
 
 414
 00:28:07,560 --> 00:28:09,240
-It's not that...
+No es eso...
 
 415
 00:28:09,938 --> 00:28:13,915
-If you add me to your team now,
-I'll probably be a nuisance.
+Si me metéis ahora en vuestro equipo,
+seguro que solo os estorbo.
 
 416
 00:28:13,940 --> 00:28:16,109
-That's not true! Please!
+¡Eso no es verdad! ¡Por favor!
 
 417
 00:28:19,209 --> 00:28:21,032
-You're going to take the Chunin Exam?
+¿Vas a presentarte al examen de Chunin?
 
 418
 00:28:21,940 --> 00:28:22,941
-Are you serious?
+¿Lo dices en serio?
 
 419
 00:28:23,953 --> 00:28:24,954
-Please...
+Por favor...
 
 420
 00:28:25,453 --> 00:28:27,414
-I already told you I can't authorize it.
+Ya te he dicho que no puedo autorizarlo.
 
 421
 00:28:28,039 --> 00:28:30,210
-The seal for the chakra
-of the 100 Healings Jutsu...
+El sello de los Cien Poderosos,
+donde acumulo chakra...
 
 422
 00:28:30,364 --> 00:28:32,825
-and the reservoir for the chakra
-I normally use...
+y la reserva de chakra
+que uso normalmente...
 
 423
 00:28:33,453 --> 00:28:36,123
-I was able to control
-both of these reserves
+He logrado controlar ambas reservas
 
 424
 00:28:36,297 --> 00:28:38,091
-and successfully performed surgery.
+y he podido operar con éxito.
 
 425
 00:28:40,130 --> 00:28:41,594
-I want to see how far I can go.
+Quiero ver hasta dónde puedo llegar.
 
 426
 00:28:42,301 --> 00:28:45,596
-I want to push myself as far as I can
-by participating in this exam.
+Quiero ponerme a prueba
+y darlo todo en ese examen.
 
 427
 00:28:46,892 --> 00:28:49,436
-I'm still a novice...
+Aún soy una novata...
 
 428
 00:28:49,651 --> 00:28:53,755
-yet Choji and Ino asked me
-to join them.
+pero Choji e Ino me han pedido
+que me una a ellos.
 
 429
 00:28:54,107 --> 00:28:56,192
-They asked me to take
-the Chunin Exam with them.
+Quieren que me presente
+al examen de Chunin con ellos.
 
 430
 00:28:56,908 --> 00:28:59,911
-I want to honor their trust in me!
+¡No quiero defraudarlos!
 
 431
 00:29:00,864 --> 00:29:01,865
-Please!
+¡Por favor!
 
 432
 00:29:10,021 --> 00:29:11,022
-Take this with you.
+Llévate esto.
 
 433
 00:29:16,202 --> 00:29:17,328
-Thank you very much!
+¡Muchas gracias!
 
 434
 00:29:17,644 --> 00:29:18,495
-However...
+Pero...
 
 435
 00:29:18,520 --> 00:29:21,689
-Whatever happens at the Chunin Exam
-will be your sole responsibility.
+Todo lo que ocurra en el examen
+será responsabilidad tuya.
 
 436
 00:29:22,044 --> 00:29:22,661
-Understood?
+¿Entendido?
 
 437
 00:29:23,558 --> 00:29:24,253
-Yes!
+¡Sí!
 
 438
 00:29:26,460 --> 00:29:29,384
-Okay, with the team of
-Ino, Choji and Sakura...
+Bien, con el equipo
+de Ino, Choji y Sakura...
 
 439
 00:29:29,622 --> 00:29:31,707
-our participant list is complete.
+se cierra la lista de participantes.
 
 440
 00:29:32,562 --> 00:29:35,315
-It's not as many as the 29 teams
-we had the last time...
+No son los 29 equipos
+de la última vez...
 
 441
 00:29:35,548 --> 00:29:37,591
-But it's a decent list of participants.
+Pero es una buena lista.
 
 442
 00:29:37,865 --> 00:29:38,525
-Yes.
+Sí.
 
 443
 00:29:40,069 --> 00:29:41,654
-The time has finally come.
+Por fin ha llegado el momento.
 
 444
 00:30:10,683 --> 00:30:13,269
-Big Brother Shikamaru,
-what's going on?
+Hermano Shikamaru, ¿qué pasa?
 
 445
 00:30:13,895 --> 00:30:14,896
-Hmm?
+¿Eh?
 
 446
 00:30:15,239 --> 00:30:17,999
-The first test of the Chunin Exam
-will be held here,
+La primera prueba del examen de Chunin
+se celebrará aquí,
 
 447
 00:30:18,024 --> 00:30:19,901
-so we're just making a few upgrades.
+así que estamos haciendo
+unos cuantos arreglos.
 
 448
 00:30:20,327 --> 00:30:21,778
-The Chunin Exam!
+¡El examen de Chunin!
 
 449
 00:30:22,083 --> 00:30:24,168
-It's been a while since they last held one!
+¡Ya hacía tiempo que no lo celebraban!
 
 450
 00:30:24,739 --> 00:30:26,199
-It's been two years...
+Han pasado dos años...
 
 451
 00:30:26,449 --> 00:30:28,952
-That means we get to participate!
+¡Eso significa que podemos participar!
 
 452
 00:30:28,991 --> 00:30:31,786
-We can be Chunin!
+¡Podemos ser Chunin!
 
 453
 00:30:32,300 --> 00:30:35,095
-You guys are
-still Academy students.
+Todavía estáis en la Academia.
 
 454
 00:30:35,210 --> 00:30:37,713
-You're not even Genin,
-you can't participate.
+Ni siquiera sois Genin.
+No podéis participar.
 
 455
 00:30:39,045 --> 00:30:41,589
-That's kind of a disappointment,
-but also a big relief...
+Me da un poco de rabia,
+pero también me quita un peso de encima...
 
 456
 00:30:42,799 --> 00:30:46,302
-I see, so this means
-Big Brother Naruto's coming back!
+¡Entonces va a volver
+el hermano Naruto!
 
 457
 00:30:46,580 --> 00:30:48,304
-Huh? Naruto?
+¿Eh? ¿Naruto?
 
 458
 00:30:48,388 --> 00:30:50,598
-He's coming back to take
-the Chunin Exam, right?
+Volverá para el examen de Chunin,
+¿no?
 
 459
 00:30:50,890 --> 00:30:51,891
-He's not coming.
+No va a venir.
 
 460
 00:30:52,100 --> 00:30:52,767
-What?
+¿Qué?
 
 461
 00:30:55,780 --> 00:30:57,657
-Who knows where or how
-he's training right now.
+A saber dónde estará entrenando
+ni qué estará haciendo.
 
 462
 00:30:57,856 --> 00:30:59,482
-His whereabouts are still unknown.
+Todavía no sabemos dónde está.
 
 463
 00:31:00,608 --> 00:31:02,252
-I don't know if he even got the news
+No sé ni si se habrá enterado
 
 464
 00:31:02,277 --> 00:31:04,476
-that we're holding the Chunin Exam.
+de que vamos a celebrar
+el examen de Chunin.
 
 465
 00:31:05,921 --> 00:31:07,089
-Does this mean
-they're going to proceed
+¿Eso significa que lo van a hacer
 
 466
 00:31:07,114 --> 00:31:08,448
-without Big Brother Naruto?
+sin el hermano Naruto?
 
 467
 00:31:09,333 --> 00:31:12,837
-It's not like the village can plan
-things to fit his schedule.
+La Villa no puede organizarlo todo
+según le venga bien a él.
 
 468
 00:31:15,748 --> 00:31:18,251
-Big Bro's going to be left behind.
+El hermano Naruto se va a quedar atrás.
 
 469
 00:31:19,127 --> 00:31:21,254
-Our leader's going to
-get disqualified!
+¡Van a descalificar a nuestro líder!
 
 470
 00:31:38,133 --> 00:31:41,777
-We're representing the Hidden Sand,
-so we have to make Chunin!
+¡Representamos a la Villa de la Arena,
+así que tenemos que llegar a Chunin!
 
 471
 00:31:42,371 --> 00:31:44,499
-It's too soon to get
-all worked up.
+Es pronto para ponerse nerviosa.
 
 472
 00:31:44,736 --> 00:31:46,696
-Calm down, Yukata.
+Tranquila, Yukata.
 
 473
 00:31:53,088 --> 00:31:56,142
-Seems like Shikamaru
-will be a proctor.
+Parece que Shikamaru
+va a supervisar la prueba.
 
 474
 00:31:56,706 --> 00:31:58,101
-That's not surprising.
+No me extraña.
 
 475
 00:31:58,672 --> 00:32:01,508
-It's because he's already a Chunin.
+Es que ya es Chunin.
 
 476
 00:32:02,253 --> 00:32:06,716
-Then let's buckle down and
-get promoted to Chunin too! Right?
+Pues pongámonos las pilas
+y lleguemos a Chunin también, ¿no?
 
 477
 00:32:13,657 --> 00:32:14,699
-Looking forward to
-doing this with you!
+¡Qué ganas de hacerlo con vosotros!
 
 478
 00:32:14,724 --> 00:32:16,309
-- Let's kick some ass.
-- Yeah!
+- Vamos a darles caña.
+- ¡Sí!
 
 479
 00:32:18,269 --> 00:32:20,772
-All right, so the three of you
-are taking this exam, correct?
+Bien, os presentáis los tres
+al examen, ¿correcto?
 
 480
 00:32:21,272 --> 00:32:22,315
-You've been signed up.
+Ya estáis inscritos.
 
 481
 00:32:22,666 --> 00:32:23,750
-There's no trick this time,
+Esta vez no habrá ninguna trampa,
 
 482
 00:32:23,775 --> 00:32:26,653
-like not letting us submit
-our applications, is there?
+como impedir que entreguemos
+la solicitud, ¿verdad?
 
 483
 00:32:27,320 --> 00:32:30,073
-This test is up to
-the proctor in charge.
+Eso depende de quien supervise
+la prueba.
 
 484
 00:32:31,366 --> 00:32:33,368
-Okay, draw lots.
+Bien, coged un papel.
 
 485
 00:32:38,748 --> 00:32:39,749
-Three?
+¿Tres?
 
 486
 00:32:40,166 --> 00:32:41,167
-Two?
+¿Dos?
 
 487
 00:32:41,709 --> 00:32:42,710
-One?
+¿Uno?
 
 488
 00:32:43,296 --> 00:32:47,258
-Return the lots and please proceed
-to the classroom that you picked.
+Devolved los papeles e id al aula
+que os ha tocado, por favor.
 
 489
 00:32:48,275 --> 00:32:50,652
-They're so polite,
-it's almost creepy.
+Son tan amables que da mal rollo.
 
 490
 00:32:50,856 --> 00:32:52,250
-Did Shikamaru plan this?
+¿Lo habrá planeado Shikamaru?
 
 491
 00:32:52,804 --> 00:32:54,597
-What is he thinking?
+¿Qué estará tramando?
 
 492
 00:32:55,399 --> 00:32:56,918
-Next, please.
+El siguiente, por favor.
 
 493
 00:33:03,193 --> 00:33:05,153
-You're the entrants from
-the Hidden Waterfall Village.
+Sois los aspirantes
+de la Villa Oculta de la Cascada.
 
 494
 00:33:05,609 --> 00:33:06,610
-The name's Fuu.
+Me llamo Fuu.
 
 495
 00:33:06,635 --> 00:33:08,262
-All right, please draw a lot.
+Bien, coge un papel, por favor.
 
 496
 00:33:11,072 --> 00:33:12,865
-We've waited so long for this,
+¡Con lo que hemos esperado este examen,
 
 497
 00:33:12,975 --> 00:33:14,560
-so we have to make it
-and become Chunin!
+tenemos que aprobar y ser Chunin!
 
 498
 00:33:16,577 --> 00:33:18,448
-You're so loud!
+¡Qué escándalo!
 
 499
 00:33:19,604 --> 00:33:22,190
-Is this where the Chunin Exam
-is being held?!
+¡¿Aquí es el examen de Chunin?!
 
 500
 00:33:26,087 --> 00:33:28,798
-Hey! I'm back.
+¡Buenas! Ya estoy de vuelta.
 
 501
 00:33:29,110 --> 00:33:30,111
-Naruto!
+¡Naruto!
 
 502
 00:33:33,090 --> 00:33:35,092
-No way...
-Is that you, Naruto?!
+No puede ser...
+¡¿Naruto, eres tú?!
 
 503
 00:33:35,346 --> 00:33:36,806
-Are you real?
+¿Eres de verdad?
 
 504
 00:33:36,831 --> 00:33:38,313
-I'm real!
+¡Claro que sí!
 
 505
 00:33:38,506 --> 00:33:40,674
-You really haven't changed much.
+No has cambiado nada.
 
 506
 00:33:41,754 --> 00:33:45,360
-Sure, I have! Want to see
-the results of all my training?
+¡Claro que sí! ¿Quieres ver
+para qué me ha servido entrenar?
 
 507
 00:33:52,011 --> 00:33:54,055
-Sexy Jutsu!
+¡Jutsu Sexy!
 
 508
 00:33:54,240 --> 00:33:55,769
-How's that?
+¿Qué tal?
 
 509
 00:33:55,794 --> 00:33:57,546
-Here! There!
+¡Por aquí! ¡Por allá!
 
 510
 00:33:58,040 --> 00:33:59,875
-He's as stupid as ever...
+Sigue tan tonto como siempre...
 
 511
 00:33:59,900 --> 00:34:02,131
-And that's why Naruto is Naruto.
+Por eso Naruto es Naruto.
 
 512
 00:34:02,834 --> 00:34:03,835
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 513
 00:34:07,449 --> 00:34:10,169
-All right, I'm going to take part
-in this test too.
+Bien, yo también voy a presentarme.
 
 514
 00:34:10,194 --> 00:34:12,759
-But you need a team of three.
+Pero te hace falta un equipo de tres.
 
 515
 00:34:12,900 --> 00:34:16,320
-I just came home and
-there's no one left,
+Acabo de volver y no queda nadie,
 
 516
 00:34:16,345 --> 00:34:19,515
-so I'll just ask them to
-make an exception.
+así que les pediré
+que hagan una excepción.
 
 517
 00:34:19,599 --> 00:34:20,429
-Huh?!
+¡¿Eh?!
 
 518
 00:34:24,445 --> 00:34:25,621
-What's the big idea?
+¿A qué viene esto?
 
 519
 00:34:26,434 --> 00:34:28,221
-Don't get mad at Konohamaru!
+¡No te enfades con Konohamaru!
 
 520
 00:34:29,461 --> 00:34:31,194
-Are you all right, Konohamaru?
+¿Estás bien, Konohamaru?
 
 521
 00:34:31,801 --> 00:34:34,530
-It's all for Big Brother Naruto.
+Todo es por el hermano Naruto.
 
 522
 00:34:34,640 --> 00:34:35,461
-Naruto?
+¿Naruto?
 
 523
 00:34:36,669 --> 00:34:39,786
-Because Big Brother can't take this exam.
+Es que él no puede hacer el examen.
 
 524
 00:34:40,651 --> 00:34:42,861
-It's because he won't be able
-to be a Chunin.
+Así no podrá ser Chunin.
 
 525
 00:34:44,248 --> 00:34:45,917
-So you tried to take it
-for him instead...
+Conque has intentado hacerlo por él...
 
 526
 00:34:46,260 --> 00:34:47,887
-A stand-in test taker...
+Suplantación de un aspirante...
 
 527
 00:34:50,545 --> 00:34:52,631
-You don't need to worry
-about him.
+No tienes por qué preocuparte por él.
 
 528
 00:34:53,893 --> 00:34:59,152
-Naruto is someone who'll keep striving
-to become Hokage, regardless of rank.
+Naruto seguirá luchando por ser Hokage,
+tenga el rango que tenga.
 
 529
 00:34:59,436 --> 00:35:00,259
-He's right.
+Tiene razón.
 
 530
 00:35:00,885 --> 00:35:03,679
-And when he returns,
-we'll welcome him with a big smile.
+Y cuando vuelva, lo recibiremos
+con una sonrisa de oreja a oreja.
 
 531
 00:35:07,271 --> 00:35:08,606
-I got it.
+Lo entiendo.
 
 532
 00:35:10,688 --> 00:35:12,026
-Next in line.
+El siguiente.
 
 533
 00:35:17,298 --> 00:35:18,299
-One.
+Uno.
 
 534
 00:35:18,324 --> 00:35:19,325
-Three...
+Tres...
 
 535
 00:35:19,408 --> 00:35:20,409
-Two...
+Dos...
 
 536
 00:35:20,633 --> 00:35:23,609
-Okay, leave the lots and
-go to your assigned rooms.
+Bien, dejad los papeles
+e id al aula que os ha tocado.
 
 537
 00:35:24,333 --> 00:35:26,376
-Room One is
-the classroom up ahead.
+El aula uno está ahí delante.
 
 538
 00:35:26,791 --> 00:35:29,252
-Rooms Two and Three
-are up the stairs.
+Las aulas dos y tres están arriba.
 
 539
 00:35:29,375 --> 00:35:31,043
-Huh? We're being separated?
+¿Qué? ¿Nos separan?
 
 540
 00:35:31,167 --> 00:35:32,877
-We're on our own?
+¿Tenemos que ir solos?
 
 541
 00:35:34,066 --> 00:35:35,067
-I'm in Room One.
+A mí me ha tocado el aula uno.
 
 542
 00:35:47,663 --> 00:35:48,450
-Oh!
+¡Ah!
 
 543
 00:35:48,918 --> 00:35:50,127
-Big Brother Neji!
+¡Hermano Neji!
 
 544
 00:35:56,642 --> 00:35:58,560
-Why were we separated
-from our teams?
+¿Por qué nos han separado
+de nuestros equipos?
 
 545
 00:35:59,323 --> 00:36:00,741
-I have no idea.
+Ni idea.
 
 546
 00:36:07,290 --> 00:36:07,969
-Huh?
+¿Eh?
 
 547
 00:36:12,795 --> 00:36:13,796
-It won't open.
+No se abre.
 
 548
 00:36:14,195 --> 00:36:15,238
-I wonder what's happening?
+¿Qué estará pasando?
 
 549
 00:36:15,625 --> 00:36:17,002
-Isn't the proctor coming?
+¿No viene el examinador?
 
 550
 00:36:17,575 --> 00:36:19,202
-They're planning something...
+Están tramando algo...
 
 551
 00:36:19,719 --> 00:36:21,596
-Heh, bring it on!
+Je, ¡pues que venga lo que tenga que venir!
 
 552
 00:36:22,564 --> 00:36:23,774
-There's a stack of papers here.
+Aquí hay un montón de hojas.
 
 553
 00:36:24,042 --> 00:36:26,044
-You shouldn't go around
-carelessly touching things...
+No deberías ir por ahí
+tocándolo todo...
 
 554
 00:36:26,547 --> 00:36:27,632
-Uh... Ahem!
+Ejem...
 
 555
 00:36:31,189 --> 00:36:33,191
-<i>I am Shikamaru Nara,</i>
+<i>Soy Shikamaru Nara,</i>
 
 556
 00:36:33,216 --> 00:36:35,260
-<i>the proctor for the first test
-of the Chunin Exam.</i>
+<i>el examinador de la primera prueba
+del examen de Chunin.</i>
 
 557
 00:36:36,068 --> 00:36:39,322
-<i>Participants, take one sheet from
-the stack on the teacher's desk,</i>
+<i>Coged una hoja del montón
+que hay en la mesa del profesor</i>
 
 558
 00:36:39,479 --> 00:36:41,324
-<i>then take any seat.</i>
+<i>y sentaos donde queráis.</i>
 
 559
 00:36:42,325 --> 00:36:44,535
-The first test is a written one,
-after all.
+Al final, la primera prueba es escrita.
 
 560
 00:36:45,854 --> 00:36:48,232
-Oh good, it's the same as usual.
+Menos mal, como siempre.
 
 561
 00:37:02,440 --> 00:37:04,942
-Is everyone seated?
+¿Ya os habéis sentado todos?
 
 562
 00:37:05,122 --> 00:37:07,332
-This is a drag,
-so let's get right to it.
+Esto es un rollo,
+así que vamos al grano.
 
 563
 00:37:07,475 --> 00:37:09,060
-<i>This is a drag for him?</i>
+<i>¿Para él es un rollo?</i>
 
 564
 00:37:09,143 --> 00:37:10,394
-<i>We're serious about this!</i>
+<i>¡Nosotros nos lo tomamos en serio!</i>
 
 565
 00:37:11,329 --> 00:37:14,999
-You guys are lucky.
-I'm in charge this year.
+Tenéis suerte de que este año
+esté yo al mando.
 
 566
 00:37:15,583 --> 00:37:16,901
-He might be right.
+Puede que tenga razón.
 
 567
 00:37:17,397 --> 00:37:18,163
-Why?
+¿Por qué?
 
 568
 00:37:18,563 --> 00:37:21,036
-He won't do anything unreasonable.
+No va a hacer ninguna locura.
 
 569
 00:37:21,738 --> 00:37:23,339
-<i>The first test is a written one.</i>
+<i>La primera prueba es escrita.</i>
 
 570
 00:37:23,910 --> 00:37:25,228
-<i>Read the questions carefully.</i>
+<i>Leed bien las preguntas.</i>
 
 571
 00:37:26,261 --> 00:37:27,929
-Three questions...
+Tres preguntas...
 
 572
 00:37:28,371 --> 00:37:31,749
-<i>The three questions are worth,
-from the top:</i>
+<i>Las tres preguntas valen,
+por orden:</i>
 
 573
 00:37:31,832 --> 00:37:34,752
-<i>30 points, 40 points,
-and 50 points.</i>
+<i>30, 40 y 50 puntos.</i>
 
 574
 00:37:34,961 --> 00:37:37,088
-A perfect score is 120 points?
+¿La puntuación máxima es de 120?
 
 575
 00:37:37,706 --> 00:37:38,957
-Not 100?
+¿No son 100?
 
 576
 00:37:39,309 --> 00:37:42,895
-<i>Each of you will answer
-just one of three questions.</i>
+<i>Cada uno responderá
+solo a una de las tres preguntas.</i>
 
 577
 00:37:43,970 --> 00:37:46,514
-<i>Your team's total score will
-determine if you pass or fail.</i>
+<i>La nota total de vuestro equipo
+determinará si aprobáis o suspendéis.</i>
 
 578
 00:37:47,056 --> 00:37:51,644
-<i>If your team total exceeds 100,
-the team is disqualified.</i>
+<i>Si vuestro equipo pasa de 100 puntos,
+quedará descalificado.</i>
 
 579
 00:37:52,311 --> 00:37:53,813
-That's crazy!
+¡Eso es una locura!
 
 580
 00:37:53,938 --> 00:37:55,885
-Then, for example...
+A ver, por ejemplo...
 
 581
 00:37:56,576 --> 00:38:00,038
-If the three have...
-30, 30, 50 for 110 points...
+Si los tres sacan...
+30, 30 y 50, suman 110 puntos...
 
 582
 00:38:00,486 --> 00:38:03,114
-30, 40, 40 for 110 points...
+30, 40 y 40 son 110 puntos...
 
 583
 00:38:03,507 --> 00:38:06,093
-or 40, 40, 40 for 120 points...
+O 40, 40 y 40 son 120 puntos...
 
 584
 00:38:06,659 --> 00:38:09,412
-<i>These totals will
-disqualify them, right?</i>
+<i>Esas notas los descalificarían,
+¿verdad?</i>
 
 585
 00:38:09,437 --> 00:38:12,232
-Then we'll take the average
-of the teams who remain...
+Luego calcularemos la media
+de los equipos que queden...
 
 586
 00:38:12,569 --> 00:38:15,515
-and any teams who score below
-that average will be disqualified.
+y los que estén por debajo
+quedarán descalificados.
 
 587
 00:38:16,160 --> 00:38:18,245
-<i>Those over the average will pass.</i>
+<i>Los que superen la media aprobarán.</i>
 
 588
 00:38:18,597 --> 00:38:19,890
-An average score?
+¿Una media?
 
 589
 00:38:20,798 --> 00:38:23,134
-Of the teams' totals...?
+¿De las notas totales de los equipos...?
 
 590
 00:38:23,759 --> 00:38:24,676
-Just a minute.
+Un momento.
 
 591
 00:38:24,701 --> 00:38:26,244
-How are we supposed to...?!
+¡¿Cómo se supone que vamos a...?!
 
 592
 00:38:26,429 --> 00:38:27,888
-<i>The test starts now.</i>
+<i>Empieza la prueba.</i>
 
 593
 00:38:33,510 --> 00:38:36,613
-Which question should I solve?
+¿Qué pregunta contesto?
 
 594
 00:38:43,696 --> 00:38:46,907
-I don't understand this test at all!
+¡No entiendo nada de esta prueba!
 
 595
 00:38:48,409 --> 00:38:52,830
-This test isn't just about
-solving the questions...
+Esta prueba no consiste solo
+en contestar a las preguntas...
 
 596
 00:38:53,293 --> 00:38:56,046
-Please don't say things that
-will confuse me even more!
+¡Por favor, no me líes más!
 
 597
 00:38:56,433 --> 00:38:59,477
-<i>The three questions aren't that hard.</i>
+<i>Las tres preguntas son bastante fáciles.</i>
 
 598
 00:39:00,080 --> 00:39:02,040
-<i>Unless you're really dumb,</i>
+<i>A menos que seas un completo inútil,</i>
 
 599
 00:39:02,211 --> 00:39:04,138
-<i>anyone can solve
-the 50-point question too.</i>
+<i>cualquiera puede contestar
+hasta la de 50 puntos.</i>
 
 600
 00:39:04,359 --> 00:39:05,668
-<i>Don't underestimate me!</i>
+<i>¡No me subestiméis!</i>
 
 601
 00:39:05,889 --> 00:39:08,391
-<i>I won't run! I'll take this test!</i>
+<i>¡No voy a huir! ¡Voy a responder!</i>
 
 602
 00:39:08,416 --> 00:39:10,550
-<i>I don't care if I have to stay
-a Genin for the rest of my life,</i>
+<i>¡Aunque me quede
+de Genin para siempre,</i>
 
 603
 00:39:10,575 --> 00:39:14,204
-<i>because I'll be Hokage someday,
-no matter what!</i>
+<i>seré Hokage, cueste lo que cueste!</i>
 
 604
 00:39:16,318 --> 00:39:17,790
-<i>Come to think of it...</i>
+<i>Ahora que lo pienso...</i>
 
 605
 00:39:17,815 --> 00:39:19,442
-<i>there was a guy
-who was really that dumb...</i>
+<i>había uno que sí era tan tonto...</i>
 
 606
 00:39:20,102 --> 00:39:23,468
-<i>He couldn't solve a single question
-in the first test, but he passed.</i>
+<i>No contestó a una sola pregunta
+en la primera prueba, pero aprobó.</i>
 
 607
 00:39:25,237 --> 00:39:26,071
-<i>Which means...</i>
+<i>Así que...</i>
 
 608
 00:39:26,096 --> 00:39:27,734
-<i>They're not testing
-our problem-solving skills.</i>
+<i>No están evaluando
+si sabemos responder a las preguntas.</i>
 
 609
 00:39:27,759 --> 00:39:30,637
-<i>It's the same as the last time!</i>
+<i>¡Es igual que la otra vez!</i>
 
 610
 00:39:34,901 --> 00:39:35,986
-<i>Now then...</i>
+<i>A ver...</i>
 
 611
 00:39:36,429 --> 00:39:40,297
-<i>100 points is either...
-30, 30 and 40...</i>
+<i>Para sumar 100 puntos...
+30, 30 y 40...</i>
 
 612
 00:39:40,660 --> 00:39:43,621
-<i>Or 50, 50 and 0.</i>
+<i>O 50, 50 y 0.</i>
 
 613
 00:40:07,988 --> 00:40:10,408
-<i>It's been sealed off.</i>
+<i>Está sellada.</i>
 
 614
 00:40:11,728 --> 00:40:13,160
-Big Brother Neji?
+¿Hermano Neji?
 
 615
 00:40:23,963 --> 00:40:25,339
-Double-paned windows, huh...
+Ventanas de doble cristal...
 
 616
 00:40:25,798 --> 00:40:28,217
-They made sure that
-we couldn't contact our teammates.
+Se han asegurado de que no podamos
+hablar con nuestros compañeros.
 
 617
 00:40:28,242 --> 00:40:30,827
-Should you be moving around like that?
+¿Puedes levantarte así como así?
 
 618
 00:40:31,352 --> 00:40:35,532
-We were told a few rules,
-but no one's cautioned us yet
+Nos han dado unas cuantas normas,
+pero aún no nos han llamado la atención
 
 619
 00:40:35,557 --> 00:40:37,365
-for talking like this.
+por hablar así.
 
 620
 00:40:37,518 --> 00:40:38,519
-I see...
+Ya veo...
 
 621
 00:40:40,771 --> 00:40:43,995
-So, they don't care whether we cheat or not.
+O sea, que les da igual
+si hacemos trampas.
 
 622
 00:40:44,020 --> 00:40:45,092
-That's right...
+Claro...
 
 623
 00:40:45,117 --> 00:40:48,162
-Last time, the first test
-was all about cheating.
+La última vez, la primera prueba
+consistía en hacer trampas.
 
 624
 00:40:53,924 --> 00:40:54,925
-It won't open...
+No se abre...
 
 625
 00:40:55,672 --> 00:40:59,045
-Leave it to Shikamaru...
-This is a difficult problem.
+Típico de Shikamaru...
+Esto es complicado.
 
 626
 00:40:59,450 --> 00:41:05,164
-If you can contact your teammates,
-you gain an advantage for this test...
+Si puedes contactar con tus compañeros,
+tienes ventaja en esta prueba...
 
 627
 00:41:05,838 --> 00:41:08,674
-But no one on my team has that kind
-of ninjutsu.
+Pero nadie de mi equipo domina
+un ninjutsu así.
 
 628
 00:41:08,907 --> 00:41:11,589
-I wonder if Shino has any ideas...
+¿Se le habrá ocurrido algo a Shino?
 
 629
 00:41:12,595 --> 00:41:17,016
-The only thing left is to try to guess
-which question my teammate will solve.
+Solo queda intentar adivinar
+qué pregunta hará mi compañero.
 
 630
 00:41:17,642 --> 00:41:20,145
-If we choose the number
-we each picked...
+Si cada uno responde
+a la que ha elegido...
 
 631
 00:41:20,227 --> 00:41:23,397
-our point total will be over 100.
+pasaremos de los 100 puntos.
 
 632
 00:41:24,273 --> 00:41:26,442
-Going over 100 points
-means immediate disqualification.
+Si pasamos de 100,
+nos descalifican al instante.
 
 633
 00:41:26,541 --> 00:41:28,835
-We have to avoid that at all cost.
+Tenemos que evitarlo a toda costa.
 
 634
 00:41:29,633 --> 00:41:34,305
-If one of us scores zero points,
-we'll avoid going over 100, right?
+Si uno saca cero puntos,
+no pasaremos de 100, ¿verdad?
 
 635
 00:41:35,094 --> 00:41:36,331
-But there's no guarantee
+Pero no hay forma de saber
 
 636
 00:41:36,356 --> 00:41:38,900
-that the other two will each answer
-the 50-point question.
+si los otros dos van a responder
+a la de 50 puntos.
 
 637
 00:41:39,997 --> 00:41:42,249
-And if the point total is too low,
+Y si sumamos demasiado poco,
 
 638
 00:41:42,324 --> 00:41:45,744
-we'll likely be disqualified
-for scoring below the average.
+seguramente nos descalifiquen
+por quedar por debajo de la media.
 
 639
 00:41:46,837 --> 00:41:51,258
-If all of us solve the 30-point question
-and get 90 points,
+Si los tres respondemos
+a la de 30, sacamos 90,
 
 640
 00:41:51,525 --> 00:41:54,811
-we'll lose to the team
-that has 100.
+y perderemos contra el equipo
+que saque 100.
 
 641
 00:41:55,387 --> 00:41:57,681
-If many teams score 100 points,
+Si muchos equipos consiguen 100,
 
 642
 00:41:57,882 --> 00:42:01,710
-and raise the average, teams with
-90 points will be disqualified.
+subirá la media y descalificarán
+a los que saquen 90.
 
 643
 00:42:06,966 --> 00:42:09,899
-I guess finding
-a loophole seems impossible.
+Parece que no hay manera
+de saltarse las reglas.
 
 644
 00:42:10,486 --> 00:42:16,879
-The choices are 30, 30, 40
-or 0, 50, 50 to score 100 points.
+Para sacar 100 hay dos opciones:
+30, 30 y 40, o 0, 50 y 50.
 
 645
 00:42:17,425 --> 00:42:18,475
-So the question is...
+O sea, que el problema es...
 
 646
 00:42:18,500 --> 00:42:22,161
-figuring out which question
-each team member will solve.
+averiguar a qué pregunta responderá
+cada miembro del equipo.
 
 647
 00:42:22,597 --> 00:42:26,779
-How should I know what
-questions Ino and Sakura will pick?
+¿Cómo voy a saber qué preguntas
+elegirán Ino y Sakura?
 
 648
 00:42:27,337 --> 00:42:29,919
-What would Shino and Kiba do?
+¿Qué harán Shino y Kiba?
 
 649
 00:42:30,620 --> 00:42:34,112
-Those two are probably wondering
-the same thing right now.
+Seguro que se están preguntando
+lo mismo ahora mismo.
 
 650
 00:42:35,313 --> 00:42:37,983
-Got it! I finally figured it out!
+¡Ya está! ¡Por fin me ha salido!
 
 651
 00:42:38,008 --> 00:42:39,425
-Huh? You did?
+¿Eh? ¿El qué?
 
 652
 00:42:39,588 --> 00:42:40,172
-Yes!
+¡Sí!
 
 653
 00:42:40,683 --> 00:42:43,000
-I solved the 50-point question!
+¡Me ha salido la pregunta de 50 puntos!
 
 654
 00:42:43,811 --> 00:42:45,354
-Oh... I see.
+Ah... Ya veo.
 
 655
 00:42:45,661 --> 00:42:47,120
-I'm not going to show you.
+No te la voy a enseñar.
 
 656
 00:42:47,145 --> 00:42:48,271
-I won't look.
+No voy a mirar.
 
 657
 00:42:48,310 --> 00:42:49,755
-I don't have to look.
+No me hace falta.
 
 658
 00:43:09,146 --> 00:43:10,147
-<i>Who are you?</i>
+<i>¿Quién eres?</i>
 
 659
 00:43:11,183 --> 00:43:12,938
-<i>You don't seem to be
-an Insect User, but...</i>
+<i>No parece que utilices insectos,
+pero...</i>
 
 660
 00:43:15,467 --> 00:43:17,052
-I hate to say this,
-but if Naruto were here,
+Me fastidia admitirlo,
+pero si Naruto estuviera aquí,
 
 661
 00:43:17,052 --> 00:43:20,389
-this first test would be easy.
+la primera prueba sería facilísima.
 
 662
 00:43:20,514 --> 00:43:22,182
-Huh? Why?
+¿Eh? ¿Por qué?
 
 663
 00:43:22,391 --> 00:43:25,060
-I mean, he'd score zero for sure.
+Porque él sacaría un cero seguro.
 
 664
 00:43:25,691 --> 00:43:29,820
-I think even Naruto could
-solve this 30-point question.
+Hasta Naruto podría resolver
+esta pregunta de 30 puntos.
 
 665
 00:43:29,992 --> 00:43:31,535
-Definitely not.
+Ni de coña.
 
 666
 00:43:32,026 --> 00:43:33,319
-Leave it to Naruto...
+Es que es Naruto...
 
 667
 00:43:33,674 --> 00:43:37,886
-It would be much simpler if Lee
-on our team were that obviously dumb.
+Todo sería más fácil si Lee
+fuese así de tonto.
 
 668
 00:43:39,283 --> 00:43:41,285
-Umm... Excuse me.
+Mmm... Perdona.
 
 669
 00:43:41,410 --> 00:43:42,411
-Yes?
+¿Sí?
 
 670
 00:43:42,819 --> 00:43:44,612
-Can you tell me just what
-we're supposed to do
+¿Me puedes decir qué se supone
+que tenemos que hacer
 
 671
 00:43:44,637 --> 00:43:46,222
-for this first test?
+en esta primera prueba?
 
 672
 00:43:47,108 --> 00:43:49,152
-That's what we're trying
-to figure out!
+¡Eso estamos intentando averiguar!
 
 673
 00:43:49,918 --> 00:43:51,503
-You too, huh?
+¿Vosotros también?
 
 674
 00:43:51,587 --> 00:43:54,465
-These questions are
-really hard, aren't they?
+Son muy difíciles estas preguntas,
+¿verdad?
 
 675
 00:43:55,380 --> 00:43:56,704
-Well... yeah.
+Bueno... Sí.
 
 676
 00:44:01,887 --> 00:44:03,514
-Wouldn't you think
-the safest thing to do
+¿No creéis que lo más seguro sería
 
 677
 00:44:03,776 --> 00:44:06,885
-is for each of us to choose
-the 30-point question?
+que cada uno eligiera
+la pregunta de 30 puntos?
 
 678
 00:44:07,326 --> 00:44:10,288
-Didn't he say something
-about the average score too?
+¿No ha dicho algo de la media?
 
 679
 00:44:10,867 --> 00:44:14,954
-I see... We have to score 100 points,
-no matter what.
+Ya veo... Tenemos que sacar 100 puntos
+sea como sea.
 
 680
 00:44:15,435 --> 00:44:19,073
-I can't even figure out
-how to get 100 points.
+No consigo ni averiguar
+cómo sumar 100.
 
 681
 00:44:20,808 --> 00:44:22,519
-And time keeps on ticking away...
+Y el tiempo sigue corriendo...
 
 682
 00:44:29,176 --> 00:44:33,055
-<i>I've trained hard... I'll try it.</i>
+<i>He entrenado mucho...
+Voy a intentarlo.</i>
 
 683
 00:44:33,620 --> 00:44:35,480
-<i>First, I have to sense those two.</i>
+<i>Primero tengo que localizar
+a esos dos.</i>
 
 684
 00:44:49,969 --> 00:44:52,430
-<i>Hey, you two, please listen...</i>
+<i>Oídme, vosotros dos...</i>
 
 685
 00:44:54,913 --> 00:44:55,914
-<i>Is that you, Fuu?</i>
+<i>¿Eres tú, Fuu?</i>
 
 686
 00:44:57,643 --> 00:44:58,644
-<i>All right.</i>
+<i>Bien.</i>
 
 687
 00:45:04,326 --> 00:45:06,370
-What are you up to?
+¿Qué haces?
 
 688
 00:45:07,579 --> 00:45:09,039
-<i>My teammates...</i>
+<i>Mis compañeros...</i>
 
 689
 00:45:15,327 --> 00:45:16,328
-<i>Sensory Jutsu!</i>
+<i>¡Técnica sensorial!</i>
 
 690
 00:45:18,924 --> 00:45:22,010
-<i>Four...? I see...</i>
+<i>¿Cuatro...? Ya veo...</i>
 
 691
 00:45:26,384 --> 00:45:27,636
-I don't get it.
+No lo entiendo.
 
 692
 00:45:27,942 --> 00:45:28,651
@@ -3066,1443 +3010,1413 @@ I don't get it.
 
 693
 00:45:28,698 --> 00:45:29,699
-Huh?!
+¡¿Eh?!
 
 694
 00:45:30,575 --> 00:45:34,287
-<i>I'll solve the 40-point question,
-so Choji, you do the 30-pointer.</i>
+<i>Yo haré la de 40 puntos.
+Choji, tú haz la de 30.</i>
 
 695
 00:45:34,953 --> 00:45:36,868
-Oh, okay. Okay!
+Ah, vale. ¡Vale!
 
 696
 00:45:37,542 --> 00:45:39,502
-<i>I'll get Sakura to do the 30-pointer too.</i>
+<i>Le diré a Sakura que haga
+la de 30 también.</i>
 
 697
 00:45:43,098 --> 00:45:45,440
-Hey, Gennai! Inaho!
+¡Eh, Gennai! ¡Inaho!
 
 698
 00:45:45,653 --> 00:45:46,980
-Can you hear me?!
+¡¿Me oís?!
 
 699
 00:45:47,795 --> 00:45:49,772
-Tanzo, Minoji!
+¡Tanzo, Minoji!
 
 700
 00:45:49,797 --> 00:45:50,840
-It's me!
+¡Soy yo!
 
 701
 00:45:50,865 --> 00:45:52,908
-– It's me!
-– Hey! It's me!
+– ¡Soy yo!
+– ¡Eh! ¡Soy yo!
 
 702
 00:45:53,417 --> 00:45:55,252
-– What are you trying to do?
-– Can you hear me?
+– ¿Qué haces?
+– ¡¿Me oís?!
 
 703
 00:45:55,277 --> 00:45:57,780
-At this rate,
-no one's voice will be heard.
+A este paso no se va a oír a nadie.
 
 704
 00:46:02,826 --> 00:46:04,161
-Do you hear something?
+¿Oyes algo?
 
 705
 00:46:05,104 --> 00:46:07,291
-Is someone yelling?
+¿Hay alguien gritando?
 
 706
 00:46:07,632 --> 00:46:08,466
-That's right!
+¡Claro!
 
 707
 00:46:08,807 --> 00:46:10,809
-If they can hear me
-on the other side...!
+¡Si me oyen desde el otro lado...!
 
 708
 00:46:11,310 --> 00:46:12,728
-Hey!
+¡Eh!
 
 709
 00:46:13,047 --> 00:46:14,757
-Can you hear me?!
+¡¿Me oís?!
 
 710
 00:46:20,778 --> 00:46:22,321
-I can hear something.
+Oigo algo.
 
 711
 00:46:22,372 --> 00:46:23,832
-Someone's yelling.
+Alguien está gritando.
 
 712
 00:46:24,252 --> 00:46:25,670
-A lot of people are yelling.
+Hay mucha gente gritando.
 
 713
 00:46:25,887 --> 00:46:26,888
-I see.
+Ya veo.
 
 714
 00:46:27,207 --> 00:46:28,459
-Hey!
+¡Eh!
 
 715
 00:46:28,650 --> 00:46:30,902
-Komugi, Gennai!
+¡Komugi, Gennai!
 
 716
 00:46:33,235 --> 00:46:34,194
-Yahoo!
+¡Yuju!
 
 717
 00:46:34,219 --> 00:46:35,387
-Yahoo!
+¡Yuju!
 
 718
 00:46:43,075 --> 00:46:44,368
-Shouldn't we stop them?!
+¡¿No deberíamos pararlos?!
 
 719
 00:46:45,287 --> 00:46:47,831
-If I stop them,
-this test would be meaningless.
+Si los paro, la prueba
+no tendría sentido.
 
 720
 00:46:50,507 --> 00:46:52,884
-Now then, who's going to do what?
+A ver, ¿quién va a hacer qué?
 
 721
 00:46:53,586 --> 00:46:55,963
-I'll do the 50-point question!
+¡Yo hago la de 50 puntos!
 
 722
 00:46:56,195 --> 00:46:58,030
-I'll do the 40-point one!
+¡Yo hago la de 40!
 
 723
 00:46:58,375 --> 00:46:59,942
-It's so noisy.
+Menudo escándalo.
 
 724
 00:47:00,021 --> 00:47:01,855
-Who can hear over all this?
+¿Quién va a oír nada con tanto ruido?
 
 725
 00:47:03,066 --> 00:47:05,110
-There's shouting in
-the other classes too.
+También gritan en las otras aulas.
 
 726
 00:47:05,781 --> 00:47:07,741
-Everyone's voices are blending together...
+Las voces se mezclan...
 
 727
 00:47:07,783 --> 00:47:09,701
-So nothing can be communicated.
+Así no hay forma de comunicarse.
 
 728
 00:47:11,413 --> 00:47:13,123
-<i>Nothing can be communicated?</i>
+<i>¿Que no hay forma de comunicarse?</i>
 
 729
 00:47:14,540 --> 00:47:15,624
-<i>Just watch...</i>
+<i>Mirad...</i>
 
 730
 00:47:16,351 --> 00:47:17,561
-<i>Sand Letters!</i>
+<i>¡Letras de Arena! {LETRASARENA}</i>
 
 731
 00:47:25,239 --> 00:47:27,324
-<i>"I'll do the 40-point question."</i>
+<i>«Yo haré la pregunta de 40 puntos».</i>
 
 732
 00:47:29,471 --> 00:47:30,472
-<i>It's Sajin!</i>
+<i>¡Es Sajin!</i>
 
 733
 00:47:31,068 --> 00:47:33,680
-<i>He wants us to do the 30-pointer.</i>
+<i>Quiere que hagamos la de 30.</i>
 
 734
 00:47:35,303 --> 00:47:37,806
-<i>With that we'll total 100 points.</i>
+<i>Así sumaremos 100 puntos.</i>
 
 735
 00:47:38,268 --> 00:47:39,644
-<i>Those fools...</i>
+<i>Qué tontos son...</i>
 
 736
 00:47:41,525 --> 00:47:42,526
-Lady Hinata...
+Señorita Hinata...
 
 737
 00:47:43,986 --> 00:47:45,904
-Let's continue your lesson here.
+Sigamos aquí con la lección.
 
 738
 00:47:46,361 --> 00:47:48,447
-What are you saying, Big Brother Neji?
+¿Qué dices, hermano Neji?
 
 739
 00:47:49,316 --> 00:47:51,276
-There's something I want to try.
+Quiero probar una cosa.
 
 740
 00:47:53,328 --> 00:47:54,496
-All right.
+De acuerdo.
 
 741
 00:47:58,209 --> 00:47:59,627
-Perform the Eight Trigrams: Air Palm...
+Usa el Hakke del Vacío...
 
 742
 00:48:01,124 --> 00:48:02,125
-with all your might.
+con todas tus fuerzas.
 
 743
 00:48:09,241 --> 00:48:10,856
-<i>– Eight Trigrams: Air Palm!
-– Eight Trigrams: Air Palm!</i>
+<i>– ¡Hakke del Vacío!
+– ¡Hakke del Vacío!</i>
 
 744
 00:48:13,849 --> 00:48:14,850
-Wh-What the—?!
+¡¿P-Pero qué...?!
 
 745
 00:48:26,028 --> 00:48:27,029
-Hey...
+Eh...
 
 746
 00:48:27,894 --> 00:48:28,895
-You guys...
+Vosotros...
 
 747
 00:48:29,718 --> 00:48:31,533
-What the hell are you guys doing?!
+¡¿Qué demonios estáis haciendo?!
 
 748
 00:48:33,931 --> 00:48:38,269
-Showing you the answer
-to the question.
+Enseñaros la respuesta.
 
 749
 00:48:40,534 --> 00:48:44,121
-Any idiot can solve
-a question like this.
+Una pregunta así la resuelve
+cualquier tonto.
 
 750
 00:48:44,230 --> 00:48:45,731
-– Huh?
-– Yeah, he's right.
+– ¿Eh?
+– Sí, tiene razón.
 
 751
 00:48:48,264 --> 00:48:50,994
-So what question
-are you going to solve?
+¿Qué pregunta vas a contestar tú?
 
 752
 00:48:51,553 --> 00:48:53,472
-Why should I tell you?
+¿Por qué te lo iba a decir?
 
 753
 00:48:54,222 --> 00:48:56,842
-Everyone is in a dilemma
-because they don't know...
+Todo el mundo está en un aprieto
+porque no sabe...
 
 754
 00:48:56,867 --> 00:48:58,202
-<i>which one to solve.</i>
+<i>a cuál responder.</i>
 
 755
 00:48:59,454 --> 00:49:01,343
-<i>It's because they don't know</i>
+<i>Y eso es porque nadie sabe</i>
 
 756
 00:49:01,368 --> 00:49:02,911
-<i>which ones their teammates
-will choose.</i>
+<i>qué preguntas elegirán
+sus compañeros.</i>
 
 757
 00:49:03,357 --> 00:49:05,233
-Neji is planning something.
+Neji está tramando algo.
 
 758
 00:49:06,616 --> 00:49:11,455
-But why would he tell the others
-what he plans to do?
+¿Pero por qué les cuenta a los demás
+lo que piensa hacer?
 
 759
 00:49:13,233 --> 00:49:16,220
-The method he plans
-to use probably necessitates it.
+Seguramente sea necesario
+para lo que tiene pensado.
 
 760
 00:49:17,921 --> 00:49:19,173
-Do you know?
+¿Tú lo sabes?
 
 761
 00:49:19,956 --> 00:49:22,083
-I don't know about
-my teammates either.
+Yo tampoco sé qué harán
+mis compañeros.
 
 762
 00:49:22,364 --> 00:49:23,908
-What is that supposed to mean?
+¿Qué quieres decir con eso?
 
 763
 00:49:24,294 --> 00:49:28,298
-But if there's a way to let them know
-how many points I'll get,
+Pero si puedo avisarles
+de cuántos puntos voy a sacar,
 
 764
 00:49:28,340 --> 00:49:29,883
-I can solve the question.
+podré resolver la pregunta.
 
 765
 00:49:30,797 --> 00:49:32,204
-That's if you can let them know.
+Eso si puedes avisarlos.
 
 766
 00:49:32,780 --> 00:49:35,116
-I'll communicate the number
-to the next room with vibration.
+Enviaré el número al aula de al lado
+con vibraciones.
 
 767
 00:49:37,577 --> 00:49:39,538
-I'll send four vibrations
-through the wall.
+Haré vibrar la pared cuatro veces.
 
 768
 00:49:39,978 --> 00:49:43,106
-I'll relay the information without
-leaving the room or destroying it.
+Les daré la información
+sin salir del aula ni destrozarla.
 
 769
 00:49:43,940 --> 00:49:48,987
-But will just hitting the wall
-get your message across?
+¿Y van a pillarlo solo
+porque golpees la pared?
 
 770
 00:49:50,362 --> 00:49:52,447
-How would you interpret
-four bangs on the wall?
+¿Qué entenderías al oír
+cuatro golpes en la pared?
 
 771
 00:49:53,015 --> 00:49:56,811
-If I should hear four signals...?
+¿Si oigo cuatro señales...?
 
 772
 00:49:59,998 --> 00:50:03,875
-That wouldn't mean the other person
-and I should score 40 points.
+Eso no querría decir
+que otro y yo saquemos 40 puntos.
 
 773
 00:50:04,467 --> 00:50:07,178
-If two takes 40 each,
-that's 80 points.
+Si dos sacamos 40, sumamos 80.
 
 774
 00:50:07,379 --> 00:50:10,173
-Then if the one
-who signaled takes 50,
+Entonces, si el que dio la señal
+saca 50,
 
 775
 00:50:10,173 --> 00:50:13,760
-40, 30, 0 points...
+40, 30 o 0 puntos...
 
 776
 00:50:14,386 --> 00:50:17,681
-None of the combinations
-totals 100.
+ninguna combinación suma 100.
 
 777
 00:50:19,307 --> 00:50:24,606
-So it can be interpreted that the one
-who signaled will take the 40-pointer.
+Así que se entiende que el que avisa
+hará la pregunta de 40.
 
 778
 00:50:25,885 --> 00:50:28,554
-And the other two
-can take the 30-pointers.
+Y los otros dos harán
+las de 30 puntos.
 
 779
 00:50:31,403 --> 00:50:32,988
-– I see.
-– That makes sense.
+– Ya veo.
+– Tiene sentido.
 
 780
 00:50:33,860 --> 00:50:36,363
-I wonder if Gennai and Inaho
-will think the same way.
+¿Lo entenderán así Gennai e Inaho?
 
 781
 00:50:36,870 --> 00:50:39,247
-I hope Minoji and Tanzo
-are okay.
+Espero que Minoji y Tanzo estén bien.
 
 782
 00:50:39,851 --> 00:50:42,396
-Each village selected three Genin
+Cada villa eligió a tres Genin
 
 783
 00:50:42,497 --> 00:50:44,875
-to make up their teams for the Chunin Exam.
+para formar cada equipo del examen.
 
 784
 00:50:45,857 --> 00:50:48,235
-Everyone just has
-to trust their teammates.
+Solo hay que confiar
+en los compañeros.
 
 785
 00:50:50,001 --> 00:50:52,837
-But why would you teach this
-to all of us?
+¿Pero por qué nos lo cuentas
+a todos?
 
 786
 00:50:53,513 --> 00:50:56,099
-If I suddenly pounded
-on the wall four times,
+Si de repente diese cuatro golpes
+en la pared,
 
 787
 00:50:56,124 --> 00:50:57,292
-what would you think?
+¿qué pensarías?
 
 788
 00:50:57,657 --> 00:50:59,894
-Well... Naturally, I'd get suspicious.
+Pues... Sospecharía, claro.
 
 789
 00:51:00,624 --> 00:51:01,959
-You would, right?
+¿A que sí?
 
 790
 00:51:02,934 --> 00:51:06,605
-And I didn't want you guys
-to do something and interfere.
+Y no quería que hicierais nada
+que estropeara el plan.
 
 791
 00:51:06,989 --> 00:51:09,992
-I figured I'd come clean
-and let everyone in on this,
+Pensé que era mejor
+contároslo a todos
 
 792
 00:51:10,017 --> 00:51:14,325
-and we can all pass
-this stupid written test.
+y que aprobáramos todos
+esta estúpida prueba escrita.
 
 793
 00:51:14,740 --> 00:51:16,018
-All of us?!
+¡¿Todos?!
 
 794
 00:51:16,522 --> 00:51:17,673
-So that's his plan.
+Conque ese era su plan.
 
 795
 00:51:17,893 --> 00:51:21,605
-Everybody passes...
-He really got you there, Proctor.
+Aprueban todos...
+Buena jugada, examinador.
 
 796
 00:51:21,768 --> 00:51:25,313
-Well, I've gotten a good look
-at his leadership skills.
+Al menos he visto
+lo bien que se le da dirigir.
 
 797
 00:51:29,514 --> 00:51:30,848
-<i>All of us?</i>
+<i>¿Todos?</i>
 
 798
 00:51:33,061 --> 00:51:35,396
-I see... You're right.
+Ya veo... Tienes razón.
 
 799
 00:51:36,218 --> 00:51:40,180
-But how about letting me pass on
-the info to the other classes?
+¿Y si me dejas avisar a mí
+a las otras aulas?
 
 800
 00:51:41,556 --> 00:51:42,974
-Sure, but why?
+Claro, pero ¿por qué?
 
 801
 00:51:43,190 --> 00:51:45,735
-I can't let the Hidden Leaf
-do all the work.
+No voy a dejar que la Hoja
+haga todo el trabajo.
 
 802
 00:51:46,114 --> 00:51:48,241
-I'll take the blame if
-the classroom is damaged.
+Si se rompe algo en el aula,
+yo me hago responsable.
 
 803
 00:51:48,688 --> 00:51:50,232
-I just have to send vibrations, right?
+Solo tengo que hacerla vibrar, ¿no?
 
 804
 00:51:50,937 --> 00:51:51,645
-Yes.
+Sí.
 
 805
 00:51:57,540 --> 00:51:58,541
-One!
+¡Uno!
 
 806
 00:52:00,495 --> 00:52:01,955
-Two! Three!
+¡Dos! ¡Tres!
 
 807
 00:52:04,621 --> 00:52:05,622
-Four!
+¡Cuatro!
 
 808
 00:52:13,630 --> 00:52:15,173
-Hey, that was five times!
+¡Oye, has dado cinco golpes!
 
 809
 00:52:15,382 --> 00:52:16,466
-What are you doing?
+¿Qué haces?
 
 810
 00:52:17,415 --> 00:52:19,292
-Everyone passes?
+¿Que aprueben todos?
 
 811
 00:52:19,845 --> 00:52:22,139
-You've got to be kidding.
+Venga ya.
 
 812
 00:52:22,719 --> 00:52:25,513
-What's the point of a test
-if no one gets eliminated?!
+¡¿Para qué sirve un examen
+si no eliminan a nadie?!
 
 813
 00:52:26,101 --> 00:52:27,727
-Wh-Why you...!
+¡S-Serás...!
 
 814
 00:52:28,145 --> 00:52:29,938
-– What a jerk!
-– What's going on?
+– ¡Qué imbécil!
+– ¿Qué está pasando?
 
 815
 00:52:31,187 --> 00:52:32,605
-It's too late now.
+Ya es tarde.
 
 816
 00:52:33,089 --> 00:52:34,673
-If you send four vibrations again,
+Si ahora das cuatro golpes,
 
 817
 00:52:34,698 --> 00:52:36,158
-you'll only add
-to the confusion.
+solo vas a liar más las cosas.
 
 818
 00:52:36,361 --> 00:52:38,947
-It doesn't matter
-if it's five times.
+Da igual que sean cinco.
 
 819
 00:52:39,009 --> 00:52:39,592
-What?
+¿Qué?
 
 820
 00:52:40,197 --> 00:52:41,615
-Three times is fine too.
+Tres también sirve.
 
 821
 00:52:42,086 --> 00:52:44,088
-As long as the message gets out,
-anyone can do it.
+Mientras se entienda el mensaje,
+puede hacerlo cualquiera.
 
 822
 00:52:44,411 --> 00:52:49,184
-Anyone? Three, four, or five...
-They're all the same?
+¿Cualquiera? Tres, cuatro o cinco...
+¿Da igual?
 
 823
 00:52:49,541 --> 00:52:52,711
-Yes. Well, it's slightly different.
+Sí. Bueno, cambia un poco.
 
 824
 00:52:53,628 --> 00:52:56,631
-The question I pick will change.
+Yo contestaré a otra pregunta.
 
 825
 00:52:56,763 --> 00:52:57,551
-Huh?
+¿Eh?
 
 826
 00:53:02,387 --> 00:53:03,555
-<i>I see...</i>
+<i>Ya veo...</i>
 
 827
 00:53:07,475 --> 00:53:09,352
-That was a signal of some sort.
+Era una especie de señal.
 
 828
 00:53:09,394 --> 00:53:13,690
-It's definitely more efficient
-than yelling something out.
+Desde luego, es más eficaz
+que gritar algo.
 
 829
 00:53:13,732 --> 00:53:15,358
-But why five times?
+¿Pero por qué cinco veces?
 
 830
 00:53:15,400 --> 00:53:18,904
-Five times must mean
-the 50-point question.
+Cinco golpes serán
+la pregunta de 50 puntos.
 
 831
 00:53:18,929 --> 00:53:20,681
-So what are we supposed to do?
+¿Y qué hacemos nosotros?
 
 832
 00:53:21,155 --> 00:53:22,156
-I get it...
+Ya lo entiendo...
 
 833
 00:53:23,264 --> 00:53:24,598
-Even with three times,
+Hasta con tres golpes
 
 834
 00:53:24,623 --> 00:53:26,458
-my intention
-would have been communicated.
+se habría entendido lo que quería decir.
 
 835
 00:53:26,953 --> 00:53:29,915
-In that case,
-I'd take the 40-pointer.
+En ese caso, yo haría
+la pregunta de 40 puntos.
 
 836
 00:53:32,167 --> 00:53:33,293
-How can you tell?
+¿Cómo lo sabes?
 
 837
 00:53:34,169 --> 00:53:38,798
-If the grouping is 30, 30,
-and 40 for 100 points,
+Si para sumar 100 hacen falta
+30, 30 y 40,
 
 838
 00:53:38,840 --> 00:53:41,718
-whoever sent the signal
-won't take 30.
+quien dé la señal no elegirá la de 30.
 
 839
 00:53:42,076 --> 00:53:44,119
-Because that'll leave
-the remaining two
+Porque entonces los otros dos
 
 840
 00:53:44,144 --> 00:53:47,147
-to decide between 30 and 40 points,
-and that won't work.
+tendrían que decidir quién hace la de 30
+y quién la de 40. Y eso no funcionaría.
 
 841
 00:53:47,515 --> 00:53:50,560
-So whoever signals takes
-the 40-pointer,
+Así que quien da la señal
+hace la de 40
 
 842
 00:53:50,602 --> 00:53:53,230
-leaving the 30-pointer
-to his two teammates.
+y deja la de 30 a sus dos compañeros.
 
 843
 00:53:53,271 --> 00:53:57,108
-Damn you.
-Why didn't you explain that earlier?
+Maldito seas.
+¿Por qué no lo has explicado antes?
 
 844
 00:53:57,487 --> 00:54:00,907
-I made it clear, didn't I?
-That I didn't want any interference.
+Ya lo he dejado claro, ¿no?
+No quería que nadie se metiera.
 
 845
 00:54:01,763 --> 00:54:03,340
-I was concerned that jutsu users
+Me preocupaba que alguien con técnicas
 
 846
 00:54:03,365 --> 00:54:05,450
-who can communicate silently
-with their teammates
+para hablar en silencio
+con sus compañeros
 
 847
 00:54:05,475 --> 00:54:08,801
-would foil my plan for everyone
-to pass this test.
+arruinara mi plan para que todos
+aprobaran la prueba.
 
 848
 00:54:09,955 --> 00:54:11,706
-You can, right?
+Tú puedes hacerlo, ¿verdad?
 
 849
 00:54:21,675 --> 00:54:22,717
-No one will get in my way.
+Nadie me va a estorbar.
 
 850
 00:54:30,994 --> 00:54:32,993
-Well, you're not getting in my way!
+¡Pues tú tampoco me vas a estorbar!
 
 851
 00:54:39,579 --> 00:54:42,039
-Proctor, are you going
-to allow fighting?!
+¡¿Examinador, se puede pelear?!
 
 852
 00:54:43,613 --> 00:54:46,157
-If you don't reply,
-I'll assume you are.
+Si no contestas,
+daré por hecho que sí.
 
 853
 00:54:47,284 --> 00:54:48,368
-You want to fight?
+¿Quieres pelea?
 
 854
 00:54:48,593 --> 00:54:50,678
-Proctor, give us permission!
+¡Examinador, danos permiso!
 
 855
 00:54:52,527 --> 00:54:54,571
-<i>I made it clear that the first test
-is a written one.</i>
+<i>Ya he dejado claro
+que la primera prueba es escrita.</i>
 
 856
 00:54:55,000 --> 00:54:56,626
-<i>Fighting is prohibited!</i>
+<i>¡Está prohibido pelear!</i>
 
 857
 00:54:57,092 --> 00:54:59,754
-<i>Stop that racket and answer
-the question before the time's up!</i>
+<i>¡Dejad de armar jaleo y responded
+antes de que se acabe el tiempo!</i>
 
 858
 00:55:00,542 --> 00:55:01,543
-You heard him.
+Ya lo has oído.
 
 859
 00:55:05,059 --> 00:55:08,771
-That Neji...
-He even forced a hint out of me.
+Este Neji...
+Hasta me ha sacado una pista.
 
 860
 00:55:09,066 --> 00:55:10,693
-In that warning you just issued?
+¿Con el aviso que acabas de dar?
 
 861
 00:55:11,284 --> 00:55:16,554
-Until now, there was a possibility
-that the others would think
+Hasta ahora, los demás
+podían pensar
 
 862
 00:55:16,635 --> 00:55:20,542
-I was the one who
-pounded five times.
+que los cinco golpes los había dado yo.
 
 863
 00:55:21,230 --> 00:55:24,650
-I warned them to keep quiet just now,
-thus raising the possibility
+Al mandarles callar,
+he dado a entender
 
 864
 00:55:24,675 --> 00:55:27,130
-that it was someone in
-a classroom who made those sounds.
+que los golpes pudieron darlos
+en una de las aulas.
 
 865
 00:55:27,384 --> 00:55:29,136
-And in truth, it was.
+Y eso es lo que ha pasado.
 
 866
 00:55:29,363 --> 00:55:31,448
-So every team will score 100 points?
+Entonces, ¿todos los equipos
+van a sumar 100 puntos?
 
 867
 00:55:31,764 --> 00:55:34,267
-No, not necessarily.
+No necesariamente.
 
 868
 00:55:52,432 --> 00:55:56,561
-If they rationalize it calmly,
-they'd agree with Neji...
+Si lo piensan con calma,
+llegarán a la misma conclusión que Neji...
 
 869
 00:55:56,811 --> 00:55:58,855
-But just how calm can they remain?
+Pero ¿hasta qué punto
+pueden mantener la calma?
 
 870
 00:55:59,477 --> 00:56:01,813
-How much faith they have
-in their teammates
+Y luego está la confianza
 
 871
 00:56:01,973 --> 00:56:03,725
-is another problem altogether.
+que tengan en sus compañeros.
 
 872
 00:56:04,319 --> 00:56:06,780
-What's the answer
-that you prepared?
+¿Qué solución tenías pensada tú?
 
 873
 00:56:07,113 --> 00:56:08,239
-You're asking me?
+¿Me lo preguntas a mí?
 
 874
 00:56:08,281 --> 00:56:11,034
-If I were one of the test-takers,
+Si me estuviera examinando,
 
 875
 00:56:11,400 --> 00:56:14,069
-I'd use my Shadow Possession Jutsu...
+usaría mi Técnica de la Sombra Imitadora...
 
 876
 00:56:14,366 --> 00:56:19,121
-But this question wouldn't exist
-if I weren't the proctor.
+Pero esta pregunta ni existiría
+si yo no fuera el examinador.
 
 877
 00:56:19,620 --> 00:56:22,665
-That's why there is no point
-in me answering that question.
+No tiene sentido que yo la conteste.
 
 878
 00:56:23,380 --> 00:56:25,298
-What are you quibbling about?
+¿Qué más dará eso?
 
 879
 00:56:25,752 --> 00:56:28,483
-Anyway, it all boils down
-to thinking carefully
+En fin, todo consiste
+en pensar con cuidado
 
 880
 00:56:28,702 --> 00:56:30,781
-about your teammates
-and the situation.
+en tus compañeros y en la situación.
 
 881
 00:56:31,603 --> 00:56:34,731
-Still, there's bound to
-be many who pass.
+Aun así, seguro que aprueban muchos.
 
 882
 00:56:35,183 --> 00:56:36,976
-And that'll make
-the second test a pain.
+Y eso va a complicar
+la segunda prueba.
 
 883
 00:56:37,196 --> 00:56:39,282
-I won't make trouble
-for the Hidden Sand.
+No voy a darle problemas a la Arena.
 
 884
 00:56:40,074 --> 00:56:41,993
-There's another part to this test.
+La prueba tiene otra parte.
 
 885
 00:56:46,986 --> 00:56:48,187
-<i>Time's up.</i>
+<i>Se acabó el tiempo.</i>
 
 886
 00:56:48,683 --> 00:56:51,228
-<i>Everyone, flip your sheets over.</i>
+<i>Dad todos la vuelta a la hoja.</i>
 
 887
 00:56:54,823 --> 00:56:56,481
-Continuing to the second part
-of this exam.
+Pasamos a la segunda parte de la prueba.
 
 888
 00:56:56,759 --> 00:56:57,760
-– What?!
-– Huh?!
+– ¡¿Qué?!
+– ¡¿Eh?!
 
 889
 00:56:57,956 --> 00:56:58,998
-<i>Question.</i>
+<i>Pregunta.</i>
 
 890
 00:56:59,290 --> 00:57:01,835
-<i>Your team is on a mission
-and the enemy spots you.</i>
+<i>Estáis de misión con vuestro equipo
+y el enemigo os descubre.</i>
 
 891
 00:57:02,168 --> 00:57:03,890
-<i>In order to shake off
-their pursuit,</i>
+<i>Para despistar a vuestros perseguidores,</i>
 
 892
 00:57:03,915 --> 00:57:05,959
-<i>one teammate must stay behind
-as a decoy.</i>
+<i>uno del equipo se tiene que quedar
+para hacer de señuelo.</i>
 
 893
 00:57:05,984 --> 00:57:07,918
-<i>Who will you choose...</i>
+<i>¿A quién elegís...</i>
 
 894
 00:57:07,943 --> 00:57:10,654
-<i>knowing that the decoy
-faces certain death?</i>
+<i>sabiendo que el señuelo
+morirá seguro?</i>
 
 895
 00:57:12,345 --> 00:57:14,857
-<i>Write your answer on
-the reverse side of the sheet.</i>
+<i>Escribid la respuesta
+en el reverso de la hoja.</i>
 
 896
 00:57:15,766 --> 00:57:16,934
-<i>In order to pass,</i>
+<i>Para aprobar,</i>
 
 897
 00:57:16,959 --> 00:57:19,060
-<i>all three members on the team
-must have the same answer.</i>
+<i>los tres miembros del equipo
+debéis dar la misma respuesta.</i>
 
 898
 00:57:19,932 --> 00:57:23,222
-<i>And the member named as
-the decoy will be considered killed</i>
+<i>La persona elegida como señuelo
+se dará por muerta</i>
 
 899
 00:57:23,247 --> 00:57:25,699
-<i>and eliminated from the Chunin Exam.</i>
+<i>y quedará eliminada del examen de Chunin.</i>
 
 900
 00:57:26,943 --> 00:57:28,862
-<i>You have three minutes for this.</i>
+<i>Tenéis tres minutos.</i>
 
 901
 00:57:31,899 --> 00:57:32,949
-Begin!
+¡Empezad!
 
 902
 00:57:40,581 --> 00:57:42,499
-<i>How does he expect us to choose...?</i>
+<i>¿Cómo espera que elijamos...?</i>
 
 903
 00:57:44,711 --> 00:57:45,712
-<i>Sand Letters...</i>
+<i>Letras de Arena...</i>
 
 904
 00:57:53,640 --> 00:57:55,350
-<i>So we'll go with Mijin?</i>
+<i>¿Entonces elegimos a Mijin?</i>
 
 905
 00:57:56,681 --> 00:57:57,682
-<i>Me?!</i>
+<i>¡¿A mí?!</i>
 
 906
 00:58:03,032 --> 00:58:03,843
-<i>Damn it...</i>
+<i>Joder...</i>
 
 907
 00:58:12,017 --> 00:58:15,187
-<i>In our old Team 7,
-it would have been Naruto.</i>
+<i>En el antiguo equipo 7
+habría sido Naruto.</i>
 
 908
 00:58:15,815 --> 00:58:18,359
-<i>Because he would probably
-write his own name down.</i>
+<i>Seguramente habría puesto
+su propio nombre.</i>
 
 909
 00:58:19,704 --> 00:58:21,289
-<i>The answer isn't Naruto.</i>
+<i>Pero la respuesta no es Naruto.</i>
 
 910
 00:58:21,372 --> 00:58:23,875
-<i>My teammates now
-are Ino and Choji...</i>
+<i>Ahora mi equipo lo forman
+Ino y Choji...</i>
 
 911
 00:58:24,148 --> 00:58:25,149
-<i>So...</i>
+<i>Entonces...</i>
 
 912
 00:58:25,174 --> 00:58:26,175
-<i>Sakura!</i>
+<i>¡Sakura!</i>
 
 913
 00:58:26,961 --> 00:58:30,089
-<i>What'll we do?
-I can't choose either of you!</i>
+<i>¿Qué hacemos?
+¡No puedo elegir a ninguno!</i>
 
 914
 00:58:30,506 --> 00:58:32,826
-<i>What is Shikamaru thinking?</i>
+<i>¿En qué está pensando Shikamaru?</i>
 
 915
 00:58:33,735 --> 00:58:35,862
-<i>Ino, please relay this to Choji too.</i>
+<i>Ino, díselo también a Choji, por favor.</i>
 
 916
 00:58:35,887 --> 00:58:36,888
-<i>The answer is...</i>
+<i>La respuesta es...</i>
 
 917
 00:58:38,640 --> 00:58:40,725
-<i>Huh?! But that's...!</i>
+<i>¡¿Eh?! ¡Pero eso es...!</i>
 
 918
 00:58:52,946 --> 00:58:54,447
-I'll be collecting your papers.
+Voy a recoger las hojas.
 
 919
 00:58:55,073 --> 00:58:57,116
-Wait in your classrooms
-until the papers are graded.
+Esperad en vuestras aulas
+mientras las corregimos.
 
 920
 00:58:57,659 --> 00:59:00,828
-<i>Those who passed will be
-called out to the courtyard.</i>
+<i>Llamaremos al patio
+a los que hayan aprobado.</i>
 
 921
 00:59:07,794 --> 00:59:10,004
-You rarely visit.
-To what do I owe this pleasure?
+No sueles venir por aquí.
+¿A qué debo el placer?
 
 922
 00:59:10,982 --> 00:59:14,110
-There's something you need to know.
+Hay algo que tienes que saber.
 
 923
 00:59:23,894 --> 00:59:27,689
-You don't need Hidden Leaf proctors
-for the second test?
+¿No necesitáis examinadores de la Hoja
+para la segunda prueba?
 
 924
 00:59:28,181 --> 00:59:31,268
-The Hidden Sand would like
-to handle everything ourselves.
+La Villa de la Arena quiere
+encargarse de todo.
 
 925
 00:59:31,992 --> 00:59:32,944
-And the reason for that?
+¿Y eso a qué se debe?
 
 926
 00:59:33,236 --> 00:59:35,530
-The site of the second test
-is known as the Demon Desert.
+La segunda prueba se celebrará
+en el Desierto de los Demonios.
 
 927
 00:59:35,792 --> 00:59:38,628
-It's extremely dangerous even for
-those of us familiar with the terrain.
+Es peligrosísimo hasta para quienes
+conocemos el terreno.
 
 928
 00:59:38,866 --> 00:59:41,411
-For the sake of security,
-we ask for your understanding.
+Es por seguridad.
+Espero que lo entiendas.
 
 929
 00:59:43,079 --> 00:59:45,782
-For whose security, may I ask?
+¿Por la seguridad de quién?
 
 930
 00:59:47,709 --> 00:59:50,003
-Naturally, for the participants.
+De los participantes, claro está.
 
 931
 00:59:50,856 --> 00:59:52,608
-The Jonin in charge of the entrants
+Los Jonin a cargo de los aspirantes
 
 932
 00:59:52,719 --> 00:59:54,740
-will accompany them
-to the Hidden Sand Village.
+los acompañarán
+hasta la Villa Oculta de la Arena.
 
 933
 00:59:55,221 --> 00:59:56,514
-That is not open to negotiation.
+Eso es innegociable.
 
 934
 00:59:57,443 --> 00:59:59,679
-Yes, that's fine.
+Sí, de acuerdo.
 
 935
 01:00:06,394 --> 01:00:07,395
-What do you think?
+¿Qué te parece?
 
 936
 01:00:07,578 --> 01:00:08,871
-Sounds suspicious.
+Suena sospechoso.
 
 937
 01:00:09,060 --> 01:00:11,312
-Yes, they are hiding something.
+Sí, ocultan algo.
 
 938
 01:00:11,989 --> 01:00:14,658
-But the Sand are not the only ones.
+Pero los de la Arena no son los únicos.
 
 939
 01:00:15,280 --> 01:00:17,741
-How have the Hidden Rain responded?
+¿Cómo han respondido los de la Lluvia?
 
 940
 01:00:18,656 --> 01:00:21,659
-Danzo asked to see us earlier.
+Danzo ha pedido vernos antes.
 
 941
 01:00:23,620 --> 01:00:25,496
-Even though he's confined
-under house arrest,
+Aunque esté bajo arresto domiciliario,
 
 942
 01:00:25,538 --> 01:00:28,291
-he still has his connections.
+sigue teniendo sus contactos.
 
 943
 01:00:32,270 --> 01:00:35,231
-You are aware that I helped
-Hanzo of the Salamander,
+Ya sabéis que ayudé
+a Hanzó de la Salamandra,
 
 944
 01:00:35,256 --> 01:00:38,217
-the leader of the Hidden Rain Village?
+el líder de la Villa Oculta de la Lluvia.
 
 945
 01:00:39,761 --> 01:00:42,847
-That was when you were
-in charge of the Foundation.
+Fue cuando estabas al mando de Raíz.
 
 946
 01:00:43,859 --> 01:00:48,656
-I continued to communicate with him
-secretly even after I was ousted.
+Seguí en contacto con él a escondidas
+después de que me destituyeran.
 
 947
 01:00:49,479 --> 01:00:51,397
-Danzo, you didn't...?
+Danzo, ¿no se te ocurriría...?
 
 948
 01:00:52,315 --> 01:00:55,401
-But Hanzo abruptly
-stopped contacting me.
+Pero Hanzó dejó de dar señales de golpe.
 
 949
 01:00:56,317 --> 01:00:58,236
-If he stopped trusting me,
+Si hubiera dejado de fiarse de mí,
 
 950
 01:00:58,404 --> 01:01:01,056
-he would've lured me out
-and killed me
+me habría tendido una trampa
+y me habría matado
 
 951
 01:01:01,081 --> 01:01:02,708
-since I know so many secrets.
+porque conozco demasiados secretos.
 
 952
 01:01:02,742 --> 01:01:04,035
-But he didn't.
+Pero no lo hizo.
 
 953
 01:01:04,577 --> 01:01:06,996
-Something has happened to Hanzo.
+A Hanzó le ha pasado algo.
 
 954
 01:01:07,497 --> 01:01:08,748
-Like what?
+¿Cómo qué?
 
 955
 01:01:15,426 --> 01:01:19,565
-I believe there's been
-an incident in Hidden Rain Village.
+Creo que ha ocurrido algo
+en la Villa Oculta de la Lluvia.
 
 956
 01:01:20,385 --> 01:01:23,721
-In the worst case,
-he's no longer in this world...
+En el peor de los casos,
+está muerto...
 
 957
 01:01:23,921 --> 01:01:24,811
-How can that be?
+¿Cómo es posible?
 
 958
 01:01:25,051 --> 01:01:28,271
-On the outside, Hanzo is still
-the leader of the Hidden Rain Village.
+De cara a los demás, Hanzó sigue
+al mando de la Villa de la Lluvia.
 
 959
 01:01:29,104 --> 01:01:31,065
-Please warn Princess Tsunade
+Advertid a la princesa Tsunade
 
 960
 01:01:31,090 --> 01:01:37,192
-to be extremely wary of the entrants
-sent by the Hidden Rain.
+de que tenga mucho cuidado
+con los aspirantes de la Lluvia.
 
 961
 01:01:39,951 --> 01:01:41,327
-Well, you have been warned.
+Bueno, ya estás avisada.
 
 962
 01:01:42,369 --> 01:01:44,413
-Danzo of all people asked you this?
+¿Eso os lo ha pedido Danzo?
 
 963
 01:01:46,244 --> 01:01:49,914
-He may be called a hardliner
-and the darkness of the shinobi world...
+Lo llaman radical
+y la cara oscura del mundo ninja...
 
 964
 01:01:50,178 --> 01:01:51,930
-But there is no doubt
+Pero no cabe duda
 
 965
 01:01:51,955 --> 01:01:54,207
-that he operates all for
-the sake of the Hidden Leaf.
+de que todo lo hace
+por la Villa de la Hoja.
 
 966
 01:01:56,879 --> 01:01:58,339
-The Hidden Rain, eh...
+La Villa de la Lluvia, ¿eh?
 
 967
 01:01:58,840 --> 01:02:01,008
-We must increase surveillance.
+Tenemos que aumentar la vigilancia.
 
 968
 01:02:01,718 --> 01:02:03,553
-There's also the Sand to think of.
+Y también está lo de la Arena.
 
 969
 01:02:05,293 --> 01:02:08,672
-I will inform the Jonin in charge
-of the entrants about this.
+Avisaré a los Jonin
+a cargo de los aspirantes.
 
 970
 01:02:09,142 --> 01:02:12,395
-Just the Jonin of the teams
-who pass the first test?
+¿Solo a los Jonin de los equipos
+que aprueben la primera prueba?
 
 971
 01:02:12,729 --> 01:02:13,730
-Yes.
+Sí.
 
 972
 01:02:23,489 --> 01:02:24,490
-Damn it...
+Joder...
 
 973
 01:02:27,744 --> 01:02:28,828
-Well...
+Bien...
 
 974
 01:02:29,412 --> 01:02:34,000
-Those of you here have passed
-the first test. Congratulations.
+Los que estáis aquí habéis superado
+la primera prueba. Enhorabuena.
 
 975
 01:02:35,126 --> 01:02:37,511
-Neji, you sent that signal, right?
+Neji, diste tú la señal, ¿verdad?
 
 976
 01:02:37,750 --> 01:02:39,460
-Thanks to you, we made it.
+Hemos aprobado gracias a ti.
 
 977
 01:02:39,922 --> 01:02:43,134
-Actually, it was that guy from
-the Hidden Sand.
+En realidad fue alguien de la Arena.
 
 978
 01:02:44,218 --> 01:02:46,679
-How come all three of you made it?
+¿Cómo es que habéis aprobado los tres?
 
 979
 01:02:47,013 --> 01:02:50,099
-Didn't the decoy get disqualified?
+¿No descalificaban al señuelo?
 
 980
 01:02:50,516 --> 01:02:53,311
-The rule said all three had
-to have the same answer.
+La norma decía que los tres teníamos
+que dar la misma respuesta.
 
 981
 01:02:53,978 --> 01:02:55,855
-We didn't choose anyone.
+No elegimos a nadie.
 
 982
 01:02:56,062 --> 01:02:56,599
-What?!
+¡¿Qué?!
 
 983
 01:02:56,838 --> 01:02:58,256
-We all turned in a blank sheet.
+Los tres entregamos la hoja en blanco.
 
 984
 01:02:58,823 --> 01:03:00,742
-Blank? All three of you?!
+¿En blanco? ¡¿Los tres?!
 
 985
 01:03:01,180 --> 01:03:04,475
-There's no way we'd sacrifice
-a comrade.
+Ni hablar de sacrificar a un compañero.
 
 986
 01:03:05,995 --> 01:03:06,781
-Take a look...
+Fijaos...
 
 987
 01:03:06,896 --> 01:03:10,357
-at how many teams passed
-with all three members.
+cuántos equipos han aprobado
+con sus tres miembros.
 
 988
 01:03:16,209 --> 01:03:19,378
-I'm sorry I couldn't figure out
-the question.
+Siento no haber sabido
+resolver la pregunta.
 
 989
 01:03:19,378 --> 01:03:20,379
-It's okay!
+¡No pasa nada!
 
 990
 01:03:20,505 --> 01:03:23,441
-We coordinated things
-with that in mind.
+Ya nos organizamos
+contando con eso.
 
 991
 01:03:23,466 --> 01:03:24,134
-I know!
+¡Lo sé!
 
 992
 01:03:24,217 --> 01:03:26,552
-I trusted you two and
-didn't write anything.
+Confiaba en vosotros dos
+y no escribí nada.
 
 993
 01:03:26,649 --> 01:03:28,108
-More like couldn't, right?
+Más bien no pudiste escribir nada, ¿no?
 
 994
 01:03:29,222 --> 01:03:30,932
-You guys!
+¡Ya os vale!
 
 995
 01:03:30,957 --> 01:03:32,679
-We passed the first test!
+¡Hemos aprobado la primera prueba!
 
 996
 01:03:34,682 --> 01:03:38,269
-You can transfer thoughts,
-but that backfired on you, eh.
+Puedes transmitir tus pensamientos,
+pero te ha salido el tiro por la culata.
 
 997
 01:03:39,056 --> 01:03:40,182
-Well...
+Bueno...
 
 998
 01:03:40,207 --> 01:03:45,212
-Thinking about letting a teammate die
-was already the wrong answer.
+Si ya piensas en dejar morir
+a un compañero, te has equivocado.
 
 999
 01:03:46,614 --> 01:03:47,698
-Why you...
+Serás...
 
 1000
 01:03:50,076 --> 01:03:51,285
-I'm Temari of the Hidden Sand.
+Soy Temari, de la Villa de la Arena.
 
 1001
 01:03:51,327 --> 01:03:53,287
-I'm in charge of the second test.
+Estoy al mando de la segunda prueba.
 
 1002
 01:03:53,387 --> 01:03:55,598
-Too many teams passed the first test,
+Han aprobado demasiados equipos,
 
 1003
 01:03:55,623 --> 01:03:58,292
-so we're going to narrow it down
-some more.
+así que vamos a hacer otra criba.
 
 1004
 01:03:58,715 --> 01:04:00,341
-Hey, what do you mean
-"narrow it down"?!
+¡¿Cómo que otra criba?!
 
 1005
 01:04:00,528 --> 01:04:02,970
-First off, the second test is also
-a team battle.
+Para empezar, la segunda prueba
+también se disputa por equipos.
 
 1006
 01:04:03,418 --> 01:04:06,504
-Any team without its third member
-will be disqualified!
+¡Todo equipo al que le falte
+un miembro quedará eliminado!
 
 1007
 01:04:06,592 --> 01:04:07,593
-What?!
+¡¿Qué?!
 
 1008
 01:04:08,059 --> 01:04:11,646
-Furthermore, the second test will be held
-in the Hidden Sand Village.
+Además, la segunda prueba se celebrará
+en la Villa Oculta de la Arena.
 
 1009
 01:04:12,109 --> 01:04:14,611
-We will meet at
-the Demon Desert checkpoint.
+Nos veremos en el puesto de control
+del Desierto de los Demonios.
 
 1010
 01:04:15,111 --> 01:04:16,511
-Although there is a clear route
+Aunque hay una ruta bien marcada
 
 1011
 01:04:16,536 --> 01:04:18,621
-between the Hidden Leaf
-and the Hidden Sand Village,
+entre la Villa de la Hoja
+y la Villa de la Arena,
 
 1012
 01:04:18,646 --> 01:04:22,400
-it will take a shinobi three days,
-no matter how fast he or she may be.
+hasta un ninja rápido
+tardará tres días.
 
 1013
 01:04:27,822 --> 01:04:30,908
-A messenger hawk has been sent to
-the Hidden Sand with these instructions.
+Hemos mandado un halcón mensajero
+a la Arena con estas instrucciones.
 
 1014
 01:04:31,276 --> 01:04:35,280
-"After the first 30 arrive,
-all who follow are to be disqualified."
+«Solo pasarán los primeros 30.
+El resto quedará descalificado».
 
 1015
 01:04:38,370 --> 01:04:41,874
-Finally, as in the first test,
-fighting is prohibited en route.
+Por último, como en la primera prueba,
+queda prohibido pelear por el camino.
 
 1016
 01:04:42,420 --> 01:04:45,214
-You can fight to your heart's content
-in the second test.
+En la segunda prueba podréis pelear
+todo lo que queráis.
 
 1017
 01:04:45,504 --> 01:04:46,505
-That is all.
+Eso es todo.
 
 1018
 01:04:46,757 --> 01:04:47,758
@@ -4510,806 +4424,801 @@ Lee, Tenten...
 
 1019
 01:04:51,262 --> 01:04:54,181
-He's quick to assess a situation,
-after all.
+Capta la situación enseguida.
 
 1020
 01:04:54,748 --> 01:04:57,292
-What's wrong?
-You're dismissed!
+¿Qué os pasa?
+¡Ya podéis iros!
 
 1021
 01:04:59,103 --> 01:05:00,187
-Ino, Choji!
+¡Ino, Choji!
 
 1022
 01:05:05,330 --> 01:05:07,332
-Couldn't you at least
-have said, "ready, set, go"?
+Al menos podrías haber dicho:
+«Preparados, listos, ya».
 
 1023
 01:05:07,987 --> 01:05:10,948
-This is the Chunin Exam.
-Not the Academy.
+Esto es el examen de Chunin.
+No la Academia.
 
 1024
 01:05:11,544 --> 01:05:12,128
-Huh?
+¿Eh?
 
 1025
 01:05:12,408 --> 01:05:14,479
-– Hey, Yukata!
-– Get moving!
+– ¡Eh, Yukata!
+– ¡Vamos!
 
 1026
 01:05:17,538 --> 01:05:20,583
-Maybe next time, we should stick
-to an ordinary scholastic test.
+Igual la próxima vez
+hacemos un examen normal y corriente.
 
 1027
 01:05:24,333 --> 01:05:25,918
-Let's get there first!
+¡Vamos a llegar los primeros!
 
 1028
 01:05:26,691 --> 01:05:29,736
-There's no advantage
-to being the first to arrive.
+Llegar los primeros no da ninguna ventaja.
 
 1029
 01:05:36,679 --> 01:05:37,680
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 1030
 01:05:41,283 --> 01:05:42,910
-There's one team ahead of us.
+Hay un equipo delante de nosotros.
 
 1031
 01:06:04,335 --> 01:06:05,336
-Lord Kazekage...
+Kazekage...
 
 1032
 01:06:05,570 --> 01:06:08,652
-The first test of the Chunin Exam is over.
+Ha terminado la primera prueba
+del examen de Chunin.
 
 1033
 01:06:09,465 --> 01:06:12,718
-The participants are now heading
-towards the Hidden Sand Village.
+Los participantes vienen de camino
+a la Villa Oculta de la Arena.
 
 1034
 01:06:13,417 --> 01:06:14,293
-I see.
+Ya veo.
 
 1035
 01:06:17,556 --> 01:06:19,308
-Get ready for the second test.
+Preparad la segunda prueba.
 
 1036
 01:06:44,709 --> 01:06:46,168
-Where are you trying to go?
+¿Adónde vais?
 
 1037
 01:06:47,671 --> 01:06:49,730
-The Kazekage's quarters
-are beyond here.
+Por aquí se va a los aposentos
+del Kazekage.
 
 1038
 01:06:52,158 --> 01:06:53,285
-Hold it!
+¡Alto!
 
 1039
 01:06:54,593 --> 01:06:56,342
-Who the hell are you?!
+¡¿Quiénes demonios sois?!
 
 1040
 01:06:57,722 --> 01:07:00,029
-We seek to reform the Land of Wind!
+¡Queremos reformar el País del Viento!
 
 1041
 01:07:06,105 --> 01:07:07,398
-You think I'd let you get away?!
+¡¿Creéis que os voy a dejar escapar?!
 
 1042
 01:07:15,698 --> 01:07:17,247
-You have nowhere to run...
+No tenéis escapatoria...
 
 1043
 01:07:27,585 --> 01:07:28,878
-Divine Punishment!
+¡Castigo divino!
 
 1044
 01:07:31,262 --> 01:07:32,263
-Take cover!
+¡A cubierto!
 
 1045
 01:07:50,281 --> 01:07:51,949
-Oh, you're back.
+Ah, ya habéis vuelto.
 
 1046
 01:07:52,443 --> 01:07:53,509
-Damn it...
+Mierda...
 
 1047
 01:07:54,019 --> 01:07:55,479
-Be more careful.
+Tened más cuidado.
 
 1048
 01:08:00,877 --> 01:08:03,295
-You wanted to talk to me?
+¿Queríais hablar conmigo?
 
 1049
 01:08:04,250 --> 01:08:08,379
-Please, Gaara, forget about
-supervising the Chunin Exam.
+Por favor, Gaara, olvídate
+de supervisar el examen de Chunin.
 
 1050
 01:08:09,296 --> 01:08:12,258
-The people targeting you
-are stepping up their efforts.
+Los que van a por ti
+están intensificando sus ataques.
 
 1051
 01:08:12,825 --> 01:08:15,661
-You'll just be playing into
-their hands if you continue this!
+¡Si sigues adelante,
+les vas a poner las cosas en bandeja!
 
 1052
 01:08:16,461 --> 01:08:18,171
-I already know that.
+Ya lo sé.
 
 1053
 01:08:18,928 --> 01:08:20,886
-But if I quit because of that,
+Pero si lo dejo por eso,
 
 1054
 01:08:20,911 --> 01:08:24,081
-it would be like declaring that
-I will cave in under pressure.
+es como si anunciara
+que voy a ceder ante la presión.
 
 1055
 01:08:24,741 --> 01:08:26,243
-Maybe so, but...
+Puede ser, pero...
 
 1056
 01:08:27,144 --> 01:08:28,896
-But this is only the Chunin Exam!
+¡Pero si solo es el examen de Chunin!
 
 1057
 01:08:34,401 --> 01:08:39,365
-<i>The Chunin Exam is where
-everything began for me.</i>
+<i>Para mí, todo empezó
+en el examen de Chunin.</i>
 
 1058
 01:08:40,497 --> 01:08:43,375
-Thanks to him, I've made it this far.
+Gracias a él he llegado hasta aquí.
 
 1059
 01:08:45,896 --> 01:08:48,399
-I'll make sure this Chunin Exam
-is a success...
+Me aseguraré de que
+este examen salga bien...
 
 1060
 01:08:48,424 --> 01:08:50,509
-... without fail.
+... cueste lo que cueste.
 
 1061
 01:09:00,988 --> 01:09:03,365
-We've finally reached
-the Hidden Sand territory.
+Por fin hemos llegado a territorio
+de la Villa de la Arena.
 
 1062
 01:09:03,764 --> 01:09:06,016
-All right, let's go to
-the second test site.
+Bien, vayamos al lugar
+de la segunda prueba.
 
 1063
 01:09:09,547 --> 01:09:11,508
-Sarutobi-sensei! Yuhi-sensei!
+¡Sarutobi-sensei! ¡Yuhi-sensei!
 
 1064
 01:09:12,069 --> 01:09:15,072
-Sorry, but this is as far as you'll go.
+Lo siento, pero de aquí no pasáis.
 
 1065
 01:09:15,651 --> 01:09:18,404
-Late arrivals are disqualified.
+Los rezagados quedan descalificados.
 
 1066
 01:09:18,863 --> 01:09:20,990
-If you're from the Hidden Leaf,
-return to the village.
+Los de la Hoja, volved a la Villa.
 
 1067
 01:09:21,657 --> 01:09:24,451
-The rest of you can disperse
-from here too.
+El resto podéis marcharos también.
 
 1068
 01:09:24,545 --> 01:09:27,590
-But we ran nonstop for
-three days to get here!
+¡Pero si llevamos tres días
+corriendo sin parar!
 
 1069
 01:09:28,207 --> 01:09:31,502
-If you're complaining,
+Si os quejáis,
 
 1070
 01:09:31,527 --> 01:09:33,821
-then maybe it's for the best
-that you're being eliminated.
+a lo mejor es mejor
+que os hayan eliminado.
 
 1071
 01:09:36,052 --> 01:09:38,054
-Because beyond this point is hell.
+Porque a partir de aquí os espera
+el infierno.
 
 1072
 01:09:38,101 --> 01:09:41,188
-And who knows if you'll even
-get out of there alive.
+Y a saber si saldríais con vida.
 
 1073
 01:09:46,083 --> 01:09:49,607
-Sakura! Everyone!
-You made it!
+¡Sakura! ¡Chicos!
+¡Lo habéis conseguido!
 
 1074
 01:09:50,175 --> 01:09:55,013
-I must admit,
-Guy-sensei's team sure has stamina.
+Hay que reconocer que el equipo
+de Guy-sensei tiene aguante.
 
 1075
 01:09:55,386 --> 01:09:57,096
-Team Asuma, Team Kurenai...
+El equipo de Asuma, el de Kurenai...
 
 1076
 01:09:57,735 --> 01:10:01,572
-The main members from
-that last time made it through.
+Se han clasificado los miembros
+más destacados de la otra vez.
 
 1077
 01:10:01,910 --> 01:10:04,592
-Yup! You all gave it your all!
+¡Sí! ¡Lo habéis dado todo!
 
 1078
 01:10:04,617 --> 01:10:08,953
-The fortitude you showed in running for
-three days and three nights without sleep
+Habéis tenido el aguante de correr
+tres días y tres noches sin dormir.
 
 1079
 01:10:08,978 --> 01:10:11,406
-has made me so proud!
+¡Estoy orgullosísimo de vosotros!
 
 1080
 01:10:12,245 --> 01:10:15,468
-Why, it takes me back to the time
-I took the Chunin Exam...
+¡Me recuerda a cuando me presenté
+al examen de Chunin...!
 
 1081
 01:10:15,657 --> 01:10:17,993
-Sensei... If you're going to
-tell us a long story...
+Sensei... Si vas a contarnos
+una historia muy larga...
 
 1082
 01:10:18,068 --> 01:10:21,530
-Please let us rest already.
-I'm starving.
+Déjanos descansar un poco, por favor.
+Me muero de hambre.
 
 1083
 01:10:23,394 --> 01:10:24,395
-Seems like it.
+Ya veo.
 
 1084
 01:10:27,307 --> 01:10:29,685
-We've never been to
-the Hidden Sand before...
+Nunca habíamos estado
+en la Villa de la Arena...
 
 1085
 01:10:30,517 --> 01:10:33,062
-It really is nothing but desert.
+No hay más que desierto.
 
 1086
 01:10:33,646 --> 01:10:36,565
-To be accurate,
-this isn't the Hidden Sand Village.
+Para ser exactos,
+esto no es la Villa de la Arena.
 
 1087
 01:10:36,973 --> 01:10:39,309
-It's quite far from the village.
+La Villa queda bastante lejos.
 
 1088
 01:10:39,693 --> 01:10:42,796
-Neji, have you ever been to
-the Hidden Sand Village?
+Neji, ¿tú has estado alguna vez
+en la Villa Oculta de la Arena?
 
 1089
 01:10:43,392 --> 01:10:45,131
-Once on an errand for the Hyuga.
+Una vez, en un encargo de los Hyuga.
 
 1090
 01:10:45,754 --> 01:10:47,964
-This is the Demon Desert checkpoint.
+Este es el puesto de control
+del Desierto de los Demonios.
 
 1091
 01:10:49,426 --> 01:10:50,635
-I see.
+Ya veo.
 
 1092
 01:10:50,871 --> 01:10:52,665
-So this is what they're using.
+Conque lo celebran aquí.
 
 1093
 01:10:52,933 --> 01:10:57,064
-Taking the test in a different village
-is sort of nerve-wracking.
+Hacer la prueba en otra villa
+pone un poco nervioso.
 
 1094
 01:10:57,933 --> 01:11:01,061
-I wonder what
-the second test will be like.
+¿Cómo será la segunda prueba?
 
 1095
 01:11:01,674 --> 01:11:04,551
-It's probably like last time.
+Seguramente sea como la otra vez.
 
 1096
 01:11:04,914 --> 01:11:07,625
-So we'll be battling teams
-from other villages?
+¿Tendremos que pelear contra equipos
+de otras villas?
 
 1097
 01:11:08,069 --> 01:11:09,403
-There's a good chance of that.
+Es muy probable.
 
 1098
 01:11:10,022 --> 01:11:13,317
-Then we'll have to be wary
-of some teams.
+Pues más vale que no nos fiemos
+de ciertos equipos.
 
 1099
 01:11:14,872 --> 01:11:18,436
-We went at full-speed,
-yet we weren't the first to arrive.
+Hemos venido a toda velocidad
+y aun así no hemos llegado los primeros.
 
 1100
 01:11:19,483 --> 01:11:21,485
-The Hidden Waterfall team was
-the first to arrive.
+El equipo de la Villa de la Cascada
+ha llegado primero.
 
 1101
 01:11:22,395 --> 01:11:25,506
-Not only that,
-they got here long before us.
+Y han llegado mucho antes
+que nosotros.
 
 1102
 01:11:26,657 --> 01:11:28,826
-Just what kind of opponents
-are they?
+¿Qué clase de rivales serán?
 
 1103
 01:11:30,744 --> 01:11:33,622
-C'mon, open up!
+¡Venga, abrid!
 
 1104
 01:11:33,826 --> 01:11:37,496
-What's going on?
-The door won't open!
+¿Qué pasa?
+¡La puerta no se abre!
 
 1105
 01:11:37,521 --> 01:11:38,605
-Sorry, Fuu.
+Lo siento, Fuu.
 
 1106
 01:11:38,736 --> 01:11:41,322
-Stay in there until morning.
+Quédate ahí hasta mañana.
 
 1107
 01:11:41,542 --> 01:11:44,087
-Huh?! Why's that?
+¡¿Eh?! ¿Por qué?
 
 1108
 01:11:44,591 --> 01:11:46,719
-We never know what you'll do next.
+Nunca sabemos qué se te va a ocurrir.
 
 1109
 01:11:46,853 --> 01:11:50,853
-So please, give us a break and
-let us rest up for the next test.
+Así que danos un respiro,
+que hay que descansar para la prueba.
 
 1110
 01:11:50,878 --> 01:11:52,838
-Huh? Hey!
+¿Eh? ¡Oye!
 
 1111
 01:11:53,017 --> 01:11:55,394
-That means I can't go and
-have fun with the others!
+¡Así no puedo ir a divertirme
+con los demás!
 
 1112
 01:11:55,477 --> 01:11:57,980
-See, that's what worries us.
+Eso es justo lo que nos preocupa.
 
 1113
 01:12:01,997 --> 01:12:03,957
-<i>Dinner is ready.</i>
+<i>La cena está lista.</i>
 
 1114
 01:12:04,570 --> 01:12:07,239
-<i>Entrants, please assemble
-in the cafeteria.</i>
+<i>Los aspirantes, reuníos
+en el comedor, por favor.</i>
 
 1115
 01:12:10,492 --> 01:12:11,743
-So that's Hidden Sand Village...
+Así que esos son los de la Arena...
 
 1116
 01:12:12,828 --> 01:12:17,082
-Check out the Hidden Sand team...
-giving everyone the stink eye.
+Mirad cómo nos fulmina
+con la mirada el equipo de la Arena.
 
 1117
 01:12:17,875 --> 01:12:19,501
-They sure look mean.
+Qué mala leche tienen.
 
 1118
 01:12:20,080 --> 01:12:23,375
-Well, Kiba... You look pretty mean too.
+Pues, Kiba... Tú tampoco
+tienes cara de pocos amigos.
 
 1119
 01:12:23,847 --> 01:12:26,016
-And over there
-are the Hidden Rain.
+Y ahí están los de la Lluvia.
 
 1120
 01:12:27,051 --> 01:12:29,511
-I guess the other side
-is the Hidden Grass.
+Los del otro lado serán
+los de la Hierba.
 
 1121
 01:12:29,831 --> 01:12:31,875
-That guy's amazing.
+Vaya tío.
 
 1122
 01:12:32,097 --> 01:12:33,507
-I'll say.
+Ya te digo.
 
 1123
 01:12:34,141 --> 01:12:37,574
-Compared to him, even
-our slightly chubby Choji looks normal.
+A su lado, hasta nuestro Choji,
+que está rellenito, parece normal.
 
 1124
 01:12:38,041 --> 01:12:40,001
-But the way he sweats...
+Pero cómo suda...
 
 1125
 01:12:40,375 --> 01:12:42,253
-Seriously, that's gross.
+Qué asco, de verdad.
 
 1126
 01:12:44,234 --> 01:12:45,277
-Hey...
+Oye...
 
 1127
 01:12:45,319 --> 01:12:47,571
-I'm getting a bad feeling...
+Esto me da mala espina...
 
 1128
 01:12:48,793 --> 01:12:50,002
-Bad feeling?
+¿Mala espina?
 
 1129
 01:12:50,074 --> 01:12:51,492
-All that sweat.
+Con lo que suda...
 
 1130
 01:12:52,107 --> 01:12:54,443
-If he gets close to the food...
+Si se acerca a la comida...
 
 1131
 01:13:00,501 --> 01:13:04,797
-All right! Time to eat dinner!
+¡Bien! ¡Hora de cenar!
 
 1132
 01:13:31,164 --> 01:13:32,319
-At this rate...
+A este paso...
 
 1133
 01:13:32,783 --> 01:13:34,451
-Our dinner will be...
+Nuestra cena va a...
 
 1134
 01:13:49,299 --> 01:13:50,342
-Damn!
+¡Mierda!
 
 1135
 01:13:53,555 --> 01:13:55,274
-<i>Eight Trigrams Palm Rotation!</i>
+<i>¡Giro Celestial de los Signos Hakke!</i>
 
 1136
 01:13:58,517 --> 01:14:00,018
-S-Saved...
+Nos hemos salvado...
 
 1137
 01:14:00,185 --> 01:14:02,688
-Uh... I do not think so.
+Eh... Yo diría que no.
 
 1138
 01:14:10,868 --> 01:14:12,938
-What did you do to our dinner?
+¿Qué le has hecho a nuestra cena?
 
 1139
 01:14:13,073 --> 01:14:14,427
-What are you thinking?
+¿En qué estabas pensando?
 
 1140
 01:14:16,760 --> 01:14:19,357
-What did you do to our friend?!
+¡¿Qué le habéis hecho
+a nuestro compañero?!
 
 1141
 01:14:19,382 --> 01:14:20,364
-Don't misunderstand!
+¡No os confundáis!
 
 1142
 01:14:20,548 --> 01:14:24,215
-We wanted to protect our food!
+¡Queríamos proteger la comida!
 
 1143
 01:14:24,240 --> 01:14:28,870
-So you were going to save your food
-and never mind the rest of us, right?
+O sea, que ibais a salvar
+vuestra comida y a los demás, que les den.
 
 1144
 01:14:29,256 --> 01:14:30,507
-What are you saying?!
+¡¿Qué dices?!
 
 1145
 01:14:30,549 --> 01:14:32,759
-We'd never stoop to
-something like that!
+¡Jamás caeríamos tan bajo!
 
 1146
 01:14:33,104 --> 01:14:37,067
-Your suspicion shows that
-Gaara hasn't trained you right!
+¡Si pensáis eso, es que Gaara
+no os ha entrenado bien!
 
 1147
 01:14:37,683 --> 01:14:41,084
-Did you just criticize Lord Gaara?
+¿Acabas de criticar a Gaara?
 
 1148
 01:14:41,437 --> 01:14:44,482
-That is absolutely unforgivable!
+¡Eso no te lo voy a perdonar!
 
 1149
 01:14:49,318 --> 01:14:50,360
-Stop!
+¡Parad!
 
 1150
 01:14:50,527 --> 01:14:53,572
-Please stop, everyone!
+¡Parad todos, por favor!
 
 1151
 01:15:04,166 --> 01:15:05,876
-Hey, stop it!
+¡Eh, ya basta!
 
 1152
 01:15:13,133 --> 01:15:15,385
-Neji! Aren't you going to stop them?
+¡Neji! ¿No vas a pararlos?
 
 1153
 01:15:15,427 --> 01:15:17,054
-Sorry, but I'm busy right now.
+Lo siento, ahora estoy ocupado.
 
 1154
 01:15:17,350 --> 01:15:18,478
-Burami!
+¡Burami!
 
 1155
 01:15:19,097 --> 01:15:20,766
-Don't eat food off the ground!
+¡No comas del suelo!
 
 1156
 01:15:21,141 --> 01:15:23,018
-Muyami! You help too!
+¡Muyami! ¡Ayuda tú también!
 
 1157
 01:15:23,393 --> 01:15:25,812
-I'll pass... I'm too shy.
+Paso... Me da mucha vergüenza.
 
 1158
 01:15:26,434 --> 01:15:27,894
-Calm down, every—!
+¡Calmaos to...!
 
 1159
 01:15:27,919 --> 01:15:29,337
-Do not fight—!
+¡No os pele...!
 
 1160
 01:15:29,858 --> 01:15:31,109
-Why you...!
+¡Serás...!
 
 1161
 01:15:35,030 --> 01:15:40,452
-Will you stop... and listen to me?!
+¡¿Queréis parar y escucharme?!
 
 1162
 01:15:52,887 --> 01:15:56,575
-This room is way too small for
-a flashy move like that.
+Este comedor es demasiado pequeño
+para una técnica tan aparatosa.
 
 1163
 01:15:57,151 --> 01:15:58,931
-<i>I didn't do that at full strength,
-but still...</i>
+<i>No lo he hecho con todas mis fuerzas,
+pero aun así...</i>
 
 1164
 01:15:58,956 --> 01:16:01,084
-<i>To be able
-to stop me with one hand...</i>
+<i>Pararme con una sola mano...</i>
 
 1165
 01:16:02,266 --> 01:16:03,517
-What's that sound?
+¿Qué es ese ruido?
 
 1166
 01:16:04,226 --> 01:16:05,227
-Fuu!
+¡Fuu!
 
 1167
 01:16:12,067 --> 01:16:14,528
-Ta-dah!
+¡Tachán!
 
 1168
 01:16:15,529 --> 01:16:18,574
-So the party's already started, guys?!
+¡¿Ya habéis empezado la fiesta?!
 
 1169
 01:16:18,852 --> 01:16:21,771
-I wonder if I can make a hundred friends?
+¿Conseguiré hacer cien amigos?
 
 1170
 01:16:22,413 --> 01:16:23,571
-Wh-Who are you?
+¿Q-Quién eres?
 
 1171
 01:16:24,635 --> 01:16:26,804
-I'm Fuu from the Hidden Waterfall Village!
+¡Soy Fuu, de la Villa Oculta
+de la Cascada!
 
 1172
 01:16:29,897 --> 01:16:31,052
-<i>This one...</i>
+<i>Esta chica...</i>
 
 1173
 01:16:31,077 --> 01:16:35,457
-I came to the Chunin Exam
-to make a hundred friends!
+¡He venido al examen de Chunin
+a hacer cien amigos!
 
 1174
 01:16:35,981 --> 01:16:38,692
-So guys, what's the plan
-after dinner?
+Bueno, ¿qué hacemos después de cenar?
 
 1175
 01:16:38,847 --> 01:16:42,193
-Cards? Backgammon? Musical chairs?
+¿Cartas? ¿Backgammon?
+¿El juego de las sillas?
 
 1176
 01:16:42,422 --> 01:16:43,740
-Or...
+O...
 
 1177
 01:16:44,640 --> 01:16:46,936
-How about we all take
-a bath together?
+¿Qué os parece si nos bañamos juntos?
 
 1178
 01:16:47,769 --> 01:16:49,229
-What's with you?
+¿Qué mosca te ha picado?
 
 1179
 01:16:52,274 --> 01:16:54,693
-Oh well, so much for dinner...
+En fin, nos hemos quedado sin cena...
 
 1180
 01:16:55,152 --> 01:16:56,361
-I'm going back.
+Yo me vuelvo.
 
 1181
 01:16:56,737 --> 01:16:57,946
-Huh? Hey...
+¿Eh? Oye...
 
 1182
 01:16:58,947 --> 01:17:01,783
-W-Wait!
+¡E-Esperad!
 
 1183
 01:17:02,025 --> 01:17:03,568
-Don't go!
+¡No os vayáis!
 
 1184
 01:17:04,161 --> 01:17:06,538
-Hey guys, play with me!
+¡Eh, jugad conmigo!
 
 1185
 01:17:07,331 --> 01:17:08,373
-Well...
+Bueno...
 
 1186
 01:17:08,475 --> 01:17:11,603
-It took an idiot like that
-to stop the ruckus...
+Ha hecho falta una tonta así
+para poner fin a la bronca...
 
 1187
 01:17:12,002 --> 01:17:13,629
-Sort of reminds me of someone.
+Me recuerda a alguien.
 
 1188
 01:17:13,795 --> 01:17:15,172
-I know... Naruto.
+A mí también... A Naruto.
 
 1189
 01:17:15,197 --> 01:17:16,574
-Right, Lee?
+¿Verdad, Lee?
 
 1190
 01:17:17,454 --> 01:17:18,571
-Huh? Lee?
+¿Eh? ¿Lee?
 
 1191
 01:17:19,134 --> 01:17:20,552
-Excuse me, please wait!
+¡Perdona, espera un momento!
 
 1192
 01:17:22,721 --> 01:17:24,681
-I realized it when
-I made contact earlier.
+Me he dado cuenta antes,
+al chocar contigo.
 
 1193
 01:17:25,307 --> 01:17:27,142
-You are not like the others.
+Tú eres distinto de los demás.
 
 1194
 01:17:29,594 --> 01:17:32,389
-You stopped my attack
-with such ease.
+Has parado mi ataque
+con muchísima facilidad.
 
 1195
 01:17:33,291 --> 01:17:35,135
-It may sound arrogant
-coming from me,
+Puede que suene arrogante
+por mi parte,
 
 1196
 01:17:35,404 --> 01:17:38,407
-but it takes someone
-extraordinary to do that.
+pero hay que ser extraordinario
+para hacer eso.
 
 1197
 01:17:39,196 --> 01:17:40,530
-That's why I can tell...
+Por eso sé...
 
 1198
 01:17:40,989 --> 01:17:43,950
-That you have had to overcome
-great odds like me.
+que has tenido que superar
+muchas dificultades, como yo.
 
 1199
 01:17:44,743 --> 01:17:45,911
-What are you trying to say?
+¿Qué quieres decir?
 
 1200
 01:17:46,411 --> 01:17:49,039
-Well... that you and I are alike.
+Bueno... Que tú y yo nos parecemos.
 
 1201
 01:17:49,388 --> 01:17:50,806
-I know about you.
+Sé quién eres.
 
 1202
 01:17:52,853 --> 01:17:54,438
-You're Rock Lee of the Hidden Leaf.
+Eres Rock Lee, de la Villa de la Hoja.
 
 1203
 01:17:55,489 --> 01:17:57,089
-I'm Shira of the Hidden Sand.
+Yo soy Shira, de la Villa de la Arena.
 
 1204
 01:17:58,340 --> 01:17:59,508
@@ -5317,33 +5226,34 @@ Shira...
 
 1205
 01:18:01,116 --> 01:18:03,241
-I don't know what it is you sensed,
+No sé qué habrás notado,
 
 1206
 01:18:04,096 --> 01:18:06,512
-but dwelling on the misfortunes
-of birth is meaningless.
+pero no sirve de nada lamentarse
+por cómo hayas nacido.
 
 1207
 01:18:07,474 --> 01:18:09,101
-Because, for all of one's flaws
-and suffering,
+Porque, por muchos defectos
+o sufrimientos que tengamos,
 
 1208
 01:18:09,142 --> 01:18:11,436
-we have just one life.
+solo hay una vida.
 
 1209
 01:18:12,312 --> 01:18:15,440
-To me, there is only one truth in life.
+Para mí, solo hay una verdad
+en esta vida.
 
 1210
 01:18:15,691 --> 01:18:17,567
-One truth in life?
+¿Una sola verdad?
 
 1211
 01:18:21,981 --> 01:18:23,990
-Determination never betrays you.
+La determinación nunca te falla.
 
 1212
 01:18:30,038 --> 01:18:31,039
@@ -5351,76 +5261,75 @@ Shira...
 
 1213
 01:18:32,786 --> 01:18:35,205
-Lady Tsunade, I've returned.
+Tsunade, ya he vuelto.
 
 1214
 01:18:35,395 --> 01:18:38,023
-I'm glad you made it back.
-So how did it go?
+Me alegra verte de vuelta.
+¿Cómo ha ido?
 
 1215
 01:18:38,463 --> 01:18:42,134
-As I reported, I wasn't able
-to see Hanzo in person.
+Como ya informé,
+no pude ver a Hanzó en persona.
 
 1216
 01:18:44,678 --> 01:18:46,847
-I intended to sneak back in and
+Pensaba colarme otra vez
 
 1217
 01:18:46,888 --> 01:18:48,849
-investigate, but...
+para investigar, pero...
 
 1218
 01:19:00,781 --> 01:19:02,824
-The infiltrator must be around here!
+¡El intruso tiene que andar por aquí!
 
 1219
 01:19:03,113 --> 01:19:04,364
-Find him!
+¡Encontradlo!
 
 1220
 01:19:04,531 --> 01:19:05,699
-<i>What?</i>
+<i>¿Qué?</i>
 
 1221
 01:19:05,741 --> 01:19:07,409
-<i>They've discovered
-my presence already?</i>
+<i>¿Ya me han descubierto?</i>
 
 1222
 01:19:09,035 --> 01:19:11,621
-They were on to me from the start.
+Me tenían calado desde el principio.
 
 1223
 01:19:12,169 --> 01:19:13,754
-It was almost as though...
+Era casi como si...
 
 1224
 01:19:14,207 --> 01:19:15,667
-ghosts were watching me.
+me estuvieran vigilando fantasmas.
 
 1225
 01:19:15,792 --> 01:19:17,210
-Well...
+Bueno...
 
 1226
 01:19:19,894 --> 01:19:22,424
-I was expecting just
-the usual Chunin Exam,
+Esperaba un examen de Chunin
+como los de siempre,
 
 1227
 01:19:23,442 --> 01:19:25,444
-But now that it's started,
+pero ahora que ha empezado,
 
 1228
 01:19:25,469 --> 01:19:28,555
-we're discovering some
-interesting things about each village.
+estamos descubriendo
+cosas interesantes de cada villa.
 
 1229
 01:19:28,889 --> 01:19:30,474
-Interesting things?
+¿Qué cosas?
 
 1230
 01:19:44,155 --> 01:19:45,282
@@ -5428,7 +5337,7 @@ Choji...
 
 1231
 01:19:46,047 --> 01:19:47,069
-What are you doing?
+¿Qué haces?
 
 1232
 01:19:47,741 --> 01:19:48,635
@@ -5436,465 +5345,467 @@ Ino...
 
 1233
 01:19:48,950 --> 01:19:51,231
-What's that building?
+¿Qué edificio es ese?
 
 1234
 01:19:52,454 --> 01:19:54,713
-Oh, that's where the Senseis
-are staying.
+Ah, ahí se alojan los sensei.
 
 1235
 01:19:54,915 --> 01:19:56,291
-The Senseis?!
+¡¿Los sensei?!
 
 1236
 01:19:57,887 --> 01:19:59,878
-Hey, Choji!
+¡Oye, Choji!
 
 1237
 01:19:59,903 --> 01:20:02,906
-I'll bet they'll give us some food
-if we go there!
+¡Seguro que si vamos
+nos dan algo de comer!
 
 1238
 01:20:03,223 --> 01:20:05,392
-We're not supposed to
-wander around at night!
+¡No podemos salir de noche!
 
 1239
 01:20:05,864 --> 01:20:08,617
-He's so hungry,
-he can't think straight!
+¡Tiene tanta hambre
+que no piensa con claridad!
 
 1240
 01:20:08,968 --> 01:20:10,083
-Let's go after him!
+¡Vamos tras él!
 
 1241
 01:20:19,272 --> 01:20:22,150
-Choji! Where are you?!
+¡Choji! ¡¿Dónde estás?!
 
 1242
 01:20:24,932 --> 01:20:26,029
-– Choji?!
-– Choji?!
+– ¡¿Choji?!
+– ¡¿Choji?!
 
 1243
 01:20:28,782 --> 01:20:30,125
-Friends...
+Amigos...
 
 1244
 01:20:33,826 --> 01:20:34,709
-<i>Byakugan!</i>
+<i>¡Byakugan!</i>
 
 1245
 01:20:37,457 --> 01:20:39,042
-What is that shadow?
+¿Qué es esa sombra?
 
 1246
 01:20:39,281 --> 01:20:40,407
-Whose voice was that?!
+¡¿De quién era esa voz?!
 
 1247
 01:20:40,799 --> 01:20:41,925
-No way...
+No puede ser...
 
 1248
 01:20:42,087 --> 01:20:43,797
-Did someone go outside?
+¿Ha salido alguien?
 
 1249
 01:20:43,964 --> 01:20:45,048
-What?
+¿Qué?
 
 1250
 01:20:45,073 --> 01:20:47,325
-Oh! Cards? Backgammon?!
+¡Ah! ¿Unas cartas? ¡¿Backgammon?!
 
 1251
 01:20:48,138 --> 01:20:51,767
-Giant scorpions come out at night
-during this time of year!
+¡En esta época del año salen
+escorpiones gigantes por la noche!
 
 1252
 01:20:52,042 --> 01:20:53,835
-That's why you were told
-not to go outside!
+¡Por eso os dijimos que no salierais!
 
 1253
 01:20:54,438 --> 01:20:56,552
-You have things like that?!
+¡¿Aquí hay bichos de esos?!
 
 1254
 01:20:57,633 --> 01:20:58,675
-Hey!
+¡Eh!
 
 1255
 01:21:08,304 --> 01:21:09,246
-Choji!
+¡Choji!
 
 1256
 01:21:09,532 --> 01:21:10,701
-I'm here to help you!
+¡He venido a ayudarte!
 
 1257
 01:21:12,285 --> 01:21:13,286
-What is this thing?!
+¡¿Qué es esto?!
 
 1258
 01:21:18,832 --> 01:21:20,834
-<i>Hidden Waterfall Hurricane!</i>
+<i>¡Remolino de la Cascada! {REMCASCADA}</i>
 
 1259
 01:21:28,425 --> 01:21:32,178
-Yahoo! This is fun!
+¡Yuju! ¡Cómo mola!
 
 1260
 01:21:32,470 --> 01:21:34,556
-No! Stop!
+¡No! ¡Para!
 
 1261
 01:21:34,973 --> 01:21:36,294
-Wh-What's happening?!
+¡¿Q-Qué está pasando?!
 
 1262
 01:21:36,319 --> 01:21:37,362
-Hey!
+¡Eh!
 
 1263
 01:21:37,387 --> 01:21:40,264
-Stop fooling around,
-and take that thing down!
+¡Deja de hacer el tonto
+y acaba con ese bicho!
 
 1264
 01:21:40,564 --> 01:21:42,900
-Huh? It's over already...?!
+¿Eh? ¡¿Ya se ha acabado?!
 
 1265
 01:21:43,189 --> 01:21:44,691
-It's dangerous!
+¡Es peligroso!
 
 1266
 01:21:46,318 --> 01:21:48,987
-Aww... Guess I have no choice!
+Jo... ¡Qué remedio!
 
 1267
 01:21:58,067 --> 01:22:00,194
-Sakura, are you all right?
+¿Estás bien, Sakura?
 
 1268
 01:22:00,999 --> 01:22:01,833
-Yeah...
+Sí...
 
 1269
 01:22:03,039 --> 01:22:04,499
-But you're bleeding!
+¡Pero estás sangrando!
 
 1270
 01:22:04,711 --> 01:22:06,087
-I'm okay.
+No es nada.
 
 1271
 01:22:06,880 --> 01:22:08,214
-Please don't move.
+No te muevas, por favor.
 
 1272
 01:22:12,412 --> 01:22:13,413
-<i>This girl...</i>
+<i>Esta chica...</i>
 
 1273
 01:22:14,233 --> 01:22:16,277
-<i>She's a Medical Ninja like me...</i>
+<i>También es ninja médica...</i>
 
 1274
 01:22:17,682 --> 01:22:18,892
-That should do it.
+Ya está.
 
 1275
 01:22:19,336 --> 01:22:20,147
-Thank you.
+Gracias.
 
 1276
 01:22:23,156 --> 01:22:24,324
-<i>She's got skill.</i>
+<i>Se le da bien.</i>
 
 1277
 01:22:25,346 --> 01:22:26,305
-Yahoo!
+¡Yuju!
 
 1278
 01:22:26,399 --> 01:22:29,778
-Yahoo yahoo-hoo!
+¡Yuju, yujujú!
 
 1279
 01:22:29,819 --> 01:22:30,862
-Honestly...
+De verdad...
 
 1280
 01:22:30,904 --> 01:22:32,530
-What a pain...
+Vaya lata...
 
 1281
 01:22:32,530 --> 01:22:34,366
-<i>Her again...</i>
+<i>Otra vez ella...</i>
 
 1282
 01:22:34,824 --> 01:22:37,035
-<i>How'd she show up so fast?</i>
+<i>¿Cómo ha llegado tan rápido?</i>
 
 1283
 01:22:37,340 --> 01:22:40,760
-<i>And she brought down
-that monster in no time.</i>
+<i>Y se ha cargado a ese monstruo
+en un momento.</i>
 
 1284
 01:22:40,849 --> 01:22:42,767
-Wh-What is this?!
+¡¿Q-Qué es esto?!
 
 1285
 01:22:45,095 --> 01:22:46,680
-What's going on?
+¿Qué está pasando?
 
 1286
 01:22:47,014 --> 01:22:49,308
-Going outside at night is prohibited.
+Está prohibido salir de noche.
 
 1287
 01:22:49,673 --> 01:22:51,883
-The second test begins before dawn!
+¡La segunda prueba empieza
+antes de que amanezca!
 
 1288
 01:22:52,190 --> 01:22:53,691
-Hurry up and return
-to your quarters!
+¡Volved a vuestras habitaciones
+ahora mismo!
 
 1289
 01:22:54,552 --> 01:22:56,305
-– We're sorry.
-– Guy-sensei!
+– Lo sentimos.
+– ¡Guy-sensei!
 
 1290
 01:22:56,596 --> 01:22:59,214
-W-We're starving!
+¡N-Nos morimos de hambre!
 
 1291
 01:22:59,343 --> 01:23:01,554
-You guys are...
+Sois unos...
 
 1292
 01:23:02,477 --> 01:23:04,437
-Go back now!
+¡Volved ahora mismo!
 
 1293
 01:23:05,158 --> 01:23:08,412
-Clear your mind of mundane thoughts
-and even a fire will go out!
+¡Si vaciáis la mente de distracciones,
+hasta el fuego se apaga!
 
 1294
 01:23:12,320 --> 01:23:14,739
-Missing one meal won't kill a person!
+¡No os vais a morir por saltaros
+una comida!
 
 1295
 01:23:14,888 --> 01:23:16,681
-Just think of this
-as part of training!
+¡Tomáoslo como parte
+del entrenamiento!
 
 1296
 01:23:21,813 --> 01:23:23,095
-Huh? Huh?
+¿Eh? ¿Eh?
 
 1297
 01:23:23,402 --> 01:23:26,447
-Huh?! You're all leaving?
+¡¿Eh?! ¿Os vais todos?
 
 1298
 01:23:26,847 --> 01:23:28,165
-I'm so sad...
+Qué pena...
 
 1299
 01:23:28,965 --> 01:23:34,095
-You're a good person...
-helping foes from other villages.
+Eres buena persona...
+Has ayudado a rivales de otras villas.
 
 1300
 01:23:34,801 --> 01:23:37,721
-If you had ignored them, you would've
-ended up with fewer rivals.
+Si los hubieras ignorado,
+te quedarían menos rivales.
 
 1301
 01:23:37,958 --> 01:23:41,337
-I don't care about rivals or allies.
+Me da igual que sean rivales o aliados.
 
 1302
 01:23:42,161 --> 01:23:44,873
-I wonder if I'm going to make
-a hundred friends!
+¿Conseguiré hacer cien amigos?
 
 1303
 01:23:45,007 --> 01:23:48,636
-Hey, let's be friends!
+¡Eh, seamos amigos!
 
 1304
 01:23:48,745 --> 01:23:50,747
-Want to play cards? Backgammon?
+¿Echamos una partida
+a las cartas o al backgammon?
 
 1305
 01:23:51,651 --> 01:23:54,996
-Or... want to bathe together?!
+O... ¡¿Nos bañamos juntos?!
 
 1306
 01:23:55,447 --> 01:23:59,951
-That is the Lord Kazekage
-and the Jonin supervisors!
+¡Estás ante el Kazekage
+y los Jonin que supervisan la prueba!
 
 1307
 01:24:00,163 --> 01:24:01,790
-Watch what you say!
+¡Ojo con lo que dices!
 
 1308
 01:24:01,995 --> 01:24:04,831
-One hundred...!
+¡Cien...!
 
 1309
 01:24:05,079 --> 01:24:06,830
-– Enough! Let's go back!
-– ... friends!
+– ¡Ya basta! ¡Volvamos!
+– ... amigos!
 
 1310
 01:24:07,038 --> 01:24:09,582
-Doesn't care about rivals or allies, huh.
+Le da igual que sean rivales
+o aliados, ¿eh?
 
 1311
 01:24:10,587 --> 01:24:13,339
-Sounds just like someone I know.
+Se parece mucho
+a alguien que conozco.
 
 1312
 01:24:13,631 --> 01:24:14,716
-Gaara?
+¿Gaara?
 
 1313
 01:24:15,133 --> 01:24:16,134
-It's nothing.
+No es nada.
 
 1314
 01:24:17,135 --> 01:24:21,639
-Now I have more to look forward to
-in the Chunin Exam.
+Ahora tengo aún más ganas
+de ver qué pasa en el examen.
 
 1315
 01:24:21,681 --> 01:24:25,143
-Thanks to a few interesting
-characters taking part in it.
+Hay unos cuantos participantes
+de lo más interesantes.
 
 1316
 01:24:33,193 --> 01:24:34,557
-All right...
+Bien...
 
 1317
 01:24:34,850 --> 01:24:37,353
-I'm going to explain the second test
-of the Chunin Exam.
+Voy a explicaros la segunda prueba
+del examen de Chunin.
 
 1318
 01:24:37,847 --> 01:24:40,725
-The second test will be
-a competition for scrolls
+En la segunda prueba competiréis
+para conseguir unos rollos
 
 1319
 01:24:40,750 --> 01:24:42,168
-to be held in the Demon Desert.
+en el Desierto de los Demonios.
 
 1320
 01:24:42,772 --> 01:24:45,901
-In other words,
-this is the ultimate survival battle!
+¡En otras palabras,
+una lucha de supervivencia extrema!
 
 1321
 01:24:48,218 --> 01:24:51,596
-There are two scrolls,
-Heaven and Earth.
+Hay dos tipos de rollo:
+del Cielo y de la Tierra.
 
 1322
 01:24:52,299 --> 01:24:54,546
-Half the teams will be
-given Heaven scrolls.
+La mitad de los equipos
+recibirá Rollos del Cielo.
 
 1323
 01:24:54,621 --> 01:24:57,624
-The other half will get Earth scrolls.
+La otra mitad, Rollos de la Tierra.
 
 1324
 01:24:58,192 --> 01:25:00,028
-The objective of this test
+El objetivo de esta prueba
 
 1325
 01:25:00,136 --> 01:25:03,139
-is to obtain both the Heaven
-and Earth scrolls
+es conseguir un Rollo del Cielo
+y otro de la Tierra
 
 1326
 01:25:03,181 --> 01:25:05,058
-and to bring them back
-to the base
+y llevarlos a la base
 
 1327
 01:25:05,100 --> 01:25:06,726
-located in the center of the Demon Desert.
+que hay en el centro
+del Desierto de los Demonios.
 
 1328
 01:25:06,893 --> 01:25:08,520
-You have 72 hours.
+Tenéis 72 horas.
 
 1329
 01:25:08,561 --> 01:25:10,271
-Find food on your own!
+¡Buscaos la comida por vuestra cuenta!
 
 1330
 01:25:11,689 --> 01:25:13,733
-Starting now, there may be fatalities.
+A partir de ahora, puede haber bajas.
 
 1331
 01:25:14,114 --> 01:25:18,088
-Every participating team member
-will sign a consent form!
+¡Cada miembro del equipo
+firmará un consentimiento!
 
 1332
 01:25:18,299 --> 01:25:22,261
-When you turn in the team consent forms,
-you will be given a scroll!
+¡Cuando entreguéis los consentimientos
+de todo el equipo, recibiréis un rollo!
 
 1333
 01:25:22,367 --> 01:25:25,203
-Furthermore, to avoid confusion,
+Además, para evitar confusiones,
 
 1334
 01:25:25,698 --> 01:25:28,909
-each team will start from
-a different location.
+cada equipo partirá
+de un lugar distinto.
 
 1335
 01:25:28,957 --> 01:25:32,627
-So be quick,
-and go to your starting points!
+¡Así que daos prisa
+e id a vuestros puntos de partida!
 
 1336
 01:25:34,045 --> 01:25:35,797
-It's finally starting...
+Por fin empieza...
 
 1337
 01:25:36,089 --> 01:25:38,049
-The second test of the Chunin Exam!
+¡La segunda prueba
+del examen de Chunin!
 
 1338
 01:25:38,440 --> 01:25:41,235
-We don't know what lies ahead.
+No sabemos qué nos espera.
 
 1339
 01:25:41,260 --> 01:25:43,053
-So let's stay on our toes.
+Estemos alerta.
 
 1340
 01:25:43,138 --> 01:25:44,139
-– Right!
-– Okay!
+– ¡Sí!
+– ¡Vale!
 
