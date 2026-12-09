@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:24:54.011499+00:00",
+  "generated_at": "2026-12-09T02:43:12.469253+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -320,8 +320,8 @@
       "title_en": "Kakashi ANBU Days",
       "title_es": "Los Días de Kakashi en el ANBU",
       "season": "Kakashi Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #48",
       "cue_count": 1422,
       "translated_count": 1398,
       "unresolved_tags": [
