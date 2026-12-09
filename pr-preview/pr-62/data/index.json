@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:22:57.842982+00:00",
+  "generated_at": "2026-12-09T08:24:16.434547+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -512,8 +512,8 @@
       "title_en": "King",
       "title_es": "Rey",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #62",
       "cue_count": 973,
       "translated_count": 957,
       "unresolved_tags": [],
