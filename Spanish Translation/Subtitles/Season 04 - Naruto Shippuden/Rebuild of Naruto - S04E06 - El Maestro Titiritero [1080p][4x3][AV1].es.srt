@@ -3865,12 +3865,12 @@ para atraer al Jinchūriki iba bien.</i>
 
 898
 01:30:33,841 --> 01:30:34,925
-<i>El Jinchūriki de la Arena
-me aplastó el brazo izquierdo...</i>
+<i>El brazo izquierdo...</i>
 
 899
 01:30:36,412 --> 01:30:41,257
-<i>Y ahora también he perdido el derecho...</i>
+<i>me lo aplastó el Jinchūriki de la Arena.
+Y ahora también he perdido el derecho...</i>
 
 900
 01:30:42,347 --> 01:30:44,224
