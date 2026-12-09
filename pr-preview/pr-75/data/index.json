@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:58:31.150986+00:00",
+  "generated_at": "2026-12-09T17:58:39.792093+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -703,8 +703,8 @@
       "title_en": "Surpassing the Master",
       "title_es": "Superando al Maestro",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #75",
       "cue_count": 1127,
       "translated_count": 1122,
       "unresolved_tags": [
