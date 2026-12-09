@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:57:25.825963+00:00",
+  "generated_at": "2026-12-09T02:57:55.348527+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -246,8 +246,8 @@
       "title_en": "Land of Rice Fields",
       "title_es": "El País del Arroz",
       "season": "Naruto Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #39",
+      "status": "Fusionado",
+      "notes": "PR #39, PR #52",
       "cue_count": 1365,
       "translated_count": 1340,
       "unresolved_tags": [
@@ -268,8 +268,8 @@
       "title_en": "Search for the Bikochu",
       "title_es": "La Búsqueda del Bikochu",
       "season": "Naruto Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #40",
+      "status": "Fusionado",
+      "notes": "PR #40, PR #52",
       "cue_count": 1047,
       "translated_count": 1025,
       "unresolved_tags": [
@@ -290,8 +290,8 @@
       "title_en": "Curry of Life",
       "title_es": "El Curry de la Vida",
       "season": "Naruto Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #41",
+      "status": "Fusionado",
+      "notes": "PR #41, PR #52",
       "cue_count": 882,
       "translated_count": 871,
       "unresolved_tags": [
@@ -314,8 +314,8 @@
       "title_en": "Ultimate Weapon",
       "title_es": "Arma Definitiva",
       "season": "Naruto Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #43",
+      "status": "Fusionado",
+      "notes": "PR #43, PR #52",
       "cue_count": 1151,
       "translated_count": 1134,
       "unresolved_tags": [
@@ -342,8 +342,8 @@
       "title_en": "Departure",
       "title_es": "La Partida",
       "season": "Naruto Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #44",
+      "status": "Fusionado",
+      "notes": "PR #44, PR #52",
       "cue_count": 725,
       "translated_count": 718,
       "unresolved_tags": [
@@ -359,8 +359,8 @@
       "title_en": "Obito Uchiha",
       "title_es": "Obito Uchiha",
       "season": "Kakashi Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #46",
+      "status": "Fusionado",
+      "notes": "PR #46, PR #52",
       "cue_count": 1140,
       "translated_count": 1125,
       "unresolved_tags": [
@@ -373,8 +373,8 @@
       "title_en": "Kakashi ANBU Days",
       "title_es": "Los Días de Kakashi en el ANBU",
       "season": "Kakashi Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #48",
+      "status": "Fusionado",
+      "notes": "PR #48, PR #52",
       "cue_count": 1422,
       "translated_count": 1398,
       "unresolved_tags": [
@@ -390,8 +390,8 @@
       "title_en": "Kakashi Team 7",
       "title_es": "Kakashi y el Equipo 7",
       "season": "Kakashi Gaiden",
-      "status": "PR abierta",
-      "notes": "PR #49",
+      "status": "Fusionado",
+      "notes": "PR #49, PR #52",
       "cue_count": 682,
       "translated_count": 666,
       "unresolved_tags": [
