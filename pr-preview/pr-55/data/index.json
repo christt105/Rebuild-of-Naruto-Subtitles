@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:14:54.276151+00:00",
+  "generated_at": "2026-12-09T07:43:48.190182+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -428,8 +428,8 @@
       "title_en": "Conclusion",
       "title_es": "Conclusión",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #55",
       "cue_count": 1326,
       "translated_count": 1311,
       "unresolved_tags": [
