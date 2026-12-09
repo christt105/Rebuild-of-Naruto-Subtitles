@@ -35,7 +35,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E02 | The Second Test | La Segunda Prueba | Naruto Shippuden | PR abierta | PR #54 |
 | S04E03 | Conclusion | Conclusión | Naruto Shippuden | PR abierta | PR #55 |
 | S04E04 | Infiltration | Infiltración | Naruto Shippuden | PR abierta | PR #56 |
-| S04E05 | Rescue the Kazekage | Rescate al Kazekage | Naruto Shippuden | Pendiente |  |
+| S04E05 | Rescue the Kazekage | Rescate al Kazekage | Naruto Shippuden | PR abierta | PR #57 |
 | S04E06 | The Puppet Master | El Maestro Titiritero | Naruto Shippuden | Pendiente |  |
 | S04E07 | The Tenchi Bridge | El Puente Tenchi | Naruto Shippuden | Pendiente |  |
 | S04E08 | The Secret Mission | La Misión Secreta | Naruto Shippuden | Pendiente |  |

@@ -378,3 +378,6 @@ Houichi's defensive technique at cue 970. Rendered «Barrera del Dharma: Pilares
 
 ### `{AGUJACHAKRA}` - Gentle Fist: Chakra Point Needle (S04E03)
 Neji's attempt to close a chakra point at cue 1009. Rendered «Técnica blanda: Aguja de Chakra». Planeta searches for «aguja de los puntos de chakra», «agujas de chakra» and combinations of «aguja» and «puntos de chakra» did not verify this particular call.
+
+### `{HERMANOSARENA}` - Elder Siblings (S04E05)
+Baki's collective name for Chiyo and Ebizo at cue 98. Rendered «los hermanos ancianos». Searches for «hermanos ancianos», «hermanos mayores», «hermanos venerables» and combinations with their names found no match in the Planeta OCR. The guide's «hermanos de la Arena» refers to Gaara, Temari and Kankuro.
