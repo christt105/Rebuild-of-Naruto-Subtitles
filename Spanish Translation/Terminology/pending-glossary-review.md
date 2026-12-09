@@ -165,3 +165,47 @@ Rendered as «Técnica del Enjambre de Abejas». The local Planeta OCR index did
 ### `{HAKKEPROTECCION}` - Protective 8 Trigrams 64 Palms (S02E02, cue 963)
 
 Rendered as «64 signos hakke de protección», following the glossary's wording for the related 64-sign technique. The local Planeta OCR index did not return Hinata's distinct defensive variant under «signos hakke de protección», «palmas protectoras» or «Shugo Hakke».
+
+### `{PAISPANTANOS}` - Land of Swamps (S02E03, cue 34)
+
+Rendered as «País de los Pantanos». Searches for «país de los pantanos», «país del pantano» and «Chichiyasu» in the local Planeta OCR index did not establish the country name.
+
+### `{HAVETONI}` - Have toni Channel (S02E03, cue 41)
+
+Rendered as «canal de Have Toni». The English spelling is irregular and there is no corresponding hit for «Have toni» in the local Planeta OCR index.
+
+### `{MINAKATABAMI}` - Katabami Gold Mine (S02E03, cue 61)
+
+Rendered as «mina de oro de Katabami». The local Planeta OCR index did not return this location under «Katabami».
+
+### `{CURRVIDA}` - Curry of Life (S02E03, cue 190)
+
+Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode title. The restaurant is the «local del Curry de la Vida». The local Planeta OCR index did not return a match for the dish or restaurant.
+
+### `{COLMILLORAYO}` - Lightning Fang (S02E03, cue 488)
+
+Rendered as «Colmillo de Relámpago». The local Planeta OCR index did not confirm Raiga's attack under «colmillo de relámpago», «colmillos de rayo» or «Kaminari no Kiba».
+
+### `{FUNERALTRUENO}` - Thunder Funeral: Banquet of Lightning (S02E03, cue 525)
+
+Rendered as «Funeral del Trueno: Banquete de Relámpagos». The local Planeta OCR index did not return these names.
+
+### `{BOLARELAMPAGO}` - Lightning Ball (S02E03, cue 587)
+
+Rendered as «Bola de Relámpago». The local Planeta OCR index did not confirm Raiga's attack under «esfera de relámpago», «bola de rayo» or «Raiga» with «relámpago».
+
+### `{AVALANCHAPIEDRAS}` - Boulder Avalanche (S02E03, cue 620)
+
+Rendered as «Avalancha de Rocas». The local Planeta OCR index did not return the attack under that name.
+
+### `{TORNADONEGRO}` - Black Tornado (S02E03, cue 720)
+
+Rendered as «Tornado Negro». The local Planeta OCR index did not return a named technique under «tornado negro» or «Kuroi Tatsumaki».
+
+### `{PATADAHACHA}` - Clone Spinning Axe Kick (S02E03, cue 735)
+
+Rendered as «Patada de Hacha Giratoria de Clones». The local Planeta OCR index did not return this move under «patada de hacha giratoria».
+
+### `{CURRCASTIGO}` - Punishment x300 curry (S02E03, cue 879)
+
+Rendered as «curry Castigo x300», retaining Sansho's joke about the spice level. The local Planeta OCR index did not return a match for «castigo» with «curry».
