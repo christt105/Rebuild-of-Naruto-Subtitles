@@ -51,7 +51,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E18 | The Man Who Became God | El Hombre que se Convirtió en Dios | Naruto Shippuden | PR abierta | PR #69 |
 | S04E19 | Reassignment | Reasignación | Naruto Shippuden | PR abierta | PR #73 |
 | S04E20 | Shattered Bubble | Burbuja Rota | Naruto Shippuden | PR abierta | PR #68 |
-| S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | Pendiente |  |
+| S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | PR abierta | PR #75 |
 | S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | Pendiente |  |
 | S04E23 | Know Pain | Conocer el Dolor | Naruto Shippuden | Pendiente |  |
 | S05E01 | The Five Kage | Los Cinco Kage | Naruto Senjou | Pendiente |  |

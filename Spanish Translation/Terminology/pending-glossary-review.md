@@ -623,3 +623,11 @@ Rendered «Bomba de Burbujas» for Utakata’s explosive attack. The Planeta OCR
 ### `{FURIATSUCHIGUMO}` - Fury Jutsu (S04E20, cue 754)
 
 Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Planeta OCR search returned an index mentioning «técnica ermitaña: furia blanca», with no matching name for the Tsuchigumo technique.
+
+### `{CRIPTOHOJA}` - Cipher Corps (S04E21, cue 230)
+
+Rendered «cuerpo de criptografía» for the Leaf’s unit that handles the coded message. Official guide vol. 3, OCR p. 212, describes Shiho’s superior and his work decrypting messages without confirming the unit’s name. Searches for «cuerpo de criptografía», «departamento de descifrado» and «unidad de descifrado» gave no matching name.
+
+### `{NINJAAGALLAS}` - Tales of a Gutsy Ninja (S04E21, cue 852)
+
+Rendered «Relatos de un ninja con agallas» for Jiraiya’s first novel. Official guide vol. 4, OCR pp. 24 and 164, describes the novel and the protagonist who never gives up, but does not give the title in those passages. No matching title was found under «relatos de un ninja», «ninja con agallas» or «dokonjō».
