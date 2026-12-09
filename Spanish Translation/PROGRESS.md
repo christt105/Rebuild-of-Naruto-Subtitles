@@ -39,7 +39,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E06 | The Puppet Master | El Maestro Titiritero | Naruto Shippuden | PR abierta | PR #58 |
 | S04E07 | The Tenchi Bridge | El Puente Tenchi | Naruto Shippuden | PR abierta | PR #59 |
 | S04E08 | The Secret Mission | La Misión Secreta | Naruto Shippuden | PR abierta | PR #60 |
-| S04E09 | Impending Menace | Amenaza Inminente | Naruto Shippuden | Pendiente |  |
+| S04E09 | Impending Menace | Amenaza Inminente | Naruto Shippuden | PR abierta | PR #61 |
 | S04E10 | King | Rey | Naruto Shippuden | Pendiente |  |
 | S04E11 | The Child | El Niño | Naruto Shippuden | Pendiente |  |
 | S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | Pendiente |  |

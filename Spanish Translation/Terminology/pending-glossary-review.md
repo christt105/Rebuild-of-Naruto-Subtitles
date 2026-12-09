@@ -393,3 +393,15 @@ The Sand unit Chiyo will consult at cue 743. Rendered «División Farmacéutica�
 
 ### `{MANTOKYUBI}` - Nine-Tails' Cloak (S04E06)
 The chakra enveloping Naruto starting at cue 913. Rendered «Manto del Kyubi», following the glossary's spelling. Searches for «manto del Kyubi», «manto del zorro», «manto de las nueve colas» and related terms found no Planeta name for this form.
+
+### `{MUROHIERRO}` - Iron Wall Seal (S04E09, cue 308)
+
+Rendered «Sello de la Muralla de Hierro», for the barrier protecting the Temple of Fire. Searches for «sello del muro de hierro», «muro de hierro», «sello de la muralla de hierro» and «sello de hierro» did not identify this barrier in the Planeta OCR.
+
+### `{DONSABIOS}` - Gift of the Sages (S04E09, cues 329-330)
+
+Rendered «Don de los Sabios» for the monks' special power. Searches for «don de los sabios», «don de los ermitaños» and «talento de los sabios» found no equivalent in the Planeta OCR.
+
+### `{RAIGOMANOS}` - Raigo: Thousand-Hand Strike (S04E09, cues 356-357)
+
+Rendered «Raigo: Golpe de las Mil Manos» for Chiriku's technique. No corresponding entry was found under «Raigo», «raigō», «golpe de las mil manos», «mil manos», «muerte de las mil manos», «senju satsu» or «senjusatsu».
