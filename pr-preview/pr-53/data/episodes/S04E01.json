@@ -4285,7 +4285,7 @@
       "start": "00:28:49,651",
       "end": "00:28:53,755",
       "en": "yet Choji and Ino asked me\nto join them.",
-      "es": "pero Chōji e Ino me han pedido\nque me una a ellos.",
+      "es": "pero Choji e Ino me han pedido\nque me una a ellos.",
       "translated": true,
       "tags": [],
       "es_prev": "yet Choji and Ino asked me\nto join them."
@@ -4385,7 +4385,7 @@
       "start": "00:29:26,460",
       "end": "00:29:29,384",
       "en": "Okay, with the team of\nIno, Choji and Sakura...",
-      "es": "Bien, con el equipo\nde Ino, Chōji y Sakura...",
+      "es": "Bien, con el equipo\nde Ino, Choji y Sakura...",
       "translated": true,
       "tags": [],
       "es_prev": "Okay, with the team of\nIno, Choji and Sakura..."
@@ -6925,10 +6925,10 @@
       "start": "00:45:27,942",
       "end": "00:45:28,651",
       "en": "<i>Choji...</i>",
-      "es": "<i>Chōji...</i>",
-      "translated": true,
+      "es": "<i>Choji...</i>",
+      "translated": false,
       "tags": [],
-      "es_prev": "<i>Choji...</i>"
+      "es_prev": null
     },
     {
       "index": 693,
@@ -6945,7 +6945,7 @@
       "start": "00:45:30,575",
       "end": "00:45:34,287",
       "en": "<i>I'll solve the 40-point question,\nso Choji, you do the 30-pointer.</i>",
-      "es": "<i>Yo haré la de 40 puntos.\nChōji, tú haz la de 30.</i>",
+      "es": "<i>Yo haré la de 40 puntos.\nChoji, tú haz la de 30.</i>",
       "translated": true,
       "tags": [],
       "es_prev": "<i>I'll solve the 40-point question,\nso Choji, you do the 30-pointer.</i>"
@@ -9107,7 +9107,7 @@
       "start": "00:58:21,372",
       "end": "00:58:23,875",
       "en": "<i>My teammates now\nare Ino and Choji...</i>",
-      "es": "<i>Ahora mi equipo lo forman\nIno y Chōji...</i>",
+      "es": "<i>Ahora mi equipo lo forman\nIno y Choji...</i>",
       "translated": true,
       "tags": [],
       "es_prev": "<i>My teammates now\nare Ino and Choji...</i>"
@@ -9157,7 +9157,7 @@
       "start": "00:58:33,735",
       "end": "00:58:35,862",
       "en": "<i>Ino, please relay this to Choji too.</i>",
-      "es": "<i>Ino, díselo también a Chōji, por favor.</i>",
+      "es": "<i>Ino, díselo también a Choji, por favor.</i>",
       "translated": true,
       "tags": [],
       "es_prev": "<i>Ino, please relay this to Choji too.</i>"
@@ -10217,7 +10217,7 @@
       "start": "01:04:59,103",
       "end": "01:05:00,187",
       "en": "Ino, Choji!",
-      "es": "¡Ino, Chōji!",
+      "es": "¡Ino, Choji!",
       "translated": true,
       "tags": [],
       "es_prev": "Ino, Choji!"
@@ -10637,7 +10637,7 @@
       "start": "01:09:09,547",
       "end": "01:09:11,508",
       "en": "Sarutobi-sensei! Yuhi-sensei!",
-      "es": "¡Sarutobi-sensei! ¡Yūhi-sensei!",
+      "es": "¡Sarutobi-sensei! ¡Yuhi-sensei!",
       "translated": true,
       "tags": [],
       "es_prev": "Sarutobi-sensei! Yuhi-sensei!"
@@ -10897,7 +10897,7 @@
       "start": "01:10:43,392",
       "end": "01:10:45,131",
       "en": "Once on an errand for the Hyuga.",
-      "es": "Una vez, en un encargo de los Hyūga.",
+      "es": "Una vez, en un encargo de los Hyuga.",
       "translated": true,
       "tags": [],
       "es_prev": "Once on an errand for the Hyuga."
@@ -11237,7 +11237,7 @@
       "start": "01:12:34,141",
       "end": "01:12:37,574",
       "en": "Compared to him, even\nour slightly chubby Choji looks normal.",
-      "es": "A su lado, hasta nuestro Chōji,\nque está rellenito, parece normal.",
+      "es": "A su lado, hasta nuestro Choji,\nque está rellenito, parece normal.",
       "translated": true,
       "tags": [],
       "es_prev": "Compared to him, even\nour slightly chubby Choji looks normal."
@@ -12307,10 +12307,10 @@
       "start": "01:19:44,155",
       "end": "01:19:45,282",
       "en": "Choji...",
-      "es": "Chōji...",
-      "translated": true,
+      "es": "Choji...",
+      "translated": false,
       "tags": [],
-      "es_prev": "Choji..."
+      "es_prev": null
     },
     {
       "index": 1231,
@@ -12367,7 +12367,7 @@
       "start": "01:19:57,887",
       "end": "01:19:59,878",
       "en": "Hey, Choji!",
-      "es": "¡Oye, Chōji!",
+      "es": "¡Oye, Choji!",
       "translated": true,
       "tags": [],
       "es_prev": "Hey, Choji!"
@@ -12417,7 +12417,7 @@
       "start": "01:20:19,272",
       "end": "01:20:22,150",
       "en": "Choji! Where are you?!",
-      "es": "¡Chōji! ¡¿Dónde estás?!",
+      "es": "¡Choji! ¡¿Dónde estás?!",
       "translated": true,
       "tags": [],
       "es_prev": "Choji! Where are you?!"
@@ -12427,7 +12427,7 @@
       "start": "01:20:24,932",
       "end": "01:20:26,029",
       "en": "– Choji?!\n– Choji?!",
-      "es": "– ¡¿Chōji?!\n– ¡¿Chōji?!",
+      "es": "– ¡¿Choji?!\n– ¡¿Choji?!",
       "translated": true,
       "tags": [],
       "es_prev": "– Choji?!\n– Choji?!"
@@ -12557,7 +12557,7 @@
       "start": "01:21:08,304",
       "end": "01:21:09,246",
       "en": "Choji!",
-      "es": "¡Chōji!",
+      "es": "¡Choji!",
       "translated": true,
       "tags": [],
       "es_prev": "Choji!"

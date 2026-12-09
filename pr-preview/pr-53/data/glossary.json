@@ -391,10 +391,15 @@
         ],
         "S03E02": [
           3,
+          33,
           60,
           62,
           66,
+          72,
           76,
+          77,
+          93,
+          100,
           107,
           108,
           110,
@@ -403,18 +408,37 @@
           137,
           139,
           143,
+          174,
           223,
+          254,
+          296,
           320,
+          340,
+          344,
           364,
           377,
           381,
+          386,
+          394,
+          395,
           429,
+          437,
           460,
+          461,
           475,
           477,
           485,
+          490,
+          504,
+          512,
           541,
+          565,
+          572,
+          588,
           592,
+          595,
+          598,
+          626,
           653,
           752,
           824,
@@ -422,11 +446,19 @@
           834,
           875,
           903,
+          917,
+          934,
           940,
+          982,
+          990,
+          1113,
           1168,
           1172,
           1176,
+          1182,
+          1276,
           1351,
+          1353,
           1406,
           1411
         ],
@@ -434,8 +466,18 @@
           11,
           13,
           18,
+          221,
+          223,
+          234,
+          235,
+          236,
+          285,
+          301,
+          316,
           327,
           490,
+          543,
+          556,
           583
         ],
         "S04E01": [
@@ -1626,10 +1668,15 @@
           3,
           4,
           10,
+          33,
           60,
           62,
           66,
+          72,
           76,
+          77,
+          93,
+          100,
           107,
           108,
           110,
@@ -1638,18 +1685,37 @@
           137,
           139,
           143,
+          174,
           223,
+          254,
+          296,
           320,
+          340,
+          344,
           364,
           377,
           381,
+          386,
+          394,
+          395,
           429,
+          437,
           460,
+          461,
           475,
           477,
           485,
+          490,
+          504,
+          512,
           541,
+          565,
+          572,
+          588,
           592,
+          595,
+          598,
+          626,
           653,
           752,
           824,
@@ -1657,11 +1723,19 @@
           834,
           875,
           903,
+          917,
+          934,
           940,
+          982,
+          990,
+          1113,
           1168,
           1172,
           1176,
+          1182,
+          1276,
           1351,
+          1353,
           1406,
           1411
         ],
@@ -1669,8 +1743,18 @@
           11,
           13,
           18,
+          221,
+          223,
+          234,
+          235,
+          236,
+          285,
+          301,
+          316,
           327,
           490,
+          543,
+          556,
           583
         ],
         "S04E01": [
@@ -3545,6 +3629,7 @@
           1339
         ],
         "S02E02": [
+          178,
           184,
           249,
           273,
@@ -3552,25 +3637,18 @@
           527,
           562,
           621,
+          628,
           642
         ],
         "S02E03": [
-          121,
-          123,
-          132,
-          137,
-          278,
           287,
           468,
           488,
-          576,
           620,
-          720,
-          820
+          720
         ],
         "S02E04": [
           6,
-          7,
           54,
           61,
           109,
@@ -3582,19 +3660,18 @@
           493,
           499,
           630,
-          653,
           670,
           673,
           695,
           698,
           699,
           702,
-          706,
           707,
           767,
           769,
           779,
           783,
+          788,
           838,
           890,
           901,
@@ -3623,10 +3700,10 @@
           574,
           602,
           640,
+          691,
           700,
           701,
           709,
-          710,
           778,
           779,
           799,
@@ -3664,6 +3741,7 @@
           783,
           802,
           803,
+          813,
           838,
           841,
           856,
@@ -3675,6 +3753,8 @@
           975,
           1020,
           1033,
+          1047,
+          1149,
           1218
         ],
         "S03E03": [
@@ -5301,8 +5381,6 @@
           990,
           991,
           996,
-          997,
-          999,
           1003,
           1006,
           1007,
@@ -5391,8 +5469,7 @@
           742,
           966,
           1009,
-          1019,
-          1020
+          1019
         ],
         "S03E02": [
           819
@@ -6605,9 +6682,17 @@
       "source": "Wikipedia ES - articulo Naruto (confirmado sin traducir)",
       "verified": true,
       "episodes": [
+        "S03E02",
+        "S03E03",
         "S04E01"
       ],
       "cues": {
+        "S03E02": [
+          1043
+        ],
+        "S03E03": [
+          514
+        ],
         "S04E01": [
           130,
           132,
@@ -6624,11 +6709,15 @@
       "verified": true,
       "episodes": [
         "S01E09",
+        "S03E02",
         "S04E01"
       ],
       "cues": {
         "S01E09": [
           690
+        ],
+        "S03E02": [
+          434
         ],
         "S04E01": [
           55,
@@ -7325,6 +7414,7 @@
           291,
           298,
           302,
+          545,
           563,
           610,
           616
@@ -7839,7 +7929,6 @@
           175,
           178,
           181,
-          182,
           195
         ],
         "S04E01": [
@@ -8163,7 +8252,6 @@
           40,
           120,
           150,
-          545,
           586
         ],
         "S04E01": [
@@ -8415,7 +8503,7 @@
           212,
           220,
           222,
-          232,
+          233,
           606
         ],
         "S04E04": [
@@ -10166,7 +10254,8 @@
         "S01E05",
         "S01E08",
         "S01E11",
-        "S01E14"
+        "S01E14",
+        "S02E03"
       ],
       "cues": {
         "S01E05": [
@@ -10184,6 +10273,10 @@
         "S01E14": [
           155,
           286
+        ],
+        "S02E03": [
+          718,
+          723
         ]
       }
     },
@@ -10196,7 +10289,9 @@
       "episodes": [
         "S01E04",
         "S01E07",
-        "S01E09"
+        "S01E09",
+        "S02E01",
+        "S03E02"
       ],
       "cues": {
         "S01E04": [
@@ -10207,6 +10302,13 @@
         ],
         "S01E09": [
           528
+        ],
+        "S02E01": [
+          617,
+          916
+        ],
+        "S03E02": [
+          495
         ]
       }
     },
@@ -10219,7 +10321,8 @@
       "episodes": [
         "S01E01",
         "S01E02",
-        "S01E03"
+        "S01E03",
+        "S02E01"
       ],
       "cues": {
         "S01E01": [
@@ -10242,6 +10345,9 @@
         "S01E03": [
           442,
           471
+        ],
+        "S02E01": [
+          456
         ]
       }
     },
@@ -10263,7 +10369,11 @@
         "S01E10",
         "S01E11",
         "S01E13",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E03",
+        "S02E05",
+        "S03E03"
       ],
       "cues": {
         "S01E01": [
@@ -10321,6 +10431,31 @@
         ],
         "S01E17": [
           591
+        ],
+        "S02E01": [
+          208,
+          645,
+          869,
+          969,
+          1163
+        ],
+        "S02E03": [
+          401,
+          510,
+          602,
+          606,
+          718,
+          723,
+          734
+        ],
+        "S02E05": [
+          490,
+          517,
+          656
+        ],
+        "S03E03": [
+          457,
+          470
         ]
       }
     },
@@ -10334,7 +10469,8 @@
         "S01E01",
         "S01E02",
         "S01E05",
-        "S01E12"
+        "S01E12",
+        "S02E01"
       ],
       "cues": {
         "S01E01": [
@@ -10348,6 +10484,9 @@
         ],
         "S01E12": [
           388
+        ],
+        "S02E01": [
+          454
         ]
       }
     },
@@ -10362,6 +10501,7 @@
         "S01E02",
         "S01E09",
         "S01E17",
+        "S03E03",
         "S04E01"
       ],
       "cues": {
@@ -10379,6 +10519,9 @@
         ],
         "S01E17": [
           1053
+        ],
+        "S03E03": [
+          471
         ],
         "S04E01": [
           507
@@ -10419,7 +10562,8 @@
         "S01E04",
         "S01E11",
         "S01E14",
-        "S01E17"
+        "S01E17",
+        "S03E01"
       ],
       "cues": {
         "S01E02": [
@@ -10445,6 +10589,11 @@
           370,
           681,
           773
+        ],
+        "S03E01": [
+          371,
+          512,
+          865
         ]
       }
     },
@@ -10574,11 +10723,16 @@
         "Ocultación en la Niebla"
       ],
       "episodes": [
-        "S01E03"
+        "S01E03",
+        "S02E03"
       ],
       "cues": {
         "S01E03": [
           413
+        ],
+        "S02E03": [
+          501,
+          615
         ]
       }
     },
@@ -10693,7 +10847,11 @@
         "S01E14",
         "S01E15",
         "S01E16",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E02",
+        "S02E04",
+        "S02E05"
       ],
       "cues": {
         "S01E04": [
@@ -10744,6 +10902,21 @@
         ],
         "S01E17": [
           10
+        ],
+        "S02E01": [
+          470,
+          774
+        ],
+        "S02E02": [
+          440,
+          861,
+          1019
+        ],
+        "S02E04": [
+          1
+        ],
+        "S02E05": [
+          49
         ]
       }
     },
@@ -10863,7 +11036,8 @@
       "verified": false,
       "episodes": [
         "S01E11",
-        "S01E15"
+        "S01E15",
+        "S02E01"
       ],
       "cues": {
         "S01E11": [
@@ -10874,6 +11048,12 @@
         ],
         "S01E15": [
           782
+        ],
+        "S02E01": [
+          990,
+          991,
+          996,
+          1074
         ]
       }
     },
@@ -12141,7 +12321,6 @@
           670,
           677,
           678,
-          679,
           686,
           689,
           691,
@@ -12180,7 +12359,6 @@
           983,
           990,
           1002,
-          1005,
           1009,
           1021,
           1028,
@@ -12198,17 +12376,17 @@
           1111
         ],
         "S03E01": [
-          272
+          198
         ],
         "S03E02": [
-          223,
-          653,
-          875,
+          3,
+          752,
           903,
-          1168
+          940,
+          1176
         ],
         "S03E03": [
-          327,
+          490,
           597
         ],
         "S04E01": [
@@ -12591,15 +12769,10 @@
           295,
           296,
           297,
-          304,
-          305,
           306,
-          312,
           324,
-          362,
           376,
           393,
-          431,
           1299,
           1333,
           1345,
@@ -12607,8 +12780,7 @@
         ],
         "S03E03": [
           381,
-          514,
-          519
+          514
         ],
         "S04E05": [
           63,
@@ -13152,7 +13324,8 @@
       "verified": true,
       "episodes": [
         "S01E01",
-        "S01E11"
+        "S01E11",
+        "S03E02"
       ],
       "cues": {
         "S01E01": [
@@ -13162,6 +13335,10 @@
         ],
         "S01E11": [
           1701
+        ],
+        "S03E02": [
+          89,
+          334
         ]
       }
     },
@@ -13324,7 +13501,8 @@
       ],
       "episodes": [
         "S01E03",
-        "S01E12"
+        "S01E12",
+        "S03E02"
       ],
       "cues": {
         "S01E03": [
@@ -13335,6 +13513,9 @@
         "S01E12": [
           130,
           262
+        ],
+        "S03E02": [
+          1385
         ]
       }
     },
@@ -13349,7 +13530,9 @@
       ],
       "episodes": [
         "S01E02",
-        "S01E09"
+        "S01E09",
+        "S02E01",
+        "S02E04"
       ],
       "cues": {
         "S01E02": [
@@ -13357,6 +13540,13 @@
         ],
         "S01E09": [
           480
+        ],
+        "S02E01": [
+          172
+        ],
+        "S02E04": [
+          1050,
+          1053
         ]
       }
     },
@@ -13478,7 +13668,9 @@
         "S01E11",
         "S01E13",
         "S01E15",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E05"
       ],
       "cues": {
         "S01E03": [
@@ -13514,6 +13706,12 @@
         ],
         "S01E17": [
           875
+        ],
+        "S02E01": [
+          295
+        ],
+        "S02E05": [
+          569
         ]
       }
     },
@@ -13534,7 +13732,11 @@
         "S01E10",
         "S01E13",
         "S01E14",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E02",
+        "S02E05",
+        "S03E01"
       ],
       "cues": {
         "S01E04": [
@@ -13565,6 +13767,22 @@
         ],
         "S01E17": [
           971
+        ],
+        "S02E01": [
+          738,
+          965
+        ],
+        "S02E02": [
+          527
+        ],
+        "S02E05": [
+          176
+        ],
+        "S03E01": [
+          52,
+          126,
+          525,
+          574
         ]
       }
     },
@@ -13630,7 +13848,11 @@
       "verified": true,
       "episodes": [
         "S01E07",
-        "S01E08"
+        "S01E08",
+        "S02E03",
+        "S02E04",
+        "S03E02",
+        "S03E03"
       ],
       "cues": {
         "S01E07": [
@@ -13639,6 +13861,19 @@
         "S01E08": [
           721,
           1375
+        ],
+        "S02E03": [
+          512,
+          726
+        ],
+        "S02E04": [
+          517
+        ],
+        "S03E02": [
+          160
+        ],
+        "S03E03": [
+          124
         ]
       }
     },
@@ -13650,7 +13885,8 @@
       "verified": true,
       "episodes": [
         "S01E07",
-        "S01E16"
+        "S01E16",
+        "S02E03"
       ],
       "cues": {
         "S01E07": [
@@ -13658,6 +13894,9 @@
         ],
         "S01E16": [
           762
+        ],
+        "S02E03": [
+          407
         ]
       }
     },
@@ -13698,11 +13937,15 @@
       "source": "Guía oficial Planeta 1 p208 («el tercer ojo» de Gaara). Resuelto 2026-09-21, S01E06 (antes {TERCEROJO})",
       "verified": true,
       "episodes": [
-        "S01E06"
+        "S01E06",
+        "S02E04"
       ],
       "cues": {
         "S01E06": [
           916
+        ],
+        "S02E04": [
+          764
         ]
       }
     },
@@ -13716,7 +13959,8 @@
         "S01E07",
         "S01E08",
         "S01E11",
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E07": [
@@ -13732,6 +13976,9 @@
         ],
         "S01E16": [
           1045
+        ],
+        "S02E04": [
+          403
         ]
       }
     },
@@ -13784,7 +14031,9 @@
         "S01E14",
         "S01E15",
         "S01E16",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S03E02"
       ],
       "cues": {
         "S01E07": [
@@ -13834,6 +14083,16 @@
         "S01E17": [
           88,
           745
+        ],
+        "S02E01": [
+          945,
+          948,
+          950
+        ],
+        "S03E02": [
+          980,
+          1054,
+          1056
         ]
       }
     },
@@ -13924,7 +14183,10 @@
         "S01E11",
         "S01E13",
         "S01E14",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E05",
+        "S03E01"
       ],
       "cues": {
         "S01E02": [
@@ -13968,6 +14230,19 @@
           681,
           752,
           773
+        ],
+        "S02E01": [
+          977
+        ],
+        "S02E05": [
+          514
+        ],
+        "S03E01": [
+          16,
+          20,
+          371,
+          512,
+          865
         ]
       }
     },
@@ -14042,7 +14317,9 @@
         "S01E09",
         "S01E10",
         "S01E14",
-        "S01E16"
+        "S01E16",
+        "S02E03",
+        "S02E04"
       ],
       "cues": {
         "S01E06": [
@@ -14077,6 +14354,15 @@
           765,
           770,
           785
+        ],
+        "S02E03": [
+          186,
+          518,
+          557
+        ],
+        "S02E04": [
+          573,
+          635
         ]
       }
     },
@@ -14091,7 +14377,8 @@
       ],
       "episodes": [
         "S01E06",
-        "S01E08"
+        "S01E08",
+        "S02E04"
       ],
       "cues": {
         "S01E06": [
@@ -14099,6 +14386,9 @@
         ],
         "S01E08": [
           596
+        ],
+        "S02E04": [
+          1084
         ]
       }
     },
@@ -14181,7 +14471,9 @@
       ],
       "episodes": [
         "S01E08",
-        "S01E14"
+        "S01E14",
+        "S02E01",
+        "S02E03"
       ],
       "cues": {
         "S01E08": [
@@ -14189,6 +14481,13 @@
         ],
         "S01E14": [
           483
+        ],
+        "S02E01": [
+          649
+        ],
+        "S02E03": [
+          403,
+          515
         ]
       }
     },
@@ -14200,7 +14499,8 @@
       "verified": true,
       "episodes": [
         "S01E07",
-        "S01E16"
+        "S01E16",
+        "S02E02"
       ],
       "cues": {
         "S01E07": [
@@ -14210,6 +14510,10 @@
         ],
         "S01E16": [
           596
+        ],
+        "S02E02": [
+          790,
+          948
         ]
       }
     },
@@ -14222,7 +14526,9 @@
       "episodes": [
         "S01E01",
         "S01E08",
-        "S01E11"
+        "S01E11",
+        "S02E02",
+        "S02E04"
       ],
       "cues": {
         "S01E01": [
@@ -14233,6 +14539,12 @@
         ],
         "S01E11": [
           1504
+        ],
+        "S02E02": [
+          711
+        ],
+        "S02E04": [
+          350
         ]
       }
     },
@@ -14266,7 +14578,8 @@
       "verified": true,
       "episodes": [
         "S01E08",
-        "S01E10"
+        "S01E10",
+        "S02E04"
       ],
       "cues": {
         "S01E08": [
@@ -14278,6 +14591,9 @@
         "S01E10": [
           279,
           973
+        ],
+        "S02E04": [
+          609
         ]
       }
     },
@@ -14333,7 +14649,9 @@
       "episodes": [
         "S01E08",
         "S01E10",
-        "S01E15"
+        "S01E15",
+        "S02E01",
+        "S02E03"
       ],
       "cues": {
         "S01E08": [
@@ -14359,6 +14677,17 @@
           712,
           727,
           737
+        ],
+        "S02E01": [
+          997,
+          999,
+          1007
+        ],
+        "S02E03": [
+          478,
+          520,
+          600,
+          601
         ]
       }
     },
@@ -14370,6 +14699,7 @@
       "verified": true,
       "episodes": [
         "S01E08",
+        "S02E04",
         "S04E01"
       ],
       "cues": {
@@ -14378,6 +14708,9 @@
           1052,
           1071,
           1191
+        ],
+        "S02E04": [
+          1111
         ],
         "S04E01": [
           736
@@ -14394,7 +14727,12 @@
         "S01E09",
         "S01E12",
         "S01E13",
-        "S01E17"
+        "S01E17",
+        "S02E01",
+        "S02E02",
+        "S02E03",
+        "S02E04",
+        "S02E05"
       ],
       "cues": {
         "S01E09": [
@@ -14450,6 +14788,64 @@
         "S01E17": [
           976,
           994
+        ],
+        "S02E01": [
+          48,
+          85,
+          125,
+          126,
+          128,
+          138,
+          168,
+          204,
+          215,
+          220,
+          250,
+          505,
+          506,
+          521,
+          553,
+          580,
+          708,
+          725,
+          749,
+          795,
+          1260
+        ],
+        "S02E02": [
+          58,
+          82,
+          84,
+          86,
+          122
+        ],
+        "S02E03": [
+          98
+        ],
+        "S02E04": [
+          973,
+          975,
+          1022
+        ],
+        "S02E05": [
+          2,
+          7,
+          9,
+          71,
+          72,
+          227,
+          251,
+          265,
+          328,
+          347,
+          435,
+          509,
+          580,
+          646,
+          674,
+          710,
+          716,
+          718
         ]
       }
     },
@@ -14534,11 +14930,16 @@
         "Clon de Hombre-Bestia"
       ],
       "episodes": [
-        "S01E08"
+        "S01E08",
+        "S02E04"
       ],
       "cues": {
         "S01E08": [
           918
+        ],
+        "S02E04": [
+          469,
+          617
         ]
       }
     },
@@ -14558,7 +14959,11 @@
         "S01E11",
         "S01E13",
         "S01E15",
-        "S01E16"
+        "S01E16",
+        "S02E01",
+        "S02E02",
+        "S02E03",
+        "S02E05"
       ],
       "cues": {
         "S01E01": [
@@ -14604,6 +15009,26 @@
         ],
         "S01E16": [
           683
+        ],
+        "S02E01": [
+          295,
+          446,
+          468,
+          1136
+        ],
+        "S02E02": [
+          562
+        ],
+        "S02E03": [
+          468,
+          488,
+          620,
+          720
+        ],
+        "S02E05": [
+          487,
+          569,
+          668
         ]
       }
     },
@@ -14618,7 +15043,9 @@
       ],
       "episodes": [
         "S01E10",
-        "S01E15"
+        "S01E15",
+        "S02E02",
+        "S02E03"
       ],
       "cues": {
         "S01E10": [
@@ -14627,6 +15054,13 @@
         "S01E15": [
           714,
           790
+        ],
+        "S02E02": [
+          963,
+          1004
+        ],
+        "S02E03": [
+          733
         ]
       }
     },
@@ -14821,7 +15255,9 @@
       "episodes": [
         "S01E08",
         "S01E15",
-        "S01E16"
+        "S01E16",
+        "S02E02",
+        "S02E04"
       ],
       "cues": {
         "S01E08": [
@@ -14837,6 +15273,15 @@
           176,
           332,
           334
+        ],
+        "S02E02": [
+          831,
+          845
+        ],
+        "S02E04": [
+          472,
+          578,
+          618
         ]
       }
     },
@@ -14888,7 +15333,8 @@
       "verified": true,
       "episodes": [
         "S01E10",
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E10": [
@@ -14896,6 +15342,10 @@
         ],
         "S01E16": [
           953
+        ],
+        "S02E04": [
+          294,
+          587
         ]
       }
     },
@@ -15414,6 +15864,8 @@
         "S01E14",
         "S01E16",
         "S01E17",
+        "S02E02",
+        "S03E03",
         "S05E11"
       ],
       "cues": {
@@ -15477,6 +15929,13 @@
         ],
         "S01E17": [
           620
+        ],
+        "S02E02": [
+          38,
+          39
+        ],
+        "S03E03": [
+          119
         ],
         "S05E11": [
           764
@@ -15555,16 +16014,20 @@
     },
     {
       "japanese": "Dai kamaitachi no jutsu",
-      "english": "Cyclone Scythe Jutsu",
+      "english": "Cyclone Scythe Jutsu / Wind Style: Cyclone Scythe",
       "spanish_es": "Técnica de las Grandes Espirales Guadaña",
-      "source": "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR p. 326. Review code: {E16HOZ}.",
+      "source": "Manga vol. 24, OCR p. 182, bilingual notes for printed p. 98, and official guide vol. 3, OCR pp. 326 and 339. Temari repeats her S01E16 call in S02E04 and adds the wind prefix at the waterfall. Review codes: {E16HOZ}, {HOZCICLON}.",
       "verified": true,
       "episodes": [
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E16": [
           953
+        ],
+        "S02E04": [
+          294
         ]
       }
     },
@@ -15575,11 +16038,15 @@
       "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 210. This is Temari's summoning attack with her weasel. Review code: {E16HOZ}.",
       "verified": true,
       "episodes": [
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E16": [
           1002
+        ],
+        "S02E04": [
+          599
         ]
       }
     },
@@ -15593,7 +16060,8 @@
         "S01E06",
         "S01E10",
         "S01E11",
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E06": [
@@ -15612,6 +16080,13 @@
           973,
           991,
           993
+        ],
+        "S02E04": [
+          396,
+          397,
+          471,
+          576,
+          579
         ]
       }
     },
@@ -15622,11 +16097,15 @@
       "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 218. Review code: {E16KANKURO}.",
       "verified": true,
       "episodes": [
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E16": [
           995
+        ],
+        "S02E04": [
+          625
         ]
       }
     },
@@ -15652,11 +16131,15 @@
       "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. This is the large wave that Gaara uses before the Réquiem. Review code: {E16ARENA}.",
       "verified": true,
       "episodes": [
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E16": [
           1054
+        ],
+        "S02E04": [
+          937
         ]
       }
     },
@@ -15667,11 +16150,15 @@
       "source": "Manga vol. 24, OCR p. 182, and official guide vol. 2, OCR p. 225. Distinct from Funeral del Desierto (Sand Burial). Review code: {E16ARENA}.",
       "verified": true,
       "episodes": [
-        "S01E16"
+        "S01E16",
+        "S02E04"
       ],
       "cues": {
         "S01E16": [
           1056
+        ],
+        "S02E04": [
+          958
         ]
       }
     },
@@ -15698,11 +16185,15 @@
       "source": "Official guide vol. 2, OCR pp. 53, 169 and 178. The brief form Policía also appears in the manga vol. 25, OCR p. 55. Review code: {E17POLICIA}.",
       "verified": true,
       "episodes": [
-        "S01E17"
+        "S01E17",
+        "S03E02"
       ],
       "cues": {
         "S01E17": [
           116
+        ],
+        "S03E02": [
+          1362
         ]
       }
     },
@@ -15785,6 +16276,36 @@
           448
         ]
       }
+    },
+    {
+      "japanese": "",
+      "english": "The Tale of Jiraiya the Gallant",
+      "spanish_es": "Las crónicas del gran Jiraiya",
+      "source": "Official guide vol. 4, OCR p. 338, gives the full title and identifies the work as Jiraiya’s life story. Manga vol. 42, OCR p. 64, preserves the opening words. Review code: {JIRAIYAGALANTE}.",
+      "verified": true,
+      "episodes": [
+        "S02E04"
+      ],
+      "cues": {
+        "S02E04": [
+          1029
+        ]
+      }
+    },
+    {
+      "japanese": "Retsudo tenshō",
+      "english": "Earth Style: Earthquake Slam",
+      "spanish_es": "Técnica terrestre: Giro rompetierra",
+      "source": "Manga vol. 27, OCR p. 183, distinguishes Giro rompetierra (printed p. 174) from Destrucción de la Gruta (printed p. 156). Official guide vol. 2, OCR p. 261, describes the Stone ninja using the palm strike together. The subtitle retains the spoken earth prefix. Review code: {SACUDIDASISMICA}.",
+      "verified": true,
+      "episodes": [
+        "S03E01"
+      ],
+      "cues": {
+        "S03E01": [
+          1089
+        ]
+      }
     }
   ],
   "pending_tags": [
@@ -15797,13 +16318,19 @@
     {
       "code": "INOCERDA",
       "title": "Ino Pig (apodo que Sakura da a Ino)",
-      "body": "Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.",
+      "body": "Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.\n\nRechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.\n\nS02E04 (cue 1083) and S03E03 (cue 592) reuse the nickname. Manga vol. 7, OCR p. 58, captures «Frentuda» in their exchange but cuts off the end of Sakura’s retort. The hits for «cerdita» describe Tsunade’s pig (official guide vol. 2, OCR p. 115).",
       "cues": {
         "S01E06": [
           591
         ],
         "S01E09": [
           911
+        ],
+        "S02E04": [
+          1083
+        ],
+        "S03E03": [
+          592
         ]
       }
     },
@@ -15944,6 +16471,526 @@
       "cues": {
         "S01E17": [
           257
+        ]
+      }
+    },
+    {
+      "code": "NUDOMARIPOSA",
+      "title": "Reverse butterfly knot (S02E01, cue 24)",
+      "body": "Rendered as «nudo ninja de mariposa invertida». No Planeta OCR match for «mariposa invertida», «nudo mariposa» or «nudo ninja».",
+      "cues": {
+        "S02E01": [
+          24
+        ]
+      }
+    },
+    {
+      "code": "ZANBATOFUMA",
+      "title": "Fuma Ninja Blade Zanbato (S02E01, cue 319)",
+      "body": "Rendered as «Zanbato, espada ninja de los Fuma», retaining the weapon name from the English subtitle. No Planeta OCR match for «zanbato», «zambato» or «espada fuma».",
+      "cues": {
+        "S02E01": [
+          319
+        ]
+      }
+    },
+    {
+      "code": "TERRTELARANA",
+      "title": "Spider Web Area (S02E01, cue 446)",
+      "body": "Rendered as «Territorio de la Telaraña». Official guide vol. 2, OCR p. 214, describes a web that detects intruders. The guide index (vol. 3, OCR p. 336) supplies «Territorio de la telaraña», but neither page identifies Jigumo.",
+      "cues": {
+        "S02E01": [
+          446
+        ]
+      }
+    },
+    {
+      "code": "VENTRILOQUIA",
+      "title": "Ventriloquism Jutsu (S02E01, cue 450)",
+      "body": "Rendered as «Técnica de Ventriloquia». The technique conceals the caster's location by making his voice sound from multiple directions. No Planeta OCR match for «ventriloquia» or «ventrílocuo».",
+      "cues": {
+        "S02E01": [
+          450
+        ]
+      }
+    },
+    {
+      "code": "HORMIGALEON",
+      "title": "Ant Lion Jutsu (S02E01, cue 469)",
+      "body": "Rendered as «Técnica de la Hormiga León». Official guide vol. 2, OCR p. 220, compares Gaara’s sand trap to a «hormiga león». The comparison does not name this earth technique.",
+      "cues": {
+        "S02E01": [
+          469
+        ]
+      }
+    },
+    {
+      "code": "EFIMERA",
+      "title": "Kagero Ninja Art: Ephemera (S02E01, cue 670)",
+      "body": "Rendered as «Arte ninja de Kagero: Efímera». «Efímera» is the insect in Kagero's earlier speech. Official guide vol. 1, OCR p. 94, uses «efímera» as an adjective. No match for Kagero’s insect-themed attack.",
+      "cues": {
+        "S02E01": [
+          670
+        ]
+      }
+    },
+    {
+      "code": "LLAMASBRUMA",
+      "title": "Fire Style: Misty Flames Dance Jutsu (S02E01, cue 978)",
+      "body": "Rendered as «Técnica ígnea: Danza de las Llamas Brumosas». «Danza» and «niebla» occur in the same multi-entry indexes. Neither «llamas brumosas» nor «Kasumi Enbu» identified the fire technique.",
+      "cues": {
+        "S02E01": [
+          978
+        ]
+      }
+    },
+    {
+      "code": "MARIONETACADAVER",
+      "title": "Corpse Puppet Jutsu (S02E01, cue 1136)",
+      "body": "Rendered as «Arte ninja: Técnica de la Marioneta de Cadáver». It sustains Arashi's composite body. No Planeta OCR match for «marioneta cadáver», «marioneta cadáveres» or «arashi marioneta».",
+      "cues": {
+        "S02E01": [
+          1136
+        ]
+      }
+    },
+    {
+      "code": "MANDALA",
+      "title": "Fuma Ninja Art: Spell of the Mandala (S02E01, cue 1182)",
+      "body": "Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shrinking chakra cage. «Mandala» had no hit. «Mandara» matched the verb mandar in official guide vol. 4, OCR p. 255.",
+      "cues": {
+        "S02E01": [
+          1182
+        ]
+      }
+    },
+    {
+      "code": "BIKOCHU",
+      "title": "Bikochu (S02E02, cue 167)",
+      "body": "Keeps «bikochu» as in the Spanish episode title and uses it unchanged in the plural. No Planeta OCR match for «bikochu», «bikōchū» or «escarabajo rastreador».",
+      "cues": {
+        "S02E02": [
+          167
+        ]
+      }
+    },
+    {
+      "code": "INVOCINSECTOS",
+      "title": "Insect Summoning Jutsu (S02E02, cue 440)",
+      "body": "Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru».",
+      "cues": {
+        "S02E02": [
+          440
+        ]
+      }
+    },
+    {
+      "code": "MIEL",
+      "title": "Honey Jutsu (S02E02, cue 562)",
+      "body": "Rendered as «Arte ninja: Técnica de la Miel». Manga vol. 8, OCR p. 31, uses «miel» in a comparison. No Kamizuru technique was identified.",
+      "cues": {
+        "S02E02": [
+          562
+        ]
+      }
+    },
+    {
+      "code": "LIBROKAMIZURU",
+      "title": "Book of Secrets (S02E02, cue 647)",
+      "body": "Rendered as «Libro de los Secretos». This is the hidden book of the Kamizuru clan's founder. No Planeta OCR match for «libro secretos» or «pergamino kamizuru».",
+      "cues": {
+        "S02E02": [
+          647
+        ]
+      }
+    },
+    {
+      "code": "MUROINSECTOS",
+      "title": "Wall of Insects Jutsu (S02E02, cue 733)",
+      "body": "Rendered as «Técnica del Muro de Insectos». «Muro» or «barrera» with «insectos» retrieves technique indexes, including official guide vol. 3, OCR pp. 339-340, where the words belong to separate entries.",
+      "cues": {
+        "S02E02": [
+          733
+        ]
+      }
+    },
+    {
+      "code": "MILAGUIJONES",
+      "title": "1000 Bee Stingers Jutsu (S02E02, cue 754)",
+      "body": "Rendered as «Técnica de los Mil Aguijones». No Planeta OCR match for «mil aguijones» or «aguijones abejas».",
+      "cues": {
+        "S02E02": [
+          754
+        ]
+      }
+    },
+    {
+      "code": "ABEJASEXPLOSIVAS",
+      "title": "Bee Bombs Jutsu (S02E02, cue 958)",
+      "body": "Rendered as «Técnica de las Abejas Explosivas». No Planeta OCR match for «abejas explosivas», «bombas abeja» or «abejas bomba».",
+      "cues": {
+        "S02E02": [
+          958
+        ]
+      }
+    },
+    {
+      "code": "ENJAMBREABEJAS",
+      "title": "Bee Swarm Jutsu (S02E02, cue 960)",
+      "body": "Rendered as «Técnica del Enjambre de Abejas». No Planeta OCR match for «enjambre abejas» or «técnica enjambre».",
+      "cues": {
+        "S02E02": [
+          960
+        ]
+      }
+    },
+    {
+      "code": "HAKKEPROTECCION",
+      "title": "Protective 8 Trigrams 64 Palms (S02E02, cue 963)",
+      "body": "Rendered as «64 signos hakke de protección», following the glossary's wording for the related 64-sign technique. Official guide vol. 3, OCR p. 339, lists «64 signos hakke». The protection variant used by Hinata is unconfirmed.",
+      "cues": {
+        "S02E02": [
+          963
+        ]
+      }
+    },
+    {
+      "code": "PAISPANTANOS",
+      "title": "Land of Swamps (S02E03, cue 34)",
+      "body": "Rendered as «País de los Pantanos». Manga vol. 19, OCR p. 179, discusses «Pantano del Más Allá», a technique. No match for the country or Chichiyasu.",
+      "cues": {
+        "S02E03": [
+          34
+        ]
+      }
+    },
+    {
+      "code": "HAVETONI",
+      "title": "Have toni Channel (S02E03, cue 41)",
+      "body": "Rendered as «canal de Have Toni». The spelling in the English subtitle is irregular. No Planeta OCR match for «have toni», «habetoni» or «habatobi».",
+      "cues": {
+        "S02E03": [
+          41
+        ]
+      }
+    },
+    {
+      "code": "MINAKATABAMI",
+      "title": "Katabami Gold Mine (S02E03, cue 61)",
+      "body": "Rendered as «mina de oro de Katabami». No Planeta OCR match for «katabami» or «mina oro».",
+      "cues": {
+        "S02E03": [
+          61
+        ]
+      }
+    },
+    {
+      "code": "CURRVIDA",
+      "title": "Curry of Life (S02E03, cue 190)",
+      "body": "Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode title. The restaurant is the «local del Curry de la Vida». The hits for «curry» with «vida» are author columns in manga vols. 8 (OCR p. 28) and 23 (OCR p. 161). They do not identify Sansho’s dish.",
+      "cues": {
+        "S02E03": [
+          190
+        ]
+      }
+    },
+    {
+      "code": "COLMILLORAYO",
+      "title": "Lightning Fang (S02E03, cue 488)",
+      "body": "Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga».",
+      "cues": {
+        "S02E03": [
+          488
+        ]
+      }
+    },
+    {
+      "code": "FUNERALTRUENO",
+      "title": "Thunder Funeral: Banquet of Lightning (S02E03, cue 525)",
+      "body": "Rendered as «Funeral del Trueno: Banquete de Relámpagos». No Planeta OCR match for «funeral trueno», «banquete relámpagos» or «banquete rayo».",
+      "cues": {
+        "S02E03": [
+          525
+        ]
+      }
+    },
+    {
+      "code": "BOLARELAMPAGO",
+      "title": "Lightning Ball (S02E03, cue 587)",
+      "body": "Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack.",
+      "cues": {
+        "S02E03": [
+          587
+        ]
+      }
+    },
+    {
+      "code": "AVALANCHAPIEDRAS",
+      "title": "Boulder Avalanche (S02E03, cue 620)",
+      "body": "Rendered as «Avalancha de Rocas». No Planeta OCR match for «avalancha rocas», «avalancha piedras» or «alud rocas».",
+      "cues": {
+        "S02E03": [
+          620
+        ]
+      }
+    },
+    {
+      "code": "TORNADONEGRO",
+      "title": "Black Tornado (S02E03, cue 720)",
+      "body": "Rendered as «Tornado Negro». No Planeta OCR match for «tornado negro», «torbellino negro» or «kuroi tatsumaki».",
+      "cues": {
+        "S02E03": [
+          720
+        ]
+      }
+    },
+    {
+      "code": "PATADAHACHA",
+      "title": "Clone Spinning Axe Kick (S02E03, cue 735)",
+      "body": "Rendered as «Patada de Hacha Giratoria de Clones». No Planeta OCR match for «patada hacha» or «patada giratoria clones».",
+      "cues": {
+        "S02E03": [
+          735
+        ]
+      }
+    },
+    {
+      "code": "CURRCASTIGO",
+      "title": "Punishment x300 curry (S02E03, cue 879)",
+      "body": "Rendered as «curry Castigo x300», retaining Sansho's joke about the spice level. Official guide vol. 2, OCR p. 166, mentions moderately spicy curry among a character’s favourite foods. No match for Sansho’s punishment curry.",
+      "cues": {
+        "S02E03": [
+          879
+        ]
+      }
+    },
+    {
+      "code": "VILLAARTESANOS",
+      "title": "Village of Artisans (S02E04, cue 5)",
+      "body": "Rendered «Villa de los Artesanos» following the project's village naming convention. No Planeta OCR match for «villa artesanos», «aldea artesanos» or «takumi».",
+      "cues": {
+        "S02E04": [
+          5
+        ]
+      }
+    },
+    {
+      "code": "JABALINACUERDA",
+      "title": "Rope javelin (S02E04, cue 101)",
+      "body": "Rendered «jabalina con cuerda» for Matsuri's weapon. No Planeta OCR match for «jabalina cuerda», «jabalina», «johyo», «jôhyô» or «dardo cuerda».",
+      "cues": {
+        "S02E04": [
+          101
+        ]
+      }
+    },
+    {
+      "code": "CELESTIALES",
+      "title": "Four Celestials (S02E04, cue 129)",
+      "body": "Rendered «Cuatro Celestiales». No Planeta OCR match for «cuatro celestiales», «cuatro celestes» or «shiten shonin».",
+      "cues": {
+        "S02E04": [
+          129
+        ]
+      }
+    },
+    {
+      "code": "ESCAMAINVERTIDA",
+      "title": "Reverse Scale Position / Formation (S02E04, cues 257 and 499)",
+      "body": "Rendered «posición de la Escama Invertida» and «Formación de la Escama Invertida» for the location and technique respectively. No Planeta OCR match for «escama invertida» or «escama inversa».",
+      "cues": {
+        "S02E04": [
+          257
+        ]
+      }
+    },
+    {
+      "code": "ESPADASKUJAKU",
+      "title": "Flying Kujaku Double Edge Sword (S02E04, cue 271)",
+      "body": "Rendered «Espadas Voladoras de Doble Filo de Kujaku» and shortened where the source shortens it. No Planeta OCR match for «espadas voladoras», «espada kujaku» or «espadas kujaku».",
+      "cues": {
+        "S02E04": [
+          271
+        ]
+      }
+    },
+    {
+      "code": "CORTEVIENTO",
+      "title": "Wind Slash (S02E04, cue 295)",
+      "body": "Rendered «Corte de Viento» for Kujaku's counterattack. The official guide vol. 3 index (OCR p. 339) lists «Técnica de viento: corte de viento». It does not identify Kujaku. «Filo del viento» belongs to Baki (guide vol. 1, OCR p. 173).",
+      "cues": {
+        "S02E04": [
+          295
+        ]
+      }
+    },
+    {
+      "code": "ESPADAOSCURA",
+      "title": "Dragon Eye: Fang Release: Dark Sword (S02E04, cue 311)",
+      "body": "Rendered «Ojo del Dragón: Liberación del Colmillo: Espada Oscura», with the shorter name where the source shortens it. «Ojo» with «dragón» returns lists of techniques, including manga vol. 16, OCR p. 193. No matching sword under «espada oscura» or «espada negra».",
+      "cues": {
+        "S02E04": [
+          311
+        ]
+      }
+    },
+    {
+      "code": "DRAGONMARINO",
+      "title": "Wind Style: Great Sea Dragon (S02E04, cue 379)",
+      "body": "Rendered «Técnica de viento: Gran Dragón Marino». The broad search for «dragón» with «mar» returned unrelated passages. No result for «dragón marino».",
+      "cues": {
+        "S02E04": [
+          379
+        ]
+      }
+    },
+    {
+      "code": "INVERSIONVIENTO",
+      "title": "Wind Reversal (S02E04, cue 385)",
+      "body": "Rendered «Inversión del Viento». Manga vol. 46, OCR p. 184, contains «inversión» and «viento» in separate terminology notes. No matching technique.",
+      "cues": {
+        "S02E04": [
+          385
+        ]
+      }
+    },
+    {
+      "code": "ARMADURAKUJAKU",
+      "title": "Infinite Kujaku Armor (S02E04, cue 480)",
+      "body": "Rendered «Armadura Infinita de Kujaku». No Planeta OCR match for «armadura infinita» or «armadura kujaku».",
+      "cues": {
+        "S02E04": [
+          480
+        ]
+      }
+    },
+    {
+      "code": "VENDAVALKUJAKU",
+      "title": "Kujaku Hurricane / Hurricane Formation (S02E04, cues 693 and 941)",
+      "body": "Rendered «Vendaval de Kujaku» and «Kujaku: Formación del Vendaval». No Planeta OCR match for «vendaval kujaku», «torbellino kujaku» or «formación vendaval».",
+      "cues": {
+        "S02E04": [
+          693
+        ]
+      }
+    },
+    {
+      "code": "VORTICEVIENTO",
+      "title": "Vortex Wind (S02E04, cue 797)",
+      "body": "Rendered «Vórtice de Viento». No Planeta OCR match for «vórtice viento» or «torbellino viento».",
+      "cues": {
+        "S02E04": [
+          797
+        ]
+      }
+    },
+    {
+      "code": "PROYECTILESSOLIDOS",
+      "title": "Solid Blanks (S02E04, cue 831)",
+      "body": "Rendered «Proyectiles Sólidos», interpreting the unusual English label as the name of Seimei's projectile attack. No Planeta OCR match for «proyectiles sólidos», «balas sólidas» or «seimei».",
+      "cues": {
+        "S02E04": [
+          831
+        ]
+      }
+    },
+    {
+      "code": "LANZASHUKAKU",
+      "title": "Ultimate Absolute Attack: Shukaku's Pike (S02E04, cues 951-952)",
+      "body": "Rendered «Ataque Absoluto Definitivo: Lanza de Shukaku». Official guide vol. 4, OCR p. 319, indexes Shukaku’s shield. The spear and its attack prefix have no corresponding entry in the searches.",
+      "cues": {
+        "S02E04": [
+          952
+        ]
+      }
+    },
+    {
+      "code": "REYCARACOLAS",
+      "title": "Conch King (S02E05, cue 485)",
+      "body": "Rendered «Rey de las Caracolas» for Kandachi's summon. No Planeta OCR match for «rey caracolas», «rey caracola» or «kandachi».",
+      "cues": {
+        "S02E05": [
+          485
+        ]
+      }
+    },
+    {
+      "code": "LATICARACOLA",
+      "title": "Conch Whip (S02E05, cue 487)",
+      "body": "Rendered «Arte ninja: Látigo de Caracola». No Planeta OCR match for «látigo caracola» or «látigo concha».",
+      "cues": {
+        "S02E05": [
+          487
+        ]
+      }
+    },
+    {
+      "code": "LANZACARACOLA",
+      "title": "Conch Spear (S02E05, cue 523)",
+      "body": "Rendered «Lanza de Caracola». No Planeta OCR match for «lanza caracola» or «lanza concha».",
+      "cues": {
+        "S02E05": [
+          523
+        ]
+      }
+    },
+    {
+      "code": "PRISIONNIEBLA",
+      "title": "Water Style Genjutsu: Mystic Fog Prison (S02E05, cue 577)",
+      "body": "Rendered «Genjutsu acuático: Prisión de Niebla Mística». «Prisión» with «niebla» finds indexes containing separate entries for mist and prison techniques. No match identifies Kandachi or his illusion.",
+      "cues": {
+        "S02E05": [
+          577
+        ]
+      }
+    },
+    {
+      "code": "OLABARRO",
+      "title": "Earth Style: Mud Wave Jutsu (S03E01, cue 30)",
+      "body": "Rendered «Técnica terrestre: Ola de Barro», using the glossary's earth-technique prefix. Manga vol. 16, OCR p. 192, lists «Mega onda sonora» and «Muro de barro» separately. No match for the school exercise under «ola de barro», «ola de fango» or «corriente de fango».",
+      "cues": {
+        "S03E01": [
+          30
+        ]
+      }
+    },
+    {
+      "code": "MORIRSHINOBI",
+      "title": "How a Shinobi Should Die (S03E02, cue 130)",
+      "body": "Rendered «Cómo debe morir un shinobi». This is the title read from Kakashi's book. Official guide vol. 4, OCR p. 338, defines «Forma de morir» as a view of life and death. It gives no book title.",
+      "cues": {
+        "S03E02": [
+          130
+        ]
+      }
+    },
+    {
+      "code": "KAKASHIFRIO",
+      "title": "Cold-Blooded Kakashi (S03E02, cue 217)",
+      "body": "Rendered «Kakashi el de Sangre Fría». «Kakashi» with «sangre fría», «frío» or «despiadado» did not verify the nickname used during his ANBU years.",
+      "cues": {
+        "S03E02": [
+          217
+        ]
+      }
+    },
+    {
+      "code": "KAKASHIAMIGOS",
+      "title": "Friend-Killer Kakashi (S03E02, cue 857)",
+      "body": "Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «matacompañeros» or «asesino de sus compañeros». Hits for Kakashi and his friends do not give the epithet.",
+      "cues": {
+        "S03E02": [
+          857
+        ]
+      }
+    },
+    {
+      "code": "DERRUMBEROCAS",
+      "title": "Rock Collapse (S03E02, cue 1245)",
+      "body": "Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.",
+      "cues": {
+        "S03E02": [
+          1245
         ]
       }
     },

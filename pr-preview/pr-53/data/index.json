@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:58:43.628519+00:00",
+  "generated_at": "2026-12-09T03:07:09.741884+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -246,11 +246,21 @@
       "title_en": "Land of Rice Fields",
       "title_es": "El País del Arroz",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #39, PR #52",
       "cue_count": 1365,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1340,
+      "unresolved_tags": [
+        "EFIMERA",
+        "HORMIGALEON",
+        "LLAMASBRUMA",
+        "MANDALA",
+        "MARIONETACADAVER",
+        "NUDOMARIPOSA",
+        "TERRTELARANA",
+        "VENTRILOQUIA",
+        "ZANBATOFUMA"
+      ],
       "srt_error": null
     },
     {
@@ -258,11 +268,21 @@
       "title_en": "Search for the Bikochu",
       "title_es": "La Búsqueda del Bikochu",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #40, PR #52",
       "cue_count": 1047,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1025,
+      "unresolved_tags": [
+        "ABEJASEXPLOSIVAS",
+        "BIKOCHU",
+        "ENJAMBREABEJAS",
+        "HAKKEPROTECCION",
+        "INVOCINSECTOS",
+        "LIBROKAMIZURU",
+        "MIEL",
+        "MILAGUIJONES",
+        "MUROINSECTOS"
+      ],
       "srt_error": null
     },
     {
@@ -270,11 +290,23 @@
       "title_en": "Curry of Life",
       "title_es": "El Curry de la Vida",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #41, PR #52",
       "cue_count": 882,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 871,
+      "unresolved_tags": [
+        "AVALANCHAPIEDRAS",
+        "BOLARELAMPAGO",
+        "COLMILLORAYO",
+        "CURRCASTIGO",
+        "CURRVIDA",
+        "FUNERALTRUENO",
+        "HAVETONI",
+        "MINAKATABAMI",
+        "PAISPANTANOS",
+        "PATADAHACHA",
+        "TORNADONEGRO"
+      ],
       "srt_error": null
     },
     {
@@ -282,11 +314,27 @@
       "title_en": "Ultimate Weapon",
       "title_es": "Arma Definitiva",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #43, PR #52",
       "cue_count": 1151,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1134,
+      "unresolved_tags": [
+        "ARMADURAKUJAKU",
+        "CELESTIALES",
+        "CORTEVIENTO",
+        "DRAGONMARINO",
+        "ESCAMAINVERTIDA",
+        "ESPADAOSCURA",
+        "ESPADASKUJAKU",
+        "INOCERDA",
+        "INVERSIONVIENTO",
+        "JABALINACUERDA",
+        "LANZASHUKAKU",
+        "PROYECTILESSOLIDOS",
+        "VENDAVALKUJAKU",
+        "VILLAARTESANOS",
+        "VORTICEVIENTO"
+      ],
       "srt_error": null
     },
     {
@@ -294,11 +342,16 @@
       "title_en": "Departure",
       "title_es": "La Partida",
       "season": "Naruto Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #44, PR #52",
       "cue_count": 725,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 718,
+      "unresolved_tags": [
+        "LANZACARACOLA",
+        "LATICARACOLA",
+        "PRISIONNIEBLA",
+        "REYCARACOLAS"
+      ],
       "srt_error": null
     },
     {
@@ -306,11 +359,13 @@
       "title_en": "Obito Uchiha",
       "title_es": "Obito Uchiha",
       "season": "Kakashi Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #46, PR #52",
       "cue_count": 1140,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1125,
+      "unresolved_tags": [
+        "OLABARRO"
+      ],
       "srt_error": null
     },
     {
@@ -318,11 +373,16 @@
       "title_en": "Kakashi ANBU Days",
       "title_es": "Los Días de Kakashi en el ANBU",
       "season": "Kakashi Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #48, PR #52",
       "cue_count": 1422,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1398,
+      "unresolved_tags": [
+        "DERRUMBEROCAS",
+        "KAKASHIAMIGOS",
+        "KAKASHIFRIO",
+        "MORIRSHINOBI"
+      ],
       "srt_error": null
     },
     {
@@ -330,11 +390,13 @@
       "title_en": "Kakashi Team 7",
       "title_es": "Kakashi y el Equipo 7",
       "season": "Kakashi Gaiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #49, PR #52",
       "cue_count": 682,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 666,
+      "unresolved_tags": [
+        "INOCERDA"
+      ],
       "srt_error": null
     },
     {
@@ -345,7 +407,7 @@
       "status": "PR abierta",
       "notes": "PR #53",
       "cue_count": 1340,
-      "translated_count": 1332,
+      "translated_count": 1330,
       "unresolved_tags": [
         "DEMONDES",
         "LETRASARENA",
@@ -921,7 +983,7 @@
   "totals": {
     "episodes": 73,
     "cues_total": 98189,
-    "cues_translated": 22128,
-    "unresolved_tags": 18
+    "cues_translated": 30403,
+    "unresolved_tags": 70
   }
 }
