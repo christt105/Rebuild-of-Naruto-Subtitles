@@ -575,3 +575,27 @@ Rendered «Transformación en Bijū» when Killer Bee takes his full Eight-Tails
 ### `{CARASAPO}` - Water in a Frog's Face (S04E17, cue 478)
 
 Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name.
+
+### `{OLASFURIOSAS}` - Water Style: Raging Waves (S04E19, cue 393)
+
+Rendered as «Técnica acuática: Olas Furiosas» for the water technique Utakata demonstrates and Hotaru learns. Searches for «olas furiosas», «olas violentas», «olas turbulentas» and «mizurappa» found no matching entry in the Planeta manga or guides.
+
+### `{FLORACIDA}` - Acid Flower (S04E19, cue 605)
+
+Rendered as «Flor Ácida» for the bandits' attack. Searches for «flor ácida» and the names of the bandits failed to identify the technique in the Planeta manga or guides.
+
+### `{KIRISAME}` - Hidden Jutsu: Kirisame (S04E19, cue 699)
+
+Rendered as «Técnica oculta: Kirisame». Retains the name the ANBU use for the rain that consumes chakra. Searches for «kirisame» and «llovizna chakra» found no matching entry in the Planeta manga or guides.
+
+### `{LATIGOAGUA}` - Water Style: Water Whip (S04E19, cue 707)
+
+Rendered as «Técnica acuática: Látigo de Agua» and shortened where the source shortens it. Searches for «látigo agua», «látigo acuático» and «suiben» found no matching entry in the Planeta manga or guides.
+
+### `{DESCARGATERRESTRE}` - Lightning Style: Earth Flash (S04E19, cue 718)
+
+Rendered as «Técnica de trueno: Descarga Terrestre» for the technique the Mist ANBU uses to restrain Utakata. Searches for «descarga terrestre», «destello terrestre», «rayo corriente tierra» and «jibashi» found no matching entry. The Planeta official guide vol. 3, OCR p. 306, supports the «Técnica de trueno» prefix for a different technique.
+
+### `{DOKUDAMI}` - Dokudami (S04E19, cue 952)
+
+Retains «dokudami» as the plant name used in the dialogue. Searches for «dokudami» and «houttuynia» gave no Planeta manga or guide matches.
