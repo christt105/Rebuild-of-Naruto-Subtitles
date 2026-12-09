@@ -303,3 +303,6 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{HERMANOSARENA}` - Elder Siblings (S04E05)
+Baki's collective name for Chiyo and Ebizo at cue 98. Rendered «los hermanos ancianos». Searches for «hermanos ancianos», «hermanos mayores», «hermanos venerables» and combinations with their names found no match in the Planeta OCR. The guide's «hermanos de la Arena» refers to Gaara, Temari and Kankuro.
