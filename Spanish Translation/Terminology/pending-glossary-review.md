@@ -303,3 +303,51 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{BARRERACUATRO}` - Four-Corner Sealing Barrier (S04E13, cues 19 and 546-548)
+
+Carries over «Barrera de Sellado de las Cuatro Esquinas» and «Sujeción» from S04E12. The Planeta OCR search for «barrera de sellado de las cuatro esquinas» had no match.
+
+### `{SHURIKENCRISTAL}` - Crystal Style: Hexagonal Shuriken (S04E13, cue 345)
+
+Rendered «Técnica de cristal: Shuriken Hexagonal», consistent with the named variants in S04E12. The Planeta OCR search for «shuriken hexagonal de cristal» had no match.
+
+### `{HUMOOSCURO}` - Dark Smoke Sphere (S04E13, cues 379, 561 and 660)
+
+Rendered «Esfera de Humo Oscuro». Searches for «esfera de humo oscuro» and «bola de humo» did not verify Kigiri's technique. Manga vol. 21, OCR p. 107, refers to a smoke bomb used by Kiba.
+
+### `{DRAGONHUMO}` - Smoke Dragon (S04E13, cues 384, 704 and 791)
+
+Rendered «Dragón de Humo». The Planeta OCR search for «dragón de humo» returned an index with separate entries for fire dragons and smoke bombs.
+
+### `{ESCUDOACUATICO}` - Water Shield Shot (S04E13, cues 564 and 661)
+
+Rendered «Disparo del Escudo de Agua». Searches for «escudo de agua», «disparo de escudo acuático» and «disparo escudo agua» returned indexes of unrelated techniques.
+
+### `{CLONESHUMO}` - Multi-Smoke Clone (S04E13, cue 697)
+
+Rendered «Multiclones de Humo». Searches for «clones de humo» and «clon de humo» gave no Planeta OCR match.
+
+### `{PRISIONHUMOATADURA}` - Binding Smoke Prison (S04E13, cue 782)
+
+Rendered «Prisión Inmovilizadora de Humo». Searches for «prisión de humo» and «prisión inmovilizadora de humo» had no match. The call adds a binding qualifier to the shorter prison name in S04E12.
+
+### `{MANOOLAS}` - Water Style: Hand of Waves (S04E13, cue 795)
+
+Rendered «Técnica acuática: Mano de las Olas». Searches for «mano de las olas», «escupitajo de agua» and «mizurappa» had no match. «Brazo robusto de agua» belongs to Suigetsu (Planeta official guide vol. 4, OCR p. 271).
+
+### `{FORMACIONHUSO}` - Spindle Formation (S04E13, cue 804)
+
+Rendered «Formación de Huso». Searches for «formación de huso», «huso insectos» and «torbellino de insectos» had no match.
+
+### `{FRUTOCARMESI}` - Crimson Fruit (S04E13, cue 994)
+
+Carries over «Técnica de cristal: Fruto Carmesí» from S04E12. The Planeta OCR search for «fruto carmesí» had no match.
+
+### `{PISTOLASAPO}` - Toad Water Pistol (S04E13, cues 1067, 1074, 1109 and 1113)
+
+Carries over «Pistola de Agua del Sapo» from S04E11 and S04E12. The Planeta OCR search for «pistola de agua del sapo» had no match.
+
+### `{BOMBASFUEGOSAPO}` - Wind Style: Toad Flame Bombs (S04E13, cue 1135)
+
+Rendered «Técnica de viento: Bombas de Fuego del Sapo». Searches for «bombas de fuego del sapo» and «bombas ígneas del sapo» had no match. The official guide vol. 2, OCR p. 203, identifies Jiraiya and Gamabunta's separate fire technique, Llamas Aceitosas del Sapo.
