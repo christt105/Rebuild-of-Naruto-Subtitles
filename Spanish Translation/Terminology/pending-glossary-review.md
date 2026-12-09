@@ -93,3 +93,12 @@ Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p.
 Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
+
+### `{DEMONDES}` - Demon Desert (S04E01)
+The Sand's site for the second Chunin Exam test. Rendered «Desierto de los Demonios», tagged on first mention at cue 111. Searches for «desierto del demonio», «desierto de los demonios», «desierto demoníaco» and «desierto infernal» in the Planeta manga and guides did not identify this anime location.
+
+### `{LETRASARENA}` - Sand Letters (S04E01)
+Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena», tagged on first mention at cue 730 and repeated at cue 903. Searches for «letras de arena», «escritura de arena» and terms combining «arena», «escribir» and «examen» in the Planeta manga and guides did not identify the technique.
+
+### `{REMCASCADA}` - Hidden Waterfall Hurricane (S04E01)
+Fuu's move during the giant scorpion encounter at cue 1258. Rendered «Remolino de la Cascada», following the glossary's «Remolino de la Hoja» for Leaf Hurricane. Searches for «huracán de la cascada», «torbellino de la cascada» and «remolino de la cascada» in the Planeta manga and guides did not identify Fuu's technique.
