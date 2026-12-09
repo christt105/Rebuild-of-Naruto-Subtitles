@@ -469,3 +469,51 @@ Rendered «Técnica de cristal: Descenso del Dragón Estallante». Searches for 
 ### `{COLUMNAJADE}` - Jade Crystal Hexagonal Column (S04E11, cue 1936)
 
 Rendered «Técnica de cristal: Columna Hexagonal de Jade». Searches for «columna hexagonal de cristal», «columna de jade», «pilar hexagonal de cristal» and «rokkaku shū» did not verify the name.
+
+### `{SENDADIVINA}` - Divine Pathway (S04E12, cue 112)
+
+Rendered «Técnica de cristal: Senda Divina». Searches for «senda divina», «sendero divino» and «camino divino» did not verify Guren's technique.
+
+### `{SHURIKENHEXCRISTAL}` - Giant Crystal Hexagonal Shuriken (S04E12, cue 115)
+
+Rendered «Shuriken Hexagonal Gigante de Cristal». Neither «shuriken hexagonal de cristal» nor «shuriken de cristal» produced a corresponding entry.
+
+### `{MUROCRISTALOCHO}` - Crystal Wall, 8th Formation (S04E12, cues 124 and 1799)
+
+Rendered «Técnica de cristal: Muro de Cristal, Octava Formación». Searches for «muro de cristal octava formación», «muro de cristal» and «muralla de cristal» found no equivalent. The «octava formación» hit describes the Eight Gates.
+
+### `{DANZASHURIKENJADE}` - Hexagonal Crystal Shuriken: Wild Dance (S04E12, cues 602 and 1792)
+
+Rendered «Shuriken Hexagonal de Cristal: Danza Salvaje». «Danza de shuriken de cristal», «danza salvaje de shuriken» and «danza de cristal» did not verify this move.
+
+### `{BARRERACUATRO}` - Four-Corner Sealing Barrier (S04E12, cue 1103)
+
+Rendered «Barrera de Sellado de las Cuatro Esquinas». Uses «Búsqueda», «Sujeción» and «Cierre» for its stages. Searches for «barrera de sellado de las cuatro esquinas», «barrera de los cuatro puntos», «barrera de las cuatro esquinas», «sellado de cuatro esquinas» and «shihō fūjin» gave no equivalent.
+
+### `{PRISIONHUMO}` - Vanishing Smoke Prison (S04E12, cues 1214 and 1268)
+
+Rendered «Prisión de Humo Evanescente». «Prisión de humo», «humo evanescente» and «humo disipador» did not identify Kigiri's move.
+
+### `{SENSORESPIRITUAL}` - Spirit Sensor (S04E12, cues 1234-1240)
+
+Rendered «sensor espiritual», retaining Lee's name for the sensing exercise. Searches for «sensor espiritual», «sensor del espíritu» and «visión del corazón» had no equivalent.
+
+### `{DRAGONASCENDENTE}` - Rising Dragon Control (S04E12, cue 1252)
+
+Rendered «Control del Dragón Ascendente» for Tenten's weapon technique. Searches for «control del dragón ascendente», «dragones ascendentes», «doble dragón», «sōshōryū» and «tensōsai» did not verify this particular call.
+
+### `{DESCARGATINTA}` - Ink Flush (S04E12, cue 1308)
+
+Rendered «Arte ninja: Descarga de Tinta». «Descarga de tinta», «corriente de tinta» and «chorro de tinta» did not produce a matching technique by Sai.
+
+### `{FRUTOCARMESI}` - Crimson Fruit (S04E12, cue 1779)
+
+Rendered «Técnica de cristal: Fruto Carmesí». Searches for «fruto carmesí», «fruta carmesí» and «fruto escarlata» did not identify Guren's protective shell.
+
+### `{VIDAMUERTE}` - Chakra Points: Life and Death (S04E12, cue 1822)
+
+Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for chakra points. «Puntos de chakra vida y muerte» and «puntos vitales de vida y muerte» found no equivalent. «Vida y muerte» yielded unrelated references.
+
+### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
+
+Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
