@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:51:40.551118+00:00",
+  "generated_at": "2026-12-09T12:51:51.929760+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -548,8 +548,8 @@
       "title_en": "A Place to Return To",
       "title_es": "Un Lugar al que Volver",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #65",
       "cue_count": 1320,
       "translated_count": 1297,
       "unresolved_tags": [
