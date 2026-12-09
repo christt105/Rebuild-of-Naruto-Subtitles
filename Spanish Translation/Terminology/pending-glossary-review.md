@@ -303,3 +303,6 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{MANTOKYUBI}` - Nine-Tails' Cloak (S04E06)
+The chakra enveloping Naruto starting at cue 913. Rendered «Manto del Kyubi», following the glossary's spelling. Searches for «manto del Kyubi», «manto del zorro», «manto de las nueve colas» and related terms found no Planeta name for this form.
