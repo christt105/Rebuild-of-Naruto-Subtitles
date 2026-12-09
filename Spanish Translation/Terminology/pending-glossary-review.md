@@ -487,3 +487,7 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
+
+Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.

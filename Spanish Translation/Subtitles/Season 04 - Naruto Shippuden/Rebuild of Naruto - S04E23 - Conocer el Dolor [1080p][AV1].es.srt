@@ -65,7 +65,7 @@ No he tocado ningún punto vital.
 
 16
 00:02:54,236 --> 00:02:56,905
-Eres un jinchúriki muy valioso.
+Eres un Jinchūriki muy valioso.
 
 17
 00:03:11,816 --> 00:03:13,693
@@ -723,7 +723,7 @@ Mierda... ¡¿Qué ha sido eso?!
 
 171
 00:16:04,254 --> 00:16:07,633
-<i>¡Son Hanzo y los ninjas de la Hoja!</i>
+<i>¡Son Hanzó y los ninjas de la Hoja!</i>
 
 172
 00:16:08,318 --> 00:16:09,260
@@ -807,7 +807,7 @@ Y para eso no bastan las palabras...
 191
 00:17:13,323 --> 00:17:16,869
 De los ninjas de la Hoja
-que luchaban con Hanzo.
+que luchaban con Hanzó.
 
 192
 00:17:17,745 --> 00:17:20,205
@@ -819,7 +819,7 @@ No he visto sus cadáveres.
 
 194
 00:17:23,321 --> 00:17:26,199
-¡Han luchado con Hanzo y siguen vivos!
+¡Han luchado con Hanzó y siguen vivos!
 
 195
 00:17:26,837 --> 00:17:29,089
@@ -831,7 +831,7 @@ Pero...
 
 197
 00:17:39,604 --> 00:17:41,856
-¡Odio a Hanzo!
+¡Odio a Hanzó!
 
 198
 00:17:42,227 --> 00:17:45,606
@@ -1512,7 +1512,7 @@ No quería usar esto, pero...
 
 353
 00:29:29,215 --> 00:29:31,509
-¡¿Sois de la banda de Hanzo?!
+¡¿Sois de la banda de Hanzó?!
 
 354
 00:29:31,978 --> 00:29:35,148
@@ -1525,79 +1525,72 @@ Pero algún día...
 
 356
 00:29:37,606 --> 00:29:41,425
-we want to bring peace to
-the world just like Hanzo.
+queremos traer la paz al mundo,
+como Hanzó.
 
 357
 00:29:42,489 --> 00:29:45,158
-In other words,
-you're just his copycats.
+O sea, que solo lo imitáis.
 
 358
 00:29:45,452 --> 00:29:46,662
-We're not copycats!
+¡No lo imitamos!
 
 359
 00:29:47,202 --> 00:29:49,537
-We will keep peace
-in this village!
+¡Mantendremos la paz en esta villa!
 
 360
 00:29:50,067 --> 00:29:52,236
-Not through violence,
-but through negotiations!
+¡Negociando, sin recurrir a la violencia!
 
 361
 00:29:52,712 --> 00:29:53,922
-Are you crazy?
+¿Estás loco?
 
 362
 00:29:54,387 --> 00:29:56,722
-This village lies between
-two great nations!
+¡Esta villa está entre dos grandes naciones!
 
 363
 00:29:57,427 --> 00:30:01,414
-As long as they're at war with
-each other, the fighting won't end!
+¡Mientras sigan en guerra,
+los combates no acabarán!
 
 364
 00:30:01,966 --> 00:30:04,928
-The strong will take everything
-from the weak!
+¡Los fuertes les quitarán todo
+a los débiles!
 
 365
 00:30:04,969 --> 00:30:06,596
-That's how the world is!
+¡Así funciona el mundo!
 
 366
 00:30:07,597 --> 00:30:10,767
-We're fighting to change
-that way of thinking!
+¡Luchamos para cambiar
+esa forma de pensar!
 
 367
 00:30:11,309 --> 00:30:14,854
-Each one of you must
-secretly wish for peace!
+¡En el fondo, seguro que todos
+deseáis la paz!
 
 368
 00:30:16,958 --> 00:30:20,001
-Listen. One piece of straw is weak...
+Mirad. Un tallo de paja es débil...
 
 369
 00:30:20,026 --> 00:30:23,071
-But when you put three together,
-it becomes much...
+Pero si juntas tres, se vuelve mucho más...
 
 370
 00:30:24,271 --> 00:30:26,741
-Damn it!
-I'm just trying to say,
+¡Mierda! Lo que quiero decir...
 
 371
 00:30:26,741 --> 00:30:28,910
-the more you have,
-the stronger it is!
+¡es que cuantos más haya, más fuerza!
 
 372
 00:30:29,675 --> 00:30:30,676
@@ -1605,77 +1598,76 @@ Yahiko...
 
 373
 00:30:30,960 --> 00:30:32,377
-You're so bad at
-making speeches...
+Qué mal se te dan los discursos...
 
 374
 00:30:33,516 --> 00:30:34,684
-Whatever!
+¡Da igual!
 
 375
 00:30:34,937 --> 00:30:36,939
-Look, we're not going to kill you.
+Mirad, no vamos a mataros.
 
 376
 00:30:37,825 --> 00:30:39,035
-Just get out of here!
+¡Largaos de aquí!
 
 377
 00:30:40,296 --> 00:30:42,924
-I won't guarantee that
-we won't attack again!
+¡No te prometo que no volvamos a atacar!
 
 378
 00:30:44,193 --> 00:30:48,031
-Fine. We'll do these dozens
-of times until you give up...
+Bien. Lo repetiremos decenas de veces
+hasta que os rindáis...
 
 379
 00:30:48,556 --> 00:30:49,682
-A hundred times, even.
+O cien, si hace falta.
 
 380
 00:30:50,186 --> 00:30:54,566
-But just remember,
-it'll be more painful the next time!
+Pero acordaos,
+¡la próxima vez dolerá más!
 
 381
 00:30:55,536 --> 00:30:56,746
-Retreat!
+¡Retirada!
 
 382
 00:30:59,290 --> 00:31:02,079
-Earlier, when you tried to attack me,
-you protected the kid.
+Antes, cuando ibas a atacarme,
+protegiste al crío.
 
 383
 00:31:02,637 --> 00:31:03,638
-Thank you.
+Gracias.
 
 384
 00:31:04,504 --> 00:31:06,297
-We're war orphans too.
+Nosotros también somos
+huérfanos de guerra.
 
 385
 00:31:13,732 --> 00:31:15,859
-You're such funny kids...
+Sois unos críos curiosos...
 
 386
 00:31:16,414 --> 00:31:20,501
-You appear out of nowhere
-and ask to protect this village.
+Salís de la nada y queréis
+proteger esta villa.
 
 387
 00:31:21,754 --> 00:31:23,464
-It's to change this land.
+Queremos cambiar este país.
 
 388
 00:31:24,510 --> 00:31:27,555
-War will never leave this land.
+La guerra no abandonará nunca este país.
 
 389
 00:31:28,177 --> 00:31:30,096
-Nothing will change.
+Nada va a cambiar.
 
 390
 00:31:30,865 --> 00:31:31,792
@@ -1683,71 +1675,70 @@ Yahiko...
 
 391
 00:31:34,017 --> 00:31:36,561
-Seems like things are changing,
-little by little.
+Parece que las cosas cambian
+poco a poco.
 
 392
 00:31:41,649 --> 00:31:43,568
-We're ninja who left the village
+Somos ninjas que nos fuimos de la Villa
 
 393
 00:31:43,593 --> 00:31:47,764
-because we didn't think
-much of Hanzo's ways.
+porque no nos gustaban
+los métodos de Hanzó.
 
 394
 00:31:48,506 --> 00:31:52,468
-But we were getting sick
-of this lifestyle too.
+Pero también nos estábamos
+hartando de vivir así.
 
 395
 00:31:53,244 --> 00:31:55,121
-I looked into your eyes
+Te miré a los ojos
 
 396
 00:31:55,163 --> 00:31:58,625
-and began to feel like
-starting over again...
+y empecé a sentir ganas
+de empezar de nuevo...
 
 397
 00:31:59,584 --> 00:32:02,629
-But I don't feel like
-going back to Hanzo.
+Pero no quiero volver con Hanzó.
 
 398
 00:32:03,296 --> 00:32:05,924
-So take us in as your lackeys!
+¡Así que tómanos como subordinados!
 
 399
 00:32:05,965 --> 00:32:06,966
-No!
+¡No!
 
 400
 00:32:06,991 --> 00:32:08,742
-What?! But earlier, you...!
+¡¿Qué?! ¡Pero si antes...!
 
 401
 00:32:08,928 --> 00:32:11,723
-Not as lackeys, but as comrades.
+¡Seréis nuestros compañeros!
 
 402
 00:32:14,807 --> 00:32:17,936
-I'm Yahiko.
-This is Nagato and Konan.
+Soy Yahiko.
+Estos son Nagato y Konan.
 
 403
 00:32:19,479 --> 00:32:21,522
-I'm Kyusuke the Swift.
+Soy Kyusuke el Veloz. {KYUSUKEVELOZ}
 
 404
 00:32:21,856 --> 00:32:25,693
-If you need to gather intel,
-you can leave it to these fast legs.
+Si os hace falta información,
+podéis contar con estas piernas.
 
 405
 00:32:26,235 --> 00:32:30,657
-Then go and find me other villages
-that are suffering like this one.
+Pues buscad otras villas
+que lo estén pasando igual de mal.
 
 406
 00:32:33,618 --> 00:32:34,619
@@ -1755,38 +1746,38 @@ Yahiko...
 
 407
 00:32:34,842 --> 00:32:35,843
-What?
+¿Qué?
 
 408
 00:32:36,165 --> 00:32:38,292
-You should name our group.
+Deberías ponerle nombre al grupo.
 
 409
 00:32:39,976 --> 00:32:43,104
-There are more of us now.
-It's going to be necessary soon.
+Cada vez somos más.
+Pronto nos hará falta.
 
 410
 00:32:45,578 --> 00:32:46,912
-A name...
+Un nombre...
 
 411
 00:32:52,056 --> 00:32:54,017
-How about... the Akatsuki.
+¿Qué tal... Akatsuki?
 
 412
 00:32:54,798 --> 00:32:58,051
-This nation weeps from
-the sufferings of war.
+Este país llora
+por el sufrimiento de la guerra.
 
 413
 00:32:59,268 --> 00:33:02,146
-So we will change this nation...
+Así que cambiaremos este país...
 
 414
 00:33:02,171 --> 00:33:05,341
-no, this world,
-and welcome a new dawn!
+¡No! ¡Cambiaremos el mundo
+y le daremos un nuevo amanecer!
 
 415
 00:33:06,150 --> 00:33:07,151
@@ -1794,254 +1785,251 @@ Akatsuki...
 
 416
 00:33:07,964 --> 00:33:09,090
-That's a great name.
+Es un nombre genial.
 
 417
 00:33:09,804 --> 00:33:12,306
-Akatsuki! It's decided!
+¡Akatsuki! ¡Decidido!
 
 418
 00:33:12,852 --> 00:33:13,853
-– Yeah!
-– Yeah!
+- ¡Sí!
+- ¡Sí!
 
 419
 00:34:16,237 --> 00:34:18,447
-Are you the Akatsuki?
+¿Sois Akatsuki?
 
 420
 00:34:22,226 --> 00:34:23,227
-Who's that?
+¿Quién es?
 
 421
 00:34:23,412 --> 00:34:26,582
-The chief of the Hidden Rain,
-Hanzo of the Salamander...
+El líder de la Villa de la Lluvia,
+Hanzó de la Salamandra...
 
 422
 00:34:27,129 --> 00:34:28,673
-Who's the leader?
+¿Quién está al mando?
 
 423
 00:34:30,332 --> 00:34:33,252
-It's Yahiko!
-Yahiko of the Akatsuki!
+¡Yahiko! ¡Yahiko de Akatsuki!
 
 424
 00:34:38,844 --> 00:34:40,471
-I shall remember you.
+Me acordaré de ti.
 
 425
 00:34:44,415 --> 00:34:45,416
-Yahiko?
+¿Yahiko?
 
 426
 00:34:46,058 --> 00:34:47,142
-What does that mean?
+¿Qué significa eso?
 
 427
 00:34:48,136 --> 00:34:51,098
-Hanzo just acknowledged us.
+Hanzó acaba de reconocernos.
 
 428
 00:34:54,975 --> 00:34:59,021
-Our organization is getting larger.
-We need to move our hideout.
+La organización crece.
+Tenemos que cambiar de escondite.
 
 429
 00:34:59,428 --> 00:35:01,305
-It's our last day here.
+Es nuestro último día aquí.
 
 430
 00:35:01,781 --> 00:35:02,782
-Yes.
+Sí.
 
 431
 00:35:03,434 --> 00:35:05,228
-This place changed us.
+Este sitio nos cambió.
 
 432
 00:35:05,925 --> 00:35:06,926
-We became strong.
+Nos hicimos fuertes.
 
 433
 00:35:08,102 --> 00:35:10,062
-Everything began right here.
+Todo empezó aquí mismo.
 
 434
 00:35:11,192 --> 00:35:14,403
-We are leaving this place in order
-to make our dreams come true!
+¡Nos vamos de aquí
+para hacer realidad nuestros sueños!
 
 435
 00:35:15,048 --> 00:35:16,049
-And...
+Y...
 
 436
 00:35:31,254 --> 00:35:32,296
-Where did they go?
+¿Adónde han ido?
 
 437
 00:35:33,621 --> 00:35:36,124
-To think the secret room would come
-in handy at the very last moment.
+Quién iba a decir que la sala secreta
+nos serviría en el último momento.
 
 438
 00:35:36,774 --> 00:35:38,692
-What a way to set out...
+Vaya manera de salir...
 
 439
 00:35:39,091 --> 00:35:40,926
-But I guess,
-it's appropriate for this country.
+Aunque, para este país,
+supongo que pega.
 
 440
 00:35:41,791 --> 00:35:44,001
-Let's go, Nagato! Konan!
+¡Vamos, Nagato! ¡Konan!
 
 441
 00:35:57,196 --> 00:36:00,825
-It's like...
-the Akatsuki suddenly grew.
+Es como si... Akatsuki hubiese crecido
+de golpe.
 
 442
 00:36:01,909 --> 00:36:04,162
-They all bought into your dream.
+Todos creen en tu sueño.
 
 443
 00:36:05,163 --> 00:36:08,249
-Actually, they're all tired of war.
+En realidad, están hartos de la guerra.
 
 444
 00:36:09,250 --> 00:36:12,378
-If everyone unites,
-I know we can have peace.
+Si todos nos unimos,
+sé que podremos vivir en paz.
 
 445
 00:36:14,322 --> 00:36:15,699
-Say, where's Konan?
+Oye, ¿dónde está Konan?
 
 446
 00:36:16,299 --> 00:36:18,134
-She went out a while ago.
+Salió hace un rato.
 
 447
 00:36:18,720 --> 00:36:19,635
-Why?
+¿Por qué?
 
 448
 00:36:19,760 --> 00:36:20,761
-I dunno...
+Ni idea...
 
 449
 00:36:24,079 --> 00:36:25,080
-This is...
+Esto es...
 
 450
 00:36:25,683 --> 00:36:26,684
-Konan's...
+Es para Konan...
 
 451
 00:36:29,582 --> 00:36:31,333
-"Dear Konan..."
+«Querida Konan...
 
 452
 00:36:32,448 --> 00:36:34,993
-"From the first moment I saw you..."
+Desde el primer momento en que te vi...».
 
 453
 00:36:35,368 --> 00:36:36,369
-Is this...?!
+¿Esto es...?
 
 454
 00:36:36,569 --> 00:36:37,612
-It's a love letter.
+Una carta de amor.
 
 455
 00:36:38,665 --> 00:36:41,418
-"I've wanted to ask you
-how you feel about me."
+«He querido preguntarte
+qué sientes por mí».
 
 456
 00:36:41,574 --> 00:36:46,037
-"I'll be waiting anxiously
-on the back terrace... Kyusuke."
+«Te esperaré impaciente
+en la terraza de atrás. Kyusuke».
 
 457
 00:36:47,038 --> 00:36:49,624
-Don't tell me...
-Konan's gone over there?!
+No me digas...
+¡¿Konan ha ido allí?!
 
 458
 00:36:49,690 --> 00:36:50,691
-I dunno...
+Ni idea...
 
 459
 00:36:57,673 --> 00:37:00,359
-Yahiko, didn't you have
-something to do?
+Yahiko, ¿no tenías algo que hacer?
 
 460
 00:37:00,384 --> 00:37:01,511
-Huh?!
+¡¿Eh?!
 
 461
 00:37:01,536 --> 00:37:04,456
-Oh yeah, yeah! I forgot.
-I need to go to the john!
+¡Ah, sí! Se me había olvidado.
+¡Tengo que ir al baño!
 
 462
 00:37:05,072 --> 00:37:06,824
-I'm going to wet myself!
+¡Me voy a mear encima!
 
 463
 00:37:15,239 --> 00:37:16,240
-That guy!
+¡Será posible!
 
 464
 00:37:17,109 --> 00:37:19,862
-Running's not the only thing
-he's fast at!
+¡No solo es rápido corriendo!
 
 465
 00:37:20,444 --> 00:37:22,488
-More friends also mean...
+Tener más amigos también significa...
 
 466
 00:37:22,817 --> 00:37:24,949
-more competition in love!
+¡más competencia en el amor!
 
 467
 00:37:25,576 --> 00:37:26,744
-No kidding...
+Ya te digo...
 
 468
 00:37:27,662 --> 00:37:28,663
-Hey, Nagato!
+¡Eh, Nagato!
 
 469
 00:37:29,577 --> 00:37:31,371
-Do you like Konan, Yahiko?
+¿Te gusta Konan, Yahiko?
 
 470
 00:37:33,084 --> 00:37:35,336
-Stupid! It's nothing like that!
+¡Idiota! ¡No es eso!
 
 471
 00:37:36,517 --> 00:37:38,727
-I think Konan likes you.
+Creo que tú le gustas a Konan.
 
 472
 00:37:39,340 --> 00:37:40,341
-Huh?!
+¡¿Eh?!
 
 473
 00:37:43,386 --> 00:37:44,595
-Oh, she's coming back.
+Anda, ya vuelve.
 
 474
 00:37:45,879 --> 00:37:47,213
-I know you're there...
+Sé que estáis ahí...
 
 475
 00:37:47,906 --> 00:37:50,075
@@ -2053,21 +2041,21 @@ Konan...
 
 477
 00:37:52,378 --> 00:37:53,546
-What did you tell him?
+¿Qué le has dicho?
 
 478
 00:37:54,730 --> 00:37:57,127
-I told him that I don't have time
-for a relationship
+Le he dicho que no tengo tiempo
+para una relación
 
 479
 00:37:57,152 --> 00:37:59,571
-until we make
-the Akatsuki's dream come true.
+hasta que hagamos realidad
+el sueño de Akatsuki.
 
 480
 00:38:00,403 --> 00:38:01,404
-Isn't that right?
+¿No es así?
 
 481
 00:38:02,609 --> 00:38:03,610
@@ -2075,98 +2063,95 @@ Konan...
 
 482
 00:38:04,498 --> 00:38:05,499
-Yahiko!
+¡Yahiko!
 
 483
 00:38:06,075 --> 00:38:07,994
-Can you help me out with
-some training?
+¿Me ayudas a entrenar un poco?
 
 484
 00:38:10,892 --> 00:38:14,229
-That jutsu... doesn't work...
-in the rain!
+¡Esa técnica... no funciona...
+con la lluvia!
 
 485
 00:38:24,802 --> 00:38:26,137
-Oiled paper...
+Papel aceitado...
 
 486
 00:38:26,732 --> 00:38:27,733
-Great idea.
+Buena idea.
 
 487
 00:38:28,472 --> 00:38:29,807
-I experimented.
+He estado haciendo pruebas.
 
 488
 00:38:30,725 --> 00:38:32,810
-If you hesitate,
-I'll leave you behind!
+¡Como dudes, te dejo atrás!
 
 489
 00:38:33,769 --> 00:38:35,271
-Like I'd let you!
+¡Si crees que voy a dejarte!
 
 490
 00:38:45,323 --> 00:38:48,159
-Brother, we have a lot of requests.
+Jefe, tenemos un montón de peticiones.
 
 491
 00:38:48,409 --> 00:38:50,161
-I don't know if I can fulfill them all.
+No sé si puedo atenderlas todas.
 
 492
 00:38:50,328 --> 00:38:51,329
-We'll do them all.
+Las atenderemos todas.
 
 493
 00:38:51,620 --> 00:38:54,123
-If there are people in need,
-we'll save all of them.
+Si hay gente que nos necesita,
+la salvaremos a toda.
 
 494
 00:38:54,911 --> 00:38:57,080
-That's the purpose of the Akatsuki.
+Para eso existe Akatsuki.
 
 495
 00:38:57,752 --> 00:39:01,590
-At this rate, we might become
-an organization as big as Hanzo's.
+A este paso, podríamos convertirnos
+en una organización como la de Hanzó.
 
 496
 00:39:01,663 --> 00:39:04,958
-Hanzo is setting an example
-for us shinobi
+Hanzó nos da ejemplo a los shinobi
 
 497
 00:39:05,176 --> 00:39:08,471
-by fighting to bring peace to this world.
+luchando por llevar la paz a este mundo.
 
 498
 00:39:09,096 --> 00:39:13,184
-We will prove that the Akatsuki
-can surpass him one day!
+¡Demostraremos que Akatsuki
+puede superarlo algún día!
 
 499
 00:39:29,158 --> 00:39:30,910
-Konan, where's Yahiko?
+Konan, ¿dónde está Yahiko?
 
 500
 00:39:32,453 --> 00:39:33,788
-He went to look for food.
+Ha ido a buscar comida.
 
 501
 00:39:34,080 --> 00:39:35,081
-Oh...
+Ah...
 
 502
 00:39:37,289 --> 00:39:38,290
-What's the matter?
+¿Qué pasa?
 
 503
 00:39:40,336 --> 00:39:42,963
-I'm scared... of my power.
+Me da miedo... mi poder.
 
 504
 00:39:44,882 --> 00:39:45,883
@@ -2174,36 +2159,36 @@ Nagato...
 
 505
 00:39:47,510 --> 00:39:49,637
-Before, I had Jiraiya-sensei.
+Antes tenía a Jiraiya-sensei.
 
 506
 00:39:50,676 --> 00:39:55,889
-I'm positive he taught me ninjutsu
-so that I could control this power.
+Seguro que me enseñó ninjutsu
+para que controlara este poder.
 
 507
 00:39:57,436 --> 00:40:00,439
-But Jiraiya-sensei is no longer here...
+Pero Jiraiya-sensei ya no está...
 
 508
 00:40:01,273 --> 00:40:04,068
-Yes, Jiraiya-sensei is gone...
+Sí, Jiraiya-sensei se ha ido...
 
 509
 00:40:05,022 --> 00:40:05,802
-But...
+Pero...
 
 510
 00:40:06,961 --> 00:40:08,629
-You have us.
+Nos tienes a nosotros.
 
 511
 00:40:09,284 --> 00:40:11,737
-We'll control your power.
+Te ayudaremos a controlar tu poder.
 
 512
 00:40:12,245 --> 00:40:13,622
-For as long as it takes...
+El tiempo que haga falta...
 
 513
 00:40:14,294 --> 00:40:15,295
@@ -2211,51 +2196,50 @@ Konan...
 
 514
 00:40:33,217 --> 00:40:34,927
-Be careful, Yahiko.
+Ten cuidado, Yahiko.
 
 515
 00:40:35,879 --> 00:40:37,422
-You don't need to see me off!
+¡No hace falta que me acompañes!
 
 516
 00:40:38,226 --> 00:40:40,270
-See to Nagato's wound, will you?
+Ocúpate de la herida de Nagato, ¿vale?
 
 517
 00:40:41,796 --> 00:40:45,300
-From now on,
-save your worrying for him.
+A partir de ahora,
+preocúpate por él.
 
 518
 00:40:46,235 --> 00:40:48,237
-Nagato is the keystone of the Akatsuki!
+¡Nagato es la pieza clave de Akatsuki!
 
 519
 00:40:48,920 --> 00:40:52,382
-He's the one who will change
-this nation... this world.
+Es quien cambiará este país...
+y este mundo.
 
 520
 00:40:52,793 --> 00:40:54,836
-The same can be said of you...
+Lo mismo se puede decir de ti...
 
 521
 00:40:55,427 --> 00:40:58,555
-Everyone respects and admires you.
+Todos te respetan y te admiran.
 
 522
 00:40:58,910 --> 00:41:01,454
-Nagato is no different.
+Nagato también.
 
 523
 00:41:02,558 --> 00:41:06,729
-Nagato is going to be
-the bridge to peace.
+Nagato será el puente hacia la paz.
 
 524
 00:41:09,300 --> 00:41:13,512
-My role is to be the pillar
-that supports that bridge.
+A mí me toca ser el pilar
+que sostiene ese puente.
 
 525
 00:41:15,306 --> 00:41:16,390
@@ -2263,45 +2247,45 @@ Yahiko...
 
 526
 00:41:19,383 --> 00:41:22,511
-This nation continues to weep.
+Este país sigue llorando.
 
 527
 00:41:23,275 --> 00:41:25,110
-It continues to endure pain.
+Sigue sufriendo.
 
 528
 00:41:26,245 --> 00:41:29,748
-I used to hate this land that
-cries all the time.
+Antes odiaba este país
+que llora a todas horas.
 
 529
 00:41:30,665 --> 00:41:32,376
-But now, I want to save it.
+Pero ahora quiero salvarlo.
 
 530
 00:41:33,988 --> 00:41:35,698
-It's what I want with all my heart.
+Lo deseo de todo corazón.
 
 531
 00:41:38,724 --> 00:41:41,935
-It reminds me of the crybaby
-that I used to be and I can't ignore it.
+Me recuerda al llorica que era yo.
+No puedo mirar para otro lado.
 
 532
 00:41:43,808 --> 00:41:44,809
-Yahiko!
+¡Yahiko!
 
 533
 00:41:48,214 --> 00:41:49,381
-Be careful.
+Ten cuidado.
 
 534
 00:41:50,527 --> 00:41:52,321
-He is the bridge to peace...
+Él es el puente hacia la paz...
 
 535
 00:41:53,802 --> 00:41:55,763
-His will itself is the bridge.
+El puente es su voluntad.
 
 536
 00:41:57,723 --> 00:41:58,724
@@ -2309,48 +2293,45 @@ Nagato...
 
 537
 00:41:59,610 --> 00:42:01,571
-We believe in Yahiko!
+¡Creemos en Yahiko!
 
 538
 00:42:02,478 --> 00:42:03,521
-Let's go, everyone!
+¡En marcha, todos!
 
 539
 00:42:03,896 --> 00:42:04,939
-Right!
+¡De acuerdo!
 
 540
 00:42:18,452 --> 00:42:20,788
-Everyone is growing weary
-of fighting.
+Todos se están cansando de luchar.
 
 541
 00:42:21,455 --> 00:42:22,456
-Yes...
+Sí...
 
 542
 00:42:23,315 --> 00:42:24,900
-Even if we win,
+Incluso si ganamos,
 
 543
 00:42:25,042 --> 00:42:27,419
-the Akatsuki doesn't receive
-any rewards...
+Akatsuki no recibe recompensa...
 
 544
 00:42:28,205 --> 00:42:29,998
-The only things we have
-are our ideals.
+Lo único que tenemos son nuestros ideales.
 
 545
 00:42:32,172 --> 00:42:36,009
-In time, pent-up weariness
-will erase that ideal.
+Con el tiempo, el cansancio acumulado
+acabará con esos ideales.
 
 546
 00:42:36,971 --> 00:42:41,517
-Are you saying that everyone will
-soon forget what they're fighting for?
+¿Dices que pronto todos olvidarán
+por qué luchan?
 
 547
 00:42:43,281 --> 00:42:44,324
@@ -2358,16 +2339,15 @@ Nagato...
 
 548
 00:42:45,145 --> 00:42:47,523
-Will you become the leader
-of the Akatsuki?
+¿Te pondrás al frente de Akatsuki?
 
 549
 00:42:48,266 --> 00:42:49,267
-Huh?
+¿Eh?
 
 550
 00:42:49,316 --> 00:42:52,319
-I'm not... cut out to be a leader.
+No sirvo... para ser líder.
 
 551
 00:42:54,363 --> 00:42:55,364
@@ -2375,52 +2355,50 @@ Yahiko...
 
 552
 00:42:56,697 --> 00:42:57,990
-But you're different.
+Pero tú eres distinto.
 
 553
 00:42:59,577 --> 00:43:01,287
-You have the mark of a hero...
+Tienes la marca de un héroe...
 
 554
 00:43:02,329 --> 00:43:04,790
-A special symbol known
-as the Rinnegan...
+Un símbolo especial
+que se llama Rinnegan...
 
 555
 00:43:05,695 --> 00:43:07,822
-that will become
-everyone's new ideal.
+que será el nuevo ideal de todos.
 
 556
 00:43:08,627 --> 00:43:09,628
-Yahiko!
+¡Yahiko!
 
 557
 00:43:10,588 --> 00:43:12,548
-Are you going to take advantage
-of my Rinnegan?
+¿Vas a aprovecharte de mi Rinnegan?
 
 558
 00:43:15,598 --> 00:43:17,016
-I'm scared of myself.
+Me doy miedo a mí mismo.
 
 559
 00:43:18,178 --> 00:43:20,347
-I've suffered so long because
-of these eyes.
+Llevo tanto tiempo sufriendo
+por culpa de estos ojos...
 
 560
 00:43:21,557 --> 00:43:22,641
-I know...
+Lo sé...
 
 561
 00:43:23,017 --> 00:43:26,478
-But you have someone who can
-keep that power in check for you.
+Pero hay alguien que puede ayudarte
+a contener ese poder.
 
 562
 00:43:27,849 --> 00:43:30,018
-Konan will always be at your side.
+Konan siempre estará a tu lado.
 
 563
 00:43:31,483 --> 00:43:32,484
@@ -2428,133 +2406,127 @@ Yahiko...
 
 564
 00:43:36,030 --> 00:43:37,698
-Hey, Brother! Big news!
+¡Eh, jefe! ¡Tenemos noticias importantes!
 
 565
 00:43:37,858 --> 00:43:38,817
-What's going on?
+¿Qué pasa?
 
 566
 00:43:38,991 --> 00:43:40,534
-A messenger from Hanzo is here.
+Ha venido un mensajero de Hanzó.
 
 567
 00:43:49,501 --> 00:43:53,047
-Are you Yahiko,
-the leader of the Akatsuki?
+¿Eres Yahiko, el líder de Akatsuki?
 
 568
 00:43:53,380 --> 00:43:54,590
-Yes, I am.
+Sí, soy yo.
 
 569
 00:43:55,382 --> 00:44:00,137
-I am Kanzo, a trusted subordinate
-of Hanzo the Salamander.
+Soy Kanzo, hombre de confianza
+de Hanzó de la Salamandra.
 
 570
 00:44:00,908 --> 00:44:04,286
-I've heard many rumors
-about you Akatsuki...
+Me han llegado muchos rumores
+sobre Akatsuki...
 
 571
 00:44:04,761 --> 00:44:08,140
-How you seek peace without
-relying on military weapons.
+Dicen que buscáis la paz
+sin recurrir a las armas.
 
 572
 00:44:08,899 --> 00:44:11,151
-That is the Akatsuki's founding principle.
+Ese es el principio fundador de Akatsuki.
 
 573
 00:44:12,115 --> 00:44:15,535
-Hanzo asked me to deliver
-a confidential letter to you.
+Hanzó me ha encargado entregaros
+una carta confidencial.
 
 574
 00:44:15,736 --> 00:44:16,779
-Please...
+Toma...
 
 575
 00:44:32,967 --> 00:44:34,343
-Is he serious?
+¿Habla en serio?
 
 576
 00:44:35,214 --> 00:44:38,092
-He would like to
-meet you personally.
+Le gustaría conocerte en persona.
 
 577
 00:44:39,176 --> 00:44:42,221
-Hanzo has given the Akatsuki
-his seal of approval.
+Hanzó ha dado su visto bueno a Akatsuki.
 
 578
 00:44:48,663 --> 00:44:50,164
-<i>In time...</i>
+<i>Con el tiempo...</i>
 
 579
 00:44:50,321 --> 00:44:53,032
-<i>Hanzo will leave you to lead
-the peace negotiations</i>
+<i>Hanzó os dejará dirigir
+las negociaciones de paz</i>
 
 580
 00:44:53,057 --> 00:44:56,226
-<i>between the three nations
-that surround the Hidden Rain.</i>
+<i>entre las tres naciones
+que rodean la Villa de la Lluvia.</i>
 
 581
 00:44:56,738 --> 00:44:58,740
-<i>Handle the negotiations
-between the three nations...?</i>
+<i>¿Dirigir las negociaciones
+entre las tres naciones...?</i>
 
 582
 00:44:59,145 --> 00:45:00,689
-<i>That's amazing, Brother!</i>
+<i>¡Es increíble, jefe!</i>
 
 583
 00:45:01,962 --> 00:45:04,881
-Please relay to Lord Hanzo
-that I accept.
+Dile a Hanzó que acepto, por favor.
 
 584
 00:45:12,501 --> 00:45:16,130
-That means we can help people
-out in the open!
+¡Eso significa que podremos
+ayudar a la gente a plena luz!
 
 585
 00:45:17,836 --> 00:45:20,797
-So many gave their lives
-for us to get to this point.
+Muchos dieron la vida
+para que llegáramos hasta aquí.
 
 586
 00:45:21,698 --> 00:45:24,368
-Finally, we'll be able to
-face them with pride.
+Por fin podremos mirarlos
+a la cara con orgullo.
 
 587
 00:45:26,351 --> 00:45:32,106
-Yahiko, your determination to free others
-from pain reached Hanzo.
+Yahiko, tu empeño por librar de dolor
+a los demás ha llegado a Hanzó.
 
 588
 00:45:33,230 --> 00:45:34,314
-Look...
+Mira...
 
 589
 00:45:38,393 --> 00:45:40,854
-The Akatsuki's ideals
-have been restored.
+Akatsuki ha recuperado sus ideales.
 
 590
 00:45:41,144 --> 00:45:43,396
-There was never a need
-for a symbol.
+Nunca hizo falta ningún símbolo.
 
 591
 00:45:46,452 --> 00:45:49,788
-We'll all follow your dream,
-no matter where that leads us.
+Todos seguiremos tu sueño,
+adondequiera que nos lleve.
 
 592
 00:45:50,456 --> 00:45:51,457
@@ -2562,70 +2534,68 @@ Nagato...
 
 593
 00:45:54,860 --> 00:45:56,737
-We weren't wrong!
+¡Teníamos razón!
 
 594
 00:46:04,506 --> 00:46:08,051
-Nagato and I will go to
-the meeting tomorrow with Lord Hanzo.
+Mañana iremos Nagato y yo
+a la reunión con Hanzó.
 
 595
 00:46:08,140 --> 00:46:11,059
-Are you sure, Brother?
-We'll all go with you...
+¿Seguro, jefe?
+Podemos ir todos contigo...
 
 596
 00:46:11,143 --> 00:46:12,561
-No, that's not necessary.
+No, no hace falta.
 
 597
 00:46:12,782 --> 00:46:16,786
-Lord Hanzo will be shocked if
-too many of us show up.
+Hanzó se alarmará
+si nos presentamos tantos.
 
 598
 00:46:17,683 --> 00:46:18,928
-I know, but...
+Lo sé, pero...
 
 599
 00:46:20,018 --> 00:46:21,269
-By the way, where's Konan?
+Por cierto, ¿dónde está Konan?
 
 600
 00:46:21,882 --> 00:46:24,176
-She went to patrol
-the Seventh Ward.
+Ha salido a patrullar el séptimo distrito.
 
 601
 00:46:24,879 --> 00:46:26,548
-She won't be back until
-tomorrow morning.
+No volverá hasta mañana por la mañana.
 
 602
 00:46:27,367 --> 00:46:29,870
-I see... On such a special day too.
+Ya veo... Justo en un día tan especial.
 
 603
 00:46:30,590 --> 00:46:33,968
-Anyway... Today, the Akatsuki took
-a giant step forward!
+En fin... ¡Hoy Akatsuki
+ha dado un paso de gigante!
 
 604
 00:46:34,502 --> 00:46:37,588
-Everyone! Set aside your duties
-for today and celebrate!
+¡Todos! ¡Dejad el trabajo por hoy
+y celebradlo!
 
 605
 00:46:58,009 --> 00:46:59,010
-<i>Who could have...?</i>
+<i>¿Quién puede haber...?</i>
 
 606
 00:47:04,738 --> 00:47:05,739
-<i>This is...!</i>
+<i>¡Esto es...!</i>
 
 607
 00:47:28,131 --> 00:47:29,591
-We finally made it up to this point.
+Por fin hemos llegado hasta aquí.
 
 608
 00:47:30,556 --> 00:47:31,557
@@ -2633,88 +2603,85 @@ Nagato.
 
 609
 00:47:33,018 --> 00:47:34,019
-You're—!
+¡Tú...!
 
 610
 00:47:34,685 --> 00:47:37,145
-Reality is moving ahead quickly.
+Los acontecimientos se precipitan.
 
 611
 00:47:38,086 --> 00:47:41,924
-Cut your ties with Yahiko immediately
-and join me.
+Rompe con Yahiko ya y únete a mí.
 
 612
 00:47:42,958 --> 00:47:44,877
-Otherwise, you will all...
+Si no, todos vosotros...
 
 613
 00:47:45,053 --> 00:47:46,263
-We will what?
+¿Qué nos pasará?
 
 614
 00:47:47,512 --> 00:47:50,515
-What Yahiko speaks of
-are just ideals.
+Yahiko solo habla de ideales.
 
 615
 00:47:50,979 --> 00:47:52,822
-He tries to understand others' pain...
+Intenta entender el dolor ajeno...
 
 616
 00:47:52,847 --> 00:47:55,767
-but they do not even attempt
-to know our pain.
+pero los demás ni siquiera intentan
+conocer nuestro dolor.
 
 617
 00:47:57,047 --> 00:48:01,301
-Furthermore, this world has
-no desire for that either.
+Este mundo tampoco
+tiene el menor interés.
 
 618
 00:48:01,329 --> 00:48:02,872
-That is reality.
+Esa es la realidad.
 
 619
 00:48:04,166 --> 00:48:07,753
-You possess the Rinnegan,
-so you should understand.
+Tienes el Rinnegan.
+Deberías entenderlo.
 
 620
 00:48:09,424 --> 00:48:11,009
-No matter what you say,
+Digas lo que digas,
 
 621
 00:48:11,805 --> 00:48:13,974
-I believe in Yahiko's ideals!
+¡creo en los ideales de Yahiko!
 
 622
 00:48:18,293 --> 00:48:22,047
-I guess without pain...
-you cannot experience reality.
+Supongo que sin dolor...
+no se conoce la realidad.
 
 623
 00:48:24,168 --> 00:48:27,129
-In that respect, even though
-you possess the Rinnegan,
+En eso, aunque tengas el Rinnegan,
 
 624
 00:48:27,154 --> 00:48:29,698
-you still think like
-an average person.
+sigues pensando
+como cualquier persona.
 
 625
 00:48:32,034 --> 00:48:33,368
-Very well...
+Muy bien...
 
 626
 00:48:33,504 --> 00:48:38,133
-Go see reality for yourself,
-and experience pain.
+Ve a ver la realidad con tus propios ojos
+y conoce el dolor.
 
 627
 00:48:48,550 --> 00:48:50,093
-There you are, Nagato.
+Aquí estás, Nagato.
 
 628
 00:48:51,031 --> 00:48:52,032
@@ -2722,7 +2689,7 @@ Yahiko...
 
 629
 00:48:52,596 --> 00:48:53,680
-Was someone just here?
+¿Había alguien aquí?
 
 630
 00:48:53,804 --> 00:48:54,526
@@ -2730,16 +2697,16 @@ No...
 
 631
 00:48:55,855 --> 00:48:57,356
-Let's get going.
+Pongámonos en marcha.
 
 632
 00:48:58,038 --> 00:49:00,415
-Or we'll be late for the meeting
-with Lord Hanzo.
+O llegaremos tarde
+a la reunión con Hanzó.
 
 633
 00:49:01,173 --> 00:49:02,549
-Right, let's go!
+Vale, ¡vamos!
 
 634
 00:49:16,169 --> 00:49:17,334
@@ -2747,36 +2714,35 @@ Yahiko...
 
 635
 00:49:18,412 --> 00:49:21,873
-You are the leader,
-so you must die.
+Tú eres el líder, así que debes morir.
 
 636
 00:49:22,209 --> 00:49:25,504
-If you resist, this woman will die.
+Si te resistes, esta mujer morirá.
 
 637
 00:49:31,718 --> 00:49:33,720
-You! The red-haired one.
+¡Tú! El pelirrojo.
 
 638
 00:49:34,179 --> 00:49:36,598
-Use that to kill Yahiko.
+Mata a Yahiko con eso.
 
 639
 00:49:37,057 --> 00:49:40,227
-Then I will spare you and the woman.
+Entonces os perdonaré la vida a los dos.
 
 640
 00:49:40,477 --> 00:49:41,709
-Don't, Nagato!
+¡No lo hagas, Nagato!
 
 641
 00:49:41,734 --> 00:49:42,919
-Never mind me!
+¡No os preocupéis por mí!
 
 642
 00:49:43,105 --> 00:49:44,856
-Both of you escape!
+¡Escapad los dos!
 
 643
 00:49:45,857 --> 00:49:46,942
@@ -2784,23 +2750,23 @@ Nagato.
 
 644
 00:49:50,320 --> 00:49:51,363
-Kill me.
+Mátame.
 
 645
 00:49:55,813 --> 00:49:56,814
-Nagato!
+¡Nagato!
 
 646
 00:49:57,171 --> 00:49:58,256
-No!
+¡No!
 
 647
 00:49:58,468 --> 00:49:59,719
-Hurry it up.
+Date prisa.
 
 648
 00:49:59,843 --> 00:50:02,136
-Or do you want this woman to die?!
+¡¿O quieres que muera esta mujer?!
 
 649
 00:50:32,518 --> 00:50:33,519
@@ -2808,56 +2774,56 @@ Konan...
 
 650
 00:50:36,985 --> 00:50:37,477
-Yahi—!
+¡Yahi...!
 
 651
 00:50:50,797 --> 00:50:54,968
-You and Konan must survive...
-no matter what it takes.
+Tú y Konan tenéis que sobrevivir...
+cueste lo que cueste.
 
 652
 00:50:57,220 --> 00:51:01,266
-You are... the savior... of this world.
+Tú eres... el salvador... de este mundo.
 
 653
 00:51:01,908 --> 00:51:03,201
-I know...
+Sé...
 
 654
 00:51:05,604 --> 00:51:07,272
-you can... do it.
+que puedes... hacerlo.
 
 655
 00:51:10,540 --> 00:51:12,750
-Yahiko!
+¡Yahiko!
 
 656
 00:51:15,104 --> 00:51:17,482
-<i>I have a huge dream!</i>
+<i>¡Tengo un sueño enorme!</i>
 
 657
 00:51:29,503 --> 00:51:30,629
-Kill them!
+¡Matadlos!
 
 658
 00:51:34,149 --> 00:51:36,526
-<i>If the fighting doesn't stop...</i>
+<i>Si la guerra no se acaba...</i>
 
 659
 00:51:37,502 --> 00:51:40,130
-<i>I'll become the god of this world!</i>
+<i>¡me convertiré en el dios de este mundo!</i>
 
 660
 00:51:44,432 --> 00:51:45,558
-He repelled it!
+¡Lo ha repelido!
 
 661
 00:51:45,852 --> 00:51:46,978
-How?!
+¡¿Cómo?!
 
 662
 00:52:11,394 --> 00:52:12,562
-<i>Did we get him?</i>
+<i>¿Le hemos dado?</i>
 
 663
 00:52:24,224 --> 00:52:25,475
@@ -2865,57 +2831,56 @@ Nagato...
 
 664
 00:52:25,500 --> 00:52:28,378
-Konan, hold onto Yahiko and stay still.
+Konan, sujeta a Yahiko y no te muevas.
 
 665
 00:52:29,252 --> 00:52:30,670
-Not bad, kid!
+¡Bien hecho, chaval!
 
 666
 00:52:31,148 --> 00:52:34,484
-You escaped even while being hit
-by my Fire Style Jutsu!
+¡Has escapado incluso después
+de que te diera con mi técnica ígnea!
 
 667
 00:52:39,239 --> 00:52:42,534
-You're no ordinary kid.
+No eres un chaval cualquiera.
 
 668
 00:52:42,576 --> 00:52:43,618
-Those eyes...
+Esos ojos...
 
 669
 00:52:45,078 --> 00:52:46,079
-Get him!
+¡A por él!
 
 670
 00:52:46,955 --> 00:52:48,123
-<i>Summoning:</i>
+<i>¡Técnica de invocación...</i>
 
 671
 00:52:48,373 --> 00:52:49,875
-<i>Gedo Statue!</i>
+<i>Gedó Mazó!</i>
 
 672
 00:52:56,923 --> 00:52:57,924
-This is...
+Esto es...
 
 673
 00:53:08,912 --> 00:53:10,580
-What... is that?!
+¡¿Qué... es eso?!
 
 674
 00:53:58,026 --> 00:53:59,653
-We're dead if that touches us!
+¡Si eso nos toca, estamos muertos!
 
 675
 00:54:14,668 --> 00:54:17,921
-So you were the leader behind the scenes.
+Conque tú eras el que movía los hilos.
 
 676
 00:54:18,797 --> 00:54:22,634
-It's quite a surprise that
-you possess the Rinnegan.
+Me sorprende que poseas el Rinnegan.
 
 677
 00:54:27,347 --> 00:54:28,473
@@ -2923,48 +2888,45 @@ Nagato...
 
 678
 00:54:31,977 --> 00:54:33,478
-<i>Body Flicker Jutsu!</i>
+<i>¡Técnica instantánea!</i>
 
 679
 00:55:07,482 --> 00:55:09,484
-<i>Yahiko died...</i>
+<i>Yahiko murió...</i>
 
 680
 00:55:10,223 --> 00:55:14,060
-<i>And from then on, I took over
-as the leader of our organization.</i>
+<i>Y desde entonces me puse
+al frente de nuestra organización.</i>
 
 681
 00:55:23,161 --> 00:55:25,329
-Didn't I say so?
+¿No te lo dije?
 
 682
 00:55:25,572 --> 00:55:27,949
-Yeah, I finally understand.
+Sí, por fin lo entiendo.
 
 683
 00:55:28,323 --> 00:55:32,536
-The selfish desire to
-preserve peace causes war.
+El deseo egoísta de conservar la paz
+provoca guerras.
 
 684
 00:55:32,561 --> 00:55:35,314
-Hatred is born from wanting
-to protect love.
+Y el odio nace para proteger el amor.
 
 685
 00:55:35,790 --> 00:55:40,128
-There's no such thing as peace
-in this accursed world.
+La paz no existe en este mundo maldito.
 
 686
 00:55:41,133 --> 00:55:42,801
-Exactly.
+Exacto.
 
 687
 00:55:58,730 --> 00:56:01,524
-You will always be the leader
-of the Akatsuki...
+Siempre serás el líder de Akatsuki...
 
 688
 00:56:03,651 --> 00:56:04,778
@@ -2972,307 +2934,300 @@ Yahiko.
 
 689
 00:56:15,038 --> 00:56:18,625
-Who could bring me to this point?
+¿Quién podría ponerme en este aprieto?
 
 690
 00:56:20,914 --> 00:56:23,375
-Have you forgotten my face?
+¿Te has olvidado de mi cara?
 
 691
 00:56:23,499 --> 00:56:24,623
-You are...
+Tú eres...
 
 692
 00:56:24,648 --> 00:56:26,024
-Yahiko of Akatsuki!
+¡Yahiko de Akatsuki!
 
 693
 00:56:26,342 --> 00:56:27,885
-You are supposed to be dead.
+Se supone que estás muerto.
 
 694
 00:56:28,176 --> 00:56:29,344
-What's going on?!
+¡¿Qué está pasando?!
 
 695
 00:56:29,478 --> 00:56:32,606
-You teamed up with Danzo
-and betrayed us.
+Te aliaste con Danzo y nos traicionaste.
 
 696
 00:56:33,139 --> 00:56:35,859
-You now only think
-of self-preservation.
+Ahora solo piensas en salvar el pellejo.
 
 697
 00:56:35,884 --> 00:56:37,011
-You're trash.
+Eres escoria.
 
 698
 00:56:38,434 --> 00:56:40,520
-I once respected you.
+Antes te respetaba.
 
 699
 00:56:41,761 --> 00:56:43,909
-But, you have changed.
+Pero has cambiado.
 
 700
 00:56:43,934 --> 00:56:45,519
-Just who are you?!
+¡¿Quién eres?!
 
 701
 00:56:45,816 --> 00:56:47,943
-How can you be so strong?!
+¡¿Cómo puedes ser tan fuerte?!
 
 702
 00:56:48,787 --> 00:56:54,626
-And you don't even understand
-why you will lose.
+Y ni siquiera entiendes
+por qué vas a perder.
 
 703
 00:56:55,870 --> 00:56:57,122
-Vanish, Hanzo!
+¡Desaparece, Hanzó!
 
 704
 00:56:57,622 --> 00:56:58,748
-S-Stop...
+P-para...
 
 705
 00:57:05,573 --> 00:57:10,453
-Since that day, countless comrades
-fought and died.
+Desde ese día, incontables compañeros
+lucharon y murieron.
 
 706
 00:57:11,052 --> 00:57:14,013
-One by one...
-One after another...
+Uno a uno...
+Uno tras otro...
 
 707
 00:57:14,806 --> 00:57:16,975
-They continued to die.
+Seguían muriendo.
 
 708
 00:57:19,310 --> 00:57:22,856
-The peace-addled citizens
-of the Land of Fire...
+Los habitantes del País del Fuego,
+adormecidos por la paz...
 
 709
 00:57:23,235 --> 00:57:28,513
-The meager payments they make to
-the Hidden Leaf become war funds.
+Lo poco que pagan a la Villa de la Hoja
+sirve para financiar la guerra.
 
 710
 00:57:29,446 --> 00:57:34,325
-The Land of Fire is fully aware
-of having taken part in war,
+El País del Fuego es muy consciente
+de que ha participado en la guerra,
 
 711
 00:57:34,367 --> 00:57:36,911
-yet they falsely proclaim peace.
+y aun así presume falsamente de paz.
 
 712
 00:57:38,663 --> 00:57:43,001
-The peace you great nations enjoy
-only exists precariously
+La paz de la que disfrutáis
+las grandes naciones apenas se sostiene
 
 713
 00:57:43,001 --> 00:57:45,837
-atop the sacrifices of
-us small nations.
+sobre los sacrificios
+de nuestras pequeñas naciones.
 
 714
 00:57:46,296 --> 00:57:50,592
-To us, your peace means violence.
+Para nosotros, vuestra paz es violencia.
 
 715
 00:57:53,178 --> 00:57:58,475
-Just by living, people hurt others
-without even realizing it.
+Por el mero hecho de vivir,
+hacemos daño a otros sin darnos cuenta.
 
 716
 00:57:58,856 --> 00:58:03,777
-So long as humanity exists,
-hate will also exist.
+Mientras exista la humanidad,
+existirá el odio.
 
 717
 00:58:04,355 --> 00:58:09,360
-True peace cannot exist in
-this cursed world.
+No puede haber verdadera paz
+en este mundo maldito.
 
 718
 00:58:10,653 --> 00:58:16,034
-Everything Jiraiya-sensei said
-is wishful thinking!
+¡Todo lo que decía Jiraiya-sensei
+eran ilusiones!
 
 719
 00:58:22,248 --> 00:58:24,834
-I have told you my story.
+Ya te he contado mi historia.
 
 720
 00:58:26,419 --> 00:58:27,962
-Now let me hear your answer.
+Ahora quiero oír tu respuesta.
 
 721
 00:58:42,685 --> 00:58:45,313
-<i>But I have faith that
-there will come a time</i>
+<i>Aun así, tengo fe
+en que llegará un día</i>
 
 722
 00:58:45,355 --> 00:58:47,607
-<i>when people can truly understand
-one another.</i>
+<i>en que la gente pueda
+entenderse de verdad.</i>
 
 723
 00:58:51,510 --> 00:58:53,971
-You may be right.
+Puede que tengas razón.
 
 724
 00:58:55,073 --> 00:58:57,742
-I also think the same way.
+Yo también pienso lo mismo.
 
 725
 00:58:59,202 --> 00:59:00,370
-I see...
+Ya veo...
 
 726
 00:59:01,412 --> 00:59:03,623
-I get where you're coming
-from now.
+Ahora entiendo tu postura.
 
 727
 00:59:05,665 --> 00:59:11,587
-But I still...
-can't forgive you.
+Pero sigo sin poder perdonarte.
 
 728
 00:59:13,671 --> 00:59:15,089
-I still hate you.
+Sigo odiándote.
 
 729
 00:59:15,718 --> 00:59:17,971
-Then you want to settle this?
+Entonces, ¿quieres acabar con esto?
 
 730
 00:59:19,347 --> 00:59:20,515
-But...
+Pero...
 
 731
 00:59:22,062 --> 00:59:25,858
-Pervy Sage believed in me,
-and entrusted his dream to me.
+El Senninfómano creyó en mí
+y me confió su sueño.
 
 732
 00:59:26,688 --> 00:59:32,151
-So I'm going to believe...
-in what Pervy Sage believed in!
+Así que voy a creer...
+¡en lo que creía el Senninfómano!
 
 733
 00:59:33,945 --> 00:59:35,780
-That's my answer.
+Esa es mi respuesta.
 
 734
 00:59:37,490 --> 00:59:41,202
-So... I won't kill you guys.
+Así que... no voy a mataros.
 
 735
 00:59:44,247 --> 00:59:48,501
-You'll believe in what
-Jiraiya-sensei believed?
+¿Vas a creer en lo que creía
+Jiraiya-sensei?
 
 736
 00:59:50,169 --> 00:59:51,337
-I see.
+Ya veo.
 
 737
 00:59:51,754 --> 00:59:53,840
-So that's your answer?
+¿Esa es tu respuesta?
 
 738
 00:59:55,356 --> 00:59:58,319
-And do you expect us to wait...
+¿Y esperas que aguardemos...
 
 739
 00:59:58,344 --> 01:00:02,223
-until you make this world
-a peaceful place?
+hasta que traigas la paz a este mundo?
 
 740
 01:00:04,225 --> 01:00:05,518
-Don't play with me!
+¡No juegues conmigo!
 
 741
 01:00:05,702 --> 01:00:08,997
-It's far too late for me to
-believe Jiraiya's words!
+¡Es demasiado tarde para que crea
+en las palabras de Jiraiya!
 
 742
 01:00:09,022 --> 01:00:11,774
-There's no such thing as true peace!
+¡La verdadera paz no existe!
 
 743
 01:00:11,941 --> 01:00:14,819
-As long as we live in
-this cursed world
+Mientras vivamos
+en este mundo maldito,
 
 744
 01:00:14,861 --> 01:00:17,905
-peace is impossible!
+¡la paz es imposible!
 
 745
 01:00:20,533 --> 01:00:21,743
-Then...
+Entonces...
 
 746
 01:00:22,029 --> 01:00:25,199
-Then... I'll break that curse.
+Entonces... romperé esa maldición.
 
 747
 01:00:25,663 --> 01:00:29,542
-If there is such a thing as peace,
-I'll seize it!
+¡Si existe la paz, la conseguiré!
 
 748
 01:00:30,793 --> 01:00:32,420
-I'll never give up!
+¡Nunca me rendiré!
 
 749
 01:00:36,174 --> 01:00:37,300
-You...
+Tú...
 
 750
 01:00:38,641 --> 01:00:41,853
-Those... words...
+Esas... palabras...
 
 751
 01:00:42,604 --> 01:00:44,147
-That's right.
+Así es.
 
 752
 01:00:44,766 --> 01:00:48,227
-They're taken straight from this book.
+Salen de este libro.
 
 753
 01:00:49,238 --> 01:00:52,366
-The first novel written
-by Pervy Sage.
+La primera novela del Senninfómano.
 
 754
 01:00:54,245 --> 01:00:58,624
-Pervy Sage was seriously trying
-to change the world with this.
+El Senninfómano de verdad creía
+que con esto podía cambiar el mundo.
 
 755
 01:01:01,014 --> 01:01:04,685
-At the end of this book,
-he wrote about a student
+Al final del libro
+escribió sobre un alumno
 
 756
 01:01:04,710 --> 01:01:06,336
-who inspired him...
+que lo había inspirado...
 
 757
 01:01:07,181 --> 01:01:09,559
-It was you, Nagato.
+Eras tú, Nagato.
 
 758
 01:01:13,269 --> 01:01:14,520
@@ -3284,100 +3239,96 @@ Sensei...
 
 760
 01:01:35,400 --> 01:01:36,776
-What's the matter?
+¿Qué pasa?
 
 761
 01:01:37,151 --> 01:01:38,695
-Is this a good time?
+¿Es buen momento?
 
 762
 01:01:39,483 --> 01:01:42,820
-Sure... I was trying to
-start on my book,
+Claro... Intentaba empezar mi libro,
 
 763
 01:01:42,845 --> 01:01:45,514
-but I can't come up with any ideas.
+pero no se me ocurre nada.
 
 764
 01:01:48,730 --> 01:01:51,733
-I figured I'd take a break
-and get a bite to eat.
+Pensé en descansar
+y comer algo.
 
 765
 01:01:59,864 --> 01:02:01,157
-So? What's going on?
+Bueno, ¿qué pasa?
 
 766
 01:02:02,435 --> 01:02:06,689
-About what you once said to me
-about the hatred in this world...
+Aquello que me dijiste una vez
+sobre el odio en el mundo...
 
 767
 01:02:07,181 --> 01:02:08,933
-I've been thinking about it.
+He estado pensando en ello.
 
 768
 01:02:09,743 --> 01:02:13,371
-Oh yeah? Have you figured
-anything out?
+¿Ah, sí? ¿Has sacado algo en claro?
 
 769
 01:02:14,485 --> 01:02:15,570
-Peace...
+La paz...
 
 770
 01:02:16,677 --> 01:02:20,138
-I don't know how to
-achieve peace yet.
+Aún no sé cómo conseguirla.
 
 771
 01:02:22,155 --> 01:02:22,979
-But...
+Pero...
 
 772
 01:02:24,615 --> 01:02:27,285
-Some day, I'll break this curse.
+Algún día romperé esta maldición.
 
 773
 01:02:28,411 --> 01:02:31,873
-If there is such a thing as peace,
-I'll seize it!
+¡Si existe la paz, la conseguiré!
 
 774
 01:02:34,417 --> 01:02:36,716
-There's something more important
-than the method.
+Hay algo más importante
+que saber cómo hacerlo.
 
 775
 01:02:37,451 --> 01:02:39,745
-It's the power to believe in it!
+¡Es la fuerza de creer en ello!
 
 776
 01:02:40,883 --> 01:02:44,095
-I see... That's an excellent thought.
+Ya veo... Una idea excelente.
 
 777
 01:02:44,594 --> 01:02:46,596
-You may very well be correct.
+Es muy posible que tengas razón.
 
 778
 01:02:51,642 --> 01:02:53,186
-What is it?
+¿Qué pasa?
 
 779
 01:02:53,603 --> 01:02:57,315
-Thanks to you, I think I'll be able
-to write a fine novel!
+¡Gracias a ti, creo que podré
+escribir una buena novela!
 
 780
 01:02:58,357 --> 01:02:59,882
-Now then...
+Bueno...
 
 781
 01:02:59,907 --> 01:03:04,137
-First, I've got to come up with
-a name for the hero.
+Primero tengo que pensar
+en un nombre para el héroe.
 
 782
 01:03:10,089 --> 01:03:11,423
@@ -3385,20 +3336,21 @@ Nagato...
 
 783
 01:03:11,783 --> 01:03:16,413
-You three have grown up.
-Don't you agree?
+Habéis crecido los tres.
+¿No te parece?
 
 784
 01:03:21,798 --> 01:03:24,675
-Thank you, Sensei.
+Gracias, sensei.
 
 785
 01:03:32,415 --> 01:03:34,709
-Come on, stop crying Yahiko.
+Venga, deja de llorar, Yahiko.
 
 786
 01:03:34,936 --> 01:03:36,813
-I'm sure we'll see him again someday.
+Seguro que algún día
+volveremos a verlo.
 
 787
 01:03:38,541 --> 01:03:39,750
@@ -3406,220 +3358,212 @@ Sensei...
 
 788
 01:03:56,415 --> 01:03:58,626
-Why don't you give it up?
+¿Por qué no te rindes?
 
 789
 01:03:58,876 --> 01:04:00,962
-This game of tag is getting boring.
+Esto del pilla-pilla empieza a aburrirme.
 
 790
 01:04:11,889 --> 01:04:13,474
-<i>A smoke bomb?</i>
+<i>¿Una bomba de humo?</i>
 
 791
 01:04:23,526 --> 01:04:24,944
-Give it up.
+Ríndete.
 
 792
 01:04:25,403 --> 01:04:26,988
-Can I say one thing?
+¿Puedo decirte una cosa?
 
 793
 01:04:27,080 --> 01:04:28,165
-I don't care to listen!
+¡No me interesa!
 
 794
 01:04:30,199 --> 01:04:31,784
-Die already!
+¡Muérete de una vez!
 
 795
 01:04:32,318 --> 01:04:34,153
-Give up...
+¡Ríndete tú...
 
 796
 01:04:36,497 --> 01:04:37,707
-on me giving up!
+y deja de esperar que me rinda!
 
 797
 01:04:41,669 --> 01:04:44,088
-Even if you bring me down,
+Aunque acabes conmigo,
 
 798
 01:04:44,255 --> 01:04:47,383
-another assassin will attack
-the village.
+otro asesino atacará la villa.
 
 799
 01:04:50,052 --> 01:04:55,182
-As long as we are cursed to
-live in the ninja world,
+Mientras carguemos con la maldición
+de vivir en el mundo ninja,
 
 800
 01:04:55,284 --> 01:04:57,203
-there will be no peace.
+no habrá paz.
 
 801
 01:04:59,103 --> 01:05:00,104
-Then...
+Entonces...
 
 802
 01:05:00,354 --> 01:05:02,523
-I'll break that curse!
+¡romperé esa maldición!
 
 803
 01:05:03,566 --> 01:05:07,862
-If there is such a thing as peace,
-I'll seize it!
+¡Si existe la paz, la conseguiré!
 
 804
 01:05:08,362 --> 01:05:10,156
-I'll never give up!
+¡Nunca me rendiré!
 
 805
 01:05:11,908 --> 01:05:14,702
-Wh-Who are you?
+¿Q-quién eres?
 
 806
 01:05:15,703 --> 01:05:17,330
-My name is...
+Me llamo...
 
 807
 01:05:17,914 --> 01:05:18,748
-Naruto!
+¡Naruto!
 
 808
 01:05:21,512 --> 01:05:26,726
-My name is a precious gift
-from Pervy Sage!
+¡Mi nombre es un regalo precioso
+del Senninfómano!
 
 809
 01:05:27,173 --> 01:05:31,093
-I cannot just give up and stain
-my master's keepsake!
+¡No puedo rendirme y manchar
+el legado de mi maestro!
 
 810
 01:05:34,094 --> 01:05:35,804
-I will be the Hokage!
+¡Seré Hokage!
 
 811
 01:05:35,853 --> 01:05:39,065
-And I will bring peace to
-the Hidden Rain!
+¡Y traeré la paz a la Villa de la Lluvia!
 
 812
 01:05:39,602 --> 01:05:41,062
-Please believe in me!
+¡Confía en mí, por favor!
 
 813
 01:05:46,400 --> 01:05:47,485
-How?
+¿Cómo?
 
 814
 01:05:48,694 --> 01:05:52,198
-How can you say that
-you will never change?
+¿Cómo puedes decir que nunca cambiarás?
 
 815
 01:05:54,283 --> 01:05:58,871
-That you will not change no
-matter how great the pain you face.
+¿Que no cambiarás por mucho dolor
+que tengas que afrontar?
 
 816
 01:05:59,771 --> 01:06:02,441
-Can you continue believing
-in yourself?
+¿Puedes seguir creyendo en ti mismo?
 
 817
 01:06:03,264 --> 01:06:04,933
-Can you guarantee it?
+¿Puedes garantizarlo?
 
 818
 01:06:05,920 --> 01:06:09,590
-Can you have such faith
-in yourself?
+¿Puedes tener tanta fe en ti mismo?
 
 819
 01:06:11,550 --> 01:06:14,845
-I've experienced pain too...
+Yo también he conocido el dolor...
 
 820
 01:07:34,216 --> 01:07:38,470
-And there's a lot of pain nesting
-inside of me as well.
+Y llevo mucho dolor dentro.
 
 821
 01:07:41,098 --> 01:07:45,186
-There's no telling what kind of pain
-will come after me.
+No sé qué dolores me esperan.
 
 822
 01:07:45,566 --> 01:07:49,295
-If I stop believing because of that...
+Si dejo de creer por eso...
 
 823
 01:07:50,379 --> 01:07:52,324
-If the hero should change
+Si el héroe cambia,
 
 824
 01:07:53,011 --> 01:07:54,808
-it'll turn into another story.
+la historia será otra.
 
 825
 01:07:56,302 --> 01:07:59,931
-It'll turn into a different story from
-the one my master left behind.
+Será distinta de la que me dejó
+mi maestro.
 
 826
 01:08:01,226 --> 01:08:03,228
-Then it won't be Naruto!
+¡Entonces ya no será Naruto!
 
 827
 01:08:06,165 --> 01:08:09,376
-I can't write novels like my master did.
+No sé escribir novelas como mi maestro.
 
 828
 01:08:10,252 --> 01:08:15,466
-That's why... the sequel has to come
-from the life I live.
+Por eso... tendré que escribir
+la continuación con mi vida.
 
 829
 01:08:16,133 --> 01:08:19,595
-No matter how great the pain,
-I'll continue walking.
+Por mucho que duela, seguiré adelante.
 
 830
 01:08:20,656 --> 01:08:22,366
-Because that's who Naruto is!
+¡Porque así es Naruto!
 
 831
 01:08:24,016 --> 01:08:28,270
-If the hero changes,
-it'll turn into a different story.
+Si cambia el héroe,
+la historia será otra.
 
 832
 01:08:33,109 --> 01:08:34,777
-You and I are sibling disciples.
+Tú y yo somos discípulos
+del mismo maestro.
 
 833
 01:08:35,352 --> 01:08:38,964
-As students of the same master, we
-ought to be able to understand one another.
+Y, como alumnos del mismo maestro,
+deberíamos poder entendernos.
 
 834
 01:08:38,989 --> 01:08:40,407
-That is what I said to you earlier.
+Eso te dije antes.
 
 835
 01:08:42,451 --> 01:08:45,287
-I meant it as a joke.
+Lo dije en broma.
 
 836
 01:08:49,406 --> 01:08:51,533
-You are a curious fellow.
+Eres un tipo curioso.
 
 837
 01:08:52,419 --> 01:08:54,797
-You remind me of how I once was.
+Me recuerdas a cómo era yo antes.
 
 838
 01:08:55,923 --> 01:08:56,924
@@ -3627,496 +3571,483 @@ Nagato...
 
 839
 01:08:57,466 --> 01:09:00,636
-I wasn't able to believe in Jiraiya.
+No fui capaz de creer en Jiraiya.
 
 840
 01:09:01,887 --> 01:09:04,974
-Nor... could I believe in myself.
+Tampoco... pude creer en mí mismo.
 
 841
 01:09:07,262 --> 01:09:08,263
-However...
+Sin embargo...
 
 842
 01:09:09,436 --> 01:09:14,108
-I have a feeling that, unlike me,
-you will walk towards a different future.
+Tengo la sensación de que tú
+encontrarás un futuro distinto al mío.
 
 843
 01:09:21,735 --> 01:09:27,077
-I think I shall believe in you...
+Creo que voy a confiar en ti...
 Naruto Uzumaki.
 
 844
 01:09:29,947 --> 01:09:32,866
-<i>Gedo Art of Rinne Rebirth.</i>
+<i>Gedó: Técnica de la resurrección celestial.</i>
 
 845
 01:09:33,762 --> 01:09:35,264
-Nagato don't!
+¡Nagato, no!
 
 846
 01:09:35,701 --> 01:09:38,037
-Konan... It's okay.
+Konan... Está bien.
 
 847
 01:09:39,008 --> 01:09:41,927
-I am making a new decision.
+He tomado una nueva decisión.
 
 848
 01:09:42,761 --> 01:09:45,347
-A decision I had once given up on.
+Una decisión que había descartado.
 
 849
 01:09:45,472 --> 01:09:48,475
-What is it?
-What kind of jutsu is that?
+¿Qué es eso? ¿Qué clase de técnica es?
 
 850
 01:09:51,645 --> 01:09:53,823
-Those who possess the Rinnegan
-are able to use
+Quien posee el Rinnegan puede usar
 
 851
 01:09:53,848 --> 01:09:56,175
-the jutsu of all six Pains,
+las técnicas de los seis Pain.
 
 852
 01:09:56,736 --> 01:10:00,490
-and are said to exist outside
-the realm of life and death.
+Se dice que está por encima
+de la vida y la muerte.
 
 853
 01:10:02,412 --> 01:10:06,500
-Nagato's ocular power is the jutsu
-that controls life and death.
+El poder ocular de Nagato
+es una técnica que domina ambas.
 
 854
 01:10:07,203 --> 01:10:08,996
-He is the seventh Pain.
+Él es el séptimo Pain.
 
 855
 01:10:14,168 --> 01:10:15,377
-<i>Gedo...</i>
+<i>Gedó...</i>
 
 856
 01:10:16,462 --> 01:10:19,111
-<i>If he performs the jutsu at
-his current chakra level...</i>
+<i>Si usa la técnica
+con el chakra que le queda...</i>
 
 857
 01:10:19,136 --> 01:10:20,804
-<i>Nagato will not survive.</i>
+<i>Nagato no sobrevivirá.</i>
 
 858
 01:10:22,347 --> 01:10:24,432
-<i>He is willing to go that far
-for this child...</i>
+<i>Está dispuesto a llegar tan lejos
+por este chico...</i>
 
 859
 01:10:26,913 --> 01:10:30,500
-<i>This mysterious child has
-changed Nagato.</i>
+<i>Este chico tan raro
+ha cambiado a Nagato.</i>
 
 860
 01:11:08,122 --> 01:11:12,376
-Who would have thought that
-both you and I would die so young?
+¿Quién iba a pensar que tú y yo
+moriríamos tan jóvenes?
 
 861
 01:11:15,938 --> 01:11:18,065
-Although not as early as your mother.
+Aunque tu madre murió aún más joven.
 
 862
 01:11:21,026 --> 01:11:24,530
-Father, I've always wanted
-to ask you something.
+Papá, siempre he querido preguntarte algo.
 
 863
 01:11:28,370 --> 01:11:32,374
-Why did someone like you, who was
-known as the White Fang of the Leaf
+¿Cómo pudo alguien como tú,
+el Colmillo Blanco de la Hoja,
 
 864
 01:11:32,579 --> 01:11:35,040
-choose to ignore the village code
+saltarse el código de la Villa
 
 865
 01:11:35,082 --> 01:11:39,670
-and abandon a crucial mission
-in order to save his comrades?
+y abandonar una misión crucial
+para salvar a sus compañeros?
 
 866
 01:11:42,006 --> 01:11:44,133
-If you had not done so,
+Si no lo hubieras hecho,
 
 867
 01:11:44,158 --> 01:11:50,415
-no one would have condemned you and
-you wouldn't have become so miserable.
+nadie te habría condenado
+y no habrías sufrido tanto.
 
 868
 01:11:53,126 --> 01:11:54,586
-I felt so bitter.
+Me llenó de amargura.
 
 869
 01:11:58,345 --> 01:12:03,016
-I see...
-You took it pretty hard, didn't you?
+Ya veo...
+Te lo tomaste muy mal, ¿verdad?
 
 870
 01:12:04,028 --> 01:12:05,070
-Yeah.
+Sí.
 
 871
 01:12:08,198 --> 01:12:10,117
-But you know, Father...
+Pero ¿sabes, papá?
 
 872
 01:12:10,225 --> 01:12:13,978
-Whatever the outcome,
-I know you did your best.
+Saliera como saliera,
+sé que hiciste lo que pudiste.
 
 873
 01:12:15,831 --> 01:12:18,000
-I can see that now
-and I understand you.
+Ahora lo veo y te entiendo.
 
 874
 01:12:18,834 --> 01:12:24,798
-You broke the code to save everyone.
-And I'm proud of you for it.
+Rompiste el código para salvarlos.
+Y estoy orgulloso de ti.
 
 875
 01:12:36,332 --> 01:12:37,709
-Thank you.
+Gracias.
 
 876
 01:12:54,119 --> 01:12:55,329
-What is that?!
+¡¿Qué es eso?!
 
 877
 01:13:08,300 --> 01:13:10,052
-What is that light?!
+¡¿Qué es esa luz?!
 
 878
 01:13:18,633 --> 01:13:21,761
-Ma? Where am I?
+¿Mamá? ¿Dónde estoy?
 
 879
 01:13:23,690 --> 01:13:26,860
-- Whoa!
-- What's going on, Guy-sensei?
+- ¡Hala!
+- ¿Qué pasa, Guy-sensei?
 
 880
 01:13:29,196 --> 01:13:30,572
-I see!
+¡Ya veo!
 
 881
 01:13:30,953 --> 01:13:33,873
-<i>Lord Fukasaku was definitely dead!</i>
+<i>¡Fukasaku estaba muerto, seguro!</i>
 
 882
 01:13:34,312 --> 01:13:38,197
-<i>And yet...
-What just happened?!</i>
+<i>Y, sin embargo...
+¡¿Qué acaba de ocurrir?!</i>
 
 883
 01:13:43,669 --> 01:13:47,297
-I-Impossible!
-How can such a thing occur?!
+¡I-imposible!
+¿Cómo puede pasar algo así?
 
 884
 01:13:57,474 --> 01:13:59,435
-What's going on?
+¿Qué está pasando?
 
 885
 01:14:02,699 --> 01:14:03,950
-Iruka-sensei!
+¡Iruka-sensei!
 
 886
 01:14:05,107 --> 01:14:08,235
-- You're alive!
-- You too, Sensei!
+- ¡Estás vivo!
+- ¡Usted también, sensei!
 
 887
 01:14:08,402 --> 01:14:10,261
-Ebisu-sensei, are you hurt?
+Ebisu-sensei, ¿está herido?
 
 888
 01:14:10,756 --> 01:14:12,717
-This is nothing.
+No es nada.
 
 889
 01:14:12,906 --> 01:14:15,242
-Konohamaru saved me.
+Konohamaru me ha salvado.
 
 890
 01:14:17,703 --> 01:14:21,415
-But never mind my injury.
-What is this phenomenon?
+Pero da igual mi herida.
+¿Qué está ocurriendo?
 
 891
 01:14:21,707 --> 01:14:22,597
-Yes...
+Sí...
 
 892
 01:14:26,920 --> 01:14:29,590
-What? What just happened?!
+¿Qué? ¿Qué acaba de pasar?
 
 893
 01:14:29,925 --> 01:14:33,262
-The villagers are coming back to life,
-one after another.
+Los habitantes de la Villa
+están volviendo a la vida, uno a uno.
 
 894
 01:14:33,552 --> 01:14:35,512
-What?! You mean...
+¡¿Qué?! ¿Quieres decir que...?
 
 895
 01:14:39,348 --> 01:14:43,136
-<i>I'll stay here and
-look after them for a while.</i>
+<i>Yo me quedo a cuidarlos un tiempo.</i>
 
 896
 01:14:43,161 --> 01:14:46,582
-<i>Just until they can take
-better care of themselves.</i>
+<i>Solo hasta que sepan
+valerse mejor por sí mismos.</i>
 
 897
 01:14:46,971 --> 01:14:49,808
-<i>It's the least I can do.</i>
+<i>Es lo menos que puedo hacer.</i>
 
 898
 01:14:52,782 --> 01:14:57,578
-I'm still in time to revive those I've
-killed since arriving in the Leaf Village.
+Aún puedo resucitar a quienes maté
+desde que llegué a la Villa de la Hoja.
 
 899
 01:14:58,245 --> 01:15:02,168
-It's the least
-I can do for them.
+Es lo menos que puedo hacer por ellos.
 
 900
 01:15:03,727 --> 01:15:04,798
-What's this?
+¿Qué es esto?
 
 901
 01:15:05,292 --> 01:15:09,505
-Seems it was too soon for you
-to come here.
+Parece que has llegado aquí
+antes de tiempo.
 
 902
 01:15:10,333 --> 01:15:13,170
-There must be something
-you're still meant to do.
+Debe de quedarte algo por hacer.
 
 903
 01:15:15,385 --> 01:15:16,612
-Father...
+Papá...
 
 904
 01:15:17,055 --> 01:15:18,932
-I'm glad we got to talk.
+Me alegro de haber hablado contigo.
 
 905
 01:15:20,246 --> 01:15:24,000
-Thank you for forgiving me.
+Gracias por perdonarme.
 
 906
 01:15:26,587 --> 01:15:29,548
-Now I can move on in peace.
+Ahora puedo irme en paz.
 
 907
 01:15:44,155 --> 01:15:47,325
-I'll finally be able to see your mother.
+Por fin podré ver a tu madre.
 
 908
 01:15:49,047 --> 01:15:51,425
-- Pa!
-- Yes.
+- ¡Papá!
+- Sí.
 
 909
 01:15:53,429 --> 01:15:55,347
-Kakashi too, eh?
+Kakashi también, ¿eh?
 
 910
 01:15:56,343 --> 01:15:57,848
-What's going on?
+¿Qué pasa?
 
 911
 01:15:57,873 --> 01:16:01,960
-Thank goodness!
-I'm so glad, Kakashi-sensei!
+¡Menos mal!
+¡Cuánto me alegro, Kakashi-sensei!
 
 912
 01:16:02,266 --> 01:16:04,393
-I will explain everything.
+Os lo explicaré todo.
 
 913
 01:16:13,944 --> 01:16:15,161
-You...
+Tú...
 
 914
 01:16:15,529 --> 01:16:22,286
-War inflicts death, injury,
-and pain to both sides.
+La guerra causa muertes, heridas
+y dolor en ambos bandos.
 
 915
 01:16:23,234 --> 01:16:26,613
-The death of someone dear
-is hard to accept.
+Es difícil aceptar la muerte
+de alguien querido.
 
 916
 01:16:27,052 --> 01:16:31,473
-We convince ourselves
-there's no way they could die.
+Nos convencemos de que no puede morir.
 
 917
 01:16:34,543 --> 01:16:38,164
-It especially can't be helped
-with your generation.
+Y es aún más comprensible
+en vuestra generación.
 
 918
 01:16:38,248 --> 01:16:40,248
-You don't know war.
+No conocéis la guerra.
 
 919
 01:16:40,967 --> 01:16:46,890
-You may try to find meaning in death,
-but there is only pain.
+Intentas buscarle sentido a la muerte,
+pero solo hay dolor.
 
 920
 01:16:46,967 --> 01:16:50,721
-An unbearable hatred...
+Un odio insoportable...
 
 921
 01:16:51,440 --> 01:16:53,570
-Senseless deaths...
+Muertes sin sentido...
 
 922
 01:16:53,595 --> 01:16:57,515
-Eternal hatred...
-And pain that does not heal.
+Odio sin fin...
+Y un dolor que no se cura.
 
 923
 01:16:58,538 --> 01:17:00,998
-That's what war is.
+Eso es la guerra.
 
 924
 01:17:01,620 --> 01:17:08,210
-Naruto... This is what you
-will be facing in time.
+Naruto... A eso te enfrentarás con el tiempo.
 
 925
 01:17:11,957 --> 01:17:14,793
-Regarding that book, and you...
+El libro, y tú...
 
 926
 01:17:14,880 --> 01:17:19,009
-It feels like someone set it up.
+Parece que alguien lo hubiera dispuesto.
 
 927
 01:17:19,217 --> 01:17:24,848
-Or... Perhaps this is
-the real work of a god.
+O puede que sea
+la auténtica obra de un dios.
 
 928
 01:17:28,435 --> 01:17:32,403
-It seems my work ends here, Naruto.
+Parece que mi labor termina aquí, Naruto.
 
 929
 01:17:33,440 --> 01:17:37,402
-I believe you can bring true peace.
+Creo que puedes traer la verdadera paz.
 
 930
 01:18:00,924 --> 01:18:03,426
-You're taking this one with you too?
+¿También te lo llevas?
 
 931
 01:18:04,429 --> 01:18:10,018
-Yes... Tendo Pain was created
-from Yahiko's body.
+Sí... El cuerpo de Yahiko
+era el de Tendó, uno de los Pain.
 
 932
 01:18:10,310 --> 01:18:13,063
-He is very precious to us.
+Es muy querido para nosotros.
 
 933
 01:18:13,313 --> 01:18:16,191
-So he was... Yahiko.
+Así que era... Yahiko.
 
 934
 01:18:22,823 --> 01:18:24,574
-So what are you going to do?
+¿Y qué vas a hacer?
 
 935
 01:18:24,741 --> 01:18:28,036
-I hate to think that
-you're returning to the Akatsuki.
+No me gustaría que volvieras a Akatsuki.
 
 936
 01:18:28,977 --> 01:18:30,854
-I'm leaving the Akatsuki.
+Dejo Akatsuki.
 
 937
 01:18:31,063 --> 01:18:34,983
-Yahiko and Nagato meant
-everything to me.
+Yahiko y Nagato lo eran todo para mí.
 
 938
 01:18:36,294 --> 01:18:37,963
-Yahiko's dream...
+El sueño de Yahiko...
 
 939
 01:18:38,692 --> 01:18:40,944
-And Nagato's dream...
+Y el sueño de Nagato...
 
 940
 01:18:41,553 --> 01:18:44,431
-If both of their dreams have been
-passed on to you,
+Si los dos te han confiado sus sueños,
 
 941
 01:18:44,526 --> 01:18:46,785
-then you now embody their dreams.
+ahora tú los encarnas.
 
 942
 01:18:48,056 --> 01:18:53,228
-Nagato put his faith in you.
-So will I.
+Nagato confió en ti. Yo también lo haré.
 
 943
 01:18:54,237 --> 01:18:59,794
-We, the Hidden Rain,
-will pursue their dreams with you.
+Y la Villa de la Lluvia
+perseguirá sus sueños contigo.
 
 944
 01:19:08,535 --> 01:19:14,331
-The name Naruto, the guts
-to never give up, and pain.
+El nombre de Naruto, las agallas
+para no rendirme y el dolor.
 
 945
 01:19:16,084 --> 01:19:20,505
-That's what I inherited from my teacher
-and sibling disciple!
+¡Eso he heredado de mi maestro
+y de su otro discípulo!
 
 946
 01:19:38,989 --> 01:19:40,625
-This time...
+Esta vez...
 
 947
 01:19:40,650 --> 01:19:44,529
-I pray that you will be the blossom of hope
-that never wilts.
+ruego que seas la flor de la esperanza
+que nunca se marchita.
 
 948
 01:19:51,105 --> 01:19:53,650
-<i>Just you watch, Master!</i>
+<i>¡Ya lo verás, maestro!</i>
 
 949
 01:20:46,466 --> 01:20:47,926
-Good job.
+Bien hecho.
 
 950
 01:20:49,052 --> 01:20:50,720
@@ -4124,77 +4055,76 @@ Kakashi-sensei...
 
 951
 01:20:50,804 --> 01:20:52,973
-Just lean on me.
+Apóyate en mí.
 
 952
 01:21:12,617 --> 01:21:14,536
-<i>He's gotten heavy.</i>
+<i>Ahora pesa más.</i>
 
 953
 01:21:17,070 --> 01:21:18,322
-Hmm?
+¿Mmm?
 
 954
 01:21:22,210 --> 01:21:23,879
-Welcome back!
+¡Bienvenido!
 
 955
 01:21:23,962 --> 01:21:25,714
-We knew you could do it!
+¡Sabíamos que podías hacerlo!
 
 956
 01:21:36,308 --> 01:21:39,436
-They've all been awaiting your return.
+Todos esperaban a que volvieras.
 
 957
 01:21:43,316 --> 01:21:45,944
-<i>My dream is to surpass the Hokage!</i>
+<i>¡Mi sueño es superar al Hokage!</i>
 
 958
 01:21:46,192 --> 01:21:51,031
-<i>And make everyone in
-the village acknowledge me!</i>
+<i>¡Y conseguir que todos en la Villa
+me reconozcan!</i>
 
 959
 01:21:56,479 --> 01:22:00,191
-Naruto... You did well.
+Naruto... Lo has hecho bien.
 
 960
 01:22:01,864 --> 01:22:03,115
-Welcome back!
+¡Bienvenido!
 
 961
 01:22:03,140 --> 01:22:04,307
-Naruto!
+¡Naruto!
 
 962
 01:22:04,540 --> 01:22:06,583
-Wh-What's going on?
+¿Q-qué está pasando?
 
 963
 01:22:06,963 --> 01:22:11,468
-I relayed every detail of
-the events that occurred.
+Les he contado todo lo que ha pasado.
 
 964
 01:22:11,603 --> 01:22:14,022
-Hey! What was the enemy like?
+¡Eh! ¿Cómo era el enemigo?
 
 965
 01:22:14,304 --> 01:22:15,764
-Are you hurt?
+¿Estás herido?
 
 966
 01:22:15,805 --> 01:22:18,308
-Oww! Don't push!
+¡Ay! ¡No empujéis!
 
 967
 01:22:19,476 --> 01:22:21,770
-<i>I'm so glad, Naruto.</i>
+<i>Cuánto me alegro, Naruto.</i>
 
 968
 01:22:30,904 --> 01:22:33,531
-Hey! Cut it out!
+¡Eh! ¡Ya vale!
 
 969
 01:22:34,358 --> 01:22:35,526
@@ -4202,286 +4132,283 @@ Sakura...
 
 970
 01:22:35,951 --> 01:22:39,287
-You're so reckless, you idiot!
+¡Qué imprudente eres, idiota!
 
 971
 01:22:54,970 --> 01:22:56,304
-Thank you.
+Gracias.
 
 972
 01:22:59,683 --> 01:23:01,851
-Way to go, Naruto.
+Bien hecho, Naruto.
 
 973
 01:23:01,935 --> 01:23:04,896
-Yes! That's what youth is!
+¡Sí! ¡Eso es la juventud!
 
 974
 01:23:06,022 --> 01:23:08,692
-I can't believe
-he pulled it off all by himself.
+No me creo que lo haya hecho él solo.
 
 975
 01:23:08,717 --> 01:23:10,302
-Uh-huh...
+Sí...
 
 976
 01:23:10,402 --> 01:23:12,195
-I could almost fall for him.
+Así cualquiera se enamora de él.
 
 977
 01:23:12,300 --> 01:23:13,355
-- Huh?!
-- Huh?!
+- ¡¿Eh?!
+- ¡¿Eh?!
 
 978
 01:23:13,380 --> 01:23:15,799
-Ain't he something, that Naruto?
+¡Hay que ver este Naruto!
 
 979
 01:23:15,967 --> 01:23:17,886
-That's my classmate!
+¡Es mi compañero de clase!
 
 980
 01:23:18,034 --> 01:23:20,620
-He really outclassed us.
+Nos ha superado de largo.
 
 981
 01:23:20,645 --> 01:23:23,773
-Shut up.
-We'll make it up starting now!
+¡Calla!
+¡Ahora nos toca ponernos al día!
 
 982
 01:23:26,835 --> 01:23:29,212
-Let's join them, Iruka-sensei!
+¡Vamos con ellos, Iruka-sensei!
 
 983
 01:23:29,994 --> 01:23:31,996
-No, I'm fine right here.
+No, estoy bien aquí.
 
 984
 01:23:32,103 --> 01:23:34,397
-- But...
-- Now, now...
+- Pero...
+- Anda, venga...
 
 985
 01:23:35,303 --> 01:23:37,972
-Naruto is amazing, isn't he?
+Naruto es increíble, ¿verdad?
 
 986
 01:23:41,016 --> 01:23:46,771
-At first, everyone thought he was
-such a nuisance, including myself.
+Al principio a todos nos parecía
+un incordio. A mí también.
 
 987
 01:23:47,865 --> 01:23:51,744
-We feared his destiny,
-so we kept him at arm's length
+Teníamos miedo de su destino,
+así que lo manteníamos a distancia
 
 988
 01:23:51,899 --> 01:23:53,991
-and didn't bother with him.
+y no le hacíamos caso.
 
 989
 01:23:55,327 --> 01:23:58,121
-<i>That fox kid shouldn't
-become a ninja!</i>
+<i>¡Ese chico del zorro
+no debería ser ninja!</i>
 
 990
 01:23:58,430 --> 01:24:00,766
-<i>What is the Third Hokage thinking?!</i>
+<i>¡¿En qué está pensando
+el Tercer Hokage?!</i>
 
 991
 01:24:01,287 --> 01:24:02,723
-<i>That Team Kakashi...</i>
+<i>Ese equipo Kakashi...</i>
 
 992
 01:24:02,748 --> 01:24:05,042
-<i>I heard they defeated
-the terrorist Zabuza!</i>
+<i>¡He oído que derrotaron
+al terrorista Zabuza!</i>
 
 993
 01:24:05,290 --> 01:24:08,126
-<i>Sounds like the Nine-Tails kid
-had a part in it...</i>
+<i>Al parecer, el chaval del Kyubi
+tuvo algo que ver...</i>
 
 994
 01:24:08,126 --> 01:24:11,254
-<i>No way...
-I heard he was a loser.</i>
+<i>Imposible...
+He oído que es un don nadie.</i>
 
 995
 01:24:11,328 --> 01:24:13,455
-<i>I bet it was Kakashi's doing.</i>
+<i>Seguro que fue cosa de Kakashi.</i>
 
 996
 01:24:13,673 --> 01:24:17,944
-<i>I hear that Nine-Tails kid made it
-to the Finals of the Chunin Exam.</i>
+<i>Dicen que el chaval del Kyubi
+ha llegado a la final del Examen Chunin.</i>
 
 997
 01:24:18,310 --> 01:24:21,723
-<i>Are you serious?!
-He's more skilled than I thought.</i>
+<i>¡¿En serio?! Es más hábil de lo que creía.</i>
 
 998
 01:24:21,931 --> 01:24:25,477
-<i>Humph! I just hope the fox demon
-doesn't go on a rampage.</i>
+<i>¡Bah! Con tal de que el Zorro Demonio
+no se descontrole...</i>
 
 999
 01:24:41,593 --> 01:24:43,220
-<i>Oh!</i>
+<i>¡Ah!</i>
 
 1000
 01:24:43,693 --> 01:24:45,236
-<i>That fox kid?</i>
+<i>¿El chico del zorro?</i>
 
 1001
 01:24:45,413 --> 01:24:47,290
-<i>I can't believe he won against a Hyuga.</i>
+<i>No me creo que haya ganado a un Hyuga.</i>
 
 1002
 01:24:47,315 --> 01:24:49,859
-<i>That was an awesome match!</i>
+<i>¡Menudo combate!</i>
 
 1003
 01:24:50,126 --> 01:24:54,214
-<i>I never expected such
-a battle from the fox kid.</i>
+<i>Jamás esperé que el chico del zorro
+luchara así.</i>
 
 1004
 01:24:54,576 --> 01:24:56,318
-<i>He's quite a boy.</i>
+<i>Es un chaval extraordinario.</i>
 
 1005
 01:25:02,222 --> 01:25:06,726
-However, he never ever gave up.
+Sin embargo, nunca se rindió.
 
 1006
 01:25:06,751 --> 01:25:09,191
-And he stayed true to his Ninja Way.
+Y se mantuvo fiel a su camino del ninja.
 
 1007
 01:25:09,216 --> 01:25:13,136
-And slowly, but surely
-we couldn't help but acknowledge him.
+Y poco a poco, acabamos
+reconociendo su valía.
 
 1008
 01:25:22,367 --> 01:25:23,692
-<i>D-Da...</i>
+<i>M-mier...</i>
 
 1009
 01:25:26,462 --> 01:25:28,431
-<i>Damn it!</i>
+<i>¡Mierda!</i>
 
 1010
 01:25:40,266 --> 01:25:43,728
-<i>I heard he protected the village from
-the Sand Jinchuriki!</i>
+<i>¡Dicen que protegió la Villa
+del Jinchūriki de la Arena!</i>
 
 1011
 01:25:43,930 --> 01:25:45,098
-<i>Who did?</i>
+<i>¿Quién?</i>
 
 1012
 01:25:45,306 --> 01:25:49,352
 <i>Naruto Uzumaki.
-You know, the one...</i>
+Sí, hombre, el que...</i>
 
 1013
 01:25:59,612 --> 01:26:02,073
-<i>I'm so glad the Fifth Hokage
-has been decided!</i>
+<i>¡Cuánto me alegro de que
+ya tengamos Quinta Hokage!</i>
 
 1014
 01:26:02,115 --> 01:26:03,908
-<i>We can breathe a little easier now.</i>
+<i>Ya podemos respirar más tranquilos.</i>
 
 1015
 01:26:04,117 --> 01:26:06,911
-<i>Thanks to Lord Jiraiya and Naruto!</i>
+<i>¡Gracias a Jiraiya y a Naruto!</i>
 
 1016
 01:26:06,953 --> 01:26:09,372
-<i>Is it true they fought Orochimaru?</i>
+<i>¿Es verdad que lucharon con Orochimaru?</i>
 
 1017
 01:26:42,071 --> 01:26:45,533
-<i>I heard they couldn't bring
-Sasuke Uchiha back.</i>
+<i>He oído que no pudieron traer
+de vuelta a Sasuke Uchiha.</i>
 
 1018
 01:26:45,773 --> 01:26:49,401
-<i>I hope Naruto isn't too depressed.</i>
+<i>Ojalá Naruto no esté demasiado abatido.</i>
 
 1019
 01:26:50,863 --> 01:26:55,284
-<i>A group named the Akatsuki
-is after the Jinchuriki.</i>
+<i>Un grupo llamado Akatsuki
+va a por los Jinchūriki.</i>
 
 1020
 01:26:55,793 --> 01:26:58,845
-<i>Which means Naruto will
-also be targeted.</i>
+<i>Eso significa que Naruto
+también será un objetivo.</i>
 
 1021
 01:26:59,172 --> 01:27:00,673
-<i>Will he be okay?</i>
+<i>¿Estará bien?</i>
 
 1022
 01:27:00,715 --> 01:27:03,468
-<i>Lord Jiraiya will look out
-for Naruto.</i>
+<i>Jiraiya cuidará de Naruto.</i>
 
 1023
 01:27:05,511 --> 01:27:09,515
-<i>I heard that Naruto rescued
-the Sand's Kazekage from the Akatsuki!</i>
+<i>¡He oído que Naruto rescató
+al Kazekage de manos de Akatsuki!</i>
 
 1024
 01:27:10,808 --> 01:27:14,479
-<i>Wouldn't it be great if this results
-in an alliance between the Leaf and Sand?</i>
+<i>¿No estaría bien que la Hoja
+y la Arena se aliaran gracias a eso?</i>
 
 1025
 01:27:25,490 --> 01:27:27,867
-<i>The Akatsuki has killed Lord Jiraiya!</i>
+<i>¡Akatsuki ha matado a Jiraiya!</i>
 
 1026
 01:27:28,189 --> 01:27:29,815
-<i>Is Naruto all right?!</i>
+<i>¡¿Naruto está bien?!</i>
 
 1027
 01:27:32,719 --> 01:27:35,683
-<i>Naruto has
-Lord Jiraiya's determination!</i>
+<i>¡Naruto tiene el mismo tesón que Jiraiya!</i>
 
 1028
 01:27:35,708 --> 01:27:37,335
-<i>He hasn't lost heart!</i>
+<i>¡No se ha venido abajo!</i>
 
 1029
 01:27:37,502 --> 01:27:40,171
-<i>He'll keep on going, like always!</i>
+<i>¡Seguirá adelante, como siempre!</i>
 
 1030
 01:27:41,297 --> 01:27:45,060
-Today, everyone trusts Naruto implicitly.
+Hoy todos confían plenamente en Naruto.
 
 1031
 01:27:45,085 --> 01:27:48,046
-They worry about him, have high hopes
-for him and pray for him.
+Se preocupan por él, esperan mucho de él
+y rezan por él.
 
 1032
 01:27:48,351 --> 01:27:52,981
-He truly changed the hearts
-of many people.
+De verdad cambió
+la forma de pensar de mucha gente.
 
 1033
 01:27:53,935 --> 01:27:57,563
-It's because he did his best.
+Porque se esforzó al máximo.
 
 1034
 01:28:02,318 --> 01:28:03,665
@@ -4489,128 +4416,127 @@ It's because he did his best.
 
 1035
 01:28:03,690 --> 01:28:05,609
-<i>Yes, Lord Hokage?</i>
+<i>¿Sí, Hokage?</i>
 
 1036
 01:28:05,905 --> 01:28:09,492
-<i>I agree with you to a point,</i>
+<i>En parte estoy de acuerdo contigo,</i>
 
 1037
 01:28:09,534 --> 01:28:11,911
-<i>but he is just like you.</i>
+<i>pero él es igual que tú.</i>
 
 1038
 01:28:12,078 --> 01:28:14,163
-<i>He never knew parental love</i>
+<i>Nunca conoció el cariño de sus padres</i>
 
 1039
 01:28:14,205 --> 01:28:17,694
-<i>and because of that incident,
-people avoided him.</i>
+<i>y, por aquel incidente,
+la gente lo evitaba.</i>
 
 1040
 01:28:18,209 --> 01:28:24,090
-<i>So in order to get attention,
-he resorted to mischief.</i>
+<i>Así que hacía trastadas
+para llamar la atención.</i>
 
 1041
 01:28:24,524 --> 01:28:26,268
-<i>In whatever shape or form,</i>
+<i>Fuera como fuese,</i>
 
 1042
 01:28:26,293 --> 01:28:29,921
-<i>he desperately wanted to validate
-his existence and his worth.</i>
+<i>deseaba con todas sus fuerzas
+que reconocieran su existencia y su valía.</i>
 
 1043
 01:28:37,770 --> 01:28:44,110
-<i>The Fourth Hokage wanted the villagers
-to regard Naruto as a hero.</i>
+<i>El Cuarto Hokage quería que en la Villa
+vieran a Naruto como un héroe.</i>
 
 1044
 01:28:44,485 --> 01:28:48,197
-<i>He placed the seal and
-died hoping for that.</i>
+<i>Puso el sello y murió con esa esperanza.</i>
 
 1045
 01:29:11,471 --> 01:29:15,183
-<i>Third Hokage... Fourth Hokage...</i>
+<i>Tercer Hokage... Cuarto Hokage...</i>
 
 1046
 01:29:19,779 --> 01:29:23,908
-<i>There is a hero right before our eyes.</i>
+<i>Tenemos a un héroe delante.</i>
 
 1047
 01:31:24,854 --> 01:31:26,105
-Where's Suigetsu?
+¿Dónde está Suigetsu?
 
 1048
 01:31:27,106 --> 01:31:28,691
-Suigetsu? Who knows?
+¿Suigetsu? Yo qué sé.
 
 1049
 01:31:29,164 --> 01:31:32,083
-He went out two or three days ago
-and hasn't come back.
+Salió hace dos o tres días
+y no ha vuelto.
 
 1050
 01:31:32,654 --> 01:31:35,198
-I don't mind if he never comes back.
+Me da igual si no vuelve nunca.
 
 1051
 01:31:35,854 --> 01:31:37,481
-I can hear you!
+¡Que os oigo!
 
 1052
 01:31:39,368 --> 01:31:43,164
-The Executioner's Blade...
-You still have that?
+El cuchillo corta-cuellos...
+¿Todavía lo tienes?
 
 1053
 01:31:44,227 --> 01:31:47,189
-You left it behind! It was a pain
-to go back and retrieve it.
+¡Te lo dejaste allí!
+Menudo rollo tener que volver a por él.
 
 1054
 01:31:48,532 --> 01:31:52,703
-Why should I carry your things
-while fighting the Eight-Tails?!
+¡¿Por qué iba a cargar con tus cosas
+mientras luchaba contra el Hachibi?!
 
 1055
 01:31:52,957 --> 01:31:55,960
-I carried the two of you out of there
-when you were dying.
+Os saqué de allí a los dos
+cuando os estabais muriendo.
 
 1056
 01:31:56,501 --> 01:31:57,544
-So quit fighting.
+Así que dejad de pelearos.
 
 1057
 01:31:57,915 --> 01:31:59,541
-Don't act so high and mighty!
+¡No te des tantos aires!
 
 1058
 01:32:00,878 --> 01:32:04,048
-Fine. Whatever the case, I got it back.
+Vale. El caso es que lo he recuperado.
 
 1059
 01:32:04,439 --> 01:32:08,735
-I don't feel right without this.
+Sin esto no me siento a gusto.
 
 1060
 01:32:09,373 --> 01:32:13,127
-We're all here.
-We're moving out. Get ready.
+Ya estamos todos.
+Nos vamos. Preparaos.
 
 1061
 01:32:13,419 --> 01:32:15,463
-Huh? Are your wounds all right?
+¿Eh? ¿Te has recuperado de las heridas?
 
 1062
 01:32:16,517 --> 01:32:17,518
-Yeah.
+Sí.
 
 1063
 01:32:18,626 --> 01:32:20,294
-We're going to the Leaf Village.
+Vamos a la Villa de la Hoja.
 
