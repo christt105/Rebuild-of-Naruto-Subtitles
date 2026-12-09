@@ -200,9 +200,11 @@
 
 - japanese: "風遁・螺旋手裏剣"
   english: "Wind Release: Rasenshuriken"
-  spanish_es: "Elemento Viento: Rasen-Shuriken"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G"
-  verified: false
+  spanish_es: "Técnica de viento: Rasen shuriken"
+  source: "Official guide vol. 4, archive p. 320, indexes the full wind technique. Manga vol. 37, archive p. 183, gives the short form Rasen shuriken."
+  verified: true
+  deprecated:
+    - "Elemento Viento: Rasen-Shuriken"
 
 - japanese: "千鳥槍"
   english: "Chidori Sharp Spear"
@@ -212,9 +214,11 @@
 
 - japanese: "千鳥流し"
   english: "Chidori Current"
-  spanish_es: "Corriente del Millar de Pájaros"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G"
-  verified: false
+  spanish_es: "Chidori-nagashi"
+  source: "Official guide vol. 4, archive pp. 285 and 320. The technique profile and index use Chidori-nagashi for the discharge from Sasuke’s whole body."
+  verified: true
+  deprecated:
+    - "Corriente del Millar de Pájaros"
 
 - japanese: "雷切"
   english: "Lightning Blade / Raikiri"
@@ -547,9 +551,11 @@
 
 - japanese: "影縫いの術"
   english: "Shadow Sewing Jutsu"
-  spanish_es: "Jutsu Costura de Sombras"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) H-Z (clan Nara)"
-  verified: false
+  spanish_es: "Técnica de la sombra cosida"
+  source: "Manga vol. 36, archive pp. 60 and 179, and official guide vol. 4, archive p. 232, name Shikamaru’s binding and piercing technique."
+  verified: true
+  deprecated:
+    - "Jutsu Costura de Sombras"
 
 - japanese: "倍化の術"
   english: "Multi-Size Jutsu"
@@ -1427,4 +1433,52 @@
   english: "Earth Style: Earthquake Slam"
   spanish_es: "Técnica terrestre: Giro rompetierra"
   source: "Manga vol. 27, OCR p. 183, distinguishes Giro rompetierra (printed p. 174) from Destrucción de la Gruta (printed p. 156). Official guide vol. 2, OCR p. 261, describes the Stone ninja using the palm strike together. The subtitle retains the spoken earth prefix. Review code: {SACUDIDASISMICA}."
+  verified: true
+
+- japanese: ""
+  english: "Ino Pig / Ino-Pig"
+  spanish_es: "Ino, cacho guarra"
+  source: "Manga vol. 5, archive p. 47. Sakura addresses Ino in the same exam-room exchange as S01E06 cue 591. Review code: {INOCERDA}."
+  verified: true
+
+- japanese: "Shindenshin no jutsu"
+  english: "Mind Transmission Jutsu"
+  spanish_es: "Técnica de transmisión a mente"
+  source: "Manga vol. 67, printed p. 175 (archive p. 162). The translation notes on archive p. 175 give the same wording and distinguish this communication technique from the mind transfer used to enter another body. Review code: {TRANSMEN}."
+  verified: true
+
+- japanese: ""
+  english: "Elder Siblings (Chiyo and Ebizo)"
+  spanish_es: "los dos hermanos"
+  source: "Manga vol. 28, archive p. 138. Baki uses the expression for the retired siblings as he weighs asking them for help. Review code: {HERMANOSARENA}."
+  verified: true
+
+- japanese: ""
+  english: "Sharingan Kakashi / Kakashi of the Sharingan"
+  spanish_es: "Kakashi del Sharingan"
+  source: "Manga vol. 30, archive p. 57. Deidara addresses Kakashi by this epithet during the pursuit. Review code: {KAKASHISHARINGAN}."
+  verified: true
+
+- japanese: ""
+  english: "Ten Fingers (Chiyo)"
+  spanish_es: "Todos los dedos"
+  source: "Manga vol. 31, archive p. 18. Sasori gives the short name of Chiyo’s trick before naming the ten Chikamatsu puppets. Review code: {DIEZDEDOS}."
+  verified: true
+
+- japanese: ""
+  english: "Nine-Tails' Cloak"
+  spanish_es: "envoltura del zorro"
+  source: "Manga vol. 33, archive pp. 34 and 48. Jiraiya describes the enveloping chakra and Yamato identifies it on the bridge. Review code: {MANTOKYUBI}."
+  verified: true
+
+- japanese: ""
+  english: "Iron Wall Seal (Temple of Fire)"
+  spanish_es: "barrera de sellos"
+  source: "Manga vol. 35, archive p. 85, and official guide vol. 4, archive p. 211. Both use the same description of the barrier breached at the temple gate. Review code: {MUROHIERRO}."
+  verified: true
+
+- japanese: ""
+  english: "Gift of the Sages"
+  spanish_es: "don del ermitaño"
+  source: "Manga vol. 35, archive p. 87, and official guide vol. 4, archive p. 211. Both name the power of the monks of the Temple of Fire. Review code: {DONSABIOS}."
   verified: true

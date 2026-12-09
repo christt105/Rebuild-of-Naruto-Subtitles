@@ -19,13 +19,6 @@ Free-text explanation of the term/decision, as long as needed.
 
 ---
 
-### `{INOCERDA}` - Ino Pig (apodo que Sakura da a Ino)
-Sakura llama a Ino «Ino Pig» (S01E06, cue 591). Se ha traducido como «Ino-cerda», con el mismo esquema que el apodo de Sakura («Pista de Aterrizaje»). Pendiente de contrastar con el doblaje de España. Comprobado 2026-09-24 contra la base OCR del manga/guía: sin coincidencia.
-
-Rechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 189, explains the boar wordplay in Ino's name. Searches for the actual nickname and variants such as cerda, cerdita and jabalina gave no verified equivalent for these cues.
-
-S02E04 (cue 1083) and S03E03 (cue 592) reuse the nickname. Manga vol. 7, OCR p. 58, captures «Frentuda» in their exchange but cuts off the end of Sakura’s retort. The hits for «cerdita» describe Tsunade’s pig (official guide vol. 2, OCR p. 115).
-
 ### `{PAWENC}` - Paw Encyclopedia (S01E05)
 English "Paw Encyclopedia", the book of cat paw prints Sasuke and Itachi compiled. Translated literally as "Enciclopedia de Patas". The official Spain rendering is unknown. Checked 2026-09-24 against the manga/guide OCR database: no hit — likely anime-filler content not covered by the manga.
 
@@ -303,6 +296,197 @@ Rendered «Kakashi, el que mata a sus amigos». No match for «mataamigos», «m
 ### `{DERRUMBEROCAS}` - Rock Collapse (S03E02, cue 1245)
 
 Rendered «Derrumbe de Rocas». Manga vol. 27, OCR p. 183, identifies two Stone techniques in the Kannabi Bridge battle. Neither that scene nor the description of a collapsing cave in official guide vol. 2, OCR p. 257, identifies the Prajñá pair’s attack.
+
+### `{DEMONDES}` - Demon Desert (S04E01)
+The Sand's site for the second Chunin Exam test. Rendered «Desierto de los Demonios», tagged on first mention at cue 111. Searches for «desierto del demonio», «desierto de los demonios», «desierto demoníaco» and «desierto infernal» in the Planeta manga and guides did not identify this anime location.
+
+### `{LETRASARENA}` - Sand Letters (S04E01)
+Sajin uses sand to write messages between exam rooms. Rendered «Letras de Arena», tagged on first mention at cue 730 and repeated at cue 903. Searches for «letras de arena», «escritura de arena» and terms combining «arena», «escribir» and «examen» in the Planeta manga and guides did not identify the technique. Official guide vol. 2, archive p. 171, includes the name Sajin but gives no sand-writing technique.
+
+### `{REMCASCADA}` - Hidden Waterfall Hurricane (S04E01)
+Fuu's move during the giant scorpion encounter at cue 1258. Rendered «Remolino de la Cascada», following the glossary's «Remolino de la Hoja» for Leaf Hurricane. Searches for «huracán de la cascada», «torbellino de la cascada» and «remolino de la cascada» in the Planeta manga and guides did not identify Fuu's technique.
+
+### `{FOSACASCADA}` - Sand Waterfall Pit (S04E02)
+The desert pit that traps Team Guy. Rendered «Fosa de la Cascada de Arena» (cue 224). Planeta searches for «fosa de la cascada de arena» and «pozo» with «cascada de arena» found no equivalent for the location.
+
+### `{HURACANARENA}` - Sandstorm Hurricane (S04E02)
+The Sand entrants' genjutsu-inducing storm (cue 413). Rendered «Técnica de viento: Huracán de Arena». Planeta searches for sandstorms and «huracán de arena» found no equivalent. The official guide vol. 2, OCR p. 267, names a different storm that causes physical damage.
+
+### `{PUNOSILENTE}` - Silent Fist (S04E02)
+Shira's silent taijutsu (cue 640). Rendered «Puño Silencioso». Searches for «puño silencioso», «puño del silencio» and «puño sigiloso» in the Planeta manga and guides found no equivalent.
+
+### `{SIETERESP}` - Seven Heavenly Breaths (S04E02)
+Shira's breathing technique (cue 736). Rendered «Siete Respiraciones Celestiales». Planeta searches for «siete respiraciones celestiales», «siete alientos celestiales» and «siete respiraciones» found no equivalent.
+
+### `{CONFETI}` - Unsealing Jutsu: Confetti Storm (S04E02)
+Ajisai's unsealed paper storm (cue 847). Rendered «Liberación de sello: Tormenta de Confeti». Planeta searches for «tormenta de confeti» and «ventisca de papel» found no equivalent for Ajisai's technique.
+
+### `{PUERTALLUVIA}` - Gate of Rainwater (S04E02)
+Ajisai's summoning (cue 944). Rendered «Puerta de la Lluvia». Planeta searches for «puerta de agua de lluvia» and «puerta de la lluvia» found no equivalent.
+
+### `{LLOVIZNA}` - Hidden Drizzle Jutsu (S04E02)
+The Rain team's water technique (cue 958). Rendered «Técnica acuática: Llovizna Oculta». The Planeta index gives the prefix «Técnica acuática», but searches for «llovizna oculta» found no equivalent for the full name.
+
+### `{LLUVIAAGUJAS}` - Senbon Rainstorm (S04E02)
+The paired attacks at cue 966. Rendered «Lluvia de Agujas», using the established rendering of senbon. Searches for «lluvia de agujas», «tormenta de agujas» and «lluvia torrencial de agujas» found no match for this exchange in the Planeta manga or guides. The umbrella technique in official guide vol. 1, archive p. 200, is Tormenta de varillas. The archive does not link that name to this paired attack.
+
+### `{CAIDAHOJA}` - Leaf Drop (S04E02)
+The Leaf strike at cue 969. Rendered «Caída de la Hoja». Planeta searches for «caída de la hoja», «caída de hoja» and «golpe descendente de la hoja» found no equivalent for the technique. The hit in manga vol. 13, archive p. 142, refers to the fall of the village.
+
+### `{TRANSPROLLO}` - Transportation Technique (S04E02)
+The summoning variant that stores or draws items using a scroll (cue 1034). Rendered «Técnica de Transporte». Searches for «técnica de transporte», «técnica de traslado» and Tenten's use of scrolls found no matching Planeta name.
+
+### `{SELLALMACEN}` - Enclosing Jutsu (S04E02)
+The specific call used to store debris at cue 1267. Rendered «Técnica de Almacenamiento». The reverse operation uses «Liberación de sello». Planeta searches for «técnica de encierro», «técnica de almacenamiento» and storing weapons in scrolls found no equivalent.
+
+### `{ACUATICAMEDICA}` - Ameno's Medical Water Style (S04E03)
+Rendered «Técnica acuática médica: Mosquito de Agua» (cue 9), «Mantis de Agua» (cue 113) and «Medusa de Agua» (cue 199). Planeta searches for the medical water prefix and all three summons found no matching entry for Ameno's techniques.
+
+### `{FORMARARENA}` - Shishio's Sand Formations (S04E03)
+Rendered «Formación de Arena: Shisa» (cue 100), «Formación de Arena Polarizada: Camuflaje de Arena Abrasadora» (cues 137-138) and «Formación de Arena Cegadora: Ruido» (cue 208). Planeta searches for the sand formation prefix, Shisa, sand camouflage and Shishio's noise barrier found no matching entry.
+
+### `{SAGANKEN}` - Saganken: Sand Stone Fist (S04E03)
+Kouji's enlarged stone fist at cue 119. Rendered «Saganken: Puño de Arenisca». Planeta searches for «saganken» and «puño de arenisca» found no equivalent.
+
+### `{DHARMASILUETA}` - Dharma Power: Silhouette (S04E03)
+Houichi's shadow technique at cue 712. Rendered «Poder del Dharma: Silueta». Planeta searches for «poder del dharma», «dharma» with «silueta» and the spelling «darma» found no equivalent.
+
+### `{SELLODHARMA}` - Dharma Sealing Jutsu: Sen no Rikyu (S04E03)
+Houichi's extraction technique at cues 725-726 and 805. Rendered «Técnica de Sellado del Dharma: Sen no Rikyu», retaining the name from the English subtitle. Planeta searches for «sello del dharma», «sen no rikyu» and «sen no rikyū» found no equivalent.
+
+### `{CAPULLOFUU}` - Ninja Art: Cocoon (S04E03)
+Fuu's chakra-thread cocoon at cue 878. Rendered «Arte ninja: Capullo». Planeta searches for «capullo» with «fuu», «arte ninja» and «chakra» found no equivalent for Fuu's technique.
+
+### `{SHURIKENAGUA}` - Water Style: Water Shuriken (S04E03)
+The attack called at cue 967. Rendered «Técnica acuática: Shuriken de Agua». Planeta searches for «shuriken de agua» and «shuriken acuático» found no verified name for this attack. Manga vol. 16, archive p. 136, describes shuriken used as a diversion for a separate water attack.
+
+### `{METEORITO}` - Deadly Shell Meteorite (S04E03)
+The attack called at cue 968. Rendered «Meteorito de Concha Mortal». No Planeta match for «meteorito de concha», «meteorito de caparazón», «meteorito mortal» or «meteorito» with «matsuri».
+
+### `{PILARESDHARMA}` - Dharma Barrier: Celestial Pillars (S04E03)
+Houichi's defensive technique at cue 970. Rendered «Barrera del Dharma: Pilares Celestiales». Planeta searches for «pilares celestiales» and «barrera del dharma» found no equivalent.
+
+### `{AGUJACHAKRA}` - Gentle Fist: Chakra Point Needle (S04E03)
+Neji's attempt to close a chakra point at cue 1009. Rendered «Técnica blanda: Aguja de Chakra». Planeta searches for «aguja de los puntos de chakra», «agujas de chakra» and combinations of «aguja» and «puntos de chakra» did not verify this particular call. Official guide vol. 3, archive p. 324, describes a water needle used by Tobirama.
+
+### `{DIVFARMACIA}` - Pharmaceuticals Division (S04E06)
+The Sand unit Chiyo will consult at cue 743. Rendered «División Farmacéutica». Planeta searches for «división farmacéutica», «departamento farmacéutico» and «división de farmacia» found no equivalent for the unit. Official guide vol. 4, archive p. 257, mentions preparing medicines. It gives no name for the unit in the Komushi flashback.
+
+### `{RAIGOMANOS}` - Raigo: Thousand-Hand Strike (S04E09, cues 356-357)
+
+Rendered «Raigo: Golpe de las Mil Manos» for Chiriku's technique. No corresponding entry was found under «Raigo», «raigō», «golpe de las mil manos», «mil manos», «muerte de las mil manos», «senju satsu» or «senjusatsu». Manga vol. 35, archive pp. 87-90, cuts away from the encounter. The thousand arms in official guide vol. 3, archive p. 267, belong to Hashirama.
+
+### `{PRISIONCRISTAL}` - Crystal Prison (S04E11, cue 406)
+
+Rendered «Prisión de Cristal». Searches for «prisión de cristal», «prisión cristalina» and «prisión de jade» did not verify the green crystal technique Guren uses against the prisoners.
+
+### `{PISTOLAGUA}` - Water Pistol (S04E11, cue 587)
+
+Rendered «Pistola de Agua» for Gamariki's technique. Searches for «Gamariki», «pistola de agua», «disparo de agua» and «mizudeppō» did not confirm the name. The «chorro de agua» matches in official guide vol. 3, OCR pp. 321 and 327, describe other users' techniques.
+
+### `{BESOAMOR}` - Love Smack (S04E11, cues 614, 623-624)
+
+Rendered «Beso de Amor» for Gamariki's move. Searches for «Gamariki», «bofetada de amor», «bofetón de amor», «lengüetazo de amor» and «beso de amor» did not verify the technique.
+
+### `{TECNICACRISTAL}` - Crystal Style (S04E11, cue 931)
+
+Rendered «técnica de cristal» as the class of ninjutsu and as the prefix for named techniques. «Técnica de cristal», «elemento cristal», «cristalización», «shôton» and «Guren» did not yield an equivalent entry. The Guren entry in official guide vol. 4, OCR p. 189, is for another character.
+
+### `{CAPULLOINSECTOS}` - Secret Jutsu: Insect Cocoon (S04E11, cue 1255)
+
+Rendered «Técnica secreta: Capullo de Insectos». «Capullo de insectos», «capullo de insecto» and «incubación de insectos» did not identify Shino's technique.
+
+### `{JADEOCTOGONAL}` - Octangular Jade Crystal (S04E11, cue 1551)
+
+Rendered «Cristal de Jade Octogonal» for the seed crystal. Searches for «cristal de jade octogonal», «cristal octogonal» and «cristal de jade» found no equivalent.
+
+### `{FORMACIONHAKKE}` - 8 Trigrams Octagonal Formation (S04E11, cue 1552)
+
+Rendered «Formación Octogonal de los Signos Hakke». Neither «formación octogonal» nor «ocho trigramas» confirmed the formation. Manga vol. 29, OCR p. 182, supports keeping «hakke» in related terminology.
+
+### `{LABERINTOJADE}` - Jade Crystal Labyrinth (S04E11, cue 1555)
+
+Rendered «Técnica de cristal: Laberinto de Jade». Searches for «laberinto de jade», «laberinto de cristal» and «suishō» did not verify Guren's barrier.
+
+### `{ESPEJOJADE}` - Jade Crystal Mirror (S04E11, cue 1579)
+
+Rendered «Técnica de cristal: Espejo de Jade». Searches for «espejo de jade» and «espejo de cristal» yielded no equivalent.
+
+### `{CLONESJADE}` - Jade Crystal Clone Jutsu (S04E11, cue 1581)
+
+Rendered «Técnica de Clones de Cristal de Jade». Searches for «clon de jade» and «clon de cristal» did not verify the technique.
+
+### `{HOJAJADE}` - Jade Crystal Blade (S04E11, cue 1587)
+
+Rendered «Técnica de cristal: Hoja de Jade». Searches for «hoja de jade» and «hoja de cristal» found no corresponding weapon technique.
+
+### `{HAKKE32}` - Gentle Fist: 8 Trigrams 32 Palms (S04E11, cue 1607)
+
+Rendered «Técnica blanda: 32 signos hakke» by analogy with the glossary's verified «64 signos hakke». Searches for «treinta y dos palmas», «32 palmas» and «32 signos hakke» did not verify Hinata's shorter sequence in Planeta. The 32 in the terminology notes on manga vol. 29, archive p. 182, is a page reference. Official guide vol. 1, archive p. 110, identifies the 64-sign technique.
+
+### `{PRISIONJADE}` - Jade Crystal Prison (S04E11, cue 1613)
+
+Rendered «Técnica de cristal: Prisión de Cristal de Jade» for the named technique used on Hinata. «Prisión de cristal de jade», «prisión de cristal» and «prisión de jade» did not identify it. The English distinguishes it from the Crystal Prison used on the prisoners.
+
+### `{PISTOLASAPO}` - Wind Style: Toad Water Pistol (S04E11, cues 1675 and 1702)
+
+Rendered «Técnica de viento: Pistola de Agua del Sapo», retaining the wording of Gamariki's move. Searches for «pistola de agua del sapo», «chorro de agua del sapo» and «pistola de agua» did not verify Naruto and Gamatatsu's combined technique.
+
+### `{DRAGONCRISTAL}` - Burst Crystal Falling Dragon (S04E11, cue 1706)
+
+Rendered «Técnica de cristal: Descenso del Dragón Estallante». Searches for «dragón de cristal», «descenso del dragón de cristal» and «suishō» did not yield a matching technique.
+
+### `{COLUMNAJADE}` - Jade Crystal Hexagonal Column (S04E11, cue 1936)
+
+Rendered «Técnica de cristal: Columna Hexagonal de Jade». Searches for «columna hexagonal de cristal», «columna de jade», «pilar hexagonal de cristal» and «rokkaku shū» did not verify the name.
+
+### `{SENDADIVINA}` - Divine Pathway (S04E12, cue 112)
+
+Rendered «Técnica de cristal: Senda Divina». Searches for «senda divina», «sendero divino» and «camino divino» did not verify Guren's technique.
+
+### `{SHURIKENHEXCRISTAL}` - Giant Crystal Hexagonal Shuriken (S04E12, cue 115)
+
+Rendered «Shuriken Hexagonal Gigante de Cristal». Neither «shuriken hexagonal de cristal» nor «shuriken de cristal» produced a corresponding entry.
+
+### `{MUROCRISTALOCHO}` - Crystal Wall, 8th Formation (S04E12, cues 124 and 1799)
+
+Rendered «Técnica de cristal: Muro de Cristal, Octava Formación». Searches for «muro de cristal octava formación», «muro de cristal» and «muralla de cristal» found no equivalent. The «octava formación» hit describes the Eight Gates.
+
+### `{DANZASHURIKENJADE}` - Hexagonal Crystal Shuriken: Wild Dance (S04E12, cues 602 and 1792)
+
+Rendered «Shuriken Hexagonal de Cristal: Danza Salvaje». «Danza de shuriken de cristal», «danza salvaje de shuriken» and «danza de cristal» did not verify this move.
+
+### `{BARRERACUATRO}` - Four-Corner Sealing Barrier (S04E12, cue 1103)
+
+Rendered «Barrera de Sellado de las Cuatro Esquinas». Uses «Búsqueda», «Sujeción» and «Cierre» for its stages. Searches for «barrera de sellado de las cuatro esquinas», «barrera de los cuatro puntos», «barrera de las cuatro esquinas», «sellado de cuatro esquinas» and «shihō fūjin» gave no equivalent.
+
+### `{PRISIONHUMO}` - Vanishing Smoke Prison (S04E12, cues 1214 and 1268)
+
+Rendered «Prisión de Humo Evanescente». «Prisión de humo», «humo evanescente» and «humo disipador» did not identify Kigiri's move.
+
+### `{SENSORESPIRITUAL}` - Spirit Sensor (S04E12, cues 1234-1240)
+
+Rendered «sensor espiritual», retaining Lee's name for the sensing exercise. Searches for «sensor espiritual», «sensor del espíritu» and «visión del corazón» had no equivalent.
+
+### `{DRAGONASCENDENTE}` - Rising Dragon Control (S04E12, cue 1252)
+
+Rendered «Control del Dragón Ascendente» for Tenten's weapon technique. Searches for «control del dragón ascendente», «dragones ascendentes», «doble dragón», «sōshōryū» and «tensōsai» did not verify this particular call.
+
+### `{DESCARGATINTA}` - Ink Flush (S04E12, cue 1308)
+
+Rendered «Arte ninja: Descarga de Tinta». «Descarga de tinta», «corriente de tinta» and «chorro de tinta» did not produce a matching technique by Sai.
+
+### `{FRUTOCARMESI}` - Crimson Fruit (S04E12, cue 1779)
+
+Rendered «Técnica de cristal: Fruto Carmesí». Searches for «fruto carmesí», «fruta carmesí» and «fruto escarlata» did not identify Guren's protective shell.
+
+### `{VIDAMUERTE}` - Chakra Points: Life and Death (S04E12, cue 1822)
+
+Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for chakra points. «Puntos de chakra vida y muerte» and «puntos vitales de vida y muerte» found no equivalent. «Vida y muerte» yielded unrelated references.
+
+### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
+
+Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
 
 ### `{TRANSFBIJU}` - Tailed Beast Transformation (S04E16, cue 767)
 
