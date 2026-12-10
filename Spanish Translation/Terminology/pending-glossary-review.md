@@ -487,3 +487,19 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{SUIRENDO}` - Suirendo (S05E19, cue 165)
+
+Retains «Suirendo» as the destination named by a freed Bijū. Searches for «Suirendo», «Suirendô», «Suiren», «cueva del loto» and «gruta del loto» in the available Planeta manga and guides found no match.
+
+### `{HONOIKAZUCHI}` - Inferno Style: Honoikazuchi (S05E19, cue 451)
+
+Rendered «Técnica flamígera: Honoikazuchi». Manga vol. 50, archive p. 184, verifies «técnica flamígera» for Enton. Searches for «Honoikazuchi», «Hono Ikazuchi», «Takemikazuchi» and «relámpago de fuego» did not verify the full attack name.
+
+### `{FLECHAINDRA}` - Indra's Arrow (S05E19, cue 547)
+
+Rendered «Flecha de Indra». Searches for «flecha de Indra» and broader searches for «flecha» in the available Planeta manga and guides did not identify Sasuke's attack.
+
+### `{SELLOR}` - Unison Sign (S05E19, cues 568, 575 and 621)
+
+Rendered «sello de la reconciliación», the gesture that ends a training bout. Tagged on first mention. Searches for «sello de reconciliación», «sello de unión», «signo de unión» and «gesto de reconciliación» did not identify this sign in the available Planeta manga and guides.
