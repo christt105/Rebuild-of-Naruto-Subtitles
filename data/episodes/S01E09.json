@@ -9113,11 +9113,9 @@
       "start": "01:03:37,383",
       "end": "01:03:39,343",
       "en": "<i>Shucks... Ino-pig!</i>",
-      "es": "<i>Vaya... ¡Ino-cerda {INOCERDA}!</i>",
+      "es": "<i>Vaya... ¡Ino, cacho guarra!</i>",
       "translated": true,
-      "tags": [
-        "INOCERDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -5893,7 +5893,7 @@
       "start": "00:40:43,232",
       "end": "00:40:46,694",
       "en": "I thought I'd be able to see you\nfor the first time in a while,",
-      "es": "Pensaba que podría verte\npor primera vez en un tiempo,",
+      "es": "¡Por fin nos volvemos a ver!",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -5903,7 +5903,7 @@
       "start": "00:40:46,885",
       "end": "00:40:49,388",
       "en": "I was so excited to see you.",
-      "es": "tenía muchas ganas de verte.",
+      "es": "¡Qué ganas tenía!",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -5913,11 +5913,9 @@
       "start": "00:40:52,074",
       "end": "00:40:54,577",
       "en": "Get away from Sasuke!\nIno Pig!",
-      "es": "¡Aléjate de Sasuke!\n¡Ino-cerda! {INOCERDA}",
+      "es": "¡Apártate de Sasuke,\nIno, cacho guarra!",
       "translated": true,
-      "tags": [
-        "INOCERDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
