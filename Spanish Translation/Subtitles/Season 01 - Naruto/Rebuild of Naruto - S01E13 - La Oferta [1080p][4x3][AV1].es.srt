@@ -1186,7 +1186,7 @@ los Ancianos de la Hoja.
 
 272
 00:23:58,119 --> 00:24:02,832
-Un genin como tú no tiene voz
+Un Genin como tú no tiene voz
 en este asunto.
 
 273
@@ -1354,7 +1354,7 @@ soy una de los Sannin.
 
 310
 00:26:58,557 --> 00:27:00,517
-¿Por qué debería tomarme en serio a un genin?
+¿Por qué debería tomarme en serio a un Genin?
 
 311
 00:27:01,161 --> 00:27:02,454
@@ -1904,7 +1904,7 @@ son locuras.</i>
 
 439
 00:35:24,931 --> 00:35:28,976
-<i>Todavía eres un genin, así que en el
+<i>Todavía eres un Genin, así que en el
 campo de batalla lo que debes hacer es huir.</i>
 
 440
@@ -3598,7 +3598,7 @@ Aunque intentes parecer feroz,
 
 827
 01:11:55,352 --> 01:11:58,314
-solo eres un pequeño genin
+solo eres un pequeño Genin
 que se ha metido en algo que le queda grande.
 
 828
@@ -4238,7 +4238,7 @@ durante la Primera Prueba del Examen Chunin.
 971
 01:24:08,334 --> 01:24:12,005
 «Lo asumiré.
-Aunque me quede de genin para siempre.»
+Aunque me quede de Genin para siempre.»
 
 972
 01:24:12,088 --> 01:24:15,717
@@ -4297,7 +4297,7 @@ y todo lo demás mueren contigo!
 
 984
 01:25:06,935 --> 01:25:11,397
-<i>Todavía eres un genin,
+<i>Todavía eres un Genin,
 así que en el campo de batalla debes huir.</i>
 
 985
@@ -4719,7 +4719,7 @@ Temblando ante la visión de la sangre,
 
 1082
 01:35:54,457 --> 01:35:59,086
-arriesgarías la vida para proteger a ese mocoso genin?
+arriesgarías la vida para proteger a ese mocoso Genin?
 
 1083
 01:36:11,724 --> 01:36:13,726

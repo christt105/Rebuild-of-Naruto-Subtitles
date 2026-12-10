@@ -1482,3 +1482,51 @@
   spanish_es: "don del ermitaño"
   source: "Manga vol. 35, archive p. 87, and official guide vol. 4, archive p. 211. Both name the power of the monks of the Temple of Fire. Review code: {DONSABIOS}."
   verified: true
+
+- japanese: ""
+  english: "Partial Transformation (curse mark)"
+  spanish_es: "alterar partes de tu cuerpo"
+  source: "Manga vol. 39, archive p. 35. Jugo describes what Sasuke can do with the curse mark in their first fight. The panel uses a verb phrase. Review code: {TRANSFPARCIAL}."
+  verified: true
+
+- japanese: ""
+  english: "Zombie Combo"
+  spanish_es: "pareja de muertos vivientes"
+  source: "Manga vol. 39, archive p. 74. Tobi uses this nickname on hearing of the deaths of Hidan and Kakuzu. Review code: {DUOZOMBI}."
+  verified: true
+
+- japanese: ""
+  english: "Big Bark Bull"
+  spanish_es: "Buru, que ladra muy fuerte"
+  source: "Manga vol. 39, archive p. 98. Kakashi introduces the dog assigned to accompany Naruto, Yamato and Hinata. Review code: {LADRIDOBULL}."
+  verified: true
+
+- japanese: ""
+  english: "C2 Dragon"
+  spanish_es: "dragón de nivel C2"
+  source: "Manga vol. 39, archive p. 143 (printed p. 154). Tobi identifies the clay dragon when Deidara first produces it against Sasuke. Review code: {DRAGONC}."
+  verified: true
+
+- japanese: ""
+  english: "Tailed Beast Transformation (Killer Bee)"
+  spanish_es: "Transformación en Jinchūriki"
+  source: "Manga vol. 45, archive p. 21. Bee calls out his transformation before taking his full Eight-Tails form on p. 22. The subtitle follows the project spelling of Jinchūriki. Review code: {TRANSFBIJU}."
+  verified: true
+
+- japanese: "Mizu rappa"
+  english: "Water Style: Raging Waves"
+  spanish_es: "Técnica acuática: Olas revueltas"
+  source: "Manga vol. 41, archive p. 184, gives Olas revueltas for Mizu rappa on printed p. 71. Official guide vol. 3, archive p. 338, indexes the full water technique. Review code: {OLASFURIOSAS}."
+  verified: true
+
+- japanese: ""
+  english: "Cipher Corps / Cipher Division"
+  spanish_es: "equipo de desencriptación"
+  source: "Manga vol. 44, archive p. 58. Shikamaru names the team when asked to take it the code. The door sign names its workplace sala de códigos on archive p. 90. Review code: {CRIPTOHOJA}."
+  verified: true
+
+- japanese: ""
+  english: "Tales of a Gutsy Ninja"
+  spanish_es: "Leyenda de un par de narices"
+  source: "Manga vol. 45, archive p. 57 (printed p. 59). Both the cover annotation and Naruto reading the title aloud give the title of Jiraiya’s first novel. Review code: {NINJAAGALLAS}."
+  verified: true
