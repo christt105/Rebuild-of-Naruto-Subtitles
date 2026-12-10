@@ -597,3 +597,71 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{EDOTENSEI}` - Reanimation Jutsu (S05E09, cue 19)
+
+Rendered «Resurrección de ultratumba», following the season terminology. Planeta manga vol. 14, archive p. 42, and official guide vol. 1, archive p. 182, confirm this rendering. Review alongside the provisional glossary entry «Reencarnación del Cadáver Vivo».
+
+### `{AGUJASKUSHIMARU}` - Needle Senbon (S05E09, cue 186)
+
+Rendered «Arte ninja: Ráfaga de Agujas». Searches for «aguja senbon», «mil agujas» and «aguja kushimaru» did not verify this call. Official guide vol. 3, archive p. 95, identifies Kushimaru's sword Nuibari. The pending Senbon Rainstorm entry describes a different move.
+
+### `{BAKUTON}` - Explosion Style (S05E09, cue 209)
+
+Rendered «técnica explosiva» for Gari's ability. Searches for «bakuton», «gari explosión» and «gari explosiva» did not verify its name. «Técnica explosiva» also matches unrelated water techniques in the guide index.
+
+### `{CORRIBARRO}` - Earth Style: Mud Slide (S05E09, cue 222)
+
+Rendered «Técnica terrestre: Corrimiento de Barro» for Monga's attack. Searches for «corrimiento barro» and «deslizamiento barro» did not identify this call. Manga vol. 45, archive p. 187, identifies the separate defensive move Doryúheki as Muro de Barro.
+
+### `{ESPADAVERDUGO}` - Executioner's Blade (S05E09, cue 257)
+
+Rendered «espada del verdugo» for Zabuza's sword. Searches for «espada verdugo», «decapitadora» and «kubikiri» did not verify the weapon's name. The dialogue uses the name descriptively.
+
+### `{ARANANUIBARI}` - Long Blade: Stitching Spider (S05E09, cue 306)
+
+Rendered «Araña Tejedora». Searches for «araña costura», «araña tejedora» and «araña coser» did not identify the move. Official guide vol. 3, archive p. 95, identifies Nuibari and its attached thread.
+
+### `{SHIBUKIEXPLOSIONES}` - Multiple Explosions of Death (S05E09, cue 308)
+
+Rendered «Explosiones Mortales Múltiples». Searches for «explosiones mortales», «explosiones jinpachi» and «explosiones shibuki» did not identify the move. Official guide vol. 3, archive p. 191, names the sword Shibuki (Salpicadura).
+
+### `{PUERTATRUENO}` - Thunder Gate (S05E09, cues 380 and 538)
+
+Rendered «Técnica de rayo: Puerta del Trueno». Searches for «puerta trueno» and «raimon» did not verify Ameyuri Ringo's attack.
+
+### `{KIBADESCARGA}` - Lightning Sword Style: Thunderbolt (S05E09, cue 488)
+
+Rendered «Estilo de la espada de rayo: Descarga Eléctrica». Searches for «raigeki», «descarga ameyuri» and «relámpago kiba» did not identify the move. Official guide vol. 3, archive p. 205, names her twin blades Kiba (Colmillo).
+
+### `{TAJONIEBLA}` - Hidden Mist Slice (S05E09, cues 491 and 496)
+
+Rendered «Tajo de la Niebla Oculta», retaining «Kai» on Omoi's modified version. Searches for «tajo niebla», «corte niebla» and «omoi niebla» did not verify either call.
+
+### `{CARGAPROFUNDA}` - Depth Charge (S05E09, cue 500)
+
+Rendered «Técnica de rayo: Carga de Profundidad». Searches for «carga profundidad», «carga submarina» and «bakurai» did not verify the move.
+
+### `{RASENRANGAN}` - Rasenrangan (S05E09, cue 687)
+
+Retained the Japanese attack name. Searches for «rasenrangan», «torbellino rasengan» and «rasengan revuelto» did not identify this variant. The Rasengan Planetario in official guide vol. 3, archive p. 308, describes a different move.
+
+### `{RASENKYUGAN}` - Rasenkyugan (S05E09, cue 688)
+
+Retained the Japanese attack name. Searches for «rasenkyugan», «rasengan succión» and «rasengan absorción» did not identify this variant.
+
+### `{INVOCACIONCAOS}` - Summoning, Mayhem Jutsu (S05E09, cue 694)
+
+Rendered «Técnica de invocación: Caos». Searches for «invocación caos», «invocación destrucción» and «invocación tumulto» did not identify Naruto's Gamahiro summoning call. Official guide vol. 3, archive p. 83, identifies Gamahiro.
+
+### `{PIEDRASVOLADORAS}` - Earth Style: Flying Stones (S05E09, cue 877)
+
+Rendered «Técnica terrestre: Piedras Voladoras». Searches for «piedras voladoras» and «rocas voladoras» did not identify the attack in the Hayate encounter.
+
+### `{CASTILLOKIKYO}` - Kikyo Castle (S05E09, cue 953)
+
+Rendered «castillo de Kikyo». Searches for «castillo kikyô» and «castillo kikyo» did not verify the location's rendering.
+
+### `{TSUKIKAGE}` - Moonlit Night: Secret Sword: Tsukikage (S05E09, cues 998-999)
+
+Rendered «Noche de luna... Espada secreta: Tsukikage». Searches for «espada tsukikage», «noche luna hayate» and «sombra de luna hayate» did not identify this anime technique.
