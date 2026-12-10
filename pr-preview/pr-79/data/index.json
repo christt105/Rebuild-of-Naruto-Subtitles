@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:46:08.073085+00:00",
+  "generated_at": "2026-12-10T03:46:24.622199+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -787,8 +787,8 @@
       "title_en": "Prelude to War",
       "title_es": "Preludio a la Guerra",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #79",
       "cue_count": 1031,
       "translated_count": 1031,
       "unresolved_tags": [
