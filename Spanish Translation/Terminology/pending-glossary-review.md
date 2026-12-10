@@ -487,3 +487,19 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{ROCASUPERPESO}` - Super Weighted Boulder Jutsu (S05E11, cue 492)
+
+Rendered «Técnica terrestre: Roca de Peso Súper Añadido». The Planeta guide vol. 3, archive p. 275, gives «Roca de Peso Añadido» for Ohnoki's base technique. Searches for «súper roca de peso añadido» and «roca de peso añadido» did not verify the stronger variant's full wording.
+
+### `{RATONPELO}` - Mouse Hairball (S05E11, cue 657)
+
+Rendered «Bola de Pelo de Ratón» for Yugito's homing attack. Searches for «bola de pelo», «pelota de pelo», «ratón» and «ratones» did not identify this technique in the Planeta manga or guides.
+
+### `{MORDISCOINSECTO}` - Bug Bite (S05E11, cue 755)
+
+Rendered «Mordisco de Insecto» for the call during the Jinchūriki counterattack. Searches for «mordedura de insecto», «mordisco» and «picadura» did not identify the technique.
+
+### `{CABLERAYO}` - Lightning Cable (S05E11, cue 915)
+
+Rendered «Cable de Relámpagos» for Kakashi's lightning link with his shadow clone. Searches for «cable de relámpagos», «cable de rayo», «cuerda de relámpagos» and «raiden» did not identify a Planeta name for this move.
