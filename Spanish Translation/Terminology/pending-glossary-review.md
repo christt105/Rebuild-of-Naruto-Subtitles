@@ -487,3 +487,23 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{CLONPARASITO}` - Parasitic Clone (S05E05, cue 81)
+
+Rendered «clon parasitario». Searches for «clon parasitario» and Zetsu's parasitism did not identify this decoy in Planeta. Official guide vol. 3, archive p. 294, describes a spore technique and does not name this clone.
+
+### `{ROCAHOJA}` - Leaf Rock Crushing Square (S05E05, cues 131-132)
+
+Rendered «Roca de la Hoja: Cuadrado Aplastante». Searches for «roca de la Hoja», «rectángulo» and «aplastamiento» did not verify Guy's attack at the waterfall.
+
+### `{EMISARIOPAPEL}` - Sacred Paper Emissary Jutsu (S05E05, cue 523)
+
+Rendered «Técnica del Emisario de Papel Sagrado». Searches for «emisario de papel», «papel del ángel» and «océano de papel» did not verify this technique. Official guide vol. 3, archive p. 337, names «Danza de hojas de papel ceremoniales», Konan's separate paper transformation.
+
+### `{CREACIONTOTAL}` - Creation of All Things (S05E05, cue 543)
+
+Rendered «Creación de Todas las Cosas». Searches for «creación de todas las cosas», «creación de todo» and «creación del universo» gave no Planeta name for this technique. The nearby «Sello de toda creación» entry in official guide vol. 3, archive p. 339, names a sealing technique.
+
+### `{EDOTENSEI}` - Edo Tensei (S05E05, cue 833)
+
+The subtitles retain the glossary's provisional «Reencarnación del Cadáver Vivo» pending review. Planeta uses «Resurrección de ultratumba» in manga vol. 14, archive pp. 2 and 42, and «Técnica del hechicero: resurrección de ultratumba» in official guide vol. 1, archive p. 182.
