@@ -43,17 +43,17 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E10 | King | Rey | Naruto Shippuden | Fusionado | PR #62, PR #66 |
 | S04E11 | The Child | El Niño | Naruto Shippuden | Fusionado | PR #63, PR #66 |
 | S04E12 | The Beast of the Lake | La Bestia del Lago | Naruto Shippuden | Fusionado | PR #64, PR #66 |
-| S04E13 | A Place to Return To | Un Lugar al que Volver | Naruto Shippuden | Pendiente |  |
-| S04E14 | Hebi | Hebi | Naruto Shippuden | Pendiente |  |
-| S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | Pendiente |  |
-| S04E16 | Taka | Taka | Naruto Shippuden | Pendiente |  |
-| S04E17 | The Child of Prophecy | El Niño de la Profecía | Naruto Shippuden | Pendiente |  |
-| S04E18 | The Man Who Became God | El Hombre que se Convirtió en Dios | Naruto Shippuden | Pendiente |  |
-| S04E19 | Reassignment | Reasignación | Naruto Shippuden | Pendiente |  |
-| S04E20 | Shattered Bubble | Burbuja Rota | Naruto Shippuden | Pendiente |  |
-| S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | Pendiente |  |
-| S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | Pendiente |  |
-| S04E23 | Know Pain | Conocer el Dolor | Naruto Shippuden | Pendiente |  |
+| S04E13 | A Place to Return To | Un Lugar al que Volver | Naruto Shippuden | Fusionado | PR #65, PR #78 |
+| S04E14 | Hebi | Hebi | Naruto Shippuden | Fusionado | PR #70, PR #78 |
+| S04E15 | Fated Battle | Batalla del Destino | Naruto Shippuden | Fusionado | PR #74, PR #78 |
+| S04E16 | Taka | Taka | Naruto Shippuden | Fusionado | PR #67, PR #78 |
+| S04E17 | The Child of Prophecy | El Niño de la Profecía | Naruto Shippuden | Fusionado | PR #72, PR #78 |
+| S04E18 | The Man Who Became God | El Hombre que se Convirtió en Dios | Naruto Shippuden | Fusionado | PR #69, PR #78 |
+| S04E19 | Reassignment | Reasignación | Naruto Shippuden | Fusionado | PR #73, PR #78 |
+| S04E20 | Shattered Bubble | Burbuja Rota | Naruto Shippuden | Fusionado | PR #68, PR #78 |
+| S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | Fusionado | PR #75, PR #78 |
+| S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | Fusionado | PR #71, PR #78 |
+| S04E23 | Know Pain | Conocer el Dolor | Naruto Shippuden | Fusionado | PR #76, PR #78 |
 | S05E01 | The Five Kage | Los Cinco Kage | Naruto Senjou | Pendiente |  |
 | S05E02 | Shinobi of Darkness | Shinobi de la Oscuridad | Naruto Senjou | Pendiente |  |
 | S05E03 | Secret S-Rank Mission | Misión Secreta de Rango S | Naruto Senjou | Pendiente |  |
