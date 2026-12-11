@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:58:11.104784+00:00",
+  "generated_at": "2026-12-11T06:58:20.532317+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -763,8 +763,8 @@
       "title_en": "Secret S-Rank Mission",
       "title_es": "Misión Secreta de Rango S",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #84",
       "cue_count": 1471,
       "translated_count": 1455,
       "unresolved_tags": [],
