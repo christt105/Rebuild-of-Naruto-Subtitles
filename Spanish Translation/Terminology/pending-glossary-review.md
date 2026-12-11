@@ -625,3 +625,31 @@ Rendered «Formación del Emperador del Viento Invernal Genbu» for the Genbu Tr
 ### `{MANUALESTRATEGIA}` - Shinobi Military Strategy Handbook (S08E02, cues 1581 and 1591)
 
 Rendered «Manual de Estrategia Militar Shinobi» for the textbook named in the first Chunin exam, shortened in Sarada's reply. Planeta archive searches for «manual de estrategia», «manual de estrategia militar» and «manual de estrategia shinobi» did not verify the title.
+
+### `{SOBRECARGA}` - Lightning Style: Overdrive (S08E02, cue 2073)
+
+Rendered «Técnica de trueno: Sobrecarga» for Mitsuki's use of lightning chakra to increase his speed. Planeta archive searches for «sobrecarga», «sobremarcha» and «sobremarcha de trueno» did not verify the name.
+
+### `{SEPULTURASERPIENTES}` - Striking Shadow Snake Burial (S08E02, cue 2571)
+
+Rendered «Sepultura de las Serpientes de las Sombras» after the established «Serpientes de las Sombras». Planeta archive searches for «sepultura de serpientes» and «entierro serpientes» did not verify the variant.
+
+### `{MARCAARENA}` - Iron Sand Marking (S08E02, cue 2607)
+
+Rendered «marca de arena ferruginosa» for Shinki's magnetic mark. Official guide vol. 4, OCR pp. 258-259, verifies the material name. Searches for «marca de arena ferruginosa» and «sello de arena ferruginosa» did not identify this mark.
+
+### `{TRANSFORMACIONERMITANA}` - Sage Transformation (S08E02, cue 2614)
+
+Rendered «Transformación Ermitaña» for the power Mitsuki considers revealing. Planeta archive searches for «senninka» and «transformación de ermitaño» did not verify the name. The Jūgo profile in official guide vol. 3, OCR p. 107, describes a related ability to absorb natural energy.
+
+### `{PUNOHIERRO}` - Black Iron Fist (S08E02, cues 2788 and 2793)
+
+Rendered «Puño de Hierro Negro» for Shinki's attack and defence technique. Planeta archive searches for «puño de hierro negro» and «puño negro de hierro» did not verify the name.
+
+### `{SHURIKENRELAMPAGO}` - Lightning Ball Shuriken Jutsu (S08E02, cue 2822)
+
+Rendered «Shuriken de Bola de Relámpago» for Boruto's improvised combination with Sarada. Planeta archive search for «shuriken de bola de relámpago» did not verify the name.
+
+### `{ALASHIERRO}` - Iron Sand: Black Iron Wings (S08E02, cue 2865)
+
+Rendered «Arena ferruginosa: Alas de Hierro Negro» for Shinki's attack. Planeta archive searches for «alas de hierro negro» and «alas negras de hierro» did not verify the name.
