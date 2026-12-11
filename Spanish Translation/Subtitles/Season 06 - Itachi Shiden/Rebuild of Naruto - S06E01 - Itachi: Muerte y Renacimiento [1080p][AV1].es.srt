@@ -3830,200 +3830,200 @@ Yo me haré cargo de todo.
 
 918
 01:02:07,255 --> 01:02:08,280
-Me recuerdas mucho a mi viejo amigo Kagami
-Uchiha.
+Gracias.
 
 919
 01:02:08,865 --> 01:02:14,556
-No le llego ni de lejos a la altura.
+Me recuerdas mucho a mi viejo amigo Kagami
+Uchiha.
 
 920
 01:02:15,398 --> 01:02:16,941
-¡Hermano!
+No le llego ni de lejos a la altura.
 
 921
 01:02:25,882 --> 01:02:26,750
-¿Ya has terminado la misión?
+¡Hermano!
 
 922
 01:02:27,452 --> 01:02:28,995
-¡Si ya has acabado, ayúdame a entrenar!
+¿Ya has terminado la misión?
 
 923
 01:02:28,995 --> 01:02:31,539
-Lo siento, Sasuke. Me han llamado por algo
-urgente.
+¡Si ya has acabado, ayúdame a entrenar!
 
 924
 01:02:32,081 --> 01:02:34,792
-Jugábamos mucho aquí.
+Lo siento, Sasuke. Me han llamado por algo
+urgente.
 
 925
 01:02:46,262 --> 01:02:48,097
-Así que has vuelto.
+Jugábamos mucho aquí.
 
 926
 01:02:48,514 --> 01:02:49,766
-Sí. Al final hemos ahuyentado a los de la
-Villa Oculta de la Niebla.
+Así que has vuelto.
 
 927
 01:02:50,171 --> 01:02:53,174
-¿Para qué querías verme?
+Sí. Al final hemos ahuyentado a los de la
+Villa Oculta de la Niebla.
 
 928
 01:02:54,480 --> 01:02:55,565
-Quiero que me digas lo que piensas de verdad.
+¿Para qué querías verme?
 
 929
 01:02:56,459 --> 01:02:58,569
-¿Hasta dónde crees que está dispuesto a
-llegar Fugaku?
+Quiero que me digas lo que piensas de verdad.
 
 930
 01:02:59,000 --> 01:03:01,377
-¿A qué te refieres?
+¿Hasta dónde crees que está dispuesto a
+llegar Fugaku?
 
 931
 01:03:01,898 --> 01:03:03,024
-A un golpe de Estado.
+¿A qué te refieres?
 
 932
 01:03:04,655 --> 01:03:05,782
-Entre los Uchiha crece el descontento con
-la Villa.
+A un golpe de Estado.
 
 933
 01:03:07,166 --> 01:03:10,169
-Si la Villa no cambia, los Uchiha no lo
-aguantarán más.
+Entre los Uchiha crece el descontento con
+la Villa.
 
 934
 01:03:10,866 --> 01:03:14,662
-Si la Villa cambia, los Uchiha también.
+Si la Villa no cambia, los Uchiha no lo
+aguantarán más.
 
 935
 01:03:16,083 --> 01:03:18,503
-Pero si los Uchiha no cambian, la Villa
-tampoco.
+Si la Villa cambia, los Uchiha también.
 
 936
 01:03:18,544 --> 01:03:21,214
-Mientras los dos bandos desconfíen el uno
-del otro,
+Pero si los Uchiha no cambian, la Villa
+tampoco.
 
 937
 01:03:22,215 --> 01:03:24,300
-las cosas solo irán a peor.
+Mientras los dos bandos desconfíen el uno
+del otro,
 
 938
 01:03:24,693 --> 01:03:26,486
-Quiero disipar esa desconfianza.
+las cosas solo irán a peor.
 
 939
 01:03:27,941 --> 01:03:29,901
-¿Crees que podrás?
+Quiero disipar esa desconfianza.
 
 940
 01:03:30,338 --> 01:03:31,715
-No lo sé, pero tengo que intentarlo...
+¿Crees que podrás?
 
 941
 01:03:31,907 --> 01:03:33,784
-Si los Uchiha intentan dar un golpe de
-Estado, ambos bandos saldrán perdiendo.
+No lo sé, pero tengo que intentarlo...
 
 942
 01:03:34,864 --> 01:03:39,646
-Yo también estoy en contra del golpe de
-Estado.
+Si los Uchiha intentan dar un golpe de
+Estado, ambos bandos saldrán perdiendo.
 
 943
 01:03:41,526 --> 01:03:43,694
-Pero hará falta algo importante para
-impedirlo.
+Yo también estoy en contra del golpe de
+Estado.
 
 944
 01:03:43,986 --> 01:03:46,781
-Lo sé. Pero tú no debes hacer nada.
+Pero hará falta algo importante para
+impedirlo.
 
 945
 01:03:47,117 --> 01:03:50,412
-¿Por qué?
+Lo sé. Pero tú no debes hacer nada.
 
 946
 01:03:50,633 --> 01:03:51,801
-Algunos policías sospechan de ti...
+¿Por qué?
 
 947
 01:03:52,044 --> 01:03:54,880
-y me han ordenado espiarte.
+Algunos policías sospechan de ti...
 
 948
 01:03:55,712 --> 01:03:57,881
-¡¿Qué?!
+y me han ordenado espiarte.
 
 949
 01:04:04,594 --> 01:04:05,595
-¡¿Sabes qué día es mañana?!
+¡¿Qué?!
 
 950
 01:04:05,788 --> 01:04:07,999
-¡No entiendes cuál es tu posición!
+¡¿Sabes qué día es mañana?!
 
 951
 01:04:08,803 --> 01:04:11,180
-Mañana salgo de misión.
+¡No entiendes cuál es tu posición!
 
 952
 01:04:12,348 --> 01:04:14,642
-¿Qué clase de misión?
+Mañana salgo de misión.
 
 953
 01:04:15,101 --> 01:04:16,352
-No puedo contártelo... Es del máximo secreto.
+¿Qué clase de misión?
 
 954
 01:04:17,210 --> 01:04:19,879
-Itachi...
+No puedo contártelo... Es del máximo secreto.
 
 955
 01:04:22,750 --> 01:04:24,216
-También haces de enlace entre el clan
-Uchiha y los dirigentes de la Villa.
+Itachi...
 
 956
 01:04:24,240 --> 01:04:28,489
-Lo sabes, ¿verdad?
+También haces de enlace entre el clan
+Uchiha y los dirigentes de la Villa.
 
 957
 01:04:29,407 --> 01:04:31,409
-Sí...
+Lo sabes, ¿verdad?
 
 958
 01:04:32,785 --> 01:04:33,786
-Tenlo presente.
+Sí...
 
 959
 01:04:34,163 --> 01:04:36,373
-¡Y ven a la asamblea de mañana!
+Tenlo presente.
 
 960
 01:04:36,858 --> 01:04:39,152
-Los Uchiha se reúnen otra vez esta noche.
+¡Y ven a la asamblea de mañana!
 
 961
 01:04:43,334 --> 01:04:46,754
-También estoy al tanto.
+Los Uchiha se reúnen otra vez esta noche.
 
 962
 01:04:47,216 --> 01:04:49,260
-Pero no podemos interferir en los rituales
-de su clan.
+También estoy al tanto.
 
 963
 01:04:50,011 --> 01:04:54,348
-¡Rituales, dice!
+Pero no podemos interferir en los rituales
+de su clan.
 
 964
 01:04:54,390 --> 01:04:55,850
