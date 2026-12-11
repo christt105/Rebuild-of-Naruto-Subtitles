@@ -597,3 +597,67 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{AUN}` - Aun Gate (S07E02, cue 10)
+
+Use “puerta Aun”. No matching gate name in the Planeta OCR search for “Aun”.
+
+### `{HUMANOEXP}` - Exploding Human (S07E02, cue 44 and later)
+
+Use “humano explosivo” for victims of Chino's technique. No matching Planeta OCR result for “humanos explosivos”.
+
+### `{GRANIZOAGUA}` - Water Style: Rain Hail (S07E02, cues 143–144)
+
+Use “Técnica acuática: granizada”. The Planeta OCR search for “lluvia de granizo” did not identify Chino's technique.
+
+### `{ALDEATERMAL}` - Village Hidden in the Hot Springs (S07E02, cue 166)
+
+Use “Villa Oculta de las Aguas Termales”. Planeta's character guide vol. 1, OCR p. 75, mentions hot springs without naming this village.
+
+### `{ALDEABAMBU}` - Bamboo Village (S07E02, cue 170 and later)
+
+Use “Villa del Bambú”, following the project's naming convention. Neither “villa del bambú” nor “aldea del bambú” found a matching Planeta OCR entry.
+
+### `{BANDARAYO}` - Lightning Gang (S07E02, cue 189 and later)
+
+Use “Banda del Rayo”, the group's name. No matching Planeta OCR result for “banda del rayo”.
+
+### `{MERCADERMUERTE}` - Merchant of Death (S07E02, cue 310)
+
+Use “Mercader de la Muerte” for Oyashiro's epithet. No matching Planeta OCR result for that wording.
+
+### `{COLISEO}` - Coliseum (S07E02, cue 411 and later)
+
+Use “Coliseo” for the arena's proper name. No matching Planeta OCR result for “coliseo”.
+
+### `{RAIMEIRELAMPAGO}` - Raimei, the Black Lightning Flash (S07E02, cue 426)
+
+Use “Raimei, el Relámpago Negro”. No matching Planeta OCR result for “Raimei” or “relámpago negro”.
+
+### `{SUZURANLLAMA}` - Suzuran, the Eerie Flame of the White Moon (S07E02, cue 429)
+
+Use “Suzuran, la Llama Siniestra de la Luna Blanca”. No matching Planeta OCR result for “Suzuran” or “llama siniestra”.
+
+### `{NIEBLASOLIDA}` - Vapor Style: Solid Fog Jutsu (S07E02, cue 489)
+
+Use “Técnica de vapor: niebla sólida” for Futsu's technique. Planeta OCR searches for “niebla sólida” and “niebla solidificada” did not identify it.
+
+### `{KETSURYUGAN}` - Ketsuryugan (S07E02, cue 615 and later)
+
+Keep “Ketsuryugan” for the Chinoike clan's eye technique, following the pattern for Sharingan. Neither name returned a match in the Planeta OCR index.
+
+### `{VALLEINFIERNO}` - Hell Valley (S07E02, cue 631 and later)
+
+Use “Valle del Infierno”. Neither “valle del infierno” nor “valle infernal” returned a matching Planeta OCR entry.
+
+### `{PAISVAPOR}` - Land of Steam (S07E02, cue 649 and later)
+
+Use “País del Vapor”. The Planeta OCR search for “país del vapor” did not identify this country.
+
+### `{VENDAVALDEV}` - Severe Wind Destruction / Typhoon Style: High Wind Destruction (S07E02, cues 749–750 and 806)
+
+Use “vendaval devastador”, with “Técnica de tifón” in the full call. Planeta OCR searches for “técnica de tifón” and “destrucción de viento” did not identify Fuushin's technique. The English cues vary the wording, but both calls refer to his wind attack.
+
+### `{CHICOHURACAN}` - the Hurricane Kid (S07E02, cue 792)
+
+Use “el Chico Huracán” for Fuushin's arena nickname. The Planeta OCR search for “niño huracán” did not identify it.
