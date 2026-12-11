@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:59:09.701365+00:00",
+  "generated_at": "2026-12-11T12:00:28.340548+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -930,8 +930,8 @@
       "title_en": "Sasuke's Answer",
       "title_es": "La Respuesta de Sasuke",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #95",
       "cue_count": 1446,
       "translated_count": 1412,
       "unresolved_tags": [
