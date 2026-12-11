@@ -676,3 +676,15 @@ Rendered «Ataque al Meñique» for Guy's call. Searches for «ataque del meñiq
 ### `{SUPERMINIBIJUDAMA}` - Super Mini Tailed Beast Bomb (S05E13, cue 291)
 
 Rendered «Superminibijúdama». Official guide vol. 3, archive p. 283, names the base technique «bijúdama». Searches for «super mini bijūdama», «minibijúdama» and «supermini» did not verify Naruto's named variant.
+
+### `{SUPERTECNICAHASHIRAMA}` - Hashirama's long joke technique (S05E14, cue 728)
+
+Rendered «Supertécnica ígnea de corte con genjutsu y caída de shuriken gigante en dos tiempos». The name mixes taijutsu and genjutsu vocabulary on purpose. Searches for «super técnica ígnea», «shuriken gigante caída» and «caída en dos pasos» found no equivalent in Planeta.
+
+### `{CHOJOKEBUTSU}` - Chojo Kebutsu: Artifacts of the Buddha (S05E14, cue 1221)
+
+Retains «Chojo Kebutsu» and translates its subtitle as «Artefactos de Buda». Official character guide vol. 3, archive pp. 267-268, covers the thousand-armed statue and its attack, but the available text does not confirm the name of this follow-up. Searches for «Chojo Kebutsu», «puño de Buda», «edificación de Buda» and «cima de Buda» did not verify it.
+
+### `{EDICTOILUMINACION}` - Tenth Edict on Enlightenment (S05E14, cue 1224)
+
+Rendered «Décimo edicto de la iluminación». Searches for «décimo edicto», «décimo precepto» and «mandamiento iluminación» did not verify the name in Planeta.
