@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:03:20.008810+00:00",
+  "generated_at": "2026-12-11T12:03:34.212590+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -786,8 +786,8 @@
       "title_en": "Shinobi of Darkness",
       "title_es": "Shinobi de la Oscuridad",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #96",
       "cue_count": 1861,
       "translated_count": 1812,
       "unresolved_tags": [
