@@ -504,17 +504,13 @@ Rendered «Barrera terrestre», matching Shikamaru's preceding description of th
 
 Rendered «Técnica de madera: clones de madera». Searches for «copia de madera», «clones de madera» and «duplicación de madera» did not identify Hashirama's technique in the archive.
 
-### `{E15LLAMA}` - Inferno Style / Flame Control (S05E15, cues 1086-1087 and 1245)
-
-Rendered «Técnica de llama: Control de Llamas», with «Control de Llamas de Susanoo» for the later variant. Searches for «control de las llamas», «control del Amaterasu», «técnica de llama» and «Enton» did not verify the complete calls.
-
 ### `{E15TRIPLE}` - Three-Way Deadlock Summoning (S05E15, cue 1219)
 
 Rendered «Triple Invocación» for the simultaneous appearance of the toad, serpent and slug, and again at cue 1378. Searches for «triple invocación», «triple bloqueo» and «juego de tres» gave no corresponding name. Official guide vol. 3, archive p. 80, identifies the three creatures and their places of origin.
 
 ### `{E15FLECHANEGRA}` - Scorch Style Nimbus Gale Jet Black Arrow Formation Zero (S05E15, cue 1259)
 
-Rendered «Técnica abrasadora: Formación Cero de la Flecha de Azabache y el Vendaval de Nimbo» for Minato's discarded name for Naruto and Sasuke's combined attack. Searches for «flecha negra», «flecha azabache», «círculo cero» and «Shakuton» gave no corresponding name. Official guide vol. 3, archive p. 329, records a different naming gag.
+Rendered «Técnica abrasadora: Tempestad de Nimbo, Flecha de Azabache, Formación Cero» for Minato's discarded name for Naruto and Sasuke's combined attack. Searches for «flecha negra», «flecha azabache», «círculo cero» and «Shakuton» gave no corresponding name. Official guide vol. 3, archive p. 329, records a different naming gag.
 
 ### `{E15RECONCILIA}` - Unison Sign (S05E15, cue 1425)
 

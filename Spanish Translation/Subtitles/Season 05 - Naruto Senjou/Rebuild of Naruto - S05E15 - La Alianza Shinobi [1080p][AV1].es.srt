@@ -4544,12 +4544,12 @@ joven!
 
 1086
 01:19:34,519 --> 01:19:35,520
-<i>¡Técnica de llama: {E15LLAMA}</i>
+<i>¡Técnica flamígera:</i>
 
 1087
 01:19:37,147 --> 01:19:38,982
 - <i>Rasen shuriken!</i>
-- <i>Control de Llamas!</i>
+- <i>Kagutsuchi!</i>
 
 1088
 01:19:46,490 --> 01:19:47,491
@@ -4659,15 +4659,15 @@ Yo antes podía hacer muchos más...
 
 1114
 01:21:05,443 --> 01:21:06,670
-<i>¡Estilo Inuzuka:</i>
+<i>¡Transformación combinada...</i>
 
 1115
 01:21:06,695 --> 01:21:08,113
-<i>¡Transformación combinada hombre-bestia</i>
+<i>...hombre-bestia de estilo Inuzuka!</i>
 
 1116
 01:21:09,105 --> 01:21:10,708
-<i>de estilo Inuzuka: lobo de tres cabezas!</i>
+<i>¡Lobo de tres cabezas!</i>
 
 1117
 01:21:14,077 --> 01:21:18,498
@@ -5201,8 +5201,7 @@ gigante!</i>
 
 1245
 01:30:57,285 --> 01:31:00,371
-<i>¡Técnica de llama: Control de Llamas de
-Susanoo!</i>
+<i>¡Técnica flamígera: Kagutsuchi de Susanoo!</i>
 
 1246
 01:31:13,968 --> 01:31:17,847
@@ -5240,8 +5239,8 @@ fuego...</i>
 
 1254
 01:31:42,363 --> 01:31:45,241
-<i>No recuerdo haber visto un control de llamas
-de tal magnitud.</i>
+<i>No recuerdo haber visto un Kagutsuchi tan
+potente.</i>
 
 1255
 01:31:46,000 --> 01:31:49,128
@@ -5263,9 +5262,8 @@ La llamaré...
 
 1259
 01:31:59,713 --> 01:32:02,514
-¡Técnica abrasadora: Formación Cero de la Flecha
-de Azabache y el Vendaval de Nimbo!
-{E15FLECHANEGRA}
+¡Técnica abrasadora: Tempestad de Nimbo,
+Flecha de Azabache, Formación Cero! {E15FLECHANEGRA}
 
 1260
 01:32:05,102 --> 01:32:06,854
