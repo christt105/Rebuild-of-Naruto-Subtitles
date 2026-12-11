@@ -606,7 +606,7 @@ Rendered «Palacio del Rey Dragón» for Urashiki's place of confinement for Ton
 
 Rendered «herramienta ninja científica» for Katasuke's invention and its broader device category. Planeta archive searches for «herramienta ninja científica» and «herramienta científica ninja» did not verify the wording.
 
-### `{TRENTRENO}` - Thunder Train (S08E02, cues 204-205)
+### `{TRENTRUENO}` - Thunder Train (S08E02, cues 204-205)
 
 Rendered «Tren del Trueno» for the train robbed in Team 7's mission. Planeta archive searches for «tren del trueno» and «tren relámpago» did not verify the name.
 
@@ -653,3 +653,31 @@ Rendered «Shuriken de Bola de Relámpago» for Boruto's improvised combination 
 ### `{ALASHIERRO}` - Iron Sand: Black Iron Wings (S08E02, cue 2865)
 
 Rendered «Arena ferruginosa: Alas de Hierro Negro» for Shinki's attack. Planeta archive searches for «alas de hierro negro» and «alas negras de hierro» did not verify the name.
+
+### `{RAFAGABORUTO}` - Boruto Stream (S08E02, cues 2885 and 2892-2894)
+
+Rendered «Ráfaga de Boruto» for Boruto's wind-propelled attack, with the call split across the existing cues. Planeta archive searches for «ráfaga Boruto» and «corriente Boruto» did not verify the name.
+
+### `{RELAMPAGOPURPURA}` - Purple Lightning (S08E02, cues 2914 and 2916)
+
+Rendered «Relámpago Púrpura» for the Sixth Hokage's technique used in the final. Planeta archive searches for «relámpago púrpura», «rayo púrpura» and «shiden» did not verify the name.
+
+### `{SUBARUBOSHI}` - Ameno Subaruboshinomikoto (S08E02, cue 3054)
+
+Retains the baseline's spelling of Urashiki's spoken technique. A Planeta archive search for «Ameno Subaruboshinomikoto» did not verify the transcription.
+
+### `{CORTEHUESOS}` - Bloody Mist Sword Art: Bone Mutilation (S08E02, cue 3353)
+
+Rendered «Arte de espada de la Niebla Sangrienta: Corte de Huesos» for Chojuro's sword attack. Planeta archive searches for «mutilación ósea», «corte de huesos» and «honekiri» did not verify the name.
+
+### `{SELLADOCENIZA}` - Lava Style: Ash Stone Sealing Jutsu (S08E02, cues 3356-3357)
+
+Rendered «Técnica de fusión: Sellado de Piedra de Ceniza» for Kurotsuchi's call. Planeta archive searches for «sellado de piedra de ceniza» and «piedra de ceniza» did not identify this call. Official guide vol. 3, OCR p. 328, gives «Técnica de fusión: Cal concentrada» for a related technique.
+
+### `{INUKAITAKERU}` - Inukai Takeru no Mikoto (S08E02, cue 3436)
+
+Retains the baseline's spelling of Momoshiki's spoken technique. A Planeta archive search for «Inukai Takeru no Mikoto» did not verify the transcription.
+
+### `{RASENGANINVISIBLE}` - Vanishing Rasengan (S08E02, cues 3523-3524)
+
+Rendered «Rasengan Invisible» for the Rasengan that continues its path after vanishing from sight. Planeta archive searches for «Rasengan invisible» and «Rasengan evanescente» did not verify the name.
