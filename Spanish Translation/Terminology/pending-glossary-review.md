@@ -617,3 +617,11 @@ Rendered «Serpiente Eléctrica» for Mitsuki's counterattack. Planeta archive s
 ### `{PALMAVENDAVAL}` - Wind Style: Gale Palm (S08E02, cue 522)
 
 Rendered «Técnica de viento: Palma del Vendaval». Planeta archive searches for «palma de vendaval» and «palma de viento» did not identify the technique.
+
+### `{FORMACIONGENBU}` - Genbu Winter Wind Emperor Formation (S08E02, cue 1542)
+
+Rendered «Formación del Emperador del Viento Invernal Genbu» for the Genbu Trio's interrupted call. The Planeta archive finds other uses of «Genbu» (official guide vol. 3, OCR p. 208), with no match for this move or «viento invernal».
+
+### `{MANUALESTRATEGIA}` - Shinobi Military Strategy Handbook (S08E02, cues 1581 and 1591)
+
+Rendered «Manual de Estrategia Militar Shinobi» for the textbook named in the first Chunin exam, shortened in Sarada's reply. Planeta archive searches for «manual de estrategia», «manual de estrategia militar» and «manual de estrategia shinobi» did not verify the title.
