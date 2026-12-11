@@ -673,3 +673,23 @@ Rendered «el segundo Demonio», retaining the English line's reference to Mange
 ### `{HOMBRESINPRESENCIA}` - Null Man (S05E06, cue 1276)
 
 Rendered «el Hombre sin Presencia», referring to Mu's ability to conceal both himself and his chakra. Searches for «hombre nulo», «hombre inexistente», «hombre vacío» and «hombre sin presencia» did not verify the epithet. Official guide vol. 3, archive p. 297, describes the ability.
+
+### `{NUBELLAMAS}` - Cloud Style: Flame Slice (S05E07, cue 844)
+
+Rendered «Técnica de la Nube: Corte de Llamas» for Atsui's attack. Searches for «técnica de nube», «corte de llamas», «corte ígneo» and «corte de fuego» did not verify this particular call.
+
+### `{DOBLEPANTERA}` - Double Black Panthers (S05E07, cue 1085)
+
+Rendered «Doble Pantera Negra». Official guide vol. 3, archive p. 305, confirms «Diferencia de Manchas Negras» for Darui's single panther. Searches for «doble pantera», «pantera negra doble» and «doble diferencia» did not identify this variant.
+
+### `{GARRAHIERRO}` - Raikage's Iron Claw (S05E07, cue 1440)
+
+Rendered «Garra de Hierro del Raikage» for the punishment Hachibi expects Bee to receive. Searches for «garra de hierro», «garra férrea» and «abrazo de acero» did not confirm the name.
+
+### `{VIENTOPOLVO}` - Wind Style: Dust Storm Jutsu (S05E07, cue 1585)
+
+Rendered «Técnica de viento: Tormenta de Polvo» for Asuma's attack. Searches for «tormenta de polvo», «nube de polvo» and «cortina de polvo» did not identify this call. Official guide vol. 3, archive p. 322, describes a dust cloud in a different technique.
+
+### `{TRASPASOMULTIPLE}` - Mind Transfer Clone Jutsu (S05E07, cue 1732)
+
+Rendered «Técnica del Traspaso Mental a Múltiples Objetivos» for Ino's simultaneous takeover, using the established name of the base technique. Searches for «traspaso mental simultáneo», «traspaso mental de clon», «traspaso mental de clones» and «técnica del traspaso mental doble» did not verify the variant.
