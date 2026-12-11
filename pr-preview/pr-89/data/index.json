@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:04:21.805372+00:00",
+  "generated_at": "2026-12-11T07:06:45.036790+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -846,8 +846,8 @@
       "title_en": "Battlefield",
       "title_es": "Campo de Batalla",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #89",
       "cue_count": 1838,
       "translated_count": 1820,
       "unresolved_tags": [
