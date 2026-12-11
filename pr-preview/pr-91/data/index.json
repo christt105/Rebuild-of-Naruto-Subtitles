@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:05:12.266210+00:00",
+  "generated_at": "2026-12-11T07:06:27.907604+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -906,8 +906,8 @@
       "title_en": "Eyes That See in the Dark",
       "title_es": "Ojos que Ven en la Oscuridad",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #91",
       "cue_count": 1775,
       "translated_count": 1756,
       "unresolved_tags": [],
