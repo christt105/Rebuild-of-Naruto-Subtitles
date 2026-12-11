@@ -26,7 +26,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from srt_utils import parse_srt, parse_srt_text
+from srt_utils import english_baseline_matches, parse_srt, parse_srt_text
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EN_DIR = REPO_ROOT / "Rebuild of Naruto - Subtitles"
@@ -35,7 +35,7 @@ CODE_RE = re.compile(r"^[Ss]\d{2}[Ee]\d{2}$")
 
 
 def find_baseline(code):
-    matches = [p for p in EN_DIR.rglob("*.en.srt") if code in p.name.upper()]
+    matches = english_baseline_matches(EN_DIR, code)
     if len(matches) != 1:
         sys.exit(f"expected one English baseline for {code}, found {len(matches)}")
     return matches[0]

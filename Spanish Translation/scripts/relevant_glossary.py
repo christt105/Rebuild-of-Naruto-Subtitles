@@ -9,7 +9,7 @@ If a term is suspected but doesn't show up here, grep the full glossary
 directly (Terminology/naruto_glosario_es_es.yml).
 
 Usage:
-    relevant_glossary.py <path-to-episode.en.srt>
+    relevant_glossary.py <path-to-episode.srt>
 """
 
 import re
@@ -43,7 +43,7 @@ def matches(english_field, episode_text_lower):
 
 def main():
     if len(sys.argv) != 2:
-        sys.exit("Uso: relevant_glossary.py <ruta-al-episodio.en.srt>")
+        sys.exit("Uso: relevant_glossary.py <ruta-al-episodio.srt>")
 
     episode_path = Path(sys.argv[1])
     episode_text = episode_path.read_text(encoding="utf-8").lower()
