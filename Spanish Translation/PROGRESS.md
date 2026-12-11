@@ -54,16 +54,16 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S04E21 | Surpassing the Master | Superando al Maestro | Naruto Shippuden | Fusionado | PR #75, PR #78 |
 | S04E22 | Feel Pain | Sentir el Dolor | Naruto Shippuden | Fusionado | PR #71, PR #78 |
 | S04E23 | Know Pain | Conocer el Dolor | Naruto Shippuden | Fusionado | PR #76, PR #78 |
-| S05E01 | The Five Kage | Los Cinco Kage | Naruto Senjou | Pendiente |  |
-| S05E02 | Shinobi of Darkness | Shinobi de la Oscuridad | Naruto Senjou | Pendiente |  |
-| S05E03 | Secret S-Rank Mission | Misión Secreta de Rango S | Naruto Senjou | Pendiente |  |
-| S05E04 | Thank You | Gracias | Naruto Senjou | Pendiente |  |
-| S05E05 | Prelude to War | Preludio a la Guerra | Naruto Senjou | Pendiente |  |
-| S05E06 | The Great War Begins | Comienza la Gran Guerra | Naruto Senjou | Pendiente |  |
-| S05E07 | Battlefield | Campo de Batalla | Naruto Senjou | Pendiente |  |
-| S05E08 | Nightfall | Anochecer | Naruto Senjou | Pendiente |  |
-| S05E09 | Swordsmen | Espadachines | Naruto Senjou | Pendiente |  |
-| S05E10 | Reinforcements | Refuerzos | Naruto Senjou | Pendiente |  |
+| S05E01 | The Five Kage | Los Cinco Kage | Naruto Senjou | Fusionado | PR #90, PR #106 |
+| S05E02 | Shinobi of Darkness | Shinobi de la Oscuridad | Naruto Senjou | Fusionado | PR #96, PR #106 |
+| S05E03 | Secret S-Rank Mission | Misión Secreta de Rango S | Naruto Senjou | Fusionado | PR #84, PR #106 |
+| S05E04 | Thank You | Gracias | Naruto Senjou | Fusionado | PR #88, PR #106 |
+| S05E05 | Prelude to War | Preludio a la Guerra | Naruto Senjou | Fusionado | PR #79, PR #106 |
+| S05E06 | The Great War Begins | Comienza la Gran Guerra | Naruto Senjou | Fusionado | PR #85, PR #106 |
+| S05E07 | Battlefield | Campo de Batalla | Naruto Senjou | Fusionado | PR #89, PR #106 |
+| S05E08 | Nightfall | Anochecer | Naruto Senjou | Fusionado | PR #94, PR #106 |
+| S05E09 | Swordsmen | Espadachines | Naruto Senjou | Fusionado | PR #81, PR #106 |
+| S05E10 | Reinforcements | Refuerzos | Naruto Senjou | Fusionado | PR #87, PR #106 |
 | S05E11 | The Power of a Name | El Poder de un Nombre | Naruto Senjou | Pendiente |  |
 | S05E12 | Eyes That See in the Dark | Ojos que Ven en la Oscuridad | Naruto Senjou | Pendiente |  |
 | S05E13 | The Risk of Reanimation | El Riesgo de la Reanimación | Naruto Senjou | Pendiente |  |

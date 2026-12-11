@@ -18,7 +18,7 @@ from unicodedata import normalize
 
 import yaml
 
-from srt_utils import parse_srt
+from srt_utils import english_baseline_matches, parse_srt
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EN_DIR = REPO_ROOT / "Rebuild of Naruto - Subtitles"
@@ -46,9 +46,9 @@ def resolve_target(target):
             sys.exit(f"Esperaba 1 archivo .es.srt para {code}, encontrados {len(es_matches)}: {es_matches}")
         es_path = es_matches[0]
 
-    en_matches = list(EN_DIR.rglob(f"*{code}*.en.srt"))
+    en_matches = english_baseline_matches(EN_DIR, code)
     if len(en_matches) != 1:
-        sys.exit(f"Esperaba 1 archivo .en.srt para {code}, encontrados {len(en_matches)}: {en_matches}")
+        sys.exit(f"Esperaba 1 archivo .srt en inglés para {code}, encontrados {len(en_matches)}: {en_matches}")
 
     return code, en_matches[0], es_path
 

@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-"""Shared .srt parsing used by check_episode.py and build_site_data.py."""
+"""Shared .srt parsing and English baseline lookup."""
 
 import re
 
 TIMESTAMP_RE = re.compile(r"^(\d{2}:\d{2}:\d{2},\d{3}) --> (\d{2}:\d{2}:\d{2},\d{3})")
+
+
+def english_baseline_matches(directory, code):
+    matches = [path for path in directory.rglob("*.srt") if code.upper() in path.name.upper()]
+    english = [path for path in matches if path.name.endswith(".en.srt")]
+    return english or [path for path in matches if not path.name.endswith(".es.srt")]
 
 
 class Cue:

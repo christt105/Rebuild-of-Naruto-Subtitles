@@ -1147,7 +1147,7 @@ de vuelta a la Academia!
 
 265
 00:21:37,254 --> 00:21:39,506
-<i>¡Invocación, Reencarnación al Mundo Impío!</i>
+<i>¡Técnica del hechicero: resurrección de ultratumba!</i>
 
 266
 00:21:40,048 --> 00:21:41,048
@@ -1226,7 +1226,7 @@ Señor Primer Hokage...
 
 283
 00:23:05,175 --> 00:23:06,676
-¿La Reencarnación al Mundo Impío...?
+¿La Resurrección de ultratumba...?
 
 284
 00:23:07,494 --> 00:23:10,247
@@ -1944,7 +1944,7 @@ tienen más vitalidad...</i>
 
 444
 00:35:36,592 --> 00:35:37,677
-Reencarnación al Mundo Impío.
+Resurrección de ultratumba.
 
 445
 00:35:38,553 --> 00:35:42,807
@@ -2273,7 +2273,7 @@ no hago algo con el alma en sí</i>
 519
 00:47:15,065 --> 00:47:17,359
 <i>que está ligada
-a la Reencarnación al Mundo Impío.</i>
+a la Resurrección de ultratumba.</i>
 
 520
 00:47:19,008 --> 00:47:24,430
