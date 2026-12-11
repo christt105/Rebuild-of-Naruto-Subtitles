@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:46:24.622199+00:00",
+  "generated_at": "2026-12-11T07:02:17.682059+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -607,11 +607,24 @@
       "title_en": "A Place to Return To",
       "title_es": "Un Lugar al que Volver",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #65, PR #78",
       "cue_count": 1320,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1297,
+      "unresolved_tags": [
+        "BARRERACUATRO",
+        "BOMBASFUEGOSAPO",
+        "CLONESHUMO",
+        "DRAGONHUMO",
+        "ESCUDOACUATICO",
+        "FORMACIONHUSO",
+        "FRUTOCARMESI",
+        "HUMOOSCURO",
+        "MANOOLAS",
+        "PISTOLASAPO",
+        "PRISIONHUMOATADURA",
+        "SHURIKENCRISTAL"
+      ],
       "srt_error": null
     },
     {
@@ -619,10 +632,10 @@
       "title_en": "Hebi",
       "title_es": "Hebi",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #70, PR #78",
       "cue_count": 1615,
-      "translated_count": 0,
+      "translated_count": 1598,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -631,11 +644,16 @@
       "title_en": "Fated Battle",
       "title_es": "Batalla del Destino",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #74, PR #78",
       "cue_count": 850,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 841,
+      "unresolved_tags": [
+        "BLOQUEOTOBI",
+        "CUATROTIBURONES",
+        "LAGARTOGORGUERA",
+        "MACHACATOPOS"
+      ],
       "srt_error": null
     },
     {
@@ -643,10 +661,10 @@
       "title_en": "Taka",
       "title_es": "Taka",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #67, PR #78",
       "cue_count": 851,
-      "translated_count": 0,
+      "translated_count": 845,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -655,11 +673,13 @@
       "title_en": "The Child of Prophecy",
       "title_es": "El Niño de la Profecía",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #72, PR #78",
       "cue_count": 602,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 595,
+      "unresolved_tags": [
+        "CARASAPO"
+      ],
       "srt_error": null
     },
     {
@@ -667,10 +687,10 @@
       "title_en": "The Man Who Became God",
       "title_es": "El Hombre que se Convirtió en Dios",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #69, PR #78",
       "cue_count": 1125,
-      "translated_count": 0,
+      "translated_count": 1120,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -679,11 +699,17 @@
       "title_en": "Reassignment",
       "title_es": "Reasignación",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #73, PR #78",
       "cue_count": 979,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 969,
+      "unresolved_tags": [
+        "DESCARGATERRESTRE",
+        "DOKUDAMI",
+        "FLORACIDA",
+        "KIRISAME",
+        "LATIGOAGUA"
+      ],
       "srt_error": null
     },
     {
@@ -691,11 +717,18 @@
       "title_en": "Shattered Bubble",
       "title_es": "Burbuja Rota",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #68, PR #78",
       "cue_count": 1052,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1037,
+      "unresolved_tags": [
+        "ATADURAVERBAL",
+        "BOMBABURBUJAS",
+        "FURIATSUCHIGUMO",
+        "GRANEXPLOSION",
+        "MUGENHOUYO",
+        "SEPARACION"
+      ],
       "srt_error": null
     },
     {
@@ -703,10 +736,10 @@
       "title_en": "Surpassing the Master",
       "title_es": "Superando al Maestro",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #75, PR #78",
       "cue_count": 1127,
-      "translated_count": 0,
+      "translated_count": 1122,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -715,10 +748,10 @@
       "title_en": "Feel Pain",
       "title_es": "Sentir el Dolor",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #71, PR #78",
       "cue_count": 1768,
-      "translated_count": 0,
+      "translated_count": 1750,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -727,11 +760,13 @@
       "title_en": "Know Pain",
       "title_es": "Conocer el Dolor",
       "season": "Naruto Shippuden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #76, PR #78",
       "cue_count": 1063,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1029,
+      "unresolved_tags": [
+        "KYUSUKEVELOZ"
+      ],
       "srt_error": null
     },
     {
@@ -1044,7 +1079,7 @@
   "totals": {
     "episodes": 73,
     "cues_total": 98189,
-    "cues_translated": 45579,
-    "unresolved_tags": 125
+    "cues_translated": 57782,
+    "unresolved_tags": 151
   }
 }

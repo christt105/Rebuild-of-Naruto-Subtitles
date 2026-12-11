@@ -3926,7 +3926,6 @@
           157,
           584,
           652,
-          1200,
           1213,
           1257,
           1283
@@ -3948,9 +3947,7 @@
           1546
         ],
         "S04E15": [
-          61,
           62,
-          73,
           125,
           153,
           157,
@@ -3969,17 +3966,18 @@
           158,
           191,
           280,
-          289,
           303,
           305,
           329,
           454,
           549,
-          784
+          784,
+          845
         ],
         "S04E17": [
           17,
           25,
+          28,
           50,
           53,
           130,
@@ -4005,12 +4003,12 @@
           539,
           549,
           564,
-          571,
           586,
           597
         ],
         "S04E18": [
           17,
+          128,
           233,
           235,
           256,
@@ -4020,7 +4018,7 @@
           348,
           858,
           1024,
-          1038,
+          1037,
           1039,
           1053,
           1059,
@@ -4036,19 +4034,21 @@
         "S04E19": [
           100,
           185,
+          207,
           318,
           322,
           645,
           754,
           785,
           788,
+          805,
           841,
+          890,
           900
         ],
         "S04E20": [
           4,
           46,
-          250,
           408,
           425,
           430,
@@ -4071,7 +4071,6 @@
           304,
           376,
           750,
-          852,
           863,
           1096
         ],
@@ -4109,6 +4108,8 @@
           205,
           222,
           223,
+          279,
+          280,
           392,
           496,
           799,
@@ -5765,12 +5766,10 @@
           815,
           820,
           848,
-          1032,
-          1154
+          1032
         ],
         "S04E14": [
           103,
-          104,
           304,
           516,
           1096,
@@ -5866,7 +5865,6 @@
           578,
           580,
           582,
-          583,
           588,
           609,
           669,
@@ -5920,6 +5918,7 @@
           705,
           732,
           798,
+          833,
           838,
           876,
           913,
@@ -5935,7 +5934,7 @@
           1099,
           1107,
           1151,
-          1161,
+          1162,
           1164,
           1265,
           1296,
@@ -6658,6 +6657,12 @@
         "S04E06",
         "S04E07",
         "S04E09",
+        "S04E13",
+        "S04E14",
+        "S04E16",
+        "S04E20",
+        "S04E22",
+        "S04E23",
         "S05E05"
       ],
       "cues": {
@@ -6749,6 +6754,46 @@
           347,
           592
         ],
+        "S04E13": [
+          215,
+          218
+        ],
+        "S04E14": [
+          293,
+          700,
+          715,
+          720,
+          731,
+          745,
+          756,
+          868,
+          874,
+          919,
+          1442,
+          1607
+        ],
+        "S04E16": [
+          617,
+          619,
+          631,
+          762,
+          765,
+          767
+        ],
+        "S04E20": [
+          980
+        ],
+        "S04E22": [
+          120,
+          214,
+          638,
+          1093
+        ],
+        "S04E23": [
+          16,
+          1010,
+          1019
+        ],
         "S05E05": [
           65,
           83,
@@ -6772,6 +6817,13 @@
         "S04E09",
         "S04E11",
         "S04E12",
+        "S04E13",
+        "S04E14",
+        "S04E16",
+        "S04E18",
+        "S04E20",
+        "S04E21",
+        "S04E22",
         "S05E05"
       ],
       "cues": {
@@ -6850,6 +6902,40 @@
           926,
           931,
           1669
+        ],
+        "S04E13": [
+          233,
+          720,
+          1193
+        ],
+        "S04E14": [
+          708,
+          861,
+          872
+        ],
+        "S04E16": [
+          540,
+          541,
+          558,
+          763
+        ],
+        "S04E18": [
+          542,
+          545
+        ],
+        "S04E20": [
+          984,
+          998
+        ],
+        "S04E21": [
+          27,
+          686
+        ],
+        "S04E22": [
+          639,
+          1243,
+          1246,
+          1257
         ],
         "S05E05": [
           553,
@@ -7043,7 +7129,7 @@
           574,
           577,
           751,
-          980,
+          981,
           1199,
           1282
         ],
@@ -7109,7 +7195,6 @@
         "S04E18": [
           3,
           22,
-          28,
           35,
           76,
           334,
@@ -8669,6 +8754,7 @@
           269
         ],
         "S04E19": [
+          758,
           780,
           782,
           807
@@ -8679,7 +8765,8 @@
         "S04E22": [
           16,
           184,
-          493
+          493,
+          1751
         ],
         "S05E03": [
           192
@@ -9601,7 +9688,9 @@
         "S01E17",
         "S04E05",
         "S04E06",
-        "S04E08"
+        "S04E08",
+        "S04E15",
+        "S04E16"
       ],
       "cues": {
         "S01E17": [
@@ -9618,6 +9707,29 @@
         ],
         "S04E08": [
           647
+        ],
+        "S04E15": [
+          356,
+          374,
+          406,
+          411,
+          415,
+          422,
+          433,
+          438,
+          447,
+          453,
+          458,
+          488,
+          516,
+          518,
+          529
+        ],
+        "S04E16": [
+          94,
+          153,
+          355,
+          821
         ]
       }
     },
@@ -9828,8 +9940,16 @@
       "spanish_es": "Susanoo",
       "source": "Convencion (nombre propio japones, no traducido en ningun idioma conocido)",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S04E15"
+      ],
+      "cues": {
+        "S04E15": [
+          626,
+          627,
+          671
+        ]
+      }
     },
     {
       "japanese": "神威",
@@ -10213,8 +10333,6 @@
         "S04E14": [
           1341,
           1351,
-          1357,
-          1363,
           1367,
           1376
         ],
@@ -10297,11 +10415,15 @@
         "Corriente del Millar de Pájaros"
       ],
       "episodes": [
-        "S04E08"
+        "S04E08",
+        "S04E15"
       ],
       "cues": {
         "S04E08": [
           674
+        ],
+        "S04E15": [
+          340
         ]
       }
     },
@@ -10320,7 +10442,10 @@
         "S01E11",
         "S04E05",
         "S04E10",
-        "S04E12"
+        "S04E12",
+        "S04E13",
+        "S04E14",
+        "S04E22"
       ],
       "cues": {
         "S01E04": [
@@ -10347,6 +10472,20 @@
         ],
         "S04E12": [
           1370
+        ],
+        "S04E13": [
+          475,
+          788,
+          1036
+        ],
+        "S04E14": [
+          1328,
+          1329,
+          1343,
+          1348
+        ],
+        "S04E22": [
+          237
         ]
       }
     },
@@ -10417,8 +10556,15 @@
       "spanish_es": "Devastación Planetaria",
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S04E22"
+      ],
+      "cues": {
+        "S04E22": [
+          1450,
+          1600
+        ]
+      }
     },
     {
       "japanese": "万象創造",
@@ -10435,8 +10581,16 @@
       "spanish_es": "Atracción Universal",
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G; coincide con el termino que Christian ya tenia documentado de memoria del doblaje (pendiente de confirmar contra el doblaje real, pero cruzado entre dos fuentes independientes)",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S04E22"
+      ],
+      "cues": {
+        "S04E22": [
+          1090,
+          1123,
+          1424
+        ]
+      }
     },
     {
       "japanese": "変化の術",
@@ -10450,7 +10604,9 @@
         "S01E11",
         "S01E14",
         "S02E03",
-        "S04E05"
+        "S04E05",
+        "S04E18",
+        "S04E22"
       ],
       "cues": {
         "S01E05": [
@@ -10475,6 +10631,12 @@
         ],
         "S04E05": [
           780
+        ],
+        "S04E18": [
+          259
+        ],
+        "S04E22": [
+          1021
         ]
       }
     },
@@ -10489,7 +10651,8 @@
         "S01E07",
         "S01E09",
         "S02E01",
-        "S03E02"
+        "S03E02",
+        "S04E15"
       ],
       "cues": {
         "S01E04": [
@@ -10507,6 +10670,9 @@
         ],
         "S03E02": [
           495
+        ],
+        "S04E15": [
+          575
         ]
       }
     },
@@ -10521,7 +10687,8 @@
         "S01E02",
         "S01E03",
         "S02E01",
-        "S04E05"
+        "S04E05",
+        "S04E16"
       ],
       "cues": {
         "S01E01": [
@@ -10550,6 +10717,11 @@
         ],
         "S04E05": [
           650
+        ],
+        "S04E16": [
+          437,
+          439,
+          440
         ]
       }
     },
@@ -10580,7 +10752,11 @@
         "S04E06",
         "S04E09",
         "S04E10",
-        "S04E11"
+        "S04E11",
+        "S04E13",
+        "S04E19",
+        "S04E20",
+        "S04E22"
       ],
       "cues": {
         "S01E01": [
@@ -10681,6 +10857,21 @@
         ],
         "S04E11": [
           1886
+        ],
+        "S04E13": [
+          353
+        ],
+        "S04E19": [
+          753
+        ],
+        "S04E20": [
+          796
+        ],
+        "S04E22": [
+          888,
+          903,
+          1361,
+          1640
         ]
       }
     },
@@ -10699,7 +10890,11 @@
         "S04E08",
         "S04E09",
         "S04E10",
-        "S04E12"
+        "S04E12",
+        "S04E13",
+        "S04E15",
+        "S04E20",
+        "S04E21"
       ],
       "cues": {
         "S01E01": [
@@ -10733,6 +10928,20 @@
         "S04E12": [
           1283,
           1350
+        ],
+        "S04E13": [
+          255,
+          1058
+        ],
+        "S04E15": [
+          80
+        ],
+        "S04E20": [
+          209,
+          730
+        ],
+        "S04E21": [
+          934
         ]
       }
     },
@@ -10817,7 +11026,9 @@
         "S01E17",
         "S03E01",
         "S04E04",
-        "S04E05"
+        "S04E05",
+        "S04E15",
+        "S04E22"
       ],
       "cues": {
         "S01E02": [
@@ -10855,6 +11066,13 @@
         "S04E05": [
           734,
           749
+        ],
+        "S04E15": [
+          556,
+          559
+        ],
+        "S04E22": [
+          28
         ]
       }
     },
@@ -10954,6 +11172,8 @@
       "episodes": [
         "S04E07",
         "S04E09",
+        "S04E13",
+        "S04E14",
         "S05E05"
       ],
       "cues": {
@@ -10965,6 +11185,14 @@
         "S04E09": [
           457,
           778
+        ],
+        "S04E13": [
+          552,
+          792,
+          1033
+        ],
+        "S04E14": [
+          1066
         ],
         "S05E05": [
           50,
@@ -11162,6 +11390,14 @@
         "S04E05",
         "S04E11",
         "S04E12",
+        "S04E13",
+        "S04E14",
+        "S04E17",
+        "S04E18",
+        "S04E20",
+        "S04E21",
+        "S04E22",
+        "S04E23",
         "S05E05"
       ],
       "cues": {
@@ -11247,6 +11483,49 @@
         "S04E12": [
           550
         ],
+        "S04E13": [
+          1063,
+          1121
+        ],
+        "S04E14": [
+          1467
+        ],
+        "S04E17": [
+          25,
+          43,
+          59,
+          519
+        ],
+        "S04E18": [
+          506,
+          576,
+          611,
+          645,
+          664,
+          721
+        ],
+        "S04E20": [
+          989
+        ],
+        "S04E21": [
+          576
+        ],
+        "S04E22": [
+          204,
+          451,
+          471,
+          484,
+          491,
+          673,
+          787,
+          844,
+          885,
+          886,
+          924
+        ],
+        "S04E23": [
+          670
+        ],
         "S05E05": [
           181,
           343
@@ -11274,8 +11553,14 @@
       "spanish_es": "Jutsu de Invocación Inversa",
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G",
       "verified": false,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S04E22"
+      ],
+      "cues": {
+        "S04E22": [
+          1000
+        ]
+      }
     },
     {
       "japanese": "死司呪印・獅子閉光",
@@ -12205,6 +12490,7 @@
           111,
           150,
           321,
+          328,
           392,
           403,
           531,
@@ -12546,8 +12832,10 @@
         "S04E13",
         "S04E14",
         "S04E15",
+        "S04E16",
+        "S04E18",
+        "S04E21",
         "S04E22",
-        "S04E23",
         "S05E01",
         "S05E02",
         "S05E07",
@@ -12857,7 +13145,18 @@
           742,
           799
         ],
+        "S04E16": [
+          550
+        ],
+        "S04E18": [
+          48
+        ],
+        "S04E21": [
+          14
+        ],
         "S04E22": [
+          564,
+          568,
           809,
           817,
           1060,
@@ -12873,9 +13172,6 @@
           1607,
           1690,
           1693
-        ],
-        "S04E23": [
-          1035
         ],
         "S05E01": [
           2,
@@ -13230,7 +13526,6 @@
           460
         ],
         "S04E13": [
-          214,
           222
         ],
         "S04E14": [
@@ -13247,17 +13542,12 @@
           1597
         ],
         "S04E15": [
-          417,
-          420,
-          424,
           478
         ],
         "S04E16": [
           240,
-          242,
           367,
-          543,
-          562
+          543
         ],
         "S04E18": [
           383,
@@ -13271,11 +13561,9 @@
           404,
           407,
           412,
-          415,
-          1125
+          415
         ],
         "S04E21": [
-          3,
           838,
           1075
         ],
@@ -13286,27 +13574,17 @@
           214,
           230,
           241,
-          405,
           636,
-          641,
           978,
           1100,
-          1124,
-          1242,
           1293,
           1430,
           1444,
           1452,
-          1457,
-          1488,
           1507,
-          1510,
           1533,
           1537,
-          1540,
-          1549,
           1589,
-          1592,
           1594,
           1599,
           1605,
@@ -13314,7 +13592,8 @@
         ],
         "S04E23": [
           993,
-          996
+          996,
+          998
         ],
         "S05E01": [
           89,
@@ -13707,7 +13986,8 @@
         "S01E01",
         "S01E11",
         "S03E02",
-        "S04E10"
+        "S04E10",
+        "S04E22"
       ],
       "cues": {
         "S01E01": [
@@ -13725,6 +14005,9 @@
         "S04E10": [
           825,
           833
+        ],
+        "S04E22": [
+          510
         ]
       }
     },
@@ -13826,7 +14109,8 @@
         "S01E10",
         "S01E12",
         "S01E14",
-        "S04E11"
+        "S04E11",
+        "S04E22"
       ],
       "cues": {
         "S01E03": [
@@ -13849,6 +14133,9 @@
         "S04E11": [
           1478,
           1592
+        ],
+        "S04E22": [
+          239
         ]
       }
     },
@@ -13895,7 +14182,9 @@
         "S01E12",
         "S03E02",
         "S04E08",
-        "S04E09"
+        "S04E09",
+        "S04E19",
+        "S04E20"
       ],
       "cues": {
         "S01E03": [
@@ -13919,6 +14208,13 @@
         ],
         "S04E09": [
           321
+        ],
+        "S04E19": [
+          619,
+          786
+        ],
+        "S04E20": [
+          640
         ]
       }
     },
@@ -14092,6 +14388,8 @@
         "S02E05",
         "S04E02",
         "S04E03",
+        "S04E14",
+        "S04E18",
         "S05E05"
       ],
       "cues": {
@@ -14142,6 +14440,14 @@
         "S04E03": [
           1009
         ],
+        "S04E14": [
+          1357,
+          1363
+        ],
+        "S04E18": [
+          768,
+          777
+        ],
         "S05E05": [
           152
         ]
@@ -14169,7 +14475,13 @@
         "S02E02",
         "S02E05",
         "S03E01",
-        "S04E11"
+        "S04E11",
+        "S04E15",
+        "S04E17",
+        "S04E18",
+        "S04E21",
+        "S04E22",
+        "S04E23"
       ],
       "cues": {
         "S01E04": [
@@ -14219,6 +14531,27 @@
         ],
         "S04E11": [
           474
+        ],
+        "S04E15": [
+          157
+        ],
+        "S04E17": [
+          549
+        ],
+        "S04E18": [
+          1075,
+          1091,
+          1094
+        ],
+        "S04E21": [
+          750,
+          1096
+        ],
+        "S04E22": [
+          1400
+        ],
+        "S04E23": [
+          1006
         ]
       }
     },
@@ -14498,11 +14831,15 @@
       "source": "Aprobado por Christian 2026-09-21 (sin hallazgo directo en Planeta; solo «insectos» como término de la serie). Resuelto en S01E05 (antes {BEETLE})",
       "verified": false,
       "episodes": [
-        "S01E05"
+        "S01E05",
+        "S04E15"
       ],
       "cues": {
         "S01E05": [
           1271
+        ],
+        "S04E15": [
+          740
         ]
       }
     },
@@ -14524,7 +14861,10 @@
         "S01E17",
         "S02E01",
         "S03E02",
-        "S04E11"
+        "S04E11",
+        "S04E14",
+        "S04E15",
+        "S04E16"
       ],
       "cues": {
         "S01E07": [
@@ -14588,6 +14928,23 @@
         "S04E11": [
           341,
           342
+        ],
+        "S04E14": [
+          53,
+          436,
+          463,
+          500,
+          501,
+          520,
+          1156
+        ],
+        "S04E15": [
+          532
+        ],
+        "S04E16": [
+          360,
+          758,
+          838
         ]
       }
     },
@@ -14686,7 +15043,13 @@
         "S04E04",
         "S04E05",
         "S04E09",
-        "S04E10"
+        "S04E10",
+        "S04E13",
+        "S04E15",
+        "S04E17",
+        "S04E18",
+        "S04E22",
+        "S04E23"
       ],
       "cues": {
         "S01E02": [
@@ -14762,6 +15125,36 @@
           231,
           238,
           395
+        ],
+        "S04E13": [
+          1085,
+          1086,
+          1087,
+          1089,
+          1111
+        ],
+        "S04E15": [
+          87,
+          556,
+          559,
+          569,
+          579,
+          588,
+          592
+        ],
+        "S04E17": [
+          328
+        ],
+        "S04E18": [
+          448,
+          868
+        ],
+        "S04E22": [
+          28,
+          29
+        ],
+        "S04E23": [
+          666
         ]
       }
     },
@@ -15110,7 +15503,8 @@
         "S02E02",
         "S02E04",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E13"
       ],
       "cues": {
         "S01E01": [
@@ -15143,6 +15537,9 @@
         "S04E12": [
           1063,
           1297
+        ],
+        "S04E13": [
+          666
         ]
       }
     },
@@ -15243,7 +15640,8 @@
         "S01E10",
         "S01E15",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E13"
       ],
       "cues": {
         "S01E08": [
@@ -15268,6 +15666,9 @@
         ],
         "S04E12": [
           941
+        ],
+        "S04E13": [
+          822
         ]
       }
     },
@@ -15287,7 +15688,8 @@
         "S04E03",
         "S04E10",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E13"
       ],
       "cues": {
         "S01E08": [
@@ -15347,6 +15749,9 @@
         ],
         "S04E12": [
           1822
+        ],
+        "S04E13": [
+          1154
         ]
       }
     },
@@ -15359,7 +15764,8 @@
       "episodes": [
         "S01E08",
         "S02E04",
-        "S04E01"
+        "S04E01",
+        "S04E22"
       ],
       "cues": {
         "S01E08": [
@@ -15373,6 +15779,14 @@
         ],
         "S04E01": [
           736
+        ],
+        "S04E22": [
+          809,
+          817,
+          1060,
+          1309,
+          1690,
+          1693
         ]
       }
     },
@@ -15396,7 +15810,13 @@
         "S04E04",
         "S04E08",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E13",
+        "S04E19",
+        "S04E20",
+        "S04E21",
+        "S04E22",
+        "S04E23"
       ],
       "cues": {
         "S01E09": [
@@ -15538,6 +15958,53 @@
         ],
         "S04E12": [
           432
+        ],
+        "S04E13": [
+          1313
+        ],
+        "S04E19": [
+          928,
+          935
+        ],
+        "S04E20": [
+          183,
+          426,
+          970
+        ],
+        "S04E21": [
+          119,
+          124,
+          169,
+          174,
+          257,
+          446,
+          516,
+          546,
+          751,
+          780,
+          927,
+          929,
+          937,
+          1088,
+          1095
+        ],
+        "S04E22": [
+          131,
+          1235,
+          1286,
+          1516,
+          1570
+        ],
+        "S04E23": [
+          32,
+          39,
+          53,
+          56,
+          731,
+          732,
+          753,
+          754,
+          808
         ]
       }
     },
@@ -15671,7 +16138,12 @@
         "S04E07",
         "S04E08",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E15",
+        "S04E17",
+        "S04E18",
+        "S04E19",
+        "S04E20"
       ],
       "cues": {
         "S01E01": [
@@ -15755,6 +16227,24 @@
         ],
         "S04E12": [
           1308
+        ],
+        "S04E15": [
+          314,
+          319,
+          322
+        ],
+        "S04E17": [
+          25
+        ],
+        "S04E18": [
+          259
+        ],
+        "S04E19": [
+          645,
+          754
+        ],
+        "S04E20": [
+          425
         ]
       }
     },
@@ -15834,7 +16324,8 @@
         "S01E11",
         "S01E16",
         "S01E17",
-        "S04E12"
+        "S04E12",
+        "S04E14"
       ],
       "cues": {
         "S01E11": [
@@ -15849,6 +16340,10 @@
         ],
         "S04E12": [
           234
+        ],
+        "S04E14": [
+          65,
+          76
         ]
       }
     },
@@ -15997,7 +16492,9 @@
         "S02E02",
         "S02E04",
         "S04E11",
-        "S04E12"
+        "S04E12",
+        "S04E15",
+        "S04E22"
       ],
       "cues": {
         "S01E08": [
@@ -16030,6 +16527,12 @@
         ],
         "S04E12": [
           1275
+        ],
+        "S04E15": [
+          683
+        ],
+        "S04E22": [
+          605
         ]
       }
     },
@@ -16039,8 +16542,14 @@
       "spanish_es": "Sello de las Cuatro Marcas",
       "source": "Official guide vol. 1, OCR pp. 191 and 217, and manga vol. 16, OCR p. 194. The guide identifies this as one of the two seals placed on Naruto. Review code: {TRIGRAMAS}.",
       "verified": true,
-      "episodes": [],
-      "cues": {}
+      "episodes": [
+        "S04E18"
+      ],
+      "cues": {
+        "S04E18": [
+          375
+        ]
+      }
     },
     {
       "japanese": "八卦の封印式",
@@ -16049,12 +16558,16 @@
       "source": "Official guide vol. 1, OCR pp. 191 and 217. The combination of two Four-Symbols Seals is named explicitly. Review code: {TRIGRAMAS}.",
       "verified": true,
       "episodes": [
-        "S01E09"
+        "S01E09",
+        "S04E18"
       ],
       "cues": {
         "S01E09": [
           602,
           603
+        ],
+        "S04E18": [
+          368
         ]
       }
     },
@@ -16208,7 +16721,8 @@
       "verified": true,
       "episodes": [
         "S01E13",
-        "S04E03"
+        "S04E03",
+        "S04E22"
       ],
       "cues": {
         "S01E13": [
@@ -16217,6 +16731,9 @@
         "S04E03": [
           335,
           336
+        ],
+        "S04E22": [
+          797
         ]
       }
     },
@@ -16637,6 +17154,9 @@
         "S04E09",
         "S04E11",
         "S04E12",
+        "S04E13",
+        "S04E19",
+        "S04E23",
         "S05E05",
         "S05E11"
       ],
@@ -16724,6 +17244,15 @@
         ],
         "S04E12": [
           870
+        ],
+        "S04E13": [
+          396
+        ],
+        "S04E19": [
+          605
+        ],
+        "S04E23": [
+          947
         ],
         "S05E05": [
           18,
@@ -17001,7 +17530,9 @@
       "verified": true,
       "episodes": [
         "S01E17",
-        "S03E02"
+        "S03E02",
+        "S04E15",
+        "S04E16"
       ],
       "cues": {
         "S01E17": [
@@ -17009,6 +17540,12 @@
         ],
         "S03E02": [
           1362
+        ],
+        "S04E15": [
+          368
+        ],
+        "S04E16": [
+          227
         ]
       }
     },
@@ -17036,12 +17573,20 @@
       "source": "Manga vol. 26, OCR p. 107, gives this name in Sasuke's line. The official guide vol. 2, OCR pp. 35 and 52, uses the same name. Other volumes also use Valle del Fin. Review code: {E17VALLE}.",
       "verified": true,
       "episodes": [
-        "S01E17"
+        "S01E17",
+        "S04E16",
+        "S04E18"
       ],
       "cues": {
         "S01E17": [
           798,
           818
+        ],
+        "S04E16": [
+          220
+        ],
+        "S04E18": [
+          425
         ]
       }
     },
@@ -17084,11 +17629,19 @@
       "source": "Manga vol. 11, OCR p. 10 (printed p. 8), names both titles in Jiraiya's entrance. Manga vol. 17, OCR p. 67, confirms monte Myóboku. The official guide vol. 3, OCR p. 84, identifies Ogama Sennin as a different character. Review code: {MYOBOKU}.",
       "verified": true,
       "episodes": [
-        "S01E09"
+        "S01E09",
+        "S04E17",
+        "S04E18"
       ],
       "cues": {
         "S01E09": [
           448
+        ],
+        "S04E17": [
+          454
+        ],
+        "S04E18": [
+          580
         ]
       }
     },
@@ -17099,11 +17652,16 @@
       "source": "Official guide vol. 4, OCR p. 338, gives the full title and identifies the work as Jiraiya’s life story. Manga vol. 42, OCR p. 64, preserves the opening words. Review code: {JIRAIYAGALANTE}.",
       "verified": true,
       "episodes": [
-        "S02E04"
+        "S02E04",
+        "S04E18"
       ],
       "cues": {
         "S02E04": [
           1029
+        ],
+        "S04E18": [
+          1064,
+          1108
         ]
       }
     },
@@ -17182,11 +17740,15 @@
       "source": "Manga vol. 28, archive p. 138. Baki uses the expression for the retired siblings as he weighs asking them for help. Review code: {HERMANOSARENA}.",
       "verified": true,
       "episodes": [
-        "S04E05"
+        "S04E05",
+        "S04E15"
       ],
       "cues": {
         "S04E05": [
           98
+        ],
+        "S04E15": [
+          437
         ]
       }
     },
@@ -17288,6 +17850,126 @@
       "cues": {
         "S04E09": [
           330
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Partial Transformation (curse mark)",
+      "spanish_es": "alterar partes de tu cuerpo",
+      "source": "Manga vol. 39, archive p. 35. Jugo describes what Sasuke can do with the curse mark in their first fight. The panel uses a verb phrase. Review code: {TRANSFPARCIAL}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "",
+      "english": "Zombie Combo",
+      "spanish_es": "pareja de muertos vivientes",
+      "source": "Manga vol. 39, archive p. 74. Tobi uses this nickname on hearing of the deaths of Hidan and Kakuzu. Review code: {DUOZOMBI}.",
+      "verified": true,
+      "episodes": [],
+      "cues": {}
+    },
+    {
+      "japanese": "",
+      "english": "Big Bark Bull",
+      "spanish_es": "Buru, que ladra muy fuerte",
+      "source": "Manga vol. 39, archive p. 98. Kakashi introduces the dog assigned to accompany Naruto, Yamato and Hinata. Review code: {LADRIDOBULL}.",
+      "verified": true,
+      "episodes": [
+        "S04E14"
+      ],
+      "cues": {
+        "S04E14": [
+          922
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "C2 Dragon",
+      "spanish_es": "dragón de nivel C2",
+      "source": "Manga vol. 39, archive p. 143 (printed p. 154). Tobi identifies the clay dragon when Deidara first produces it against Sasuke. Review code: {DRAGONC}.",
+      "verified": true,
+      "episodes": [
+        "S04E14"
+      ],
+      "cues": {
+        "S04E14": [
+          1130
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Tailed Beast Transformation (Killer Bee)",
+      "spanish_es": "Transformación en Jinchūriki",
+      "source": "Manga vol. 45, archive p. 21. Bee calls out his transformation before taking his full Eight-Tails form on p. 22. The subtitle follows the project spelling of Jinchūriki. Review code: {TRANSFBIJU}.",
+      "verified": true,
+      "episodes": [
+        "S04E16"
+      ],
+      "cues": {
+        "S04E16": [
+          767
+        ]
+      }
+    },
+    {
+      "japanese": "Mizu rappa",
+      "english": "Water Style: Raging Waves",
+      "spanish_es": "Técnica acuática: Olas revueltas",
+      "source": "Manga vol. 41, archive p. 184, gives Olas revueltas for Mizu rappa on printed p. 71. Official guide vol. 3, archive p. 338, indexes the full water technique. Review code: {OLASFURIOSAS}.",
+      "verified": true,
+      "episodes": [
+        "S04E17",
+        "S04E19",
+        "S04E23"
+      ],
+      "cues": {
+        "S04E17": [
+          497
+        ],
+        "S04E19": [
+          393,
+          397,
+          399,
+          407,
+          553
+        ],
+        "S04E23": [
+          341
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Cipher Corps / Cipher Division",
+      "spanish_es": "equipo de desencriptación",
+      "source": "Manga vol. 44, archive p. 58. Shikamaru names the team when asked to take it the code. The door sign names its workplace sala de códigos on archive p. 90. Review code: {CRIPTOHOJA}.",
+      "verified": true,
+      "episodes": [
+        "S04E21"
+      ],
+      "cues": {
+        "S04E21": [
+          230
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Tales of a Gutsy Ninja",
+      "spanish_es": "Leyenda de un par de narices",
+      "source": "Manga vol. 45, archive p. 57 (printed p. 59). Both the cover annotation and Naruto reading the title aloud give the title of Jiraiya’s first novel. Review code: {NINJAAGALLAS}.",
+      "verified": true,
+      "episodes": [
+        "S04E17"
+      ],
+      "cues": {
+        "S04E17": [
+          571
         ]
       }
     }
@@ -18361,13 +19043,16 @@
     {
       "code": "PISTOLASAPO",
       "title": "Wind Style: Toad Water Pistol (S04E11, cues 1675 and 1702)",
-      "body": "Rendered «Técnica de viento: Pistola de Agua del Sapo», retaining the wording of Gamariki's move. Searches for «pistola de agua del sapo», «chorro de agua del sapo» and «pistola de agua» did not verify Naruto and Gamatatsu's combined technique.",
+      "body": "Rendered «Técnica de viento: Pistola de Agua del Sapo», retaining the wording of Gamariki's move. Searches for «pistola de agua del sapo», «chorro de agua del sapo» and «pistola de agua» did not verify Naruto and Gamatatsu's combined technique.\n\nS04E13, cues 1067, 1074, 1109 and 1113: Carries over «Pistola de Agua del Sapo» from S04E11 and S04E12. The Planeta OCR search for «pistola de agua del sapo» had no match.",
       "cues": {
         "S04E11": [
           1675
         ],
         "S04E12": [
           1606
+        ],
+        "S04E13": [
+          1067
         ]
       }
     },
@@ -18437,10 +19122,13 @@
     {
       "code": "BARRERACUATRO",
       "title": "Four-Corner Sealing Barrier (S04E12, cue 1103)",
-      "body": "Rendered «Barrera de Sellado de las Cuatro Esquinas». Uses «Búsqueda», «Sujeción» and «Cierre» for its stages. Searches for «barrera de sellado de las cuatro esquinas», «barrera de los cuatro puntos», «barrera de las cuatro esquinas», «sellado de cuatro esquinas» and «shihō fūjin» gave no equivalent.",
+      "body": "Rendered «Barrera de Sellado de las Cuatro Esquinas». Uses «Búsqueda», «Sujeción» and «Cierre» for its stages. Searches for «barrera de sellado de las cuatro esquinas», «barrera de los cuatro puntos», «barrera de las cuatro esquinas», «sellado de cuatro esquinas» and «shihō fūjin» gave no equivalent.\n\nS04E13, cues 19 and 546-548: Carries over «Barrera de Sellado de las Cuatro Esquinas» and «Sujeción» from S04E12. The Planeta OCR search for «barrera de sellado de las cuatro esquinas» had no match.",
       "cues": {
         "S04E12": [
           1103
+        ],
+        "S04E13": [
+          19
         ]
       }
     },
@@ -18487,10 +19175,13 @@
     {
       "code": "FRUTOCARMESI",
       "title": "Crimson Fruit (S04E12, cue 1779)",
-      "body": "Rendered «Técnica de cristal: Fruto Carmesí». Searches for «fruto carmesí», «fruta carmesí» and «fruto escarlata» did not identify Guren's protective shell.",
+      "body": "Rendered «Técnica de cristal: Fruto Carmesí». Searches for «fruto carmesí», «fruta carmesí» and «fruto escarlata» did not identify Guren's protective shell.\n\nS04E13, cue 994: Carries over «Técnica de cristal: Fruto Carmesí» from S04E12. The Planeta OCR search for «fruto carmesí» had no match.",
       "cues": {
         "S04E12": [
           1779
+        ],
+        "S04E13": [
+          994
         ]
       }
     },
@@ -18511,6 +19202,266 @@
       "cues": {
         "S04E12": [
           1824
+        ]
+      }
+    },
+    {
+      "code": "SHURIKENCRISTAL",
+      "title": "Crystal Style: Hexagonal Shuriken (S04E13, cue 345)",
+      "body": "Rendered «Técnica de cristal: Shuriken Hexagonal», consistent with the named variants in S04E12. The Planeta OCR search for «shuriken hexagonal de cristal» had no match.",
+      "cues": {
+        "S04E13": [
+          345
+        ]
+      }
+    },
+    {
+      "code": "HUMOOSCURO",
+      "title": "Dark Smoke Sphere (S04E13, cues 379, 561 and 660)",
+      "body": "Rendered «Esfera de Humo Oscuro». Searches for «esfera de humo oscuro» and «bola de humo» did not verify Kigiri's technique. Manga vol. 21, OCR p. 107, refers to a smoke bomb used by Kiba.",
+      "cues": {
+        "S04E13": [
+          379
+        ]
+      }
+    },
+    {
+      "code": "DRAGONHUMO",
+      "title": "Smoke Dragon (S04E13, cues 384, 704 and 791)",
+      "body": "Rendered «Dragón de Humo». The Planeta OCR search for «dragón de humo» returned an index with separate entries for fire dragons and smoke bombs. The index hit in manga vol. 16, archive p. 193, lists separate techniques.",
+      "cues": {
+        "S04E13": [
+          384
+        ]
+      }
+    },
+    {
+      "code": "ESCUDOACUATICO",
+      "title": "Water Shield Shot (S04E13, cues 564 and 661)",
+      "body": "Rendered «Disparo del Escudo de Agua». Searches for «escudo de agua», «disparo de escudo acuático» and «disparo escudo agua» returned indexes of unrelated techniques.",
+      "cues": {
+        "S04E13": [
+          564
+        ]
+      }
+    },
+    {
+      "code": "CLONESHUMO",
+      "title": "Multi-Smoke Clone (S04E13, cue 697)",
+      "body": "Rendered «Multiclones de Humo». Searches for «clones de humo» and «clon de humo» gave no Planeta OCR match.",
+      "cues": {
+        "S04E13": [
+          697
+        ]
+      }
+    },
+    {
+      "code": "PRISIONHUMOATADURA",
+      "title": "Binding Smoke Prison (S04E13, cue 782)",
+      "body": "Rendered «Prisión Inmovilizadora de Humo». Searches for «prisión de humo» and «prisión inmovilizadora de humo» had no match. The call adds a binding qualifier to the shorter prison name in S04E12.",
+      "cues": {
+        "S04E13": [
+          782
+        ]
+      }
+    },
+    {
+      "code": "MANOOLAS",
+      "title": "Water Style: Hand of Waves (S04E13, cue 795)",
+      "body": "Rendered «Técnica acuática: Mano de las Olas». Searches for «mano de las olas», «escupitajo de agua» and «mizurappa» had no match. «Brazo robusto de agua» belongs to Suigetsu (Planeta official guide vol. 4, OCR p. 271). Additional searches for «suihachi» and «mano de olas» yielded no entry. The notes in manga vol. 41, archive p. 184, identify Mizu rappa, which is called Raging Waves in the English subtitles.",
+      "cues": {
+        "S04E13": [
+          795
+        ]
+      }
+    },
+    {
+      "code": "FORMACIONHUSO",
+      "title": "Spindle Formation (S04E13, cue 804)",
+      "body": "Rendered «Formación de Huso». Searches for «formación de huso», «huso insectos» and «torbellino de insectos» had no match. The «huso» hit in manga vol. 10, archive p. 70, does not identify this insect formation.",
+      "cues": {
+        "S04E13": [
+          804
+        ]
+      }
+    },
+    {
+      "code": "BOMBASFUEGOSAPO",
+      "title": "Wind Style: Toad Flame Bombs (S04E13, cue 1135)",
+      "body": "Rendered «Técnica de viento: Bombas de Fuego del Sapo». Searches for «bombas de fuego del sapo» and «bombas ígneas del sapo» had no match. The official guide vol. 2, OCR p. 203, identifies Jiraiya and Gamabunta's separate fire technique, Llamas Aceitosas del Sapo.",
+      "cues": {
+        "S04E13": [
+          1135
+        ]
+      }
+    },
+    {
+      "code": "CUATROTIBURONES",
+      "title": "Water Style: Four Shark Shower (S04E15, cue 81)",
+      "body": "Rendered as «Técnica acuática: Lluvia de Cuatro Tiburones». The official technique indexes match different shark attacks, including «Cinco tiburones hambrientos» (official guide vol. 4, OCR p. 319). Searches for «cuatro tiburones», «lluvia tiburones» and «shisame» did not verify this move. Manga vol. 42, archive pp. 16-18, shows the meeting between Kisame and Suigetsu. It does not name a four-shark attack there.",
+      "cues": {
+        "S04E15": [
+          81
+        ]
+      }
+    },
+    {
+      "code": "BLOQUEOTOBI",
+      "title": "Ninja Art: Blockade Jutsu (S04E15, cue 314)",
+      "body": "Rendered as «Arte ninja: Técnica del Bloqueo», Tobi's declaration while obstructing the Leaf team. No Planeta OCR match for «bloqueo tobi», «técnica del bloqueo» or «técnica bloqueo». Manga vol. 42, archive pp. 19-22, shows the encounter and the Rasengan passing through Tobi, without giving this name.",
+      "cues": {
+        "S04E15": [
+          314
+        ]
+      }
+    },
+    {
+      "code": "MACHACATOPOS",
+      "title": "Ninja Art: Whack-A-Mole Jutsu (S04E15, cue 322)",
+      "body": "Rendered as «Arte ninja: Técnica de darle al topo» to keep the arcade-game joke and the line about who does the hitting. No Planeta OCR match for «técnica golpear topos», «tataki mogura», «tobi topo» or «golpea al topo». The guide's «ocultación del topo» (vol. 3, OCR p. 339) is a separate earth technique. Manga vol. 44, archive p. 182, calls the game «darle al topo» during Naruto’s training, as in S04E21 cue 768. This establishes the joke but supplies no formal name for Tobi’s technique.",
+      "cues": {
+        "S04E15": [
+          322
+        ]
+      }
+    },
+    {
+      "code": "LAGARTOGORGUERA",
+      "title": "Hidden Jutsu: Frill-Necked Lizard (S04E15, cues 693 and 695)",
+      "body": "Rendered as «Técnica secreta: Lagarto de Gorguera». Tobi announces it as a counterattack but stops at a visual gag. No Planeta OCR match for «lagarto de gorguera», «lagarto collar», «lagarto tobi» or «eri maki tokage». Manga vol. 43, archive pp. 86-88, follows the Leaf formation and Kakashi’s explanation of Tobi’s evasion. Searches for «lagarto de collar» and «gorguera» did not verify the gag.",
+      "cues": {
+        "S04E15": [
+          695
+        ]
+      }
+    },
+    {
+      "code": "CARASAPO",
+      "title": "Water in a Frog's Face (S04E17, cue 478)",
+      "body": "Rendered «Agua en la cara del sapo» for Jiraiya's exercise in staying still. Planeta OCR searches for «agua cara rana» and «agua cara sapo» did not verify the exercise's name. The search for «agua en la cara» also yielded no name for the exercise.",
+      "cues": {
+        "S04E17": [
+          478
+        ]
+      }
+    },
+    {
+      "code": "FLORACIDA",
+      "title": "Acid Flower (S04E19, cue 605)",
+      "body": "Rendered as «Flor Ácida» for the bandits' attack. Searches for «flor ácida» and the names of the bandits failed to identify the technique in the Planeta manga or guides.",
+      "cues": {
+        "S04E19": [
+          605
+        ]
+      }
+    },
+    {
+      "code": "KIRISAME",
+      "title": "Hidden Jutsu: Kirisame (S04E19, cue 699)",
+      "body": "Rendered as «Técnica oculta: Kirisame». Retains the name the ANBU use for the rain that consumes chakra. Searches for «kirisame» and «llovizna chakra» found no matching entry in the Planeta manga or guides. Official guide vol. 4, archive p. 226, describes the rain used for surveillance in the Rain Village.",
+      "cues": {
+        "S04E19": [
+          699
+        ]
+      }
+    },
+    {
+      "code": "LATIGOAGUA",
+      "title": "Water Style: Water Whip (S04E19, cue 707)",
+      "body": "Rendered as «Técnica acuática: Látigo de Agua» and shortened where the source shortens it. Searches for «látigo agua», «látigo acuático» and «suiben» found no matching entry in the Planeta manga or guides.",
+      "cues": {
+        "S04E19": [
+          707
+        ]
+      }
+    },
+    {
+      "code": "DESCARGATERRESTRE",
+      "title": "Lightning Style: Earth Flash (S04E19, cue 718)",
+      "body": "Rendered as «Técnica de trueno: Descarga Terrestre» for the technique the Mist ANBU uses to restrain Utakata. Searches for «descarga terrestre», «destello terrestre», «rayo corriente tierra» and «jibashi» found no matching entry. The Planeta official guide vol. 3, OCR p. 306, supports the «Técnica de trueno» prefix for a different technique.",
+      "cues": {
+        "S04E19": [
+          718
+        ]
+      }
+    },
+    {
+      "code": "DOKUDAMI",
+      "title": "Dokudami (S04E19, cue 952)",
+      "body": "Retains «dokudami» as the plant name used in the dialogue. Searches for «dokudami» and «houttuynia» gave no Planeta manga or guide matches.",
+      "cues": {
+        "S04E19": [
+          952
+        ]
+      }
+    },
+    {
+      "code": "SEPARACION",
+      "title": "Severing Jutsu (S04E20, cues 220 and 288)",
+      "body": "Rendered «Técnica de Separación» for the ritual that removes the forbidden technique from Hotaru. The Planeta OCR search for «técnica de separación» did not verify it. The guide index entry for «técnica de escisión» does not identify Hotaru or the Tsuchigumo ritual. Official guide vol. 4, archive p. 292, discusses the chakra of the earth, a different technique.",
+      "cues": {
+        "S04E20": [
+          220
+        ]
+      }
+    },
+    {
+      "code": "MUGENHOUYO",
+      "title": "Multi-Mugenhouyo (S04E20, cue 359)",
+      "body": "Rendered «Mugenhouyo Múltiple», keeping the name as spelled in the English subtitle. No matching Planeta OCR hits for «Mugenhouyo» or «Mugen Hoyo».",
+      "cues": {
+        "S04E20": [
+          359
+        ]
+      }
+    },
+    {
+      "code": "ATADURAVERBAL",
+      "title": "Wordbind Jutsu (S04E20, cue 527 and subsequent uses)",
+      "body": "Rendered «Técnica de Atadura Verbal», with the individual commands translated as spoken. No Planeta OCR hits identify Shiranami’s technique under «atadura de palabras» or «atadura verbal». Manga vol. 52, OCR p. 201, names Yamato’s separate binding technique.",
+      "cues": {
+        "S04E20": [
+          527
+        ]
+      }
+    },
+    {
+      "code": "GRANEXPLOSION",
+      "title": "Tsuchigumo Style: Forbidden Jutsu Release / Great Explosion (S04E20, cues 567–568)",
+      "body": "Rendered «Estilo Tsuchigumo: Liberación de la técnica prohibida» and «Gran Explosión» for Shiranami’s invocation. No Planeta OCR hits identify either call in this ritual. «Gran explosión de la copia» in official guide vol. 2, OCR p. 271, names a different technique.",
+      "cues": {
+        "S04E20": [
+          568
+        ]
+      }
+    },
+    {
+      "code": "BOMBABURBUJAS",
+      "title": "Bubble Bomb (S04E20, cue 721)",
+      "body": "Rendered «Bomba de Burbujas» for Utakata’s explosive attack. The Planeta OCR searches for «bomba de burbujas» and «bombas de burbujas» gave no matching name for this attack.",
+      "cues": {
+        "S04E20": [
+          721
+        ]
+      }
+    },
+    {
+      "code": "FURIATSUCHIGUMO",
+      "title": "Fury Jutsu (S04E20, cue 754)",
+      "body": "Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Planeta OCR search returned an index mentioning «técnica ermitaña: furia blanca», with no matching name for the Tsuchigumo technique.",
+      "cues": {
+        "S04E20": [
+          754
+        ]
+      }
+    },
+    {
+      "code": "KYUSUKEVELOZ",
+      "title": "Kyusuke the Swift (S04E23, cue 403)",
+      "body": "Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.",
+      "cues": {
+        "S04E23": [
+          403
         ]
       }
     },
