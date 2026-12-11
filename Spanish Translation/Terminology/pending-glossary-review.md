@@ -487,3 +487,27 @@ Rendered «Puntos de Chakra: Vida y Muerte» using the glossary's wording for ch
 ### `{FLECHALUZ}` - Arrow of Light (S04E12, cue 1824)
 
 Rendered «Técnica de cristal: Flecha de Luz». Searches for «flecha de luz», «flecha luminosa» and «flecha de cristal» did not verify the name.
+
+### `{CEMENTERIOMONTE}` - Mountain Graveyard (S05E06, cue 122)
+
+Rendered «Cementerio de la Montaña». Searches for «cementerio de la montaña», «cementerio montañoso» and «cementerio del monte» did not verify the full name. Official guide vol. 3, archive p. 223, shows the line on the map, but the indexed text ends after «el cementerio del».
+
+### `{EDOTENSEI}` - Edo Tensei (S05E06, cue 215)
+
+The subtitles retain the glossary's provisional «Reencarnación del Cadáver Vivo» pending review. Planeta uses «Resurrección de ultratumba» in manga vol. 14, archive pp. 2 and 42, and «Técnica del hechicero: resurrección de ultratumba» in official guide vol. 1, archive p. 182. Cue 215 names the invocation explicitly.
+
+### `{NEGRASALAMANDRA}` - Black Secret Technique: Salamander (S05E06, cue 609)
+
+Rendered «Técnica Secreta Negra: Salamandra». Official guide vol. 3, archive p. 87, confirms the puppet name. Manga vol. 28, archive p. 180, also gives the meaning of Sanshôu. Searches for «técnica secreta negra», «salamandra mecanismo» and «sanshôu» did not verify the full call.
+
+### `{TRIPLEGOLPENEGRO}` - Triple Iron Maiden (S05E06, cue 653)
+
+Rendered «Triple Golpe Negro del Mecanismo Secreto», extending the fixed glossary name for the single-target move. Searches for «golpe negro triple», «triple golpe negro» and «triple doncella de hierro» did not establish the three-target variant. Official guide vol. 2, archive p. 218, covers the single-target technique.
+
+### `{DEMONIOMANGETSU}` - Second Coming of the Demon (S05E06, cue 1179)
+
+Rendered «el segundo Demonio», retaining the English line's reference to Mangetsu. Searches for «segundo demonio» and «reencarnación del demonio» did not confirm the epithet for Mangetsu. Official guide vol. 4, archive p. 340, uses a similar expression for Suigetsu.
+
+### `{HOMBRESINPRESENCIA}` - Null Man (S05E06, cue 1276)
+
+Rendered «el Hombre sin Presencia», referring to Mu's ability to conceal both himself and his chakra. Searches for «hombre nulo», «hombre inexistente», «hombre vacío» and «hombre sin presencia» did not verify the epithet. Official guide vol. 3, archive p. 297, describes the ability.
