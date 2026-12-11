@@ -597,3 +597,11 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{SUPERESPADAVIBRANTE}` - Super Vibrato Lightning Blade (S05E02, cues 430 and 437)
+
+Rendered «Espada Relámpago Supervibrante» for Bee's weapon reinforced with vibrating lightning chakra. Planeta searches for «supervibrato», «vibrato», «supervibrante», «espada de alta frecuencia» and «espada vibratoria» did not verify a technique name. Manga vol. 50, archive p. 126, mentions the vibration in dialogue.
+
+### `{ENTERRADORES}` - Undertaker Squad (S05E02, cue 482)
+
+Rendered «Escuadrón de Enterradores», the nickname Fu gives the Mist tracking unit. Planeta searches for «enterradores», «escuadrón de inhumación», «escuadra funeraria», «equipo funerario» and «unidad de exequias» did not verify the nickname.
