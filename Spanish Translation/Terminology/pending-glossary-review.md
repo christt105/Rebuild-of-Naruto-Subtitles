@@ -597,3 +597,11 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{ESEMATSU}` - Reverse Secret White Technique: Esematsu's Ten Puppets (S05E10, cues 17-18)
+
+Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». Searches for «Esematsu», «Esematsu jikki», «shirohigi» and «diez marionetas» did not verify this variation. The Union of the Ten of Chikamatsu in official guide vol. 4, archive p. 270, concerns Chiyo's separate set of puppets.
+
+### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
+
+Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723.
