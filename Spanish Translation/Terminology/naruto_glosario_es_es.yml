@@ -235,10 +235,10 @@
   verified: true
 
 - japanese: "穢土転生"
-  english: "Edo Tensei"
-  spanish_es: "Reencarnación del Cadáver Vivo"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G / H-Z. OJO: en doblajes de otros idiomas 'Edo Tensei' suele mantenerse sin traducir como nombre propio; esta entrada es dudosa, revisar antes de fijarla."
-  verified: false
+  english: "Edo Tensei / Reanimation Jutsu"
+  spanish_es: "Resurrección de ultratumba"
+  source: "Manga vol. 14 p. 42 and vol. 55 p. 186. Official guide vol. 1 p. 182 gives the full summoning call. Review code: {EDOTENSEI}."
+  verified: true
 
 - japanese: "(no aplica, apodo/broma de Kakashi)"
   english: "A Thousand Years of Death"
@@ -253,10 +253,10 @@
   verified: false
 
 - japanese: "万象創造"
-  english: "Banbutsu Sōzō"
-  spanish_es: "Técnica de Creación de Todas las Cosas"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) A-G"
-  verified: false
+  english: "Banbutsu Sōzō / Creation of All Things"
+  spanish_es: "creación infinita"
+  source: "Manga vol. 54 p. 102. The masked man describes Izanagi as drawing on the Sage’s power of creación infinita. Review code: {CREACIONTOTAL}."
+  verified: true
 
 - japanese: "万象天引"
   english: "Banshō Ten'in"
@@ -477,9 +477,9 @@
 
 - japanese: "口寄せ・穢土転生"
   english: "Summoning: Impure World Reincarnation"
-  spanish_es: "Invocación, reencarnación al mundo impío"
-  source: "Wikipedia ES - Anexo:Ninjutsu (Naruto) H-Z"
-  verified: false
+  spanish_es: "Técnica del hechicero: resurrección de ultratumba"
+  source: "Official guide vol. 1 p. 182 gives the full invocation. Manga vol. 14 p. 42 gives the short name. Review code: {EDOTENSEI}."
+  verified: true
 
 - japanese: "逆・口寄せの術"
   english: "Reverse Summoning Technique"
@@ -682,7 +682,7 @@
 - japanese: "(no confirmado)"
   english: "Tracker Ninja (hunter-nin role)"
   spanish_es: "Ninja Cazador"
-  source: "Manga oficial Planeta (tomo 2, pág. 178): 'los cazadores ninja se especializan en aniquilar...'. El apodo ingles 'Corpse Disposal Unit' no tiene equivalente fijo en la fuente, ahi se explica de forma descriptiva ('hacen desaparecer sus cuerpos por completo'); se mantiene 'Unidad de Eliminación de Cadáveres' como eleccion de trabajo sin verificar. Resuelto 2026-09-16, cues S01E03 656, 659, 707-709, 718, 726, 735, 745, 749 (antes {TRACK}, 'Ninja Rastreador')"
+  source: "Manga vol. 2 p. 178 identifies the hunter-nin role. Vol. 2 p. 169 and vol. 50 p. 138 name the group. Review codes: {TRACK}, {ENTERRADORES}."
   verified: true
   deprecated:
     - "Ninja Rastreador"
@@ -788,9 +788,9 @@
   verified: true
 
 - japanese: "心転身の術"
-  english: "Mind Transfer Jutsu"
+  english: "Mind Transfer Jutsu / Mind Transfer Clone Jutsu"
   spanish_es: "Técnica del Traspaso Mental"
-  source: "Guía oficial Planeta 1 p106 y p201. Resuelto 2026-09-21, S01E05 y S01E07 (antes {MIND} y {MENTE})"
+  source: "Guía oficial Planeta 1 p106 y p201. Resuelto 2026-09-21, S01E05 y S01E07 (antes {MIND} y {MENTE}) Manga vol. 56 p. 171. Ino uses the established name immediately before Shikamaru’s attack. Review code: {TRASPASOMULTIPLE}."
   verified: true
 
 - japanese: "秘術・蟲玉"
@@ -1112,9 +1112,9 @@
   verified: true
 
 - japanese: "Yatai kuzushi"
-  english: "Summoning: Bring Down the House Jutsu"
+  english: "Summoning: Bring Down the House Jutsu / Summoning, Mayhem Jutsu"
   spanish_es: "Demolición de la Torre"
-  source: "Manga vol. 16, OCR p. 194, bilingual technique index. The official guide vol. 2 index at OCR p. 287 records a different rendering of the same summoning. Review code: {DERRIBACASA}."
+  source: "Manga vol. 16, OCR p. 194, bilingual technique index. The official guide vol. 2 index at OCR p. 287 records a different rendering of the same summoning. Review code: {DERRIBACASA}. Manga vol. 58 p. 197 identifies the summon as Kuchiyose yatai kuzushi no jutsu. The glossary uses the translation from manga vol. 16 p. 194 for this move. Review code: {INVOCACIONCAOS}."
   verified: true
 
 - japanese: "Uzumaki Naruto nisenrendan"
@@ -1529,4 +1529,154 @@
   english: "Tales of a Gutsy Ninja"
   spanish_es: "Leyenda de un par de narices"
   source: "Manga vol. 45, archive p. 57 (printed p. 59). Both the cover annotation and Naruto reading the title aloud give the title of Jiraiya’s first novel. Review code: {NINJAAGALLAS}."
+  verified: true
+
+- japanese: ""
+  english: "Wood Style: Row Houses Jutsu"
+  spanish_es: "Técnica de madera: Hogar de columnas encadenadas"
+  source: "Manga vol. 48 p. 206 and official guide vol. 3 p. 328. Yamato builds the houses in the Leaf. Review code: {CASASHILERA}."
+  verified: true
+
+- japanese: ""
+  english: "Signal Seeds"
+  spanish_es: "árbol comunicador"
+  source: "Manga vol. 49 p. 54. Yamato names what he puts on Team Samui. Official guide vol. 4 p. 310 describes the tracking seeds. Review code: {SEMILLASRASTREO}."
+  verified: true
+
+- japanese: ""
+  english: "Super Vibrato Lightning Blade"
+  spanish_es: "hoja-relámpago con supervibrato"
+  source: "Manga vol. 50 pp. 128 and 130. Both mentions in the fight with Kisame use the compound and the musical term. Review code: {SUPERESPADAVIBRANTE}."
+  verified: true
+
+- japanese: ""
+  english: "Undertaker Squad / Corpse Disposal Unit"
+  spanish_es: "grupo eliminacadáveres"
+  source: "Manga vol. 50 p. 138 and vol. 2 p. 169. Fu and the Land of Waves dialogue use the same nickname for the Mist unit. Review code: {ENTERRADORES}."
+  verified: true
+
+- japanese: ""
+  english: "Steel Shell Seal / Iron Armor Seal"
+  spanish_es: "Sello de la armadura"
+  source: "Manga vol. 53 p. 178. The translation notes identify Tekkô fûin as the seal on Bee. Review codes: {CORAZAACERO}, {SELLOARMADURAHIERRO}."
+  verified: true
+
+- japanese: ""
+  english: "Red-Hot Habanero"
+  spanish_es: "el chile sangriento"
+  source: "Official guide vol. 3 p. 28. Kushina’s profile gives her childhood nickname in full. Review code: {CHILEROJO}."
+  verified: true
+
+- japanese: ""
+  english: "Sage Art: Massive Rasengan Barrage"
+  spanish_es: "Técnica ermitaña: Súper Rasengan encadenados"
+  source: "Manga vol. 53 pp. 82 and 178 and official guide vol. 3 p. 308. This is the second volley against the Kyubi. Review code: {ANDANADARASENGAN}."
+  verified: true
+
+- japanese: ""
+  english: "Teleportation Barrier"
+  spanish_es: "Barrera de espacio-tiempo"
+  source: "Manga vol. 53 p. 179. The notes identify the technique Minato uses on printed p. 140 as Jikûkan kekkai. Review code: {BARRERATELETRANS}."
+  verified: true
+
+- japanese: ""
+  english: "Parasitic Clone"
+  spanish_es: "doble parasítico"
+  source: "Manga vol. 54 p. 17. Kisame describes the double he could control from a distance. Yamato’s report recounts the same substitution. Review codes: {CLONPARASITO}, {CLONESPARASITO}."
+  verified: true
+
+- japanese: ""
+  english: "Leaf Rock Crushing Square"
+  spanish_es: "Destrozarrocas de la Hoja"
+  source: "Manga vol. 54 p. 23. Guy calls the move at the waterfall. Review code: {ROCAHOJA}."
+  verified: true
+
+- japanese: ""
+  english: "Sacred Paper Emissary Jutsu"
+  spanish_es: "Técnica del mensajero divino"
+  source: "Manga vol. 54 p. 178. The notes identify Konan’s Kami no shisha no jutsu on printed p. 103. Review code: {EMISARIOPAPEL}."
+  verified: true
+
+- japanese: ""
+  english: "Mountain Graveyard"
+  spanish_es: "Cementerio del Monte"
+  source: "Official guide vol. 3 p. 223. The caption on the enemy headquarters map gives the place name. Review code: {CEMENTERIOMONTE}."
+  verified: true
+
+- japanese: ""
+  english: "Black Secret Technique: Salamander"
+  spanish_es: "Kurohigi: Salamandra"
+  source: "Manga vol. 55 p. 67. Kankuro calls both parts when he deploys the puppet. Review code: {NEGRASALAMANDRA}."
+  verified: true
+
+- japanese: ""
+  english: "Triple Iron Maiden"
+  spanish_es: "Tres golpes de mecanismo"
+  source: "Manga vol. 55 pp. 74 and 187. The panel and the translation notes name Kiki sanpatsu. Review code: {TRIPLEGOLPENEGRO}."
+  verified: true
+
+- japanese: ""
+  english: "Second Coming of the Demon"
+  spanish_es: "la reencarnación del demonio"
+  source: "Manga vol. 55 p. 164. Suigetsu identifies his older brother Mangetsu. Review code: {DEMONIOMANGETSU}."
+  verified: true
+
+- japanese: ""
+  english: "Null Man"
+  spanish_es: "el no-hombre"
+  source: "Manga vol. 56 p. 7. Mu is called the no-hombre without chakra or physical form. Review code: {HOMBRESINPRESENCIA}."
+  verified: true
+
+- japanese: ""
+  english: "Cloud Style: Flame Slice"
+  spanish_es: "Estilo de las Nubes: Corte flamígero"
+  source: "Manga vol. 56 p. 185. The translation notes name Atsui’s Kumo-ryû kaengiri. Review code: {NUBELLAMAS}."
+  verified: true
+
+- japanese: ""
+  english: "Iron Claw"
+  spanish_es: "Zarpazo de acero"
+  source: "Manga vol. 50 p. 186. The translation notes give the Spanish gloss for the Raikage’s wrestling hold. Review code: {GARRAHIERRO}."
+  verified: true
+
+- japanese: ""
+  english: "Wind Style: Dust Storm Jutsu"
+  spanish_es: "Técnica del polvo de viento"
+  source: "Manga vol. 56 p. 186. The translation notes name Asuma’s Fûjin no jutsu on printed p. 153. Review code: {VIENTOPOLVO}."
+  verified: true
+
+- japanese: ""
+  english: "Unraikyo / Cloud Thunder Ravine"
+  spanish_es: "Unraikyô / Paso de las Tormentas"
+  source: "Manga vol. 57 p. 158. The Raikage sends Bee to the Unraikyô. Vol. 44 pp. 102 and 114 gives the Spanish place name. Review code: {UNRAIKYO}."
+  verified: true
+
+- japanese: ""
+  english: "Explosion Style"
+  spanish_es: "técnicas explosivas"
+  source: "Official guide vol. 3 p. 84. Gari’s profile applies this wording to his bloodline ability and identifies his unit. Review code: {BAKUTON}."
+  verified: true
+
+- japanese: ""
+  english: "Executioner's Blade"
+  spanish_es: "cuchillo cortacuellos"
+  source: "Official guide vol. 1 p. 126 and vol. 3 p. 192. Both identify Zabuza’s weapon. The manga also uses cuchillo decapitador in vol. 44 p. 153. Review code: {ESPADAVERDUGO}."
+  verified: true
+
+- japanese: ""
+  english: "Rasenrangan"
+  spanish_es: "Rasen rangan"
+  source: "Manga vol. 58 p. 18 and official guide vol. 3 p. 307. The full call starts with Bolas espiral por doquier. Review code: {RASENRANGAN}."
+  verified: true
+
+- japanese: ""
+  english: "Rasenkyugan"
+  spanish_es: "Rasen kyûgan"
+  source: "Manga vol. 58 p. 19 and official guide vol. 3 p. 307. The full call starts with Bola espiral absorbente. Review code: {RASENKYUGAN}."
+  verified: true
+
+- japanese: ""
+  english: "Shisui of the Body Flicker"
+  spanish_es: "Shisui el Instantáneo"
+  source: "Manga vol. 58 p. 105. Bee recognizes Shisui by this epithet when Itachi identifies his eye. Review code: {E17SHISUI}."
   verified: true
