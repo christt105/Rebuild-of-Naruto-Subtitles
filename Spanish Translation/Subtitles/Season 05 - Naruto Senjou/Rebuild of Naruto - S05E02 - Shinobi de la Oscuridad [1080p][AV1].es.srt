@@ -1,95 +1,93 @@
 1
 00:00:13,847 --> 00:00:16,391
-<i>If only Lady Tsunade would
-come out of her coma,</i>
+<i>Si Tsunade saliera del coma,</i>
 
 2
 00:00:16,975 --> 00:00:19,978
-<i>I know she would resolve
-the situation with Sasuke.</i>
+<i>seguro que resolvería
+lo de Sasuke.</i>
 
 3
 00:00:21,021 --> 00:00:22,022
-Excuse me.
+Con permiso.
 
 4
 00:00:24,883 --> 00:00:25,717
-Sai?
+¿Sai?
 
 5
 00:00:26,476 --> 00:00:28,520
-I need to speak to you.
+Tengo que hablar contigo.
 
 6
 00:00:29,696 --> 00:00:30,655
-Naruto did what?!
+¿¡Que Naruto hizo qué!?
 
 7
 00:00:31,156 --> 00:00:32,157
-Yes.
+Sí.
 
 8
 00:00:33,199 --> 00:00:34,909
-In order to protect Sasuke.
+Para proteger a Sasuke.
 
 9
 00:00:36,225 --> 00:00:37,726
-He was bruised and battered all over.
+Estaba lleno de golpes y moratones.
 
 10
 00:00:44,419 --> 00:00:47,422
-Still, he refused to sell out Sasuke.
+Aun así, se negó a vender a Sasuke.
 
 11
 00:00:48,381 --> 00:00:49,382
-Not only that...
+Y eso no es todo...
 
 12
 00:00:49,632 --> 00:00:51,426
-In order to prevent you from worrying,
+Para que no te preocuparas,
 
 13
 00:00:51,581 --> 00:00:53,666
-he asked me to keep it quiet.
+me pidió que no dijera nada.
 
 14
 00:00:54,807 --> 00:00:57,059
-He's on his way to see the Raikage
+Ha ido a ver al Raikage
 
 15
 00:00:57,084 --> 00:00:59,378
-and ask him to forgive Sasuke.
+para pedirle que perdone a Sasuke.
 
 16
 00:00:59,515 --> 00:01:01,851
-Why would he be so reckless?!
+¿¡Por qué ha hecho esa locura!?
 
 17
 00:01:02,428 --> 00:01:04,138
-Wasn't Kakashi with him?!
+¿¡No estaba Kakashi con él!?
 
 18
 00:01:05,894 --> 00:01:07,688
-It probably wouldn't have
-made any difference.
+Seguramente habría dado igual.
 
 19
 00:01:08,280 --> 00:01:10,699
-Kakashi-sensei has faith in Naruto.
+Kakashi-sensei confía en Naruto.
 
 20
 00:01:11,571 --> 00:01:12,947
-Even if it's a long shot,
+Por pocas posibilidades que haya,
 
 21
 00:01:12,947 --> 00:01:14,949
-he probably wants to create
-an opportunity for him.
+seguramente quiere darle
+una oportunidad.
 
 22
 00:01:18,828 --> 00:01:22,040
-<i>If Lady Tsunade were there,
-she'd have done the same thing.</i>
+<i>Si Tsunade estuviera aquí,
+habría hecho lo mismo.</i>
 
 23
 00:01:23,291 --> 00:01:24,292
@@ -97,47 +95,48 @@ Sakura...
 
 24
 00:01:26,461 --> 00:01:30,507
-I was only recently assigned to
-Team Kakashi as Sasuke's replacement.
+Hace poco que entré en el equipo
+de Kakashi para sustituir a Sasuke.
 
 25
 00:01:31,508 --> 00:01:34,052
-So I still don't know
-all of you that well.
+Así que todavía no os conozco
+demasiado bien.
 
 26
 00:01:35,804 --> 00:01:37,722
-And I'm not good at understanding
-a person's feelings.
+Y no se me da bien entender
+lo que siente la gente.
 
 27
 00:01:39,182 --> 00:01:40,225
-But...
+Pero...
 
 28
 00:01:41,179 --> 00:01:45,516
-Even I can tell that
-Naruto loves you!
+¡Hasta yo me doy cuenta
+de que Naruto te quiere!
 
 29
 00:01:48,858 --> 00:01:51,945
-<i>I swear I'll bring Sasuke back!</i>
+<i>¡Juro que traeré a Sasuke de vuelta!</i>
 
 30
 00:01:52,609 --> 00:01:54,903
-<i>I promise that on my life!</i>
+<i>¡Te lo juro por mi vida!</i>
 
 31
 00:01:58,368 --> 00:02:02,247
-<i>Sakura! I'll keep my promise to you.</i>
+<i>¡Sakura! Cumpliré mi promesa.</i>
 
 32
 00:02:03,266 --> 00:02:07,645
-<i>I swear I'll keep it because I said so.</i>
+<i>¡Juro que la cumpliré porque
+he dado mi palabra!</i>
 
 33
 00:02:10,046 --> 00:02:12,006
-<i>I said so...</i>
+<i>He dado mi palabra...</i>
 
 34
 00:02:16,128 --> 00:02:17,129
@@ -145,35 +144,34 @@ Sakura...
 
 35
 00:02:19,979 --> 00:02:24,050
-It's as though Naruto has been shouldering
-the burden of his promise to you.
+Es como si Naruto llevara a cuestas
+el peso de la promesa que te hizo.
 
 36
 00:02:26,100 --> 00:02:28,686
-As though he intends to bear
-that burden for the rest of his life.
+Como si pensara cargar con él
+el resto de su vida.
 
 37
 00:02:29,435 --> 00:02:31,479
-I don't know what you told Naruto.
+No sé qué le dijiste a Naruto.
 
 38
 00:02:33,611 --> 00:02:37,240
-But it's no different from
-what was done to me.
+Pero fue como lo que me hicieron a mí.
 
 39
 00:02:37,991 --> 00:02:39,576
-It's like a Curse Mark.
+Es como un Sello Maldito.
 
 40
 00:02:40,690 --> 00:02:43,317
-Sasuke is the source of
-Naruto's agony.
+Sasuke es la causa
+del tormento de Naruto.
 
 41
 00:02:46,407 --> 00:02:47,909
-But aren't you a part of it too?
+¿Pero tú no tienes parte de culpa?
 
 42
 00:02:52,997 --> 00:02:53,998
@@ -181,130 +179,128 @@ Ino...
 
 43
 00:02:58,231 --> 00:02:59,440
-Don't cry, Ino!
+¡No llores, Ino!
 
 44
 00:02:59,752 --> 00:03:01,545
-Kiba, don't be so harsh.
+Kiba, no seas tan duro.
 
 45
 00:03:02,762 --> 00:03:05,306
-You know how Ino has felt
-about Sasuke all these...
+Sabes lo que Ino siente
+por Sasuke desde hace...
 
 46
 00:03:05,487 --> 00:03:06,696
-It can't be helped!
+¡Qué le vamos a hacer!
 
 47
 00:03:09,485 --> 00:03:11,278
-Things have changed since then.
+Las cosas han cambiado desde entonces.
 
 48
 00:03:14,488 --> 00:03:15,572
-Will they be okay?
+¿Estarán bien?
 
 49
 00:03:16,477 --> 00:03:17,561
-Look at Ino.
+Mira a Ino.
 
 50
 00:03:18,468 --> 00:03:19,737
-How will Naruto and Sakura take it?
+¿Cómo se lo tomarán Naruto y Sakura?
 
 51
 00:03:21,492 --> 00:03:23,077
-Let's leave it to Shikamaru.
+Dejémoslo en manos de Shikamaru.
 
 52
 00:03:23,651 --> 00:03:25,278
-He'll find the right words.
+Él sabrá qué decir.
 
 53
 00:03:26,313 --> 00:03:30,401
-Besides, his first mission
-as a squad leader was a failure,
+Además, su primera misión
+como jefe de equipo fue un fracaso,
 
 54
 00:03:31,289 --> 00:03:33,416
-and he still feels somewhat
-responsible for it.
+y todavía se siente
+en parte responsable.
 
 55
 00:03:35,538 --> 00:03:39,417
-If only we had been able to take
-Sasuke back that time.
+Si hubiéramos conseguido traer
+a Sasuke de vuelta aquella vez...
 
 56
 00:03:41,505 --> 00:03:44,591
-That's why he volunteered
-to be the one to tell them.
+Por eso se ha ofrecido
+a contárselo él.
 
 57
 00:03:48,162 --> 00:03:51,962
-Wait! Naruto genuinely wants
-to rescue Sasuke,
+¡Espera! Naruto quiere
+rescatar a Sasuke de verdad,
 
 58
 00:03:52,368 --> 00:03:56,238
-not just because he promised
-Sakura! Isn't that so?
+al margen de lo que le prometió
+a Sakura. ¿A que sí?
 
 59
 00:03:56,787 --> 00:03:59,332
-I totally agree with you.
+Estoy totalmente de acuerdo.
 
 60
 00:04:00,131 --> 00:04:03,177
-But... both Sakura and I...
+Pero tanto Sakura como yo...
 
 61
 00:04:03,202 --> 00:04:05,371
-and everyone else rely on
-Naruto too much.
+y todos los demás dependemos
+demasiado de Naruto.
 
 62
 00:04:06,356 --> 00:04:08,608
-I've watched how Naruto
-has been acting lately
+He observado a Naruto últimamente
 
 63
 00:04:08,633 --> 00:04:10,593
-and I figured out what he's feeling.
+y me he dado cuenta de lo que siente.
 
 64
 00:04:13,795 --> 00:04:15,171
-It's sadness.
+Es tristeza.
 
 65
 00:04:17,173 --> 00:04:22,470
-Then, when I think of Sasuke... I feel
-a heat boiling from the pit of my stomach.
+Y cuando pienso en Sasuke...
+Siento que me hierve algo en las tripas.
 
 66
 00:04:23,763 --> 00:04:26,349
-I realize now that it's anger.
+Ahora sé que es rabia.
 
 67
 00:04:32,563 --> 00:04:34,941
-Whether it's for Naruto's sake
-or for the village,
+Por Naruto y por la Villa,
 
 68
 00:04:35,601 --> 00:04:37,353
-we can't just rely on Naruto.
+no podemos depender solo de Naruto.
 
 69
 00:04:37,944 --> 00:04:39,904
-We have to take action ourselves.
+Tenemos que actuar por nuestra cuenta.
 
 70
 00:04:40,813 --> 00:04:41,814
-Sasuke is...
+Sasuke es...
 
 71
 00:04:41,948 --> 00:04:43,408
-Sai is absolutely right.
+Sai tiene toda la razón.
 
 72
 00:04:45,535 --> 00:04:46,703
@@ -312,71 +308,66 @@ Shikamaru...
 
 73
 00:04:47,996 --> 00:04:49,920
-We're not kids anymore.
+Ya no somos críos.
 
 74
 00:04:50,997 --> 00:04:53,082
-We must stop the Akatsuki.
+Tenemos que detener a Akatsuki.
 
 75
 00:04:53,367 --> 00:04:56,787
-And we must stop Sasuke.
+Y tenemos que detener a Sasuke.
 
 76
 00:04:57,588 --> 00:05:03,052
-I came here for Team 7's consent.
+He venido a pedirle permiso al Equipo 7.
 
 77
 00:05:03,469 --> 00:05:05,471
-Consent? Don't tell me...
+¿Permiso? No me digas...
 
 78
 00:05:06,135 --> 00:05:08,513
-Yes... exactly that.
+Sí... Precisamente para eso.
 
 79
 00:05:08,984 --> 00:05:11,612
-We can't allow war to break out
-between the Hidden Leaf
+No podemos permitir que
+estalle una guerra entre la Hoja
 
 80
 00:05:11,728 --> 00:05:14,022
-and the Hidden Cloud
-because of Sasuke.
+y la Nube por culpa de Sasuke.
 
 81
 00:05:14,775 --> 00:05:17,241
-According to the messenger
-from the Cloud,
+Según la mensajera de la Nube,
 
 82
 00:05:17,266 --> 00:05:21,145
-Sasuke is already being treated
-as an international criminal.
+ya tratan a Sasuke como
+a un criminal internacional.
 
 83
 00:05:22,113 --> 00:05:25,408
-If Sasuke continues to align himself
-with the Akatsuki
+Si Sasuke sigue del lado de Akatsuki
 
 84
 00:05:25,697 --> 00:05:28,491
-and intensify the hatred throughout
-the country,
+y aviva el odio por todo el país,
 
 85
 00:05:29,037 --> 00:05:32,540
-the Hidden Leaf must deal
-with Sasuke.
+la Villa de la Hoja tendrá que
+encargarse de Sasuke.
 
 86
 00:05:32,540 --> 00:05:33,791
-That is my belief.
+Eso es lo que creo.
 
 87
 00:05:35,376 --> 00:05:37,879
-You understand where
-I'm coming from, don't you?
+Entiendes por qué lo digo, ¿verdad?
 
 88
 00:05:39,881 --> 00:05:40,882
@@ -384,912 +375,900 @@ Sakura...
 
 89
 00:05:46,549 --> 00:05:47,925
-That's why I need your consent.
+Por eso necesito tu consentimiento.
 
 90
 00:05:49,223 --> 00:05:50,615
-Sakura, will you...
+Sakura, ¿nos darías...?
 
 91
 00:05:50,640 --> 00:05:51,641
-Shikamaru!
+¡Shikamaru!
 
 92
 00:05:54,270 --> 00:05:55,772
-Please don't...
+Por favor, no...
 
 93
 00:05:58,411 --> 00:05:59,787
-say anything more.
+No digas nada más.
 
 94
 00:06:01,085 --> 00:06:05,006
-Sorry, Sakura...
-But whatever your answer is,
+Lo siento, Sakura...
+Pero, sea cual sea tu respuesta,
 
 95
 00:06:05,231 --> 00:06:08,818
-I must act for the sake of
-the Leaf's future.
+debo actuar por el futuro de la Hoja.
 
 96
 00:06:09,775 --> 00:06:11,819
-I intend to tell Naruto this too.
+También pienso decírselo a Naruto.
 
 97
 00:06:12,067 --> 00:06:13,152
-Where is he?
+¿Dónde está?
 
 98
 00:06:14,863 --> 00:06:17,491
-Naruto has gone to the Land of Iron.
+Naruto ha ido al País del Hierro.
 
 99
 00:06:18,695 --> 00:06:19,947
-To meet with the Raikage.
+A reunirse con el Raikage.
 
 100
 00:06:20,948 --> 00:06:22,533
-He's willing to go that far?
+¿Está dispuesto a llegar tan lejos?
 
 101
 00:06:24,884 --> 00:06:27,845
-I guess this isn't going to be easy.
+Supongo que esto no va a ser fácil.
 
 102
 00:06:30,625 --> 00:06:32,710
-I'll talk to Naruto.
+Yo hablaré con Naruto.
 
 103
 00:06:33,351 --> 00:06:34,352
-Sakura!
+¡Sakura!
 
 104
 00:06:43,444 --> 00:06:45,863
-He's foolish enough to like
-someone like me.
+Es tan idiota que le gusta
+alguien como yo.
 
 105
 00:06:47,833 --> 00:06:51,253
-So let me handle this.
+Así que dejad que me encargue.
 
 106
 00:08:32,970 --> 00:08:35,693
-Well then, what do we do now?
+Y bien, ¿qué vamos a hacer ahora?
 
 107
 00:08:36,164 --> 00:08:38,332
-We have to form
-an Allied Shinobi Force.
+Tenemos que formar
+un Ejército Ninja Aliado.
 
 108
 00:08:38,573 --> 00:08:41,701
-It's the only way we can counter
-the power of the seven Tailed Beasts.
+Es la única forma de contrarrestar
+el poder de los siete Bijū.
 
 109
 00:08:42,957 --> 00:08:45,209
-You were opposed to this,
-weren't you, Lord Raikage?
+Usted se oponía, ¿verdad, Raikage?
 
 110
 00:08:45,554 --> 00:08:47,889
-It seems my younger brother is alive.
+Parece que mi hermano menor está vivo.
 
 111
 00:08:48,302 --> 00:08:52,222
-We cannot allow ourselves to be
-manipulated by the Akatsuki any longer.
+No podemos dejar que Akatsuki
+siga manipulándonos.
 
 112
 00:08:52,615 --> 00:08:54,951
-Form the alliance and
-settle this once and for all!
+¡Formemos la alianza
+y acabemos con esto de una vez!
 
 113
 00:08:55,326 --> 00:08:58,955
-What about the Hidden Leaf?
-The Hokage ran off.
+¿Y la Villa de la Hoja?
+El Hokage se ha fugado.
 
 114
 00:08:59,416 --> 00:09:01,457
-There is too much suspicion
-surrounding Danzo.
+Hay demasiadas sospechas
+en torno a Danzo.
 
 115
 00:09:01,777 --> 00:09:05,322
-He lost our trust at this summit.
+En esta cumbre perdió nuestra confianza.
 
 116
 00:09:05,814 --> 00:09:08,108
-When the Hidden Leaf ninja
-learn about him,
+Cuando los ninjas de la Hoja
+se enteren de lo que hizo,
 
 117
 00:09:08,382 --> 00:09:10,885
-his position in the village will
-become insecure.
+su puesto en la Villa
+quedará en entredicho.
 
 118
 00:09:11,179 --> 00:09:12,764
-He will be removed in no time!
+¡No tardarán en destituirlo!
 
 119
 00:09:13,135 --> 00:09:16,055
-I will speak to someone I trust among
-the Hidden Leaf
+Hablaré con alguien de la Hoja
+en quien confío
 
 120
 00:09:16,080 --> 00:09:17,831
-regarding the Allied Shinobi Force.
+sobre el Ejército Ninja Aliado.
 
 121
 00:09:18,183 --> 00:09:19,267
-Who would that be?
+¿Quién?
 
 122
 00:09:19,433 --> 00:09:21,519
-Sharingan Kakashi Hatake.
+Kakashi Hatake,
+Kakashi del Sharingan.
 
 123
 00:09:23,521 --> 00:09:25,439
-You mean the White Fang's son?
+¿El hijo del Colmillo Blanco?
 
 124
 00:09:26,012 --> 00:09:29,974
-Fine. He seems more trustworthy
-than Danzo.
+Bien. Parece más de fiar que Danzo.
 
 125
 00:09:31,279 --> 00:09:32,321
-Agreed.
+De acuerdo.
 
 126
 00:09:33,429 --> 00:09:37,058
-Lord Raikage, we must take measures
-to find Killer Bee immediately!
+Raikage, ¡hay que tomar medidas
+para encontrar a Killer Bee de inmediato!
 
 127
 00:09:37,730 --> 00:09:40,574
-If the Akatsuki want
-the Eight-Tails and Nine-Tails,
+Si Akatsuki quiere al Hachibi y al Kyubi,
 
 128
 00:09:40,599 --> 00:09:43,333
-they are probably still pursuing Bee.
+seguramente sigan persiguiendo a Bee.
 
 129
 00:09:43,992 --> 00:09:47,245
-Yes. Shee, send word to
-the village to put together
+Sí. Shee, avisa a la Villa
+para que forme
 
 130
 00:09:47,507 --> 00:09:50,385
-a Tracking Unit to begin the search
-for Bee immediately!
+una unidad de rastreo
+y busque a Bee de inmediato.
 
 131
 00:09:50,464 --> 00:09:51,465
-Yes sir!
+¡Sí, señor!
 
 132
 00:09:52,252 --> 00:09:55,046
-We must notify Samui's team too.
+También debemos avisar
+al equipo de Samui.
 
 133
 00:09:55,360 --> 00:09:57,946
-Omoi and Karui have been
-feeling quite distraught.
+Omoi y Karui están muy angustiados.
 
 134
 00:09:58,403 --> 00:10:01,489
-If we are to stop
-Madara's Project Tsuki no Me,
+Si queremos detener
+la Operación Ojo de la Luna de Madara,
 
 135
 00:10:01,744 --> 00:10:04,705
-we cannot let the Eight-Tails and
-Nine-Tails fall into his hands.
+no podemos dejar que el Hachibi
+y el Kyubi caigan en sus manos.
 
 136
 00:10:04,957 --> 00:10:09,233
-I think it is imperative that our
-Allied Shinobi Forces find the two first
+Creo que es imprescindible que
+el Ejército Ninja Aliado los encuentre primero
 
 137
 00:10:09,395 --> 00:10:12,273
-and place them into hiding.
+y los esconda a los dos.
 
 138
 00:10:12,445 --> 00:10:14,131
-Y-You're absolutely right!
+¡T-Tiene toda la razón!
 
 139
 00:10:14,156 --> 00:10:16,825
-If the day comes when
-this Ten-Tails is revived...
+Si llega el día en que resucite ese Jûbi...
 
 140
 00:10:17,199 --> 00:10:20,453
-However, we cannot even imagine
-the power Madara wields
+Aun así, ni siquiera imaginamos
+el poder que tiene Madara
 
 141
 00:10:20,453 --> 00:10:22,747
-with the seven Tailed Beasts
-he already has.
+con los siete Bijū que ya ha reunido.
 
 142
 00:10:23,122 --> 00:10:25,666
-Furthermore, he may possess
-certain jutsu or a trump card
+Además, puede que posea alguna técnica
+o algún as en la manga
 
 143
 00:10:25,691 --> 00:10:27,067
-for using the Tailed Beasts.
+para utilizar a los Bijū.
 
 144
 00:10:27,627 --> 00:10:30,880
-Otherwise, he wouldn't have
-come on so strong.
+Si no, no habría venido
+tan confiado.
 
 145
 00:10:31,672 --> 00:10:35,301
-Perhaps it would be wise for
-the Allied Shinobi Forces to plan
+Quizá al Ejército Ninja Aliado
+le convenga plantearse
 
 146
 00:10:35,343 --> 00:10:39,263
-on using the Eight-Tails and Nine-Tails
-as military weapons.
+utilizar al Hachibi y al Kyubi
+como armas militares.
 
 147
 00:10:40,306 --> 00:10:41,641
-That cannot happen.
+Eso no puede ser.
 
 148
 00:10:42,492 --> 00:10:45,244
-This is also a war to protect those two.
+También luchamos para protegerlos.
 
 149
 00:10:45,670 --> 00:10:47,872
-There is a reason why Madara
-is waging war
+Hay un motivo por el que Madara
+ha declarado la guerra
 
 150
 00:10:47,897 --> 00:10:50,107
-with just the seven Tailed Beasts
-he has collected thus far.
+con solo los siete Bijū
+que ha reunido hasta ahora.
 
 151
 00:10:50,341 --> 00:10:52,991
-It is too difficult for Madara,
-in his weakened state,
+Madara está debilitado y es
+demasiado difícil para él
 
 152
 00:10:53,016 --> 00:10:57,521
-and the Akatsuki members to capture
-the Eight-Tails and Nine-Tails.
+y para Akatsuki capturar al Hachibi
+y al Kyubi.
 
 153
 00:10:58,041 --> 00:11:01,086
-And even if they had succeeded,
-he felt the risk was too great.
+Y aun si pudieran conseguirlo,
+considera que el riesgo es excesivo.
 
 154
 00:11:01,422 --> 00:11:05,175
-That is why he may be hoping to
-lure the two to his side through war.
+Puede que por eso espere
+atraerlos al combate con la guerra.
 
 155
 00:11:05,339 --> 00:11:08,976
-In any case, using the Eight-Tails
-and Nine-Tails for battle
+En cualquier caso,
+llevar al Hachibi y al Kyubi al frente
 
 156
 00:11:09,226 --> 00:11:11,020
-is not a wise strategy.
+sería una mala estrategia.
 
 157
 00:11:11,045 --> 00:11:13,214
-I agree.
+Estoy de acuerdo.
 
 158
 00:11:13,798 --> 00:11:16,342
-I also concur with the Kazekage.
+Yo también estoy de acuerdo
+con el Kazekage.
 
 159
 00:11:16,685 --> 00:11:18,527
-If we consider
-the worst-case scenario,
+En el peor de los casos,
 
 160
 00:11:18,552 --> 00:11:21,931
-it will be like offering the Eight-Tails
-or Nine-Tails on a silver platter!
+¡sería como servirles al Hachibi
+o al Kyubi en bandeja!
 
 161
 00:11:23,015 --> 00:11:25,609
-And besides, the Eight-Tails is
-my younger brother and
+Además, el Hachibi es mi hermano menor
 
 162
 00:11:25,634 --> 00:11:28,403
-"military strategy" is
-a foreign concept to him.
+y la «estrategia militar»
+no entra en su vocabulario.
 
 163
 00:11:29,775 --> 00:11:32,068
-I can't predict what he'd do.
+No sé cómo reaccionaría.
 
 164
 00:11:32,467 --> 00:11:35,720
-He may just create more chaos
-on the battlefield!
+¡Igual solo siembra más caos
+en el campo de batalla!
 
 165
 00:11:36,112 --> 00:11:38,823
-The Nine-Tails, Naruto, would do the same.
+Naruto, el del Kyubi, haría lo mismo.
 
 166
 00:11:40,140 --> 00:11:42,468
-– That's for sure.
-– I'll say.
+- Seguro.
+- Ya te digo.
 
 167
 00:11:43,010 --> 00:11:45,627
-I understand.
-Well then, Lord Tsuchikage,
+Entendido. Entonces, Tsuchikage,
 
 168
 00:11:45,652 --> 00:11:48,695
-our aim will be to protect and
-confine the Eight-Tails and Nine-Tails.
+nuestro objetivo será proteger
+y mantener ocultos al Hachibi y al Kyubi.
 
 169
 00:11:48,720 --> 00:11:49,406
-Fine.
+Bien.
 
 170
 00:11:49,843 --> 00:11:51,923
-Intel about Killer Bee
-will be provided to
+Se facilitará la información
+sobre Killer Bee
 
 171
 00:11:51,948 --> 00:11:54,075
-the Stone, Mist, Sand and Leaf Villages.
+a las Villas de la Roca,
+la Niebla, la Arena y la Hoja.
 
 172
 00:11:54,522 --> 00:11:57,364
-Use it to form Tracking Units
-and get moving!
+¡Formad unidades de rastreo
+con ella y poneos en marcha!
 
 173
 00:11:57,851 --> 00:12:01,195
-Send word the instant
-you find the Eight-Tails.
+Avisad en cuanto
+encontréis al Hachibi.
 
 174
 00:12:01,700 --> 00:12:04,328
-My younger brother will
-only heed orders from me!
+¡Mi hermano menor
+solo me hace caso a mí!
 
 175
 00:12:04,932 --> 00:12:08,352
-By the way, Kazekage, we will leave
-the matter with Kakashi to you.
+Por cierto, Kazekage,
+le encargamos lo de Kakashi.
 
 176
 00:12:08,668 --> 00:12:09,404
-Yes.
+Sí.
 
 177
 00:12:10,071 --> 00:12:11,531
-On my way here,
+De camino aquí
 
 178
 00:12:11,556 --> 00:12:14,684
-I met Kakashi Hatake and
-the boy who is the Nine-Tails' Jinchuriki.
+me encontré con Kakashi Hatake
+y con el chico, el Jinchūriki del Kyubi.
 
 179
 00:12:15,856 --> 00:12:17,858
-They might still be here
-in the Land of Iron.
+Puede que sigan aquí,
+en el País del Hierro.
 
 180
 00:12:17,980 --> 00:12:20,316
-You should start your search
-for them here.
+Debería empezar a buscarlos por aquí.
 
 181
 00:12:20,489 --> 00:12:21,699
-Understood.
+Entendido.
 
 182
 00:12:21,991 --> 00:12:24,618
-U-Um... May I say something?
+E-Eh... ¿Puedo decir algo?
 
 183
 00:12:24,660 --> 00:12:25,703
-What is it?
+¿Qué ocurre?
 
 184
 00:12:25,745 --> 00:12:28,586
-Uh... Yes... Umm...
+Eh... Sí... Esto...
 
 185
 00:12:28,716 --> 00:12:30,343
-Spit it out!
+¡Suéltalo ya!
 
 186
 00:12:30,928 --> 00:12:34,812
-Uh... In the Akatsuki,
-there is a fellow member of
+Eh... En Akatsuki hay un compañero mío
 
 187
 00:12:34,837 --> 00:12:37,923
-the Seven Ninja Swordsmen of the Mist.
-Kisame Hoshigaki.
+de los Siete Espadachines Ninja
+de la Niebla. Kisame Hoshigaki.
 
 188
 00:12:38,302 --> 00:12:41,300
-He has chakra equal to a Jinchuriki.
+Tiene tanto chakra como un Jinchūriki.
 
 189
 00:12:41,661 --> 00:12:43,889
-As well as a sword known
-as Samehada, Shark Skin,
+Y una espada llamada Samehada,
+Piel de Tiburón,
 
 190
 00:12:43,914 --> 00:12:46,187
-which is the most evil of all
-the Seven Ninja Swordsmen's blades.
+la más maligna de las armas
+de los Siete Espadachines Ninja.
 
 191
 00:12:46,212 --> 00:12:49,017
-When his chakra and sword merge,
-even though he is human,
+Cuando su chakra se une al de la espada,
+aunque es humano,
 
 192
 00:12:49,042 --> 00:12:51,228
-he releases power very close
-to a Jinchuriki.
+desata un poder casi como el de
+un Jinchūriki.
 
 193
 00:12:51,539 --> 00:12:53,439
-He is like a Tailed Beast
-without the tail.
+Es como un Bijū sin cola.
 
 194
 00:12:53,534 --> 00:12:55,911
-That's what I've been told by my seniors.
+Eso es lo que me han contado
+los veteranos.
 
 195
 00:12:56,312 --> 00:12:59,941
-He is extraordinary and
-must not be underestimated.
+Está fuera de lo común.
+No hay que subestimarlo.
 
 196
 00:13:00,321 --> 00:13:02,281
-We already know that!
+¡Eso ya lo sabemos!
 
 197
 00:13:02,323 --> 00:13:05,159
-But are you all sure about this plan?
+¿Pero estáis seguros de este plan?
 
 198
 00:13:05,918 --> 00:13:07,861
-We do not know what kind of power
+No sabemos qué poder tienen
 
 199
 00:13:07,886 --> 00:13:10,054
-the seven Tailed Beasts possess
-under Madara.
+los siete Bijū bajo el mando de Madara.
 
 200
 00:13:10,338 --> 00:13:12,799
-If we confine the Eight-Tails
-and Nine-Tails,
+Si recluimos al Hachibi y al Kyubi
 
 201
 00:13:13,330 --> 00:13:16,771
-and our Allied Shinobi Force is destroyed
-while protecting these Tailed Beasts,
+y destruyen al Ejército Ninja Aliado
+mientras protegemos a esos Bijū,
 
 202
 00:13:17,049 --> 00:13:20,677
-our entire effort would
-have been meaningless.
+todo el esfuerzo habrá sido en vano.
 
 203
 00:13:20,968 --> 00:13:25,170
-If that is the case, I think it is better
-to use the two right from the beginning
+Si es así, creo que es mejor
+contar con los dos desde el principio
 
 204
 00:13:25,195 --> 00:13:28,837
-in a combined effort with
-the Allied Shinobi Forces.
+junto al Ejército Ninja Aliado.
 
 205
 00:13:29,656 --> 00:13:31,282
-I wonder about that.
+Yo no lo tengo tan claro.
 
 206
 00:13:32,267 --> 00:13:36,814
-At this moment, the world's first
-Allied Shinobi Force is being formed.
+Ahora mismo se está formando
+el primer Ejército Ninja Aliado del mundo.
 
 207
 00:13:36,982 --> 00:13:39,235
-Its power is also unknown.
+Su poder también es una incógnita.
 
 208
 00:13:39,960 --> 00:13:42,599
-Madara will also be taking a great risk
+Madara también se arriesga mucho
 
 209
 00:13:42,624 --> 00:13:45,085
-in pitting the power of
-the seven Tailed Beasts against it.
+si enfrenta el poder
+de los siete Bijū al ejército.
 
 210
 00:13:45,366 --> 00:13:49,495
-Otherwise, why would he have come
-to this summit to try to negotiate?
+Si no, ¿por qué habría venido
+a la cumbre a negociar?
 
 211
 00:13:49,920 --> 00:13:53,307
-He must also be dealing with
-unfavorable conditions.
+Seguro que él tampoco
+lo tiene todo a favor.
 
 212
 00:13:53,332 --> 00:13:56,836
-Furthermore, we Samurai
-will also participate in this war!
+¡Y nosotros, los samuráis,
+también participaremos en esta guerra!
 
 213
 00:13:57,387 --> 00:14:01,391
-Lord Tsuchikage...
-Do you still have doubts even now?
+Tsuchikage...
+¿Todavía tiene dudas?
 
 214
 00:14:02,758 --> 00:14:05,845
-After what we learned about Danzo,
-who was your initial choice?
+Después de lo que supimos de Danzo,
+su primera elección,
 
 215
 00:14:06,136 --> 00:14:11,475
-The question of who will lead the
-Allied Shinobi Forces is still an issue.
+sigue pendiente decidir quién
+dirigirá el Ejército Ninja Aliado.
 
 216
 00:14:11,976 --> 00:14:14,603
-Is there any among the current Kage
-you consider competent enough?
+¿Considera a alguno de los Kage
+actuales a la altura?
 
 217
 00:14:14,979 --> 00:14:19,441
-Mifune, you criticized every Kage
-including me.
+Mifune, ha criticado a todos
+los Kage, incluida yo.
 
 218
 00:14:34,851 --> 00:14:38,354
-I believe appointing Lord Ei
-would be the wisest move.
+Creo que la decisión más sensata
+sería nombrar a A.
 
 219
 00:14:38,752 --> 00:14:40,202
-Didn't you say that Ei
-was unsuitable
+¿No dijo que A no era apto
 
 220
 00:14:40,227 --> 00:14:43,063
-because he lets his emotions
-rule him and relies on brute force?
+porque se deja llevar por las emociones
+y recurre a la fuerza bruta?
 
 221
 00:14:43,776 --> 00:14:46,737
-There is no longer any doubt
-that the Eight-Tails is alive.
+Ahora sabemos con certeza
+que el Hachibi está vivo.
 
 222
 00:14:47,472 --> 00:14:51,059
-Furthermore, he skillfully built
-a consensus earlier
+Además, hace un momento supo
+llevarnos a un acuerdo
 
 223
 00:14:51,282 --> 00:14:53,534
-and was quick to come up with
-a counter strategy.
+y enseguida propuso
+una estrategia para reaccionar.
 
 224
 00:14:53,559 --> 00:14:57,938
-And Lord Ei is the only one capable
-of controlling the Eight-Tails,
+Y A es el único capaz de controlar
+al Hachibi,
 
 225
 00:14:58,140 --> 00:15:00,100
-which is key to this battle.
+que es crucial en esta batalla.
 
 226
 00:15:01,275 --> 00:15:04,737
 Mizukage, Kazekage...
-Are you in agreement?
+¿Están de acuerdo?
 
 227
 00:15:05,529 --> 00:15:08,115
-This is not the time to argue.
+No es momento de discutir.
 
 228
 00:15:08,407 --> 00:15:10,701
-I trust Lord Raikage.
+Confío en el Raikage.
 
 229
 00:15:11,243 --> 00:15:13,037
-We'll leave it to you, Raikage.
+Lo dejamos en sus manos, Raikage.
 
 230
 00:15:13,203 --> 00:15:16,790
-Understood. I will lead the Allied Forces.
+Entendido. Dirigiré el Ejército Ninja Aliado.
 
 231
 00:15:18,250 --> 00:15:20,336
-Ohnoki the Fence Sitter,
+Ohnoki Doble Balanza,
 
 232
 00:15:20,419 --> 00:15:23,381
-since you are the only one
-who has battled Madara Uchiha,
+como eres el único que ha luchado
+contra Madara Uchiha,
 
 233
 00:15:23,406 --> 00:15:25,492
-we'll need any intel you can give us.
+necesitaremos toda la información
+que puedas darnos.
 
 234
 00:15:26,050 --> 00:15:27,134
-I expect your cooperation.
+Cuento con tu colaboración.
 
 235
 00:15:27,801 --> 00:15:31,764
-He certainly enjoys barking orders
-at everyone.
+Cómo le gusta dar órdenes a todo el mundo.
 
 236
 00:15:32,264 --> 00:15:34,433
-If you don't trust me, fine.
+Si no te fías de mí, de acuerdo.
 
 237
 00:15:35,100 --> 00:15:36,441
-But if we don't do something,
+Pero si no hacemos algo,
 
 238
 00:15:36,466 --> 00:15:38,819
-the ninja world as we know it
-will disappear.
+el mundo ninja que conocemos
+desaparecerá.
 
 239
 00:15:39,438 --> 00:15:43,192
-Now is the time to put
-personal differences aside and cooperate!
+¡Es hora de dejar de lado
+nuestras diferencias y colaborar!
 
 240
 00:15:43,943 --> 00:15:46,737
-Well, it's certainly better than
-losing this war.
+Desde luego, mejor que perder la guerra.
 
 241
 00:15:47,375 --> 00:15:51,630
-Our arguments are nothing compared
-to a world without ninja.
+Nuestras disputas no son nada
+comparadas con un mundo sin ninjas.
 
 242
 00:15:52,326 --> 00:15:53,994
-So I shall cooperate.
+Así que colaboraré.
 
 243
 00:16:11,845 --> 00:16:13,973
-The Allied Shinobi Forces
-are hereby formed.
+Queda constituido
+el Ejército Ninja Aliado.
 
 244
 00:16:14,552 --> 00:16:17,722
-First, we must notify the Feudal Lords.
+Primero hay que avisar
+a los señores feudales.
 
 245
 00:16:25,836 --> 00:16:28,589
-Looks like the Raikage and
-Kazekage went upstairs.
+Parece que el Raikage
+y el Kazekage han subido.
 
 246
 00:16:29,497 --> 00:16:32,374
-Sasuke and Karin must
-have gone ahead.
+Sasuke y Karin se habrán adelantado.
 
 247
 00:16:33,019 --> 00:16:34,688
-We should go up too.
+Subamos nosotros también.
 
 248
 00:16:35,135 --> 00:16:37,429
-But it's guarded.
+Pero hay guardias.
 
 249
 00:16:37,877 --> 00:16:39,003
-We'll be spotted right away.
+Nos verán enseguida.
 
 250
 00:16:39,314 --> 00:16:42,191
-Well, I have a good way.
+Bueno, sé cómo hacerlo.
 
 251
 00:16:43,877 --> 00:16:45,337
-What the hell was he?
+¿Qué coño era eso?
 
 252
 00:16:45,713 --> 00:16:47,214
-So gross!
+¡Qué asco!
 
 253
 00:16:47,923 --> 00:16:52,928
-Shinobi... Shinobi endure...
+Shinobi... Los shinobi aguantan...
 
 254
 00:16:52,953 --> 00:16:56,415
-Shinobi... suppressing our sobs!
+Shinobi... ¡Se tragan el llanto!
 
 255
 00:16:56,849 --> 00:17:00,853
-You don't just sing enka.
-Enka requires a passion-filled soul!
+El enka no se canta sin más.
+¡Hace falta un alma llena de pasión!
 
 256
 00:17:01,228 --> 00:17:03,230
-Now you try singing.
+Ahora prueba tú.
 
 257
 00:17:03,647 --> 00:17:04,440
-Yeah!
+¡Sí!
 
 258
 00:17:04,648 --> 00:17:09,319
-Shinobi, by being so stealthy...
+Los shinobi, con tanto sigilo...
 
 259
 00:17:09,474 --> 00:17:12,686
-We extend our life expectancy.
+vivimos más, sin tanto peligro.
 
 260
 00:17:23,917 --> 00:17:26,086
-You lack passion.
+Te falta pasión.
 
 261
 00:17:26,868 --> 00:17:27,953
-Passion!
+¡Pasión!
 
 262
 00:17:28,370 --> 00:17:34,167
-You're just mouthing the lyrics
-and not taking it seriously!
+¡Sueltes la letra como un loro!
+¡No te lo tomas en serio!
 
 263
 00:17:34,219 --> 00:17:35,387
-Passion?
+¿Pasión?
 
 264
 00:17:35,497 --> 00:17:36,957
-That's right! Passion!
+¡Eso es! ¡Pasión!
 
 265
 00:17:37,723 --> 00:17:39,683
-As the characters in “enka” imply,
+Como indican los caracteres de «enka»,
 
 266
 00:17:39,725 --> 00:17:43,353
-it's important to act out the world
-in the song with passion!
+¡hay que interpretar con pasión
+el mundo de la canción!
 
 267
 00:17:43,854 --> 00:17:47,983
-Also, the tremolo,
-you have to clench your stomach
+Y para el trémolo
+tensas el abdomen
 
 268
 00:17:48,108 --> 00:17:50,652
-and bring the note into your nose,
-all right?
+y llevas la nota a la nariz,
+¿de acuerdo?
 
 269
 00:17:53,155 --> 00:17:54,323
-What's the matter, Ponta?
+¿Qué te pasa, Ponta?
 
 270
 00:18:00,609 --> 00:18:03,320
-He's one of the Akatsuki, Master Kin.
+Es de Akatsuki, Kin-sensei.
 
 271
 00:18:04,154 --> 00:18:06,448
-Taking time to clear out the trash,
+Es hora de sacar la basura.
 
 272
 00:18:06,473 --> 00:18:09,935
-But no worries, I'll erase you in a flash!
+¡No te preocupes, tardaré una chispa,
+criatura!
 
 273
 00:18:10,214 --> 00:18:13,008
-I searched high and low for you,
-Eight-Tails.
+Te he buscado por todas partes,
+Hachibi.
 
 274
 00:18:13,425 --> 00:18:17,596
-My great blade Samehada
-loves powerful chakra.
+A mi espada Samehada le encanta
+el chakra poderoso.
 
 275
 00:18:18,764 --> 00:18:22,684
-And it seems to have finally caught scent
-of some delicious chakra.
+Y parece que por fin ha olido
+un chakra delicioso.
 
 276
 00:18:24,661 --> 00:18:29,124
-I'm sorry, but you're going to
-be food for my Samehada.
+Lo siento, pero serás
+el alimento de mi Samehada.
 
 277
 00:18:29,608 --> 00:18:32,402
-Not to worry though, I won't kill you.
+Tranquilo, que no te mataré.
 
 278
 00:18:36,069 --> 00:18:37,654
-But I'll kill you.
+Pues yo sí te mataré.
 
 279
 00:18:37,825 --> 00:18:39,993
-I'll show you that
-we're worlds apart in power.
+Voy a mostrarte
+cuánto poder nos separa.
 
 280
 00:18:40,410 --> 00:18:42,955
-So prepare ya-self, fool, ya fool!
+¡Prepárate, zoquete, so memo!
+¡Se te va a caer la cara!
 
 281
 00:18:42,955 --> 00:18:43,997
-My rhymes are...
+Mis rimas...
 
 282
 00:18:44,576 --> 00:18:45,202
-Ponta!
+¡Ponta!
 
 283
 00:18:45,495 --> 00:18:48,915
-You sure are chatty for a Jinchuriki.
+Hablas mucho para ser un Jinchūriki.
 
 284
 00:18:49,211 --> 00:18:52,256
-There's a peculiar bear upstaging you!
+¡Hasta un oso raro te roba el protagonismo!
 
 285
 00:19:00,555 --> 00:19:04,121
-<i>If we keep doing what we've
-always done, we'll never find Sasuke.</i>
+<i>Si seguimos haciendo lo de siempre,
+jamás encontraremos a Sasuke.</i>
 
 286
 00:19:04,685 --> 00:19:07,062
-<i>I've got to use Sage Mode.</i>
+<i>Tengo que usar el modo ermitaño.</i>
 
 287
 00:19:07,602 --> 00:19:10,146
-<i>But first, I need to be able
-to sustain it longer.</i>
+<i>Pero antes tengo que aprender
+a mantenerlo más tiempo.</i>
 
 288
 00:19:11,817 --> 00:19:13,986
-Naruto, come inside soon.
+Naruto, entra dentro cuanto antes.
 
 289
 00:19:18,740 --> 00:19:20,450
-Finally found you!
+¡Por fin te encontramos!
 
 290
 00:19:23,199 --> 00:19:24,492
@@ -1297,11 +1276,11 @@ Sakura...
 
 291
 00:19:24,936 --> 00:19:27,480
-Sai, Kiba, and even Bushy Brows?
+¿Sai, Kiba y hasta el Cejudo?
 
 292
 00:19:28,292 --> 00:19:30,544
-Why did you all come here?
+¿Por qué habéis venido todos?
 
 293
 00:19:31,253 --> 00:19:32,713
@@ -1309,176 +1288,176 @@ Naruto...
 
 294
 00:19:34,872 --> 00:19:36,541
-I need to talk to you.
+Tengo que hablar contigo.
 
 295
 00:19:43,974 --> 00:19:48,145
-Wh-What did you just say, Sakura?
+¿Q-Qué acabas de decir, Sakura?
 
 296
 00:19:48,843 --> 00:19:51,888
-I think I heard wrong.
-Could you say it again?
+Creo que he oído mal.
+¿Puedes repetirlo?
 
 297
 00:19:54,467 --> 00:19:55,843
-I said...
+He dicho...
 
 298
 00:19:56,945 --> 00:19:58,280
-I...
+que...
 
 299
 00:19:59,039 --> 00:20:00,376
-Love you, Naruto.
+te quiero, Naruto.
 
 300
 00:20:04,202 --> 00:20:07,831
-I said Sasuke means
-nothing to me anymore.
+He dicho que Sasuke
+ya no me importa.
 
 301
 00:20:08,415 --> 00:20:11,043
-I must have been crazy to be
-in love with him for so long.
+Debía de estar loca para estar
+enamorada de él tanto tiempo.
 
 302
 00:20:11,860 --> 00:20:14,780
-Listen carefully when
-someone confesses her feelings for you!
+¡Escucha bien cuando
+una chica te declara lo que siente!
 
 303
 00:20:22,179 --> 00:20:24,514
-But why? What for?!
+¿Pero por qué? ¿¡A qué viene esto!?
 
 304
 00:20:25,516 --> 00:20:29,520
-This isn't the place to be joking around.
-It's not funny, Sakura.
+Aquí no estamos para bromas.
+No tiene gracia, Sakura.
 
 305
 00:20:30,437 --> 00:20:32,981
-What's going on?
+¿Qué está pasando?
 
 306
 00:20:33,480 --> 00:20:34,731
-Nothing really!
+¡Nada, de verdad!
 
 307
 00:20:35,943 --> 00:20:37,569
-I just woke up.
+He abierto los ojos.
 
 308
 00:20:38,362 --> 00:20:41,823
-Why should I love a rogue ninja
-who's a criminal?
+¿Por qué querría a un ninja renegado
+que encima es un criminal?
 
 309
 00:20:42,703 --> 00:20:46,790
-I'm not a child anymore.
-I can face reality.
+Ya no soy una cría.
+Puedo afrontar la realidad.
 
 310
 00:20:47,746 --> 00:20:51,291
-So Naruto, you can forget about
-that promise you made to me.
+Así que, Naruto, olvida
+la promesa que me hiciste.
 
 311
 00:20:52,258 --> 00:20:55,678
-You can stop chasing
-after Sasuke, all right?
+Ya puedes dejar de perseguir
+a Sasuke, ¿vale?
 
 312
 00:20:56,338 --> 00:20:57,589
-What's going on?
+¿Qué está pasando?
 
 313
 00:21:02,469 --> 00:21:06,890
-Do you think Naruto will calmly
-accept our decision?
+¿Crees que Naruto se tomará bien
+nuestra decisión?
 
 314
 00:21:07,266 --> 00:21:10,060
-But this is something we all decided.
+Pero es algo que decidimos entre todos.
 
 315
 00:21:10,269 --> 00:21:12,104
-We have to make him understand.
+Tenemos que hacérselo entender.
 
 316
 00:21:12,842 --> 00:21:15,470
-I'll talk to Naruto about everything.
+Yo hablaré con Naruto de todo.
 
 317
 00:21:15,565 --> 00:21:16,817
-You, Sakura?
+¿Tú, Sakura?
 
 318
 00:21:17,025 --> 00:21:19,069
-Do you have a plan that'll work?
+¿Tienes algún plan que pueda funcionar?
 
 319
 00:21:20,720 --> 00:21:22,930
-Just leave everything to me.
+Dejadlo todo en mis manos.
 
 320
 00:21:23,824 --> 00:21:26,618
-So don't say anything to Naruto.
+Así que no le digáis nada a Naruto.
 
 321
 00:21:27,101 --> 00:21:30,438
-Please promise me this, everyone.
+Por favor, prometédmelo todos.
 
 322
 00:21:33,573 --> 00:21:34,574
-And...
+Y...
 
 323
 00:21:39,006 --> 00:21:41,466
-<i>Damn it...
-Is this what she had in mind?</i>
+<i>Mierda...
+¿Esto era lo que tenía pensado?</i>
 
 324
 00:21:42,699 --> 00:21:44,868
-Sakura, did something happen?
+Sakura, ¿ha pasado algo?
 
 325
 00:21:45,721 --> 00:21:47,639
-This is all so sudden.
+Esto viene muy de repente.
 
 326
 00:21:47,664 --> 00:21:49,457
-Nothing happened!
+¡No ha pasado nada!
 
 327
 00:21:49,783 --> 00:21:52,160
-It's obvious why I fell in love with you.
+Está claro por qué me he enamorado de ti.
 
 328
 00:21:59,599 --> 00:22:03,561
-<i>All I really want, is for you
-to accept me, Sasuke.</i>
+<i>Lo único que quiero de verdad
+es que me aceptes, Sasuke.</i>
 
 329
 00:22:04,906 --> 00:22:07,034
-<i>That's all... I'm desperate.</i>
+<i>Eso es todo... Estoy desesperada.</i>
 
 330
 00:22:07,200 --> 00:22:11,330
-<i>Sasuke! Sasuke! Sasuke!</i>
+<i>¡Sasuke! ¡Sasuke! ¡Sasuke!</i>
 
 331
 00:22:14,416 --> 00:22:19,838
-<i>Naruto, this is
-a once in a lifetime request.</i>
+<i>Naruto, es lo único que
+te voy a pedir en la vida.</i>
 
 332
 00:22:21,238 --> 00:22:25,242
-<i>Please, bring Sasuke back!</i>
+<i>¡Por favor, trae de vuelta a Sasuke!</i>
 
 333
 00:22:26,094 --> 00:22:27,512
-<i>Next time I'm coming with you.</i>
+<i>La próxima vez iré contigo.</i>
 
 334
 00:22:29,281 --> 00:22:31,741
@@ -1486,272 +1465,271 @@ a once in a lifetime request.</i>
 
 335
 00:22:44,446 --> 00:22:47,157
-Sasuke keeps getting
-farther and farther away from me.
+Sasuke se aleja cada vez más de mí.
 
 336
 00:22:47,949 --> 00:22:52,746
-But Naruto, you've always
-stuck by my side
+Pero tú, Naruto,
+siempre has estado a mi lado
 
 337
 00:22:53,038 --> 00:22:54,790
-and cheered me up.
+y me has animado.
 
 338
 00:22:55,791 --> 00:22:59,252
-Naruto, I finally realized...
+Naruto, por fin me he dado cuenta...
 
 339
 00:23:00,400 --> 00:23:02,194
-Your true self.
+de cómo eres en realidad.
 
 340
 00:23:03,525 --> 00:23:06,319
-You used to be a prank-loving loser.
+Antes eras un desastre
+al que le encantaban las travesuras.
 
 341
 00:23:06,789 --> 00:23:08,708
-But now you've become
-a wonderful person.
+Pero te has convertido
+en una persona maravillosa.
 
 342
 00:23:08,804 --> 00:23:10,514
-And I've witnessed it all, first-hand.
+Y he visto en primera persona
+todo lo que has cambiado.
 
 343
 00:23:11,431 --> 00:23:13,767
-Meanwhile, Sasuke keeps adding
-to his crimes,
+Mientras tanto, Sasuke no para
+de cometer delitos
 
 344
 00:23:13,792 --> 00:23:15,418
-and breaking my heart.
+y de romperme el corazón.
 
 345
 00:23:16,568 --> 00:23:18,862
-Always becoming more of a stranger.
+Cada vez es más un extraño.
 
 346
 00:23:20,732 --> 00:23:24,903
-But you Naruto,
-I'm able to be close to you like this.
+Pero tú, Naruto...
+Puedo estar así de cerca de ti.
 
 347
 00:23:25,471 --> 00:23:26,848
-You comfort me.
+A tu lado me siento tranquila.
 
 348
 00:23:27,756 --> 00:23:30,217
-I care about you,
-from the bottom of my heart—
+Te quiero de todo corazón...
 
 349
 00:23:30,242 --> 00:23:32,035
-Cut it out, Sakura.
+Ya vale, Sakura.
 
 350
 00:23:32,369 --> 00:23:34,663
-This joke isn't funny at all!
+¡Esta broma no tiene ninguna gracia!
 
 351
 00:23:39,000 --> 00:23:40,335
-Why are you so upset?
+¿Por qué te enfadas tanto?
 
 352
 00:23:41,044 --> 00:23:44,714
-I'm just telling you that I like you now
-instead of Sasuke.
+Solo te digo que ahora
+me gustas tú en vez de Sasuke.
 
 353
 00:23:45,551 --> 00:23:48,095
-You know the saying, “women are
-as fickle as the autumn weather.”
+Ya sabes lo que dicen: «El corazón
+de una mujer cambia como el otoño».
 
 354
 00:23:48,969 --> 00:23:53,056
-I hate people who lie to themselves!
+¡Odio a la gente que se miente
+a sí misma!
 
 355
 00:23:55,416 --> 00:23:58,961
-I'm lying to myself?
+¿Que me miento a mí misma?
 
 356
 00:24:02,318 --> 00:24:04,320
-I'm the one who decides how I feel!
+¡Lo que siento lo decido yo!
 
 357
 00:24:04,814 --> 00:24:07,150
-If you hate me,
-just come out and say so!
+¡Si me odias,
+ten el valor de decírmelo!
 
 358
 00:24:07,355 --> 00:24:08,940
-Don't just make up a convenient excuse.
+No te inventes excusas
+para salir del paso.
 
 359
 00:24:08,965 --> 00:24:10,800
-But it doesn't make sense!
+¡Pero no tiene sentido!
 
 360
 00:24:11,027 --> 00:24:14,281
-You came all the way out here
-just to tell me that?
+¿Has venido hasta aquí
+solo para decirme eso?
 
 361
 00:24:14,411 --> 00:24:15,662
-"Just" to tell you?
+¿«Solo» para decírtelo?
 
 362
 00:24:16,413 --> 00:24:17,747
-"Just"?
+¿«Solo»?
 
 363
 00:24:18,347 --> 00:24:21,433
-You don't think it's a big deal for
-a girl to profess her love?!
+¿¡No te parece importante
+que una chica se declare!?
 
 364
 00:24:22,123 --> 00:24:24,125
-I came “all the way out here”?
+¿Que he venido «hasta aquí»?
 
 365
 00:24:24,591 --> 00:24:26,259
-Of course,
-I'd come all the way out here!
+¡Pues claro que he venido hasta aquí!
 
 366
 00:24:26,339 --> 00:24:28,884
-Sasuke, Sasuke, Sasuke!
-That's all you think about!
+¡Sasuke, Sasuke, Sasuke!
+¡Solo piensas en él!
 
 367
 00:24:28,909 --> 00:24:31,203
-Going after Sasuke and
-putting yourself in danger!
+¡Vas tras Sasuke
+y te pones en peligro!
 
 368
 00:24:31,887 --> 00:24:34,931
-You're the Nine-Tails' Jinchuriki
-and the Akatsuki are after you!
+¡Eres el Jinchūriki del Kyubi
+y Akatsuki va a por ti!
 
 369
 00:24:35,306 --> 00:24:37,808
-Worry about yourself for a change.
+Preocúpate por ti de una vez.
 
 370
 00:24:38,494 --> 00:24:41,663
-I'm saying that it's not necessary
-to endanger yourself
+¡Te digo que no hace falta
+que te pongas en peligro
 
 371
 00:24:41,688 --> 00:24:43,565
-just to chase after Sasuke!
+solo por ir detrás de Sasuke!
 
 372
 00:24:44,608 --> 00:24:48,320
-I want you to come back to the village now,
-that's why I'm here.
+Quiero que vuelvas ya a la Villa.
+Por eso he venido.
 
 373
 00:24:48,658 --> 00:24:49,659
-That's all!
+¡Eso es todo!
 
 374
 00:24:57,922 --> 00:25:00,925
-I think it just sounds
-like a painful excuse.
+A mí me suena a excusa barata.
 
 375
 00:25:01,260 --> 00:25:04,263
-I know you pretty well, Sakura.
+Te conozco bastante bien, Sakura.
 
 376
 00:25:04,735 --> 00:25:06,903
-Then why don't you understand?
+¿Y entonces por qué no lo entiendes?
 
 377
 00:25:07,418 --> 00:25:11,255
-I don't care about Sasuke
-now that he's a criminal.
+Sasuke ya no me importa
+ahora que es un criminal.
 
 378
 00:25:11,690 --> 00:25:14,735
-So the promise between us
-doesn't matter anymore.
+Así que nuestra promesa
+ya no importa.
 
 379
 00:25:17,628 --> 00:25:20,172
-It's not just about the promise.
+No es solo por la promesa.
 
 380
 00:25:21,645 --> 00:25:23,146
-I kind of understand more now,
+Ahora entiendo un poco mejor
 
 381
 00:25:23,146 --> 00:25:26,358
-about why Sasuke has become
-obsessed with revenge
+por qué Sasuke se ha
+obsesionado con la venganza
 
 382
 00:25:26,399 --> 00:25:29,110
-and is causing so much damage.
+y está haciendo tanto daño.
 
 383
 00:25:32,783 --> 00:25:36,495
-Sasuke loved his family and his clan.
+Sasuke quería a su familia y a su clan.
 
 384
 00:25:36,769 --> 00:25:40,523
-Because his love was so deep,
-it's hard for him to forgive.
+Los quería tanto que
+le cuesta perdonar.
 
 385
 00:25:40,805 --> 00:25:42,724
-If he were so devoted,
+Si tanto los quería,
 
 386
 00:25:42,749 --> 00:25:45,752
-why would he join the Akatsuki after
-defeating the unforgivable Itachi?
+¿por qué se uniría a Akatsuki tras
+derrotar al imperdonable Itachi?
 
 387
 00:25:46,188 --> 00:25:47,687
-That's not how it went down.
+Las cosas no fueron así.
 
 388
 00:25:47,712 --> 00:25:48,713
-Naruto!
+¡Naruto!
 
 389
 00:25:52,384 --> 00:25:55,512
-It doesn't matter, even if
-there's no promise between us anymore.
+Da igual que ya no quede
+ninguna promesa entre nosotros.
 
 390
 00:25:56,471 --> 00:26:00,308
-I personally want to save Sasuke.
+Quiero salvar a Sasuke por mí mismo.
 
 391
 00:26:04,700 --> 00:26:06,686
-What now, Sakura?
+¿Y ahora qué, Sakura?
 
 392
 00:26:07,279 --> 00:26:09,281
-Maybe you should just
-tell him the truth.
+Igual deberías contarle la verdad.
 
 393
 00:26:12,112 --> 00:26:12,904
-Oww!
+¡Ay!
 
 394
 00:26:12,904 --> 00:26:14,781
-Forget it! I'm going back.
+¡Olvídalo! Me vuelvo.
 
 395
 00:26:16,363 --> 00:26:18,990
-Let's go, Kiba, Lee, Sai!
+¡Vámonos, Kiba, Lee, Sai!
 
 396
 00:26:20,165 --> 00:26:21,166
@@ -1759,311 +1737,306 @@ Sakura...
 
 397
 00:26:21,805 --> 00:26:22,890
-Let's go.
+Vamos.
 
 398
 00:26:29,251 --> 00:26:31,795
-<i>Naruto... I'm sorry!</i>
+<i>Naruto... ¡Perdóname!</i>
 
 399
 00:26:43,143 --> 00:26:45,228
-Are you okay with this, Sakura?
+¿De verdad lo vas a dejar así, Sakura?
 
 400
 00:26:48,565 --> 00:26:50,317
-Kiba, I need a favor.
+Kiba, necesito que me hagas un favor.
 
 401
 00:26:50,567 --> 00:26:51,401
-What is it?
+¿Qué pasa?
 
 402
 00:26:51,568 --> 00:26:53,445
-I'm going to start looking
-for Sasuke right now!
+¡Ahora mismo voy a buscar a Sasuke!
 
 403
 00:26:53,988 --> 00:26:54,989
-Will you help me?
+¿Me ayudas?
 
 404
 00:27:27,562 --> 00:27:30,398
-If we just got rid of the Eight-Tails'
-and Nine-Tails' hosts,
+Si elimináramos a los Jinchūriki
+del Hachibi y del Kyubi,
 
 405
 00:27:30,565 --> 00:27:33,777
-we could stop Madara's plan and
+podríamos frustrar el plan de Madara
 
 406
 00:27:33,818 --> 00:27:36,363
-weaken the military power of
-the Cloud and the Leaf.
+y debilitar el poder militar
+de la Nube y la Hoja.
 
 407
 00:27:36,363 --> 00:27:37,864
-We could kill two birds
-with one stone!
+¡Mataríamos dos pájaros de un tiro!
 
 408
 00:27:38,365 --> 00:27:40,992
-It was agreed that this time,
-we will do no such thing.
+Esta vez hemos acordado
+que no haremos nada de eso.
 
 409
 00:27:41,117 --> 00:27:43,870
-Why not?! That's not like you,
-Stubborn Geezer!
+¿¡Por qué no!? ¡Eso no es propio
+de ti, viejo cabezota!
 
 410
 00:27:47,041 --> 00:27:49,543
-<i>Then let me ask you this.</i>
+<i>Entonces, permítame una pregunta.</i>
 
 411
 00:27:50,001 --> 00:27:53,463
-<i>Sure. I will answer anything, kid.</i>
+<i>Claro. Pregunta lo que quieras, chaval.</i>
 
 412
 00:27:54,089 --> 00:27:57,342
-<i>When did you all forsake yourselves?</i>
+<i>¿Cuándo abandonaron
+todos ustedes sus principios?</i>
 
 413
 00:28:02,472 --> 00:28:04,057
-It's because I remembered.
+Es que me he acordado.
 
 414
 00:28:04,357 --> 00:28:05,358
-Remembered what?
+¿De qué?
 
 415
 00:28:06,768 --> 00:28:10,146
-I remembered who I was
-before I became so stubborn!
+¡De quién era antes de volverme
+tan cabezota!
 
 416
 00:28:18,772 --> 00:28:22,651
-He may be big,
-but he's not a bear worth shredding!
+Será grande, pero no es un oso
+que valga la pena hacer trizas.
 
 417
 00:28:22,947 --> 00:28:24,991
-Ponta is a raccoon!
+¡Ponta es un mapache!
 
 418
 00:28:26,413 --> 00:28:28,873
-You will feel the passion of my wrath!
+¡Sentirás la pasión de mi ira!
 
 419
 00:28:30,917 --> 00:28:33,712
-<i>Passion? So you can use it
-in this sort of situation.</i>
+<i>¿Pasión? Así que también sirve
+en una situación así.</i>
 
 420
 00:28:33,837 --> 00:28:35,880
-<i>Okay, got it!</i>
+<i>¡Vale, entendido!</i>
 
 421
 00:28:35,905 --> 00:28:39,451
-<i>I'd better add that Ponta is a raccoon.</i>
+<i>Y apunto que Ponta es un mapache.</i>
 
 422
 00:28:40,009 --> 00:28:41,845
-So you mean...
+Así que...
 
 423
 00:28:42,721 --> 00:28:45,014
-You're going to get in my way!
+¡Vas a ponerte en medio!
 
 424
 00:28:54,065 --> 00:28:56,067
-Yosaku Chop!
+¡Corte Yosaku!
 
 425
 00:28:57,777 --> 00:29:00,780
-<i>He's watching my moves and using
-Lightning Style enhanced ninja tools</i>
+<i>Vigila mis movimientos y usa armas ninja
+reforzadas con chakra de relámpago</i>
 
 426
 00:29:00,805 --> 00:29:02,236
-<i>from mid-range.</i>
+<i>desde media distancia.</i>
 
 427
 00:29:07,412 --> 00:29:11,458
-<i>But it's also a diversionary tactic
-to try to confine me.</i>
+<i>Pero también es una distracción
+para intentar acorralarme.</i>
 
 428
 00:29:11,676 --> 00:29:14,261
-<i>Now twice you shall be perforated.
-Don't let that make me hated.</i>
+<i>Dos agujeros te voy a hacer.
+Luego no me guardes rencor, ¿eh?</i>
 
 429
 00:29:25,346 --> 00:29:26,973
-What's going on?!
+¿¡Qué pasa!?
 
 430
 00:29:27,265 --> 00:29:30,727
-Bee's Super Vibrato Lightning Blade
-didn't pierce through?
+¿La Espada Relámpago Supervibrante
+de Bee no lo ha atravesado? {SUPERESPADAVIBRANTE}
 
 431
 00:29:31,063 --> 00:29:32,064
-Well then...
+Pues nada...
 
 432
 00:29:36,983 --> 00:29:38,610
-Eight-Tails' Cloak!
+¡Envoltura del Hachibi!
 
 433
 00:29:38,693 --> 00:29:39,986
-<i>Headbutt!</i>
+<i>¡Cabezazo!</i>
 
 434
 00:29:41,821 --> 00:29:43,865
-You... My chakra...
+Tú... Mi chakra...
 
 435
 00:29:44,240 --> 00:29:45,950
-Bee! I saw it!
+¡Bee! ¡Lo he visto!
 
 436
 00:29:46,155 --> 00:29:50,285
-It's that sword!
-It's sucking away your chakra!
+¡Esa espada te está absorbiendo el chakra!
 
 437
 00:29:51,247 --> 00:29:56,127
-It probably absorbed the chakra out
-of your Super Vibrato Lightning Blade
+Debió de absorber el chakra
+de tu Espada Relámpago Supervibrante
 
 438
 00:29:56,169 --> 00:29:58,254
-before it even made contact!
+antes de que siquiera lo tocaras.
 
 439
 00:29:59,005 --> 00:30:01,382
-That's why it didn't pierce through.
+Por eso no lo ha atravesado.
 
 440
 00:30:04,803 --> 00:30:09,098
-Your octopus-flavored chakra
-must be very appealing.
+Debe de encantarle
+tu chakra con sabor a pulpo.
 
 441
 00:30:09,641 --> 00:30:12,477
-It's rare that Samehada
-gets this worked up.
+Samehada no suele excitarse tanto.
 
 442
 00:30:12,977 --> 00:30:14,979
-You are worthy of shredding.
+A ti sí que merece la pena hacerte trizas.
 
 443
 00:30:15,480 --> 00:30:17,982
-Your eyes are cute, it's so surprising.
+Qué mirada tan bonita, quién lo diría.
 
 444
 00:30:17,982 --> 00:30:20,610
-But making them into dead fish eyes...
-is what I'm devising.
+Pero te dejaré con ojos de pez muerto.
+Ya verás qué alegría.
 
 445
 00:30:25,198 --> 00:30:27,659
-You... Umm...
+Tú... Eh...
 
 446
 00:30:32,080 --> 00:30:37,043
-Kisame Hoshigaki,
-pleased to meet you after the fact.
+Kisame Hoshigaki.
+Encantado, aunque sea un poco tarde.
 
 447
 00:30:38,878 --> 00:30:42,757
-It appears to be a jutsu
-where a seed-like clone
+Parece una técnica en la que
+un clon con forma de semilla
 
 448
 00:30:43,057 --> 00:30:48,437
-parasitizes a life form with chakra
-and feeds on its host's chakra.
+parasita a un ser vivo con chakra
+y se alimenta del chakra del huésped.
 
 449
 00:30:49,148 --> 00:30:51,317
-So that's why you didn't notice it.
+Conque por eso no lo notaste.
 
 450
 00:30:51,819 --> 00:30:54,947
-Most likely a ninjutsu of the Akatsuki
-we saw at the meeting.
+Seguramente sea un ninjutsu
+del de Akatsuki que vimos en la cumbre.
 
 451
 00:30:55,584 --> 00:30:59,964
-And what about the other one
-who has been following us all along?
+¿Y el otro que nos lleva siguiendo
+todo este tiempo?
 
 452
 00:31:00,208 --> 00:31:02,627
-He continues to tail us.
+Sigue tras nosotros.
 
 453
 00:31:03,005 --> 00:31:05,299
-Probably the Byakugan user
-from the Hidden Mist.
+Seguramente sea el del Byakugan,
+de la Villa de la Niebla.
 
 454
 00:31:05,853 --> 00:31:06,951
-Him?
+¿Él?
 
 455
 00:31:10,734 --> 00:31:11,735
-There.
+Ahí.
 
 456
 00:31:16,916 --> 00:31:18,877
-It would be a stroke of luck
-if he falls for this.
+Sería un golpe de suerte que picara.
 
 457
 00:31:19,936 --> 00:31:22,981
-Your traps are special.
-It'll work.
+Tus trampas son especiales. Funcionará.
 
 458
 00:31:24,632 --> 00:31:28,553
-Dead or alive, make sure
-you gouge out his right eye.
+Vivo o muerto, asegúrate
+de arrancarle el ojo derecho.
 
 459
 00:31:29,080 --> 00:31:29,814
-Yes, sir!
+¡Sí, señor!
 
 460
 00:31:31,598 --> 00:31:35,059
-Judging from the markings,
-Ao went this way.
+A juzgar por las marcas,
+Ao ha ido por aquí.
 
 461
 00:31:35,409 --> 00:31:36,619
-Let us hurry.
+Démonos prisa.
 
 462
 00:31:36,777 --> 00:31:37,485
-Yes, ma'am!
+¡Sí, señora!
 
 463
 00:31:40,166 --> 00:31:42,919
-Take care of my body, Torune.
+Torune, cuida de mi cuerpo.
 
 464
 00:31:59,375 --> 00:32:02,253
-A booby trap. It must be Danzo's.
+Una trampa. Debe de ser de Danzo.
 
 465
 00:32:14,140 --> 00:32:15,892
-<i>Why am I seeing my own body?!</i>
+<i>¿¡Por qué veo mi propio cuerpo!?</i>
 
 466
 00:32:17,852 --> 00:32:19,020
-Gotcha.
+Te pillé.
 
 467
 00:32:19,395 --> 00:32:20,772
