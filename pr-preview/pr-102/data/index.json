@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:35.186721+00:00",
+  "generated_at": "2026-12-11T12:15:56.607304+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -1014,8 +1014,8 @@
       "title_en": "Sasuke",
       "title_es": "Sasuke",
       "season": "Naruto Hiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #102",
       "cue_count": 1214,
       "translated_count": 1202,
       "unresolved_tags": [
