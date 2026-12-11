@@ -597,3 +597,19 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{E16EDO}` - Reanimation Jutsu (S05E16, cue 68)
+
+Used «Resurrección de ultratumba», Tobirama's name for the technique in the Spanish archive. Manga vol. 14, archive p. 42, and official guide vol. 3, archive p. 253, support that wording. The project glossary still has the provisional «Reencarnación del Cadáver Vivo». This tag stages that spelling decision for glossary review.
+
+### `{E16NIMBO}` - Scorch Style Nimbus Tempest (S05E16, cue 201)
+
+Rendered «Técnica abrasadora: Tempestad de Nimbo» for Minato's brief name for the combination of Naruto and Sasuke's techniques. Searches for «Shakuton», «técnica abrasadora» and «tempestad de nimbo» did not verify the call. Official guide vol. 3, archive p. 329, records the separate spiral-flash name.
+
+### `{E16BARRERA}` - Six Crimson Ray Formation (S05E16, cue 358)
+
+Rendered «Formación de los Seis Soles» by analogy with the official «Formación de los cuatro soles» (official guide vol. 3, archive p. 256). Searches for «seis soles», «formación de los seis», «barrera de seis rayos» and «seis llamas rojas» did not verify Obito's barrier.
+
+### `{E16NUNOBOKO}` - Nunoboko (S05E16, cue 1052)
+
+Kept the English subtitle's «Nunoboko» for the divine blade wielded by Obito. Searches for «Nunoboko», «lanza Nunoboko» and «espada del alma» did not verify the official Spanish form.
