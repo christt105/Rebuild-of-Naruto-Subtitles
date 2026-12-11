@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:03:09.651681+00:00",
+  "generated_at": "2026-12-11T07:03:54.357683+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -882,8 +882,8 @@
       "title_en": "Reinforcements",
       "title_es": "Refuerzos",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #87",
       "cue_count": 1083,
       "translated_count": 1078,
       "unresolved_tags": [
