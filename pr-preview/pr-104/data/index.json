@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:04:34.531807+00:00",
+  "generated_at": "2026-12-11T22:03:36.592239+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -232,9 +232,7 @@
       "notes": "PR #36, PR #42",
       "cue_count": 1061,
       "translated_count": 1047,
-      "unresolved_tags": [
-        "E17SHISUI"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -774,10 +772,10 @@
       "title_en": "The Five Kage",
       "title_es": "Los Cinco Kage",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #90, PR #106",
       "cue_count": 2157,
-      "translated_count": 0,
+      "translated_count": 2127,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -786,10 +784,10 @@
       "title_en": "Shinobi of Darkness",
       "title_es": "Shinobi de la Oscuridad",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #96, PR #106",
       "cue_count": 1861,
-      "translated_count": 0,
+      "translated_count": 1812,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -798,10 +796,10 @@
       "title_en": "Secret S-Rank Mission",
       "title_es": "Misión Secreta de Rango S",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #84, PR #106",
       "cue_count": 1471,
-      "translated_count": 0,
+      "translated_count": 1455,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -810,10 +808,10 @@
       "title_en": "Thank You",
       "title_es": "Gracias",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #88, PR #106",
       "cue_count": 931,
-      "translated_count": 0,
+      "translated_count": 917,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -822,10 +820,10 @@
       "title_en": "Prelude to War",
       "title_es": "Preludio a la Guerra",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #79, PR #106",
       "cue_count": 1031,
-      "translated_count": 0,
+      "translated_count": 1031,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -834,10 +832,10 @@
       "title_en": "The Great War Begins",
       "title_es": "Comienza la Gran Guerra",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #85, PR #106",
       "cue_count": 1335,
-      "translated_count": 0,
+      "translated_count": 1330,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -846,11 +844,13 @@
       "title_en": "Battlefield",
       "title_es": "Campo de Batalla",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #89, PR #106",
       "cue_count": 1838,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1820,
+      "unresolved_tags": [
+        "DOBLEPANTERA"
+      ],
       "srt_error": null
     },
     {
@@ -858,11 +858,14 @@
       "title_en": "Nightfall",
       "title_es": "Anochecer",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #94, PR #106",
       "cue_count": 1112,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1107,
+      "unresolved_tags": [
+        "ARTEMAS",
+        "OCULTACIONESCARCHA"
+      ],
       "srt_error": null
     },
     {
@@ -870,11 +873,24 @@
       "title_en": "Swordsmen",
       "title_es": "Espadachines",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #81, PR #106",
       "cue_count": 1400,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1372,
+      "unresolved_tags": [
+        "AGUJASKUSHIMARU",
+        "ARANANUIBARI",
+        "CARGAPROFUNDA",
+        "CASTILLOKIKYO",
+        "COLMILLORAYO",
+        "CORRIBARRO",
+        "KIBADESCARGA",
+        "PIEDRASVOLADORAS",
+        "PUERTATRUENO",
+        "SHIBUKIEXPLOSIONES",
+        "TAJONIEBLA",
+        "TSUKIKAGE"
+      ],
       "srt_error": null
     },
     {
@@ -882,11 +898,14 @@
       "title_en": "Reinforcements",
       "title_es": "Refuerzos",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #87, PR #106",
       "cue_count": 1083,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1078,
+      "unresolved_tags": [
+        "ESEMATSU",
+        "GLOBOSAGUA"
+      ],
       "srt_error": null
     },
     {
@@ -1079,7 +1098,7 @@
   "totals": {
     "episodes": 73,
     "cues_total": 98189,
-    "cues_translated": 58294,
-    "unresolved_tags": 151
+    "cues_translated": 72343,
+    "unresolved_tags": 166
   }
 }
