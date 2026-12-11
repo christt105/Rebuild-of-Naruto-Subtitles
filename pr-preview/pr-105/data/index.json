@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:04:50.025281+00:00",
+  "generated_at": "2026-12-11T17:05:49.676619+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -1002,8 +1002,8 @@
       "title_en": "Itachi Death and Rebirth",
       "title_es": "Itachi: Muerte y Renacimiento",
       "season": "Itachi Shiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #105",
       "cue_count": 1928,
       "translated_count": 1900,
       "unresolved_tags": [
