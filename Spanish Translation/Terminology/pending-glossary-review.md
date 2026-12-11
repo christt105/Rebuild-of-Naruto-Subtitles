@@ -785,3 +785,11 @@ Rendered «castillo de Kikyo». Searches for «castillo kikyô» and «castillo 
 ### `{TSUKIKAGE}` - Moonlit Night: Secret Sword: Tsukikage (S05E09, cues 998-999)
 
 Rendered «Noche de luna... Espada secreta: Tsukikage». Searches for «espada tsukikage», «noche luna hayate» and «sombra de luna hayate» did not identify this anime technique.
+
+### `{ESEMATSU}` - Reverse Secret White Technique: Esematsu's Ten Puppets (S05E10, cues 17-18)
+
+Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». Searches for «Esematsu», «Esematsu jikki», «shirohigi» and «diez marionetas» did not verify this variation. The Union of the Ten of Chikamatsu in official guide vol. 4, archive p. 270, concerns Chiyo's separate set of puppets.
+
+### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
+
+Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723.

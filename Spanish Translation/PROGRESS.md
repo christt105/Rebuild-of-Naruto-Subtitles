@@ -63,7 +63,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E07 | Battlefield | Campo de Batalla | Naruto Senjou | PR abierta | PR #89 |
 | S05E08 | Nightfall | Anochecer | Naruto Senjou | PR abierta | PR #94 |
 | S05E09 | Swordsmen | Espadachines | Naruto Senjou | PR abierta | PR #81 |
-| S05E10 | Reinforcements | Refuerzos | Naruto Senjou | Pendiente |  |
+| S05E10 | Reinforcements | Refuerzos | Naruto Senjou | PR abierta | PR #87 |
 | S05E11 | The Power of a Name | El Poder de un Nombre | Naruto Senjou | Pendiente |  |
 | S05E12 | Eyes That See in the Dark | Ojos que Ven en la Oscuridad | Naruto Senjou | Pendiente |  |
 | S05E13 | The Risk of Reanimation | El Riesgo de la Reanimación | Naruto Senjou | Pendiente |  |
