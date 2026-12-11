@@ -668,3 +668,11 @@ Rendered «Bola de Pelo de Ratón» for Yugito's homing attack. Searches for «b
 ### `{MORDISCOINSECTO}` - Bug Bite (S05E11, cue 755)
 
 Rendered «Mordisco de Insecto» for the call during the Jinchūriki counterattack. Searches for «mordedura de insecto», «mordisco» and «picadura» did not identify the technique.
+
+### `{ATAQUEMENIQUE}` - Little Toe Attack (S05E13, cue 170)
+
+Rendered «Ataque al Meñique» for Guy's call. Searches for «ataque del meñique», «meñique del pie» and «dedo meñique» did not verify the name in Planeta.
+
+### `{SUPERMINIBIJUDAMA}` - Super Mini Tailed Beast Bomb (S05E13, cue 291)
+
+Rendered «Superminibijúdama». Official guide vol. 3, archive p. 283, names the base technique «bijúdama». Searches for «super mini bijūdama», «minibijúdama» and «supermini» did not verify Naruto's named variant.
