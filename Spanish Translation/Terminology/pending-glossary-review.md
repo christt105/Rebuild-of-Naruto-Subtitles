@@ -688,3 +688,31 @@ Retains «Chojo Kebutsu» and translates its subtitle as «Artefactos de Buda».
 ### `{EDICTOILUMINACION}` - Tenth Edict on Enlightenment (S05E14, cue 1224)
 
 Rendered «Décimo edicto de la iluminación». Searches for «décimo edicto», «décimo precepto» and «mandamiento iluminación» did not verify the name in Planeta.
+
+### `{E15AGUA}` - Water Style: Water Bomb Jutsu (S05E15, cue 223)
+
+Rendered «Técnica acuática: Bomba de Agua» for the Mist's collective attack on the quicklime. Searches for «bomba de agua», «bombardeo acuático» and «proyectil de agua» did not verify it. Official guide vol. 3, archive p. 321, describes «balas de agua» as a different technique.
+
+### `{E15SARUTOBI}` - Fire Style: Majestic Flame Jutsu (S05E15, cue 229)
+
+Rendered «Técnica ígnea: Llama Majestuosa» for the Sarutobi clan's attack that dries the quicklime. Searches for «gran llama», «llama abrasadora», «llama majestuosa» and «Gōenka» did not verify the name. Madara's subsequent attack at cue 636 uses «fuego aniquilador» from official guide vol. 3, archive p. 240.
+
+### `{E15TIERRA}` - Earth Style Barrier (S05E15, cue 872)
+
+Rendered «Barrera terrestre», matching Shikamaru's preceding description of the simple defensive walls that shinobi from other villages can raise. Searches for «barrera terrestre», «muro de tierra» and «muralla de tierra» did not verify a specific technique name for that call.
+
+### `{E15CLONMADERA}` - Wood Style: Wood Clone Jutsu (S05E15, cue 1054)
+
+Rendered «Técnica de madera: clones de madera». Searches for «copia de madera», «clones de madera» and «duplicación de madera» did not identify Hashirama's technique in the archive.
+
+### `{E15TRIPLE}` - Three-Way Deadlock Summoning (S05E15, cue 1219)
+
+Rendered «Triple Invocación» for the simultaneous appearance of the toad, serpent and slug, and again at cue 1378. Searches for «triple invocación», «triple bloqueo» and «juego de tres» gave no corresponding name. Official guide vol. 3, archive p. 80, identifies the three creatures and their places of origin.
+
+### `{E15FLECHANEGRA}` - Scorch Style Nimbus Gale Jet Black Arrow Formation Zero (S05E15, cue 1259)
+
+Rendered «Técnica abrasadora: Tempestad de Nimbo, Flecha de Azabache, Formación Cero» for Minato's discarded name for Naruto and Sasuke's combined attack. Searches for «flecha negra», «flecha azabache», «círculo cero» and «Shakuton» gave no corresponding name. Official guide vol. 3, archive p. 329, records a different naming gag.
+
+### `{E15RECONCILIA}` - Unison Sign (S05E15, cue 1425)
+
+Rendered «sello de reconciliación» for the two-finger gesture after the academy duel. Searches for «sello de reconciliación», «sello de la unión», «sello de armonía» and «sello de la concordia» did not verify a corresponding name.
