@@ -597,3 +597,19 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{CORAZAACERO}` - Steel Shell Seal (S05E04, cue 70)
+
+Rendered as «Sello de Coraza de Acero», the seal that contains the Hachibi inside Killer Bee. Planeta searches for «sello de coraza», «sello de la armadura», «sello de acero», «sello de hierro» and «sello acorazado» did not verify the name.
+
+### `{CHILEROJO}` - Red-Hot Habanero (S05E04, cues 284 and 288)
+
+Rendered as «el Chile Rojo Picante». Kushina's profile in official character guide vol. 3, archive p. 28, confirms «el chile» as the beginning of the nickname. The OCR omits the rest, and searches for «habanero», «chile rojo», «guindilla» and «pimiento picante» did not establish the full wording.
+
+### `{ANDANADARASENGAN}` - Sage Art: Massive Rasengan Barrage (S05E04, cues 360-362)
+
+Rendered as «Técnica ermitaña: Andanada de Rasengan Gigantes». Official character guide vol. 3, archive pp. 307-308, verifies the preceding «Múltiples Rasengan Encadenados» and describes a Sage Mode volley of multiple Súper Rasengan, but the OCR does not preserve the full heading for the latter. Planeta searches for «andanada de rasengan», «ráfaga de rasengan», «súper rasengan encadenados» and «tarengan» did not verify the full call.
+
+### `{BARRERATELETRANS}` - Teleportation Barrier (S05E04, cue 670)
+
+Rendered as «Barrera de Teletransporte». Official character guide vol. 3, archive pp. 174 and 271, verifies «Técnica del Dios Relámpago» for Minato's main technique. Searches for «barrera de teletransporte», «barrera espaciotemporal», «barrera del dios» and «relámpago guiado» did not verify the name of the barrier that redirects the Kyubi's attack.
