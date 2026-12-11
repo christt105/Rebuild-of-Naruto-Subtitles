@@ -4390,7 +4390,7 @@ Es lógico que ellos también lo quieran...
 
 1012
 01:25:31,501 --> 01:25:32,836
-<i>¡Multiplicación de Madera!</i>
+<i>¡Multiplicación de madera!</i>
 
 1013
 01:25:41,553 --> 01:25:42,554

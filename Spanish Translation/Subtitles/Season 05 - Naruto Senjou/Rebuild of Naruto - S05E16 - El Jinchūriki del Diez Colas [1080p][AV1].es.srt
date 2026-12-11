@@ -278,7 +278,7 @@ matarte...
 
 68
 00:06:59,377 --> 00:07:01,421
-Creé la Resurrección de ultratumba {E16EDO}
+Creé la Resurrección de ultratumba
 
 69
 00:07:01,695 --> 00:07:03,198
@@ -844,8 +844,8 @@ competición!
 
 201
 00:20:20,410 --> 00:20:23,205
-¡La llamaré Técnica abrasadora: Tempestad de
-Nimbo! {E16NIMBO}
+¡La llamaré «Técnica incandescente:
+Vendaval de halo de luz»!
 
 202
 00:20:23,597 --> 00:20:25,265
@@ -1511,7 +1511,7 @@ y desviarlas hacia el mar.
 
 358
 00:31:19,002 --> 00:31:20,286
-<i>¡Formación de los Seis Soles! {E16BARRERA}</i>
+<i>¡Formación de seis soles rojos!</i>
 
 359
 00:31:28,744 --> 00:31:29,671
@@ -4437,11 +4437,11 @@ infernal...
 
 1051
 01:25:43,821 --> 01:25:46,324
-Esta es la espada divina de Rikudó Sennin...
+Este es el filo sagrado de Rikudó Sennin...
 
 1052
 01:25:46,349 --> 01:25:47,809
-la Nunoboko. {E16NUNOBOKO}
+la espada Nunoboko.
 
 1053
 01:25:49,135 --> 01:25:51,303

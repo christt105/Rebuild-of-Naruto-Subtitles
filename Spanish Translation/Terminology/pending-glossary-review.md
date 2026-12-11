@@ -64,11 +64,6 @@ S01E11, cues 1249, 1295, 1307 and 1316. Only cue 1249 is tagged. The subtitles r
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 201, confirmed Dos Mil Golpes Encadenados, now used at cue 1312. Gran golpe cuádruple in guide vol. 1, OCR p. 164, is the separate basic Uzumaki Naruto Combo. Clone Body Slam, the scroll and handbook names, and the 4,000-hit extension remain provisional.
 
-### `{TABU}` - Shinobi's Three Taboos (S01E12)
-Jiraiya's lesson to Naruto about "the 'Shinobi's Three Taboos'" (alcohol, women, money), cues 772-782 and reprised at cue 820. Rendered "los Tres Tabúes del Shinobi". No source found; appears to be filler-episode invented terminology, not core canon vocabulary. Checked 2026-09-24: "tabú" appears several times in the guide but always as a generic word (Naruto's fox secret, Chōji's weight, etc.), never as "Tres Tabúes del Shinobi" — consistent with this being filler-invented.
-
-Rechecked against the local archive on 2026-12-08. Searches for the three taboos and for the combined alcohol, women and money wording gave no match for this title.
-
 ### `{DARKNIN}` - the legendary "Dark Ninja" (S01E12)
 Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: "the legendary 'Dark Ninja'" (cue 837). Rendered "el legendario 'Ninja de las Tinieblas'". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.
 
@@ -591,7 +586,7 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
-Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz. The introduction recurs in S05E13, cue 1159. Searches for Kyusuke, Kyûsuke and the epithet did not locate a printed name for the scout.
 
 ### `{DOBLEPANTERA}` - Double Black Panthers (S05E07, cue 1085)
 
@@ -657,142 +652,10 @@ Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». S
 
 Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723. Manga vol. 59 p. 15 names the Hozuki water jets used later in this fight. There is no matching name for the balloons.
 
-### `{ROCASUPERPESO}` - Super Weighted Boulder Jutsu (S05E11, cue 492)
-
-Rendered «Técnica terrestre: Roca de Peso Súper Añadido». The Planeta guide vol. 3, archive p. 275, gives «Roca de Peso Añadido» for Ohnoki's base technique. Searches for «súper roca de peso añadido» and «roca de peso añadido» did not verify the stronger variant's full wording.
-
-### `{RATONPELO}` - Mouse Hairball (S05E11, cue 657)
-
-Rendered «Bola de Pelo de Ratón» for Yugito's homing attack. Searches for «bola de pelo», «pelota de pelo», «ratón» and «ratones» did not identify this technique in the Planeta manga or guides.
-
-### `{MORDISCOINSECTO}` - Bug Bite (S05E11, cue 755)
-
-Rendered «Mordisco de Insecto» for the call during the Jinchūriki counterattack. Searches for «mordedura de insecto», «mordisco» and «picadura» did not identify the technique.
-
-### `{ATAQUEMENIQUE}` - Little Toe Attack (S05E13, cue 170)
-
-Rendered «Ataque al Meñique» for Guy's call. Searches for «ataque del meñique», «meñique del pie» and «dedo meñique» did not verify the name in Planeta.
-
-### `{SUPERMINIBIJUDAMA}` - Super Mini Tailed Beast Bomb (S05E13, cue 291)
-
-Rendered «Superminibijúdama». Official guide vol. 3, archive p. 283, names the base technique «bijúdama». Searches for «super mini bijūdama», «minibijúdama» and «supermini» did not verify Naruto's named variant.
-
-### `{SUPERTECNICAHASHIRAMA}` - Hashirama's long joke technique (S05E14, cue 728)
-
-Rendered «Supertécnica ígnea de corte con genjutsu y caída de shuriken gigante en dos tiempos». The name mixes taijutsu and genjutsu vocabulary on purpose. Searches for «super técnica ígnea», «shuriken gigante caída» and «caída en dos pasos» found no equivalent in Planeta.
-
-### `{CHOJOKEBUTSU}` - Chojo Kebutsu: Artifacts of the Buddha (S05E14, cue 1221)
-
-Retains «Chojo Kebutsu» and translates its subtitle as «Artefactos de Buda». Official character guide vol. 3, archive pp. 267-268, covers the thousand-armed statue and its attack, but the available text does not confirm the name of this follow-up. Searches for «Chojo Kebutsu», «puño de Buda», «edificación de Buda» and «cima de Buda» did not verify it.
-
-### `{EDICTOILUMINACION}` - Tenth Edict on Enlightenment (S05E14, cue 1224)
-
-Rendered «Décimo edicto de la iluminación». Searches for «décimo edicto», «décimo precepto» and «mandamiento iluminación» did not verify the name in Planeta.
-
-### `{E15AGUA}` - Water Style: Water Bomb Jutsu (S05E15, cue 223)
-
-Rendered «Técnica acuática: Bomba de Agua» for the Mist's collective attack on the quicklime. Searches for «bomba de agua», «bombardeo acuático» and «proyectil de agua» did not verify it. Official guide vol. 3, archive p. 321, describes «balas de agua» as a different technique.
-
-### `{E15SARUTOBI}` - Fire Style: Majestic Flame Jutsu (S05E15, cue 229)
-
-Rendered «Técnica ígnea: Llama Majestuosa» for the Sarutobi clan's attack that dries the quicklime. Searches for «gran llama», «llama abrasadora», «llama majestuosa» and «Gōenka» did not verify the name. Madara's subsequent attack at cue 636 uses «fuego aniquilador» from official guide vol. 3, archive p. 240.
-
 ### `{E15TIERRA}` - Earth Style Barrier (S05E15, cue 872)
 
-Rendered «Barrera terrestre», matching Shikamaru's preceding description of the simple defensive walls that shinobi from other villages can raise. Searches for «barrera terrestre», «muro de tierra» and «muralla de tierra» did not verify a specific technique name for that call.
-
-### `{E15CLONMADERA}` - Wood Style: Wood Clone Jutsu (S05E15, cue 1054)
-
-Rendered «Técnica de madera: clones de madera». Searches for «copia de madera», «clones de madera» and «duplicación de madera» did not identify Hashirama's technique in the archive.
-
-### `{E15TRIPLE}` - Three-Way Deadlock Summoning (S05E15, cue 1219)
-
-Rendered «Triple Invocación» for the simultaneous appearance of the toad, serpent and slug, and again at cue 1378. Searches for «triple invocación», «triple bloqueo» and «juego de tres» gave no corresponding name. Official guide vol. 3, archive p. 80, identifies the three creatures and their places of origin.
-
-### `{E15FLECHANEGRA}` - Scorch Style Nimbus Gale Jet Black Arrow Formation Zero (S05E15, cue 1259)
-
-Rendered «Técnica abrasadora: Tempestad de Nimbo, Flecha de Azabache, Formación Cero» for Minato's discarded name for Naruto and Sasuke's combined attack. Searches for «flecha negra», «flecha azabache», «círculo cero» and «Shakuton» gave no corresponding name. Official guide vol. 3, archive p. 329, records a different naming gag.
-
-### `{E15RECONCILIA}` - Unison Sign (S05E15, cue 1425)
-
-Rendered «sello de reconciliación» for the two-finger gesture after the academy duel. Searches for «sello de reconciliación», «sello de la unión», «sello de armonía» and «sello de la concordia» did not verify a corresponding name.
-
-### `{E16EDO}` - Reanimation Jutsu (S05E16, cue 68)
-
-Used «Resurrección de ultratumba», Tobirama's name for the technique in the Spanish archive. Manga vol. 14, archive p. 42, and official guide vol. 3, archive p. 253, support that wording. The project glossary still has the provisional «Reencarnación del Cadáver Vivo». This tag stages that spelling decision for glossary review.
-
-### `{E16NIMBO}` - Scorch Style Nimbus Tempest (S05E16, cue 201)
-
-Rendered «Técnica abrasadora: Tempestad de Nimbo» for Minato's brief name for the combination of Naruto and Sasuke's techniques. Searches for «Shakuton», «técnica abrasadora» and «tempestad de nimbo» did not verify the call. Official guide vol. 3, archive p. 329, records the separate spiral-flash name.
-
-### `{E16BARRERA}` - Six Crimson Ray Formation (S05E16, cue 358)
-
-Rendered «Formación de los Seis Soles» by analogy with the official «Formación de los cuatro soles» (official guide vol. 3, archive p. 256). Searches for «seis soles», «formación de los seis», «barrera de seis rayos» and «seis llamas rojas» did not verify Obito's barrier.
-
-### `{E16NUNOBOKO}` - Nunoboko (S05E16, cue 1052)
-
-Kept the English subtitle's «Nunoboko» for the divine blade wielded by Obito. Searches for «Nunoboko», «lanza Nunoboko» and «espada del alma» did not verify the official Spanish form.
-
-### `{CHOKUTOMOE}` - Choku Tomoe (S05E17)
-
-Rendered as «Choku Tomoe» with «patrón recto» in Madara's explanation (cue 42). Searches for «choku», «tomoe», «patrón recto» and «dibujo recto» did not verify a Planeta rendering.
-
-### `{BOMBAARENA}` - Sand Bomb: Salvo (S05E17)
-
-Rendered as «Salva de Bombas de Arena» (cue 94). Searches for «bomba de arena», «proyectil de arena», «ráfaga de arena» and «balas de arena» did not confirm Shukaku's wind technique. Manga vol. 16, archive p. 194, mentions sand bullets in a technique list.
-
-### `{MANOSDESIERTO}` - Desert Hands (S05E17)
-
-Rendered as «Manos del Desierto» (cue 205). Searches for «manos del desierto», «brazo de arena» and «garra de arena» did not verify Gaara's call here.
-
-### `{ZETSULENGUAS}` - Wicked Tongue and Wagging Tongues (S05E17)
-
-Rendered as «Lengua Viperina» and «Lenguas Largas» (cues 242-243) to keep White Zetsu's wordplay. Searches for «lengua viperina», «lengua malvada» and «lengua suelta» did not locate the epithets.
-
-### `{DOBLEDESCARGA}` - Double Blast (S05E17)
-
-Rendered as «Doble Descarga» (cue 466). Searches for «doble explosión», «doble cañón», «cañones gemelos», «cañón doble» and «sōma no kō» did not verify this particular call.
-
-### `{OLAARENA}` - Sand Wave (S05E17)
-
-Rendered as «Ola de Arena» (cue 624). Searches for «ola de arena», «oleada de arena» and «ola del desierto» did not confirm the diversion against Madara. Official character guide vol. 2, archive p. 284, describes an ola de arena in a different technique.
-
-### `{DIOSACONEJO}` - Rabbit Goddess (S05E17)
-
-Rendered as «Diosa Conejo» (cues 1227 and 1331). Searches for «diosa conejo», «diosa liebre», «diosa de los conejos», «diosa del conejo» and related combinations did not resolve this epithet. The label in the OCR for official character guide vol. 3, archive p. 217, only gives «diosa Kaguya».
-
-### `{RASENLAVA}` - Sage Art: Lava Style Rasen Shuriken (S05E17)
-
-Rendered as «Técnica ermitaña de fusión: Rasen shuriken de lava» (cue 1520). Searches for «rasen shuriken de lava», «rasen shuriken de fusión» and combinations of «rasen shuriken» with «lava» and «fusión» did not verify the full call. Official character guide vol. 3, archive p. 303, confirms «técnica de fusión» as an elemental category.
-
-### `{RASENBIJUDAMA}` - Tailed Beast Bomb Rasen Shuriken (S05E17)
-
-Rendered as «Rasen shuriken de Bijúdama» (cue 1881). Searches for «rasen shuriken de bijúdama» and «bijúdama rasen shuriken» yielded no matching technique. Official character guide vol. 3, archive pp. 283 and 302, uses bijúdama for the base attack and mentions a separate use alongside a Rasen shuriken.
-
-### `{EDOTENSEI}` - Edo Tensei / Reanimation Jutsu (S05E18)
-
-The current glossary entry is provisional and uses «Reencarnación del Cadáver Vivo». Manga vol. 14, archive p. 42, and official character guide vol. 1, archive p. 182, confirm «Resurrección de ultratumba», used at cue 596. Review the glossary entry and earlier uses when resolving the tag.
-
-### `{DIMENSIONRAIZ}` - Root Time-Space (S05E18)
-
-Rendered as «Dimensión Raíz» (cues 690, 872 and 1069). Searches for «dimensión raíz», «dimensión primigenia», «dimensión de origen», «dimensión central», «dimensión principal», «dimensión original» and «espacio-tiempo del origen» did not verify the name of the dimension that connects Kaguya's other worlds.
-
-### `{RASENSUPERBIJU}` - Sage Art: Super Tailed Beast Rasen Shuriken (S05E18)
-
-Rendered as «Técnica ermitaña: Súper Rasen shuriken de los Bijū» (cue 1023), when Naruto launches a series of attacks using each Bijū's chakra. Searches for «súper rasen shuriken», «rasen shuriken de los bijú» and combined searches with «súper», «rasen shuriken», «bijú» and «nueve» did not verify the full call.
-
-### `{SUIRENDO}` - Suirendo (S05E19, cue 165)
-
-Retains «Suirendo» as the destination named by a freed Bijū. Searches for «Suirendo», «Suirendô», «Suiren», «cueva del loto» and «gruta del loto» in the available Planeta manga and guides found no match.
+Rendered «Barrera terrestre», matching Shikamaru's preceding description of the simple defensive walls that shinobi from other villages can raise. Searches for «barrera terrestre», «muro de tierra» and «muralla de tierra» did not verify a specific technique name for that call. Manga vol. 66 p. 50 describes a simple wall any shinobi can raise. The allied wall appears on p. 54 without a spoken name.
 
 ### `{HONOIKAZUCHI}` - Inferno Style: Honoikazuchi (S05E19, cue 451)
 
-Rendered «Técnica flamígera: Honoikazuchi». Manga vol. 50, archive p. 184, verifies «técnica flamígera» for Enton. Searches for «Honoikazuchi», «Hono Ikazuchi», «Takemikazuchi» and «relámpago de fuego» did not verify the full attack name.
-
-### `{FLECHAINDRA}` - Indra's Arrow (S05E19, cue 547)
-
-Rendered «Flecha de Indra». Searches for «flecha de Indra» and broader searches for «flecha» in the available Planeta manga and guides did not identify Sasuke's attack.
-
-### `{SELLOR}` - Unison Sign (S05E19, cues 568, 575 and 621)
-
-Rendered «sello de la reconciliación», the gesture that ends a training bout. Tagged on first mention. Searches for «sello de reconciliación», «sello de unión», «signo de unión» and «gesto de reconciliación» did not identify this sign in the available Planeta manga and guides.
+Rendered «Técnica flamígera: Honoikazuchi». Manga vol. 50, archive p. 184, verifies «técnica flamígera» for Enton. Searches for «Honoikazuchi», «Hono Ikazuchi», «Takemikazuchi» and «relámpago de fuego» did not verify the full attack name. Manga vol. 72 p. 196 names Kagutsuchi in the final duel. Neither the scene nor the notes identify this separate Honoikazuchi call.

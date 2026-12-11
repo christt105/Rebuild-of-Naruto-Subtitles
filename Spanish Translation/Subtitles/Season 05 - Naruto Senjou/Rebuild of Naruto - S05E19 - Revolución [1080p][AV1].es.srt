@@ -581,8 +581,7 @@ al Tercer Hokage y a Kakashi-sensei.
 
 134
 00:10:45,387 --> 00:10:48,606
-¡Ah! ¿Y los Tres Tabúes
-del Shinobi? {TABU}
+¡Ah! ¿Y las tres prohibiciones ninja?
 
 135
 00:10:48,689 --> 00:10:52,109
@@ -717,7 +716,8 @@ encontréis otra forma de resolverlo.</i>
 
 165
 00:13:35,314 --> 00:13:37,641
-<i>¡Me vuelvo a Suirendo! {SUIRENDO}</i>
+<i>¡Me vuelvo a la cueva
+de la cortina de agua!</i>
 
 166
 00:13:39,368 --> 00:13:42,287
@@ -2414,7 +2414,7 @@ será el último que libre.</i>
 
 547
 00:51:25,289 --> 00:51:26,599
-<i>Flecha de Indra... {FLECHAINDRA}</i>
+<i>Flecha de Indra...</i>
 
 548
 00:51:26,958 --> 00:51:29,669
@@ -2504,7 +2504,7 @@ Ríndete de una vez...
 568
 00:56:37,218 --> 00:56:39,069
 Bien, haced los dos
-el sello de la reconciliación. {SELLOR}
+el sello de la reconciliación.
 
 569
 00:56:40,312 --> 00:56:42,005

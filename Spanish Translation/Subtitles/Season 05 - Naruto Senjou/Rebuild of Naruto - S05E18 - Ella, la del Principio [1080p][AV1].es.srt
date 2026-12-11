@@ -2608,7 +2608,7 @@ y qué ha pasado,
 596
 00:49:03,021 --> 00:49:07,182
 propongo usar esa mitad para revivirlo
-con la Resurrección de ultratumba. {EDOTENSEI}
+con la Resurrección de ultratumba.
 
 597
 00:49:07,940 --> 00:49:09,317
@@ -3024,7 +3024,7 @@ no tenían chakra suficiente.</i>
 690
 00:56:02,650 --> 00:56:07,781
 <i>Madre, ha llegado hasta
-la Dimensión Raíz.</i> {DIMENSIONRAIZ}
+el espacio primigenio.</i>
 
 691
 00:56:08,234 --> 00:56:10,675
@@ -3801,7 +3801,7 @@ Creía que los dos habíamos decidido...
 
 872
 01:12:43,696 --> 01:12:46,658
-<i>Madre, vayamos a la Dimensión Raíz.</i>
+<i>Madre, vayamos al espacio primigenio.</i>
 
 873
 01:12:46,791 --> 01:12:49,335
@@ -4451,7 +4451,7 @@ que conocen en todos los países,
 1023
 01:23:51,777 --> 01:23:55,531
 <i>¡Técnica ermitaña:
-Súper Rasen shuriken de los Bijū!</i> {RASENSUPERBIJU}
+Súper-Bijū Rasengan shuriken!</i>
 
 1024
 01:24:07,584 --> 01:24:08,710
@@ -4646,7 +4646,7 @@ Kakashi-sensei?</i>
 
 1069
 01:28:00,072 --> 01:28:02,950
-<i>La Dimensión Raíz
+<i>El espacio primigenio
 es el dominio exclusivo de madre.</i>
 
 1070

@@ -2096,8 +2096,7 @@ Niebla!</i>
 
 492
 00:37:20,488 --> 00:37:23,532
-<i>¡Técnica terrestre: Roca de Peso Súper
-Añadido! {ROCASUPERPESO}</i>
+<i>¡Técnica de la roca de peso superañadido!</i>
 
 493
 00:37:37,010 --> 00:37:38,965
@@ -2812,8 +2811,8 @@ hablar...!</i>
 
 657
 00:50:25,153 --> 00:50:26,992
-<i>¡Joder! ¡Es la Bola de Pelo de Ratón de
-Yugito! {RATONPELO}</i>
+<i>¡Oh, no! ¡Una de las bolas
+de pelo de rata de Yugito!</i>
 
 658
 00:50:30,301 --> 00:50:31,468
@@ -3237,8 +3236,7 @@ Vamos...
 
 755
 00:56:54,101 --> 00:56:55,185
-<i>¡Mordisco de Insecto!
-{MORDISCOINSECTO}</i>
+<i>¡Insecto devorador!</i>
 
 756
 00:56:55,686 --> 00:56:56,937

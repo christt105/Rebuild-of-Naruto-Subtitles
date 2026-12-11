@@ -181,8 +181,7 @@ Lo noto...
 
 42
 00:03:58,571 --> 00:04:02,408
-Tu Mangekyō tiene
-el patrón recto del Choku Tomoe. {CHOKUTOMOE}
+Tu Mangekyō tiene cenefas rectas.
 
 43
 00:04:03,451 --> 00:04:06,246
@@ -406,7 +405,7 @@ Sí... es mala idea.
 
 94
 00:10:14,447 --> 00:10:16,022
-<i>¡Salva de Bombas de Arena!</i> {BOMBAARENA}
+<i>¡Perdigones de arena!</i>
 
 95
 00:10:23,662 --> 00:10:24,786
@@ -890,7 +889,7 @@ Así que empezaré... ¡por este!
 
 205
 00:20:30,562 --> 00:20:32,064
-<i>¡Manos del Desierto!</i> {MANOSDESIERTO}
+<i>¡Desierto-tipo contrario!</i>
 
 206
 00:20:35,025 --> 00:20:37,486
@@ -1046,13 +1045,11 @@ Siempre sacándome defectos.
 
 242
 00:24:24,421 --> 00:24:27,299
-A Zetsu Negro lo llaman
-«Lengua Viperina»
+A Zetsu Negro lo llaman «Lengua viperina»
 
 243
 00:24:27,649 --> 00:24:31,287
-y a los Zetsu Blancos nos dicen
-«Lenguas Largas». {ZETSULENGUAS}
+y a los Zetsu Blancos, «Lengua parlanchina».
 
 244
 00:24:33,659 --> 00:24:36,245
@@ -2022,7 +2019,7 @@ Ay, no...
 
 466
 00:41:24,876 --> 00:41:25,852
-<i>¡Doble Descarga!</i> {DOBLEDESCARGA}
+<i>¡Dos regalitos!</i>
 
 467
 00:41:30,237 --> 00:41:31,489
@@ -2709,7 +2706,7 @@ Y aún sigues siéndolo.
 
 624
 00:53:51,100 --> 00:53:52,143
-<i>¡Ola de Arena!</i> {OLAARENA}
+<i>¡Onda del desierto!</i>
 
 625
 00:53:52,270 --> 00:53:53,207
@@ -5332,8 +5329,7 @@ Más que nadie.
 
 1227
 01:31:31,903 --> 01:31:34,605
-Algunos la llamaban
-la Diosa Conejo {DIOSACONEJO}
+Algunos la llamaban la diosa conejo
 
 1228
 01:31:34,630 --> 01:31:35,749
@@ -5817,7 +5813,7 @@ a temer aquel poder.
 1331
 01:38:09,049 --> 01:38:12,094
 Por eso mi madre, conocida
-en otro tiempo como la Diosa Conejo,
+en otro tiempo como la diosa conejo,
 
 1332
 01:38:12,119 --> 01:38:15,998
@@ -6650,8 +6646,8 @@ de curarme?</i>
 
 1520
 01:51:19,995 --> 01:51:23,248
-<i>¡Técnica ermitaña de fusión:
-Rasen shuriken de lava!</i> {RASENLAVA}
+<i>¡Técnica de ermitaño:
+Rasen shuriken de fusión!</i>
 
 1521
 01:51:27,681 --> 01:51:28,848
@@ -6981,7 +6977,7 @@ Ondas de Rayo del Yin!</i>
 
 1598
 01:57:50,563 --> 01:57:51,814
-Ha fallado.
+<i>Ha fallado.</i>
 
 1599
 01:57:58,814 --> 01:58:00,490
@@ -8214,7 +8210,7 @@ Kurama...
 
 1881
 02:17:16,217 --> 02:17:19,022
-<i>¡Rasen shuriken de Bijúdama!</i> {RASENBIJUDAMA}
+<i>¡Bijúdama Rasen Shuriken!</i>
 
 1882
 02:17:46,800 --> 02:17:49,261

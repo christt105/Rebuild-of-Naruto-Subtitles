@@ -935,8 +935,8 @@ viva!</i>
 
 223
 00:16:17,203 --> 00:16:19,789
-- <i>¡Técnica acuática: Bomba de Agua! {E15AGUA}</i>
-- <i>¡Técnica acuática: Bomba de Agua!</i>
+- <i>¡Técnica acuática: Balas de agua!</i>
+- <i>¡Técnica acuática: Balas de agua!</i>
 
 224
 00:16:20,849 --> 00:16:22,767
@@ -960,8 +960,7 @@ viva!</i>
 
 229
 00:16:33,544 --> 00:16:35,462
-<i>¡Técnica ígnea: Llama Majestuosa!
-{E15SARUTOBI}</i>
+<i>¡Técnica ígnea: Llamaradas intensas!</i>
 
 230
 00:16:36,412 --> 00:16:39,123
@@ -4409,8 +4408,7 @@ Parece que no eran todo palabras.
 
 1054
 01:17:13,503 --> 01:17:15,881
-<i>¡Técnica de madera: clones de madera!
-{E15CLONMADERA}</i>
+<i>¡Técnica de madera: Multiplicación de madera!</i>
 
 1055
 01:17:19,384 --> 01:17:21,626
@@ -4548,8 +4546,8 @@ joven!
 
 1087
 01:19:37,147 --> 01:19:38,982
-- <i>Rasen shuriken!</i>
-- <i>Kagutsuchi!</i>
+- <i>¡Rasen shuriken!</i>
+- <i>¡Kagutsuchi!</i>
 
 1088
 01:19:46,490 --> 01:19:47,491
@@ -5092,8 +5090,8 @@ Nunca pensé
 
 1219
 01:27:58,022 --> 01:28:02,068
-que volvería a ver la Triple Invocación.
-{E15TRIPLE}
+que volvería a ver
+una triple invocación vinculada.
 
 1220
 01:28:08,366 --> 01:28:09,492
@@ -5253,8 +5251,8 @@ proporción de chakra!</i>
 
 1257
 01:31:53,390 --> 01:31:57,394
-Un shuriken como un molino y una flecha negra
-como el azabache...
+Un shuriken que parece un molinillo de viento
+y una flecha negra como el azabache...
 
 1258
 01:31:57,970 --> 01:31:59,347
@@ -5262,8 +5260,8 @@ La llamaré...
 
 1259
 01:31:59,713 --> 01:32:02,514
-¡Técnica abrasadora: Tempestad de Nimbo,
-Flecha de Azabache, Formación Cero! {E15FLECHANEGRA}
+¡Técnica ardiente: Vendaval halo de luz
+flecha azabache tipo cero!
 
 1260
 01:32:05,102 --> 01:32:06,854
@@ -5756,11 +5754,11 @@ Puedo ponerte al corriente de la batalla.
 
 1377
 01:39:35,180 --> 01:39:37,471
-A estas alturas, seguramente está debutando
+A estas alturas, seguro que ya han hecho
 
 1378
 01:39:37,471 --> 01:39:39,932
-una nueva Triple Invocación.
+una nueva triple invocación vinculada.
 
 1379
 01:39:40,140 --> 01:39:41,141
@@ -5950,8 +5948,7 @@ Se acabó el combate. Gana Kakashi.
 
 1425
 01:46:01,373 --> 01:46:03,292
-Ahora haced el sello de reconciliación.
-{E15RECONCILIA}
+Ahora haced el sello de la reconciliación.
 
 1426
 01:46:14,451 --> 01:46:15,744

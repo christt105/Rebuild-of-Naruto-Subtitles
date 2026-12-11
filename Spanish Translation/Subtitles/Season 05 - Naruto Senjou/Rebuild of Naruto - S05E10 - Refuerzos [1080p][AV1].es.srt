@@ -3088,7 +3088,7 @@ del que te burlabas!
 
 713
 00:51:01,426 --> 00:51:03,136
-<i>¡Súper Roca de Peso Añadido!</i>
+<i>¡Roca de peso superañadido!</i>
 
 714
 00:51:05,538 --> 00:51:07,791
