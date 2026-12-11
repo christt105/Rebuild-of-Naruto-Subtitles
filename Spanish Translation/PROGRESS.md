@@ -70,7 +70,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E14 | Sasuke's Answer | La Respuesta de Sasuke | Naruto Senjou | Pendiente |  |
 | S05E15 | The Allied Shinobi Forces | La Alianza Shinobi | Naruto Senjou | Pendiente |  |
 | S05E16 | The Ten-Tails Jinchuriki | El Jinchūriki del Diez Colas | Naruto Senjou | Pendiente |  |
-| S05E17 | Madara Uchiha | Madara Uchiha | Naruto Senjou | Pendiente |  |
+| S05E17 | Madara Uchiha | Madara Uchiha | Naruto Senjou | PR abierta | PR #92 |
 | S05E18 | She of the Beginning | Ella, la del Principio | Naruto Senjou | Pendiente |  |
 | S05E19 | Revolution | Revolución | Naruto Senjou | Pendiente |  |
 | S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | Pendiente |  |
