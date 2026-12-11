@@ -597,3 +597,23 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{PALACIODRAGON}` - Palace of the Dragon King (S08E02, cue 54)
+
+Rendered «Palacio del Rey Dragón» for Urashiki's place of confinement for Toneri. Planeta archive searches for «palacio del rey dragón» and «ryugujo» did not verify the name.
+
+### `{HERRAMIENTANINJA}` - Scientific Ninja Tool (S08E02, cue 176 and later uses)
+
+Rendered «herramienta ninja científica» for Katasuke's invention and its broader device category. Planeta archive searches for «herramienta ninja científica» and «herramienta científica ninja» did not verify the wording.
+
+### `{TRENTRENO}` - Thunder Train (S08E02, cues 204-205)
+
+Rendered «Tren del Trueno» for the train robbed in Team 7's mission. Planeta archive searches for «tren del trueno» and «tren relámpago» did not verify the name.
+
+### `{SERPIENTEELECTRICA}` - Snake Lightning (S08E02, cue 520)
+
+Rendered «Serpiente Eléctrica» for Mitsuki's counterattack. Planeta archive searches for «serpiente eléctrica» and «serpiente de trueno» did not identify this technique.
+
+### `{PALMAVENDAVAL}` - Wind Style: Gale Palm (S08E02, cue 522)
+
+Rendered «Técnica de viento: Palma del Vendaval». Planeta archive searches for «palma de vendaval» and «palma de viento» did not identify the technique.
