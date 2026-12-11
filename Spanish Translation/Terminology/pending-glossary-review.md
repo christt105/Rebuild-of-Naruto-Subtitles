@@ -597,3 +597,11 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{REINAGULA}` - Legendary Queen of Gluttony (S08E01, cues 252-253, 267 and 273)
+
+Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be Hinata. Rendered as «Legendaria Reina de la Gula», shortened in Boruto's follow-up. The local Spanish manga and guide search for «reina de la gula» returned no match.
+
+### `{PASOSHIKORO}` - Shikoro Pass (S08E01, cue 708)
+
+Mitsuki names the pass Naruto is heading toward. Rendered as «paso de Shikoro», preserving the English baseline's proper name. The local Spanish manga and guide search for «Shikoro» returned no match.
