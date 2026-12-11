@@ -39,15 +39,16 @@ village, and their children are old enough to question their choices.
 
 - S08E01: Sarada follows Naruto in the hope of meeting Sasuke. A photograph,
   a DNA test and Shin's attack complicate her search for answers about Sakura.
-  Naruto talks to her about how family bonds are formed. The inauguration
-  flashback returns to the Uzumaki family and Himawari's Byakugan.
+  Naruto talks to her about how family bonds are formed. The opening
+  flashback shows Himawari awakening her Byakugan at Naruto's inauguration.
+  The Five Kage Summit closes the episode and sets up the next threat.
 - S08E02: Boruto's team enters the Chunin Exams. His use of a scientific ninja
   tool leads to disqualification. Momoshiki and Kinshiki interrupt the exam,
   and Boruto joins the rescue of Naruto.
 
 ## Known ambiguity risks for this arc
 
-- Shin and his clones share a name and a voice in short exchanges. Check
+- Shin and his clones share a name and speak in short exchanges. Check
   whether the line addresses one child or the whole group.
 - Sarada and Chocho both talk about their parents, sometimes in quick
   succession. Check whose father or mother a line refers to before adding
