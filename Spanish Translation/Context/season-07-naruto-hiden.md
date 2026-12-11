@@ -40,7 +40,7 @@ and Hinata's wedding.
 
 Planeta references use archive page numbers.
 
-- Keep **Sharingan**, **Rinnegan**, **Byakugan**, **Anbu** and technique
+- Keep **Sharingan**, **Rinnegan**, **Byakugan**, **ANBU** and technique
   names in the glossary forms. In S07E02, distinguish the Chinoike clan
   from its inherited eye technique, and the affected people from the
   blood or chakra that makes them explode.
