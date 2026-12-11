@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:59:06.605057+00:00",
+  "generated_at": "2026-12-11T11:59:25.519477+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -858,8 +858,8 @@
       "title_en": "Nightfall",
       "title_es": "Anochecer",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #94",
       "cue_count": 1112,
       "translated_count": 1107,
       "unresolved_tags": [
