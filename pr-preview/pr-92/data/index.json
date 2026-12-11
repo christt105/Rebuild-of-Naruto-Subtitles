@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:05:11.664771+00:00",
+  "generated_at": "2026-12-11T07:05:33.270480+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -966,8 +966,8 @@
       "title_en": "Madara Uchiha",
       "title_es": "Madara Uchiha",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #92",
       "cue_count": 2051,
       "translated_count": 2013,
       "unresolved_tags": [
