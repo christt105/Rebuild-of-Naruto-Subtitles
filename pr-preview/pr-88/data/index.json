@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:04:16.409388+00:00",
+  "generated_at": "2026-12-11T07:04:33.701913+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -810,8 +810,8 @@
       "title_en": "Thank You",
       "title_es": "Gracias",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #88",
       "cue_count": 931,
       "translated_count": 917,
       "unresolved_tags": [
