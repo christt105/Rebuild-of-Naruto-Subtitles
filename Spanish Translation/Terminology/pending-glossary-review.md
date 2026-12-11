@@ -768,3 +768,15 @@ Rendered as «Técnica ermitaña de fusión: Rasen shuriken de lava» (cue 1520)
 ### `{RASENBIJUDAMA}` - Tailed Beast Bomb Rasen Shuriken (S05E17)
 
 Rendered as «Rasen shuriken de Bijúdama» (cue 1881). Searches for «rasen shuriken de bijúdama» and «bijúdama rasen shuriken» yielded no matching technique. Official character guide vol. 3, archive pp. 283 and 302, uses bijúdama for the base attack and mentions a separate use alongside a Rasen shuriken.
+
+### `{EDOTENSEI}` - Edo Tensei / Reanimation Jutsu (S05E18)
+
+The current glossary entry is provisional and uses «Reencarnación del Cadáver Vivo». Manga vol. 14, archive p. 42, and official character guide vol. 1, archive p. 182, confirm «Resurrección de ultratumba», used at cue 596. Review the glossary entry and earlier uses when resolving the tag.
+
+### `{DIMENSIONRAIZ}` - Root Time-Space (S05E18)
+
+Rendered as «Dimensión Raíz» (cues 690, 872 and 1069). Searches for «dimensión raíz», «dimensión primigenia», «dimensión de origen», «dimensión central», «dimensión principal», «dimensión original» and «espacio-tiempo del origen» did not verify the name of the dimension that connects Kaguya's other worlds.
+
+### `{RASENSUPERBIJU}` - Sage Art: Super Tailed Beast Rasen Shuriken (S05E18)
+
+Rendered as «Técnica ermitaña: Súper Rasen shuriken de los Bijū» (cue 1023), when Naruto launches a series of attacks using each Bijū's chakra. Searches for «súper rasen shuriken», «rasen shuriken de los bijú» and combined searches with «súper», «rasen shuriken», «bijú» and «nueve» did not verify the full call.
