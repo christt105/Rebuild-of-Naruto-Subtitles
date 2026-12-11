@@ -597,3 +597,23 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{PAISSILENCIO}` - Land of Silence (S07E03, cue 164 and later)
+
+Use “País del Silencio”. The Planeta OCR result for “país del silencio” came from interleaved speech bubbles in Naruto vol. 49, archive p. 48, and did not name the country.
+
+### `{TOBARI}` - Village of Tobari (S07E03, cue 375 and later)
+
+Use “Villa de Tobari”, preserving the English spelling of the name and following the project's naming convention. “Tobari” returned no Planeta OCR match.
+
+### `{MATADEMONIOS}` - demon killer (S07E03, cue 414)
+
+Use “Matademonios” as the name of the shógi move. No matching Planeta OCR result for “mata demonios” or “matademonios”.
+
+### `{FUSHU}` - Fushu Castle (S07E03, cues 727–732)
+
+Keep “Castillo Fushu” as the name and translate the characters' explanation of the term in the next cues. “Fushu” and “castillo fushu” returned no Planeta OCR match.
+
+### `{PLATAASCENDENTE}` - Climbing Silver (S07E03, cues 1144 and 1153)
+
+Use “plata ascendente” for the shógi strategy and “plata” for the piece in move sequences. No matching Planeta OCR result for “plata ascendente” or “general de plata”.
