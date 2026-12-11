@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:04:51.633397+00:00",
+  "generated_at": "2026-12-11T07:04:59.363741+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -774,8 +774,8 @@
       "title_en": "The Five Kage",
       "title_es": "Los Cinco Kage",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #90",
       "cue_count": 2157,
       "translated_count": 2127,
       "unresolved_tags": [
