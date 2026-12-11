@@ -693,3 +693,27 @@ Rendered «Técnica de viento: Tormenta de Polvo» for Asuma's attack. Searches 
 ### `{TRASPASOMULTIPLE}` - Mind Transfer Clone Jutsu (S05E07, cue 1732)
 
 Rendered «Técnica del Traspaso Mental a Múltiples Objetivos» for Ino's simultaneous takeover, using the established name of the base technique. Searches for «traspaso mental simultáneo», «traspaso mental de clon», «traspaso mental de clones» and «técnica del traspaso mental doble» did not verify the variant.
+
+### `{CLONESPARASITO}` - Parasitic Clones (S05E08, cue 286)
+
+Rendered «clones parásito» for the heading of Yamato's report on Zetsu's doubles. Searches for «clon parásito», «copia parásita» and «duplicación parasitaria» did not verify the name. Official guide vol. 3, archive pp. 112–113, describes Zetsu's mimicry. The «Técnica de Polinización» on archive p. 294 describes the chakra-draining spores rather than the doubles.
+
+### `{ARTEMAS}` - Super Ultimate Art (S05E08, cues 378, 460, 515, 539 and 597)
+
+Rendered «Arte Más que Definitivo» for the new work Deidara sets out to create. Official guide vol. 4, archive pp. 109 and 263, supports «Arte Definitivo» for C0. Searches for «arte definitivo supremo» and «arte más que definitivo» did not verify a separate rendering for the new work.
+
+### `{OCULTACIONESCARCHA}` - Hidden Frost Jutsu (S05E08, cue 466)
+
+Rendered «Técnica de Ocultación en la Escarcha» for Chukichi's call. Searches for «ocultación en la escarcha», «técnica de la escarcha» and «Chûkichi» did not verify this particular call.
+
+### `{GARRAHIERRO}` - Raikage's Iron Claw (S05E08, cue 829)
+
+Rendered «Garra de Hierro» for A's punishment. Searches for «garra de hierro», «garra férrea», «garra de acero» and «garra del Raikage» did not verify the name. This is the same term and review code as in S05E07.
+
+### `{SELLOARMADURAHIERRO}` - Iron Armor Seal (S05E08, cue 851)
+
+Rendered «Sello de la Armadura de Hierro» for the seal placed on Bee. Searches for «sello de la armadura de hierro», «sello de hierro», «sello de la coraza», «sello metálico» and «sello de acero» did not verify this seal.
+
+### `{UNRAIKYO}` - Unraikyo, the Cloud Thunder Ravine (S05E08, cue 958)
+
+Kept «Unraikyo» and rendered the explanatory name «barranco del Trueno». Searches for «Unraikyo», its accented variants, «valle del trueno», «barranco del trueno» and «quebrada del trueno» did not verify a Planeta rendering.
