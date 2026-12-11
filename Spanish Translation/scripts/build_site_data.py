@@ -27,7 +27,7 @@ from pathlib import Path
 
 import yaml
 
-from srt_utils import parse_srt, parse_srt_text
+from srt_utils import english_baseline_matches, parse_srt, parse_srt_text
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EN_DIR = REPO_ROOT / "Rebuild of Naruto - Subtitles"
@@ -118,10 +118,7 @@ def git_show(ref, path):
 
 
 def resolve_srt_paths(code):
-    en_matches = list(EN_DIR.rglob(f"*{code}*.en.srt"))
-    if not en_matches:
-        # A few upstream episodes ship as "<title>.srt" instead of "<title>.en.srt".
-        en_matches = [p for p in EN_DIR.rglob(f"*{code}*.srt") if not p.name.endswith(".es.srt")]
+    en_matches = english_baseline_matches(EN_DIR, code)
     es_matches = list(ES_DIR.rglob(f"*{code}*.es.srt"))
     if len(en_matches) != 1 or len(es_matches) != 1:
         return None, None

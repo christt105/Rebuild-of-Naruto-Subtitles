@@ -84,11 +84,6 @@ Kiba and Akamaru's transformation before the new Fang Over Fang (cues 236-237). 
 
 Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p. 196, names the older Multiplicación Bestial and shows both partners using Técnica animal. Official guide vol. 2, OCR p. 233, covers the later wolf transformation. Neither source distinguishes the two mirrored calls at S01E15 cues 236-237, so both remain provisional.
 
-### `{E17SHISUI}` - Shisui of the Body Flicker (S01E17)
-Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
-
-Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
-
 ### `{NUDOMARIPOSA}` - Reverse butterfly knot (S02E01, cue 24)
 
 Rendered as «nudo ninja de mariposa invertida». No Planeta OCR match for «mariposa invertida», «nudo mariposa» or «nudo ninja».
@@ -179,7 +174,7 @@ Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode
 
 ### `{COLMILLORAYO}` - Lightning Fang (S02E03, cue 488)
 
-Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga».
+Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga». S05E09 cue 376 reuses the call. Manga vol. 55 p. 160 names Ameyuri’s swords, without naming this attack.
 
 ### `{FUNERALTRUENO}` - Thunder Funeral: Banquet of Lightning (S02E03, cue 525)
 
@@ -597,6 +592,70 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{DOBLEPANTERA}` - Double Black Panthers (S05E07, cue 1085)
+
+Rendered «Doble Pantera Negra». Official guide vol. 3, archive p. 305, confirms «Diferencia de Manchas Negras» for Darui's single panther. Searches for «doble pantera», «pantera negra doble» and «doble diferencia» did not identify this variant. Manga vol. 56 p. 184 names the single panther, Diferencia de manchas negras. The double attack has no matching printed call.
+
+### `{ARTEMAS}` - Super Ultimate Art (S05E08, cues 378, 460, 515, 539 and 597)
+
+Rendered «Arte Más que Definitivo» for the new work Deidara sets out to create. Official guide vol. 4, archive pp. 109 and 263, supports «Arte Definitivo» for C0. Searches for «arte definitivo supremo» and «arte más que definitivo» did not verify a separate rendering for the new work. The search for arte supremo also failed to identify a separate name for the work in this episode.
+
+### `{OCULTACIONESCARCHA}` - Hidden Frost Jutsu (S05E08, cue 466)
+
+Rendered «Técnica de Ocultación en la Escarcha» for Chukichi's call. Searches for «ocultación en la escarcha», «técnica de la escarcha» and «Chûkichi» did not verify this particular call. Searching escarcha also returned the country on the map in official guide vol. 3 p. 223. A place name gives no evidence for Chukichi’s call.
+
+### `{AGUJASKUSHIMARU}` - Needle Senbon (S05E09, cue 186)
+
+Rendered «Arte ninja: Ráfaga de Agujas». Searches for «aguja senbon», «mil agujas» and «aguja kushimaru» did not verify this call. Official guide vol. 3, archive p. 95, identifies Kushimaru's sword Nuibari. The pending Senbon Rainstorm entry describes a different move. Manga vol. 55 p. 162 introduces Kushimaru and his weapon. It gives no name for this volley.
+
+### `{CORRIBARRO}` - Earth Style: Mud Slide (S05E09, cue 222)
+
+Rendered «Técnica terrestre: Corrimiento de Barro» for Monga's attack. Searches for «corrimiento barro» and «deslizamiento barro» did not identify this call. Manga vol. 45, archive p. 187, identifies the separate defensive move Doryúheki as Muro de Barro. A further search for avalancha barro gave no match for Monga’s attack.
+
+### `{ARANANUIBARI}` - Long Blade: Stitching Spider (S05E09, cue 306)
+
+Rendered «Araña Tejedora». Searches for «araña costura», «araña tejedora» and «araña coser» did not identify the move. Official guide vol. 3, archive p. 95, identifies Nuibari and its attached thread. Manga vol. 55 p. 162 identifies the sword and its sewing function. It gives no name for the spider move.
+
+### `{SHIBUKIEXPLOSIONES}` - Multiple Explosions of Death (S05E09, cue 308)
+
+Rendered «Explosiones Mortales Múltiples». Searches for «explosiones mortales», «explosiones jinpachi» and «explosiones shibuki» did not identify the move. Official guide vol. 3, archive p. 191, names the sword Shibuki (Salpicadura). A search under the sword name Shibuki also yielded no name for the multiple-explosion attack.
+
+### `{PUERTATRUENO}` - Thunder Gate (S05E09, cues 380 and 538)
+
+Rendered «Técnica de rayo: Puerta del Trueno». Searches for «puerta trueno» and «raimon» did not verify Ameyuri Ringo's attack. The additional search for Raimon yielded no printed call for Ameyuri.
+
+### `{KIBADESCARGA}` - Lightning Sword Style: Thunderbolt (S05E09, cue 488)
+
+Rendered «Estilo de la espada de rayo: Descarga Eléctrica». Searches for «raigeki», «descarga ameyuri» and «relámpago kiba» did not identify the move. Official guide vol. 3, archive p. 205, names her twin blades Kiba (Colmillo). Manga vol. 55 p. 160 names Kiba’s blades. It gives no title for this discharge.
+
+### `{TAJONIEBLA}` - Hidden Mist Slice (S05E09, cues 491 and 496)
+
+Rendered «Tajo de la Niebla Oculta», retaining «Kai» on Omoi's modified version. Searches for «tajo niebla», «corte niebla» and «omoi niebla» did not verify either call. Searching corte niebla also yielded no matching Omoi call.
+
+### `{CARGAPROFUNDA}` - Depth Charge (S05E09, cue 500)
+
+Rendered «Técnica de rayo: Carga de Profundidad». Searches for «carga profundidad», «carga submarina» and «bakurai» did not verify the move. A further search for carga submarina did not identify this technique.
+
+### `{PIEDRASVOLADORAS}` - Earth Style: Flying Stones (S05E09, cue 877)
+
+Rendered «Técnica terrestre: Piedras Voladoras». Searches for «piedras voladoras» and «rocas voladoras» did not identify the attack in the Hayate encounter. The search for rocas voladoras also found no printed call for the confrontation with Hayate.
+
+### `{CASTILLOKIKYO}` - Kikyo Castle (S05E09, cue 953)
+
+Rendered «castillo de Kikyo». Searches for «castillo kikyô» and «castillo kikyo» did not verify the location's rendering. A search for castillo found Tanzaku (official guide vol. 2 p. 306). It is a different location.
+
+### `{TSUKIKAGE}` - Moonlit Night: Secret Sword: Tsukikage (S05E09, cues 998-999)
+
+Rendered «Noche de luna... Espada secreta: Tsukikage». Searches for «espada tsukikage», «noche luna hayate» and «sombra de luna hayate» did not identify this anime technique. Searching sombra lunar also failed to identify Hayate’s attack.
+
+### `{ESEMATSU}` - Reverse Secret White Technique: Esematsu's Ten Puppets (S05E10, cues 17-18)
+
+Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». Searches for «Esematsu», «Esematsu jikki», «shirohigi» and «diez marionetas» did not verify this variation. The Union of the Ten of Chikamatsu in official guide vol. 4, archive p. 270, concerns Chiyo's separate set of puppets. The search for diez marionetas leads to Chiyo’s Chikamatsu puppets. It provides no evidence for the reversed technique.
+
+### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
+
+Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723. Manga vol. 59 p. 15 names the Hozuki water jets used later in this fight. There is no matching name for the balloons.
 
 ### `{PAISSILENCIO}` - Land of Silence (S07E03, cue 164 and later)
 
