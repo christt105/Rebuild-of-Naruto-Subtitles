@@ -1005,7 +1005,7 @@ De acuerdo...
 232
 00:23:41,896 --> 00:23:44,884
 <i>Cuento contigo...
-mocoso del Kazekage.</i>
+Kazekage mocoso.</i>
 
 233
 00:23:55,892 --> 00:23:56,783
@@ -4425,7 +4425,7 @@ Tengo la Puerta de la Muerte...
 
 1022
 01:18:29,413 --> 01:18:31,707
-<i>¡Abrid, Formación
+<i>¡Apertura! ¡Formación
 de las Ocho Puertas!</i>
 
 1023
@@ -5435,7 +5435,7 @@ sea Rikudó Sennin?
 
 1250
 01:32:44,725 --> 01:32:47,592
-Por donde quizá no haga falta
+Quizá no haga falta
 que te lo explique, pero...
 
 1251
@@ -6734,43 +6734,44 @@ pero no le han afectado...</i>
 
 1540
 01:53:41,089 --> 01:53:44,843
-<i>What happened to him
-while he was dying?</i>
+<i>¿Qué le ha pasado
+mientras se moría?</i>
 
 1541
 01:53:46,296 --> 01:53:48,716
-Can you teleport, Lord Second?
+Segundo Hokage,
+¿puedes teletransportarte?
 
 1542
 01:53:50,873 --> 01:53:52,249
-I see...
+Ya veo...
 
 1543
 01:53:53,144 --> 01:53:57,023
-Yeah... Since I'm linked to
-the Fourth's markings.
+Sí... Estoy conectado
+a las marcas del Cuarto.
 
 1544
 01:53:57,886 --> 01:53:58,887
-But unfortunately...
+Pero, por desgracia...
 
 1545
 01:53:59,463 --> 01:54:02,758
-At my current strength,
-I can only teleport one person.
+Con la fuerza que me queda
+solo puedo llevar a una persona.
 
 1546
 01:54:03,001 --> 01:54:04,002
-That's plenty.
+Con eso basta.
 
 1547
 01:54:04,879 --> 01:54:06,673
-I alone need to go.
+Solo tengo que ir yo.
 
 1548
 01:54:07,423 --> 01:54:10,176
-Bushy Brow and Gaara,
-take care of Bushier Brow-sensei.
+Cejudo, Gaara,
+cuidad de Cejudo-sensei.
 
 1549
 01:54:11,344 --> 01:54:12,345
@@ -6778,7 +6779,7 @@ Naruto...
 
 1550
 01:54:13,513 --> 01:54:16,474
-Thank you for... Guy-sensei...
+Gracias por lo de Guy-sensei...
 
 1551
 01:54:18,351 --> 01:54:19,352
@@ -6786,16 +6787,16 @@ Naruto...
 
 1552
 01:54:23,314 --> 01:54:28,152
-When you become Hokage,
-let's have a drink together.
+Cuando seas Hokage,
+tomaremos algo juntos.
 
 1553
 01:54:29,487 --> 01:54:30,488
-You got it!
+¡Hecho!
 
 1554
 01:54:37,453 --> 01:54:38,601
-Is that Naruto?!
+¡¿Ese es Naruto?!
 
 1555
 01:54:39,007 --> 01:54:40,008
@@ -6803,543 +6804,539 @@ Is that Naruto?!
 
 1556
 01:54:40,790 --> 01:54:41,791
-<i>You...</i>
+<i>Tú...</i>
 
 1557
 01:54:42,765 --> 01:54:43,975
-You're an enemy.
+Eres un enemigo.
 
 1558
 01:54:45,169 --> 01:54:47,964
-You hurt and killed
-many of my comrades...
+Has herido y matado
+a muchos de mis compañeros...
 
 1559
 01:54:49,173 --> 01:54:52,135
-I don't want to say this, but...
+No me gusta decirlo, pero...
 
 1560
 01:54:52,812 --> 01:54:56,149
-I'm going to consider you
-an ally just this once.
+Por esta vez
+voy a considerarte un aliado.
 
 1561
 01:55:00,602 --> 01:55:03,354
-Thank you for saving Naruto.
+Gracias por salvar a Naruto.
 
 1562
 01:55:04,480 --> 01:55:07,025
-I have one final favor to ask you.
+Tengo que pedirte un último favor.
 
 1563
 01:55:08,234 --> 01:55:12,113
-Not as an ally, but as an enemy...
+Te lo pido como enemigo.
 
 1564
 01:55:18,622 --> 01:55:19,790
-<i>I understand now...</i>
+<i>Ahora lo entiendo...</i>
 
 1565
 01:55:20,746 --> 01:55:22,748
-<i>The Divine Tree itself...</i>
+<i>El propio Árbol Divino...</i>
 
 1566
 01:55:28,823 --> 01:55:31,909
-<i>The time has come
-for all to become one.</i>
+<i>Ha llegado la hora
+de que todo sea uno.</i>
 
 1567
 01:55:38,843 --> 01:55:40,970
-<i>Is it because
-I met the Sage Gramps</i>
+<i>¿Será porque he conocido
+al abuelo ermitaño</i>
 
 1568
 01:55:40,995 --> 01:55:42,872
-<i>and got more power from him?</i>
+<i>y me ha dado más poder?</i>
 
 1569
 01:55:43,729 --> 01:55:45,981
-<i>I can feel it clearly even
-from here...</i>
+<i>Lo noto perfectamente
+hasta desde aquí...</i>
 
 1570
 01:55:46,486 --> 01:55:49,113
-<i>The other half of
-Gramps' power.</i>
+<i>La otra mitad
+del poder del abuelo.</i>
 
 1571
 01:55:49,882 --> 01:55:51,967
-You cannot take me down.
+No podéis derrotarme.
 
 1572
 01:55:52,528 --> 01:55:55,073
-Essentially, I am completely immortal now.
+Ahora soy prácticamente inmortal.
 
 1573
 01:55:56,047 --> 01:55:57,924
-I have obtained eternity!
+¡He alcanzado la eternidad!
 
 1574
 01:55:58,985 --> 01:56:00,111
-You idiot!
+¡Idiota!
 
 1575
 01:56:00,400 --> 01:56:02,187
-I'm not taking you down...
+¿Que no te puedo derrotar?
 
 1576
 01:56:07,835 --> 01:56:10,171
-We're going to take you down!
+¡Vamos a derrotarte los dos!
 
 1577
 01:56:12,011 --> 01:56:14,680
-Your time has come, Madara.
+Te ha llegado la hora, Madara.
 
 1578
 01:56:18,122 --> 01:56:20,611
-<i>One has awakened
-the Six Paths' Senjutsu...</i>
+<i>Uno ha despertado
+el senjutsu de los Seis Caminos...</i>
 
 1579
 01:56:21,103 --> 01:56:23,818
-<i>and the other awakened
-the Rinnegan, huh?</i>
+<i>y el otro, el Rinnegan, ¿eh?</i>
 
 1580
 01:56:24,644 --> 01:56:30,358
-However... I possess
-both of those powers!
+¡Pero yo tengo ambos poderes!
 
 1581
 01:56:32,735 --> 01:56:34,575
-This is the final battle!
+¡Esta es la batalla final!
 
 1582
 01:56:36,364 --> 01:56:39,242
-My powers versus yours...
+Mis poderes contra los vuestros...
 
 1583
 01:56:40,157 --> 01:56:43,369
-Let's settle who is superior,
-once and for all!
+¡Veamos de una vez por todas
+quién es superior!
 
 1584
 01:56:46,958 --> 01:56:49,837
-<i>Sage Art:
-Yin Style Thunder Blast!</i>
+<i>¡Técnica ermitaña:
+Ondas de Rayo del Yin!</i>
 
 1585
 01:56:59,785 --> 01:57:01,037
-<i>Sasuke's gone?!</i>
+<i>¡¿Ha desaparecido Sasuke?!</i>
 
 1586
 01:57:09,866 --> 01:57:11,315
-<i>This left eye...</i>
+<i>Este ojo izquierdo...</i>
 
 1587
 01:57:11,962 --> 01:57:13,111
-<i>So that's what it can do...</i>
+<i>Así que eso es lo que hace...</i>
 
 1588
 01:57:13,906 --> 01:57:16,303
-<i>Teleportation? This distance...?</i>
+<i>¿Teletransporte? ¿Desde tan lejos?</i>
 
 1589
 01:57:16,985 --> 01:57:19,904
-<i>No, he didn't teleport!</i>
+<i>¡No, no se ha teletransportado!</i>
 
 1590
 01:57:23,245 --> 01:57:25,247
-<i>You should pay attention!</i>
+<i>¡Presta atención!</i>
 
 1591
 01:57:25,496 --> 01:57:26,291
-<i>Limbo!</i>
+<i>¡Limbo!</i>
 
 1592
 01:57:28,592 --> 01:57:29,667
-<i>What is that?!</i>
+<i>¡¿Qué es eso?!</i>
 
 1593
 01:57:33,977 --> 01:57:34,915
-<i>He did it again!</i>
+<i>¡Lo ha vuelto a hacer!</i>
 
 1594
 01:57:36,257 --> 01:57:37,326
-<i>Sage Art:</i>
+<i>Técnica ermitaña:</i>
 
 1595
 01:57:38,634 --> 01:57:40,887
-<i>Storm Style Fang of Light!</i>
+<i>¡Colmillo de Luz de Tormenta!</i>
 
 1596
 01:57:44,713 --> 01:57:45,837
-<i>It's coming again!</i>
+<i>¡Ya viene otra vez!</i>
 
 1597
 01:57:46,277 --> 01:57:47,393
-<i>Over there!</i>
+<i>¡Por allí!</i>
 
 1598
 01:57:50,563 --> 01:57:51,814
-<i>It didn't hit.</i>
+Ha fallado.
 
 1599
 01:57:58,814 --> 01:58:00,490
-Sasuke, it's headed your way!
+¡Sasuke, va hacia ti!
 
 1600
 01:58:00,788 --> 01:58:03,201
-Something I can't see is
-lurking around you.
+Algo que no puedo ver
+ronda cerca de ti.
 
 1601
 01:58:03,226 --> 01:58:05,771
-Oh yeah? I can see it clearly!
+¿Ah, sí? ¡Yo lo veo perfectamente!
 
 1602
 01:58:06,477 --> 01:58:09,814
-<i>These guys can see my Limbo...</i>
+<i>Estos dos pueden ver mi Limbo...</i>
 
 1603
 01:58:12,732 --> 01:58:15,755
-<i>It's... another Madara.</i>
+<i>Es... otro Madara.</i>
 
 1604
 01:58:20,438 --> 01:58:23,316
-<i>So he can see it with his Rinnegan...</i>
+<i>Así que lo ve con el Rinnegan...</i>
 
 1605
 01:58:24,242 --> 01:58:28,985
-<i>And that one,
-can't see it but senses it...</i>
+<i>Y el otro no lo ve,
+pero lo detecta...</i>
 
 1606
 01:58:29,399 --> 01:58:30,249
-Naruto!
+¡Naruto!
 
 1607
 01:58:31,270 --> 01:58:33,564
-Looks like our physical attacks...
+Parece que nuestros ataques físicos...
 
 1608
 01:58:33,815 --> 01:58:37,110
-have no effect on
-the other Madara.
+no afectan al otro Madara.
 
 1609
 01:58:37,401 --> 01:58:38,224
-Yeah!
+¡Sí!
 
 1610
 01:58:41,295 --> 01:58:46,675
-<i>Normally, one shouldn't be able to
-sense or see it from this realm...</i>
+<i>Normalmente, desde este mundo
+no podrían verme ni detectarme...</i>
 
 1611
 01:58:47,669 --> 01:58:51,582
-<i>That "me" exists in
-the invisible world of "Limbo."</i>
+<i>Ese otro «yo» existe
+en el mundo invisible del Limbo.</i>
 
 1612
 01:58:52,375 --> 01:58:56,003
-<i>How did they both obtain
-such power so suddenly?</i>
+<i>¿Cómo han conseguido ese poder
+tan de repente los dos?</i>
 
 1613
 01:58:58,850 --> 01:59:00,582
-<i>That Sasuke Uchiha...</i>
+<i>Ese Sasuke Uchiha...</i>
 
 1614
 01:59:00,909 --> 01:59:03,891
-<i>He was the only one who
-awakened the straight pattern,</i>
+<i>Fue el único que despertó</i>
 
 1615
 01:59:03,916 --> 01:59:05,454
-<i>Choku-Tomoe Sharingan
-just like mine.</i>
+<i>el Sharingan de patrón recto,
+el Choku Tomoe, igual que yo.</i>
 
 1616
 01:59:06,024 --> 01:59:10,820
-<i>Perhaps Sasuke and I share
-a bond that goes beyond blood.</i>
+<i>Quizá Sasuke y yo tengamos
+un vínculo que va más allá de la sangre.</i>
 
 1617
 01:59:12,040 --> 01:59:13,124
-Well then...
+Veamos...
 
 1618
 01:59:13,463 --> 01:59:17,050
-That left eye should suit me perfectly!
+¡Ese ojo izquierdo me vendrá de perlas!
 
 1619
 01:59:31,289 --> 01:59:35,293
-So, that's your left eye's
-ability as well.
+Así que ese es el poder
+de tu ojo izquierdo.
 
 1620
 01:59:39,449 --> 01:59:42,076
-Then try it.
+Inténtalo, pues.
 
 1621
 01:59:43,634 --> 01:59:45,928
-That's not enough to kill you, is it?
+Eso no basta para matarte, ¿verdad?
 
 1622
 01:59:47,629 --> 01:59:53,019
-<i>So the Six Paths' Sage chakra can
-affect the shadow Madara too, huh?</i>
+<i>El chakra ermitaño de los Seis Caminos
+también afecta a la sombra, ¿eh?</i>
 
 1623
 01:59:55,731 --> 01:59:57,772
-<i>That wound on his right arm...</i>
+<i>Esa herida en el brazo derecho...</i>
 
 1624
 01:59:58,798 --> 02:00:02,278
-<i>is from blocking
-Naruto's first attack earlier.</i>
+<i>se la ha hecho al bloquear
+el primer ataque de Naruto.</i>
 
 1625
 02:00:09,565 --> 02:00:13,581
-It seems your shadow returns to
-your body after a certain amount of time.
+Parece que tu sombra
+regresa a tu cuerpo al cabo de un rato.
 
 1626
 02:00:14,165 --> 02:00:19,086
-Naruto, when his shadow
-emerges again, go after it.
+Naruto, cuando vuelva a salir
+su sombra, ve a por ella.
 
 1627
 02:00:19,712 --> 02:00:22,215
-I'll take on the visible one. However...
+Yo me encargo del que se ve. Pero...
 
 1628
 02:00:23,522 --> 02:00:26,152
-I used to hate it when
-you would order me around...
+Siempre me ha fastidiado
+que me dieras órdenes...
 
 1629
 02:00:26,177 --> 02:00:28,095
-Some things never change, huh?
+Hay cosas que no cambian, ¿eh?
 
 1630
 02:00:28,304 --> 02:00:30,306
-Let me finish.
+Déjame acabar.
 
 1631
 02:00:31,368 --> 02:00:33,746
-This is our chance.
+Es nuestra oportunidad.
 
 1632
 02:00:35,017 --> 02:00:39,396
-Madara and his shadow will probably
-stay merged for a little while longer.
+Madara y su sombra seguramente
+sigan unidos un rato más.
 
 1633
 02:00:39,990 --> 02:00:41,325
-I don't care what it is,
+Me da igual cuál sea,
 
 1634
 02:00:41,350 --> 02:00:44,270
-but get a Sage Power Jutsu ready.
+pero prepara una técnica ermitaña.
 
 1635
 02:00:44,823 --> 02:00:46,450
-One that seals movement.
+Una que lo inmovilice.
 
 1636
 02:00:48,132 --> 02:00:53,095
-<i>Then you should use my chakra
-to build your Sealing Jutsu.</i>
+<i>Entonces usa mi chakra
+para la técnica de sellado.</i>
 
 1637
 02:00:53,120 --> 02:00:55,289
-Thanks... ummm...
+Gracias, eh...
 
 1638
 02:00:55,331 --> 02:00:56,332
-<i>It's Shukaku!</i>
+<i>¡Me llamo Shukaku!</i>
 
 1639
 02:00:58,584 --> 02:01:01,754
-<i>He's estimating the Limbo's duration,</i>
+<i>Está calculando cuánto dura el Limbo,</i>
 
 1640
 02:01:02,113 --> 02:01:05,513
-<i>activation interval
-and how to counter it...</i>
+<i>cada cuánto lo uso
+y cómo contrarrestarlo...</i>
 
 1641
 02:01:06,103 --> 02:01:07,843
-<i>He's got a sharp intuition,</i>
+<i>Tiene buena intuición,</i>
 
 1642
 02:01:08,056 --> 02:01:10,589
-<i>calm analyzing and
-judgment skills,</i>
+<i>analiza la situación con calma
+y sabe tomar decisiones.</i>
 
 1643
 02:01:11,151 --> 02:01:13,519
-<i>and a Choku-Tomoe Sharingan
-just like mine.</i>
+<i>Y tiene un Sharingan Choku Tomoe
+como el mío.</i>
 
 1644
 02:01:14,052 --> 02:01:16,519
-<i>If he had only been born
-before Obito...</i>
+<i>Si hubiera nacido antes de Obito...</i>
 
 1645
 02:01:17,243 --> 02:01:18,854
-<i>he would be my...</i>
+<i>sería mi...</i>
 
 1646
 02:01:20,436 --> 02:01:23,413
-<i>No... There's no point
-in reflecting now.</i>
+<i>No... Ahora no tiene sentido
+darle vueltas.</i>
 
 1647
 02:01:23,985 --> 02:01:25,413
-<i>No matter what's happened,</i>
+<i>Sea como sea,</i>
 
 1648
 02:01:25,438 --> 02:01:29,413
-<i>I must keep in mind that
-these two aren't ordinary brats.</i>
+<i>no debo olvidar que estos dos
+no son unos críos cualquiera.</i>
 
 1649
 02:01:30,520 --> 02:01:33,481
-<i>I need to get
-my other eye back soon.</i>
+<i>Tengo que recuperar
+el otro ojo cuanto antes.</i>
 
 1650
 02:01:34,498 --> 02:01:37,331
-<i>Sage Art: Magnet Style Rasengan!</i>
+<i>¡Técnica ermitaña: Rasengan Magnético!</i>
 
 1651
 02:01:39,571 --> 02:01:41,460
-And I have Six Paths Power too...
+Y yo también tengo
+el poder de los Seis Caminos...
 
 1652
 02:01:42,279 --> 02:01:43,049
-<i>Chidori!</i>
+<i>¡Chidori!</i>
 
 1653
 02:01:45,013 --> 02:01:47,191
-Naruto, shoot that towards me!
+¡Naruto, lánzamelo a mí!
 
 1654
 02:01:47,580 --> 02:01:48,634
-I'll take care of the rest.
+Yo me encargo del resto.
 
 1655
 02:01:48,676 --> 02:01:52,138
-It's a bit irritating,
-but there's no time to argue!
+Me fastidia un poco,
+¡pero no hay tiempo para discutir!
 
 1656
 02:02:02,940 --> 02:02:04,984
-<i>Why am I here?</i>
+<i>¿Por qué estoy aquí?</i>
 
 1657
 02:02:21,126 --> 02:02:23,958
-Naruto, the jutsu the Sage of
-Six Paths gave you...
+Naruto, esa técnica
+que te dio Rikudó Sennin...
 
 1658
 02:02:24,112 --> 02:02:25,242
-You know it, right?
+¿Sabes usarla, no?
 
 1659
 02:02:25,588 --> 02:02:27,474
-Yeah, the time is now!
+¡Sí, es el momento!
 
 1660
 02:02:28,886 --> 02:02:29,702
-What?
+¿Qué?
 
 1661
 02:02:30,059 --> 02:02:30,950
-He moved?
+¿Se ha movido?
 
 1662
 02:02:34,515 --> 02:02:36,312
-<i>He substituted his shadow?</i>
+<i>¿Se ha cambiado por su sombra?</i>
 
 1663
 02:02:38,289 --> 02:02:39,108
-Over there!
+¡Por allí!
 
 1664
 02:02:41,764 --> 02:02:45,310
-Sasuke, I'll hold this one down,
-so go after the real one!
+¡Sasuke, yo sujeto a este!
+¡Ve a por el de verdad!
 
 1665
 02:02:51,117 --> 02:02:55,080
-<i>Seems like his Rinnegan
-can't reach this distance.</i>
+<i>Por lo visto, su Rinnegan
+no llega tan lejos.</i>
 
 1666
 02:02:55,738 --> 02:03:00,326
-<i>I'm starting to understand
-your left eye's abilities, Sasuke.</i>
+<i>Empiezo a entender qué puede hacer
+tu ojo izquierdo, Sasuke.</i>
 
 1667
 02:03:02,416 --> 02:03:03,709
-Hurry, Sasuke!
+¡Date prisa, Sasuke!
 
 1668
 02:03:04,382 --> 02:03:05,780
-Madara is heading straight for...
+Madara va directo a por...
 
 1669
 02:03:08,839 --> 02:03:10,132
-Kakashi-sensei!
+¡Kakashi-sensei!
 
 1670
 02:03:31,021 --> 02:03:33,190
-Hurry and destroy my Rinnegan...
+Date prisa y destruye mi Rinnegan...
 
 1671
 02:03:34,363 --> 02:03:36,951
-I can't hold off Black Zetsu any longer.
+No puedo contener más a Zetsu Negro.
 
 1672
 02:03:39,772 --> 02:03:42,218
-<i>I must admit Sasuke sure is fast.</i>
+<i>Hay que reconocer que Sasuke es rápido.</i>
 
 1673
 02:03:49,981 --> 02:03:50,600
-<i>Kamui!</i>
+<i>¡Kamui!</i>
 
 1674
 02:03:53,723 --> 02:03:54,437
-<i>Damn!</i>
+<i>¡Mierda!</i>
 
 1675
 02:03:54,802 --> 02:03:56,345
-<i>Just his upper body, huh?</i>
+<i>Solo la mitad de arriba, ¿eh?</i>
 
 1676
 02:03:58,138 --> 02:03:58,999
-Hurry!
+¡Date prisa!
 
 1677
 02:04:00,388 --> 02:04:01,322
-I know!
+¡Ya lo sé!
 
 1678
 02:04:06,605 --> 02:04:07,982
-Oh no, you don't!
+¡De eso nada!
 
 1679
 02:04:10,401 --> 02:04:11,150
-<i>Kamui!</i>
+<i>¡Kamui!</i>
 
 1680
 02:04:16,293 --> 02:04:17,124
-Sakura!
+¡Sakura!
 
 1681
 02:04:19,660 --> 02:04:20,744
@@ -7347,594 +7344,582 @@ Kakashi-sensei.
 
 1682
 02:04:22,450 --> 02:04:23,576
-Sasuke?!
+¡¿Sasuke?!
 
 1683
 02:04:23,984 --> 02:04:26,181
-Why did you pop up here, Sakura?
+¿Cómo has aparecido aquí, Sakura?
 
 1684
 02:04:26,876 --> 02:04:28,562
-She was in the Time-Space dimension...
+Estaba en la otra dimensión...
 
 1685
 02:04:29,253 --> 02:04:31,380
-Sakura, what's going on
-over there?
+Sakura, ¿qué pasa allí dentro?
 
 1686
 02:04:32,381 --> 02:04:34,300
-Kakashi-sensei, your left eye!
+¡Kakashi-sensei, tu ojo izquierdo!
 
 1687
 02:04:36,450 --> 02:04:37,701
-It all happened so quickly.
+Ha pasado todo muy deprisa.
 
 1688
 02:04:38,530 --> 02:04:41,390
-But I think Madara stole my Sharingan.
+Creo que Madara me ha robado
+el Sharingan.
 
 1689
 02:04:42,266 --> 02:04:43,491
-Let me take a look, Sensei!
+¡Déjame verlo, sensei!
 
 1690
 02:04:43,840 --> 02:04:44,757
-Thanks.
+Gracias.
 
 1691
 02:04:45,956 --> 02:04:47,708
-In any case, what happened to Obito?
+En fin, ¿qué ha pasado con Obito?
 
 1692
 02:04:48,772 --> 02:04:51,317
-I'm sure Madara used the Kamui
-to teleport himself there!
+¡Seguro que Madara ha usado
+el Kamui para ir allí!
 
 1693
 02:04:52,384 --> 02:04:54,302
-In a flash,
-I was back out here, so...
+En un abrir y cerrar de ojos
+estaba de vuelta aquí, así que...
 
 1694
 02:04:56,363 --> 02:04:57,570
-What's wrong, Sakura?!
+¡¿Qué pasa, Sakura?!
 
 1695
 02:04:58,510 --> 02:05:00,117
-We're in trouble!
+¡Tenemos un problema!
 
 1696
 02:05:00,618 --> 02:05:03,120
-Obito had reached his limit
-and couldn't move...
+Obito había llegado a su límite
+y no podía moverse...
 
 1697
 02:05:03,382 --> 02:05:06,719
-Which means Madara's going
-to get Obito's Rinnegan!
+¡Madara va a quitarle el Rinnegan!
 
 1698
 02:05:11,879 --> 02:05:15,633
-The Cursed Seal Tag I placed on
-your heart has disappeared.
+El talismán maldito que puse
+en tu corazón ha desaparecido.
 
 1699
 02:05:16,174 --> 02:05:17,610
-How did you remove it?
+¿Cómo te lo has quitado?
 
 1700
 02:05:17,635 --> 02:05:21,013
-You shouldn't have been able
-to damage it yourself.
+Tú solo no deberías
+haber podido dañarlo.
 
 1701
 02:05:21,972 --> 02:05:24,808
-I had Kakashi stab me
-and remove it.
+Hice que Kakashi me atravesara
+y lo destruyera.
 
 1702
 02:05:25,976 --> 02:05:28,020
-<i>This is all I can do right now.</i>
+<i>Es lo único que puedo hacer ahora.</i>
 
 1703
 02:05:33,067 --> 02:05:36,176
-Since it was in the way
-of me making myself
+Como me impedía convertirme
 
 1704
 02:05:36,671 --> 02:05:38,656
-into the Ten-Tails' Jinchuriki...
+en el Jinchūriki del Jûbi...
 
 1705
 02:05:39,573 --> 02:05:42,117
-I gambled my life on it...
+me jugué la vida.
 
 1706
 02:05:42,284 --> 02:05:45,329
-But I wasn't going to keep
-doing what you wanted!
+¡No pensaba seguir
+haciendo lo que querías!
 
 1707
 02:05:47,191 --> 02:05:50,609
-Actually, you did exactly
-what I wanted you to do.
+En realidad, hiciste exactamente
+lo que yo quería.
 
 1708
 02:05:51,095 --> 02:05:53,181
-In fact, you exceeded my hopes.
+De hecho, superaste mis expectativas.
 
 1709
 02:05:54,630 --> 02:05:56,674
-What's so funny?
+¿De qué te ríes?
 
 1710
 02:05:57,301 --> 02:05:59,763
-A Curse Seal Tag meant to
-turn you into a puppet...
+Un talismán maldito
+para convertirte en una marioneta...
 
 1711
 02:06:00,487 --> 02:06:04,098
-One that would restrict your movements,
+Te impedía moverte
+si intentabas quitártelo
 
 1712
 02:06:04,364 --> 02:06:07,046
-should you try to remove it from
-inside the body it's implanted in.
+del cuerpo en el que lo implanté.
 
 1713
 02:06:07,434 --> 02:06:09,756
-It seems you knew about it, Obito.
+Por lo visto, ya lo sabías, Obito.
 
 1714
 02:06:10,980 --> 02:06:13,941
-Regarding these Cursed Tags
-I implanted in the two of you...
+Esos talismanes malditos
+que os implanté a los dos...
 
 1715
 02:06:14,146 --> 02:06:16,714
-Naturally, you couldn't have
-killed yourselves either.
+Por supuesto, tampoco os permitían
+quitaros la vida.
 
 1716
 02:06:17,115 --> 02:06:19,992
-Since you both were
-my precious pawns.
+Los dos erais piezas muy valiosas.
 
 1717
 02:06:20,892 --> 02:06:22,978
-"You both" ...?
+¿«Los dos»...?
 
 1718
 02:06:23,452 --> 02:06:25,261
-As fate would have it...
+Por azares del destino...
 
 1719
 02:06:25,286 --> 02:06:27,621
-It's ironic that both of
-you ended up
+Es irónico que los dos acabarais
 
 1720
 02:06:27,663 --> 02:06:29,873
-getting rid of them through
-the exact same method.
+librándoos de ellos
+exactamente de la misma forma.
 
 1721
 02:06:36,565 --> 02:06:37,290
-<i>Rin!</i>
+<i>¡Rin!</i>
 
 1722
 02:06:37,516 --> 02:06:38,392
-Yes.
+Sí.
 
 1723
 02:06:38,799 --> 02:06:41,468
-That plot to make that girl
-into the Three-Tails' Jinchuriki
+El plan de convertir a esa chica
+en la Jinchūriki del Sanbi
 
 1724
 02:06:41,493 --> 02:06:45,155
-and have her rampage through
-the Leaf Village was mine.
+y hacer que arrasara la Hoja fue mío.
 
 1725
 02:06:45,180 --> 02:06:47,057
-Not the Hidden Mist's!
+¡La Villa Oculta de la Niebla
+no lo planeó!
 
 1726
 02:06:47,403 --> 02:06:50,355
-That girl took advantage of
-Kakashi's attack against the enemy
+La chica aprovechó que Kakashi
+atacaba al enemigo
 
 1727
 02:06:50,380 --> 02:06:52,191
-to avert the plot,
-at the cost of her life.
+para frustrar el plan
+a costa de su vida.
 
 1728
 02:06:52,216 --> 02:06:54,093
-But that was also part
-of my plan...
+Pero con eso también contaba...
 
 1729
 02:06:54,754 --> 02:06:58,588
-In order to plunge you into darkness
-and make you into my pawn.
+Para hundirte en las tinieblas
+y convertirte en mi peón.
 
 1730
 02:06:59,124 --> 02:07:02,544
-You bastard, you deliberately
-had me see all that!
+¡Cabrón! ¡Hiciste que lo viera
+todo a propósito!
 
 1731
 02:07:03,565 --> 02:07:06,255
-I waited for the opportunity,
+Esperé a que Minato
+estuviera en otra misión.
 
 1732
 02:07:06,900 --> 02:07:09,830
-when Minato was away
-on another mission.
+Era la oportunidad perfecta.
 
 1733
 02:07:09,872 --> 02:07:12,041
-And manipulated the Mist shinobi
-into kidnapping Rin,
+Manipulé a los shinobi de la Niebla
+para que secuestraran a Rin.
 
 1734
 02:07:12,082 --> 02:07:14,126
-leaving Kakashi
-so he would come after her.
+Dejé a Kakashi libre
+para que fuera tras ella.
 
 1735
 02:07:14,476 --> 02:07:16,581
-The other purpose of that
+Además, así podía ver
 
 1736
 02:07:16,606 --> 02:07:18,900
-was so I could see the extent
-of your unleashed power.
+hasta dónde llegaba tu poder
+una vez liberado.
 
 1737
 02:07:19,506 --> 02:07:21,590
-Did you really think that
-White Zetsu goading you on,
+¿De verdad creías que era casualidad
 
 1738
 02:07:21,615 --> 02:07:24,367
-and you being able to get out
-from underground right at that moment
+que Zetsu Blanco te azuzara
+y pudieras salir de allí
 
 1739
 02:07:24,503 --> 02:07:27,061
-was all a big coincidence?
+justo en ese momento?
 
 1740
 02:07:29,808 --> 02:07:34,421
-Either way, I would have had
-my Puppet Shinobi kill her.
+En cualquier caso, habría hecho
+que mis shinobi títeres la mataran.
 
 1741
 02:07:34,855 --> 02:07:38,275
-I taught you to use the darkness
-in people's hearts...
+Te enseñé a usar la oscuridad
+que la gente lleva dentro...
 
 1742
 02:07:38,317 --> 02:07:40,486
-to manipulate them, didn't I, Obito?
+para manipularla, ¿verdad, Obito?
 
 1743
 02:07:43,364 --> 02:07:45,824
-If there isn't any darkness,
-you can create some.
+Si no hay oscuridad,
+puedes crearla.
 
 1744
 02:07:45,824 --> 02:07:50,204
-Don't you think it's presumptuous
-to consider yourself any different?
+¿No te parece presuntuoso
+creerte diferente de los demás?
 
 1745
 02:07:51,603 --> 02:07:54,673
-Why? Why me?!
+¿Por qué? ¡¿Por qué yo?!
 
 1746
 02:07:54,918 --> 02:07:59,464
-You were kind and cared about
-people from the bottom of your heart.
+Eras amable y te preocupabas
+por la gente de corazón.
 
 1747
 02:08:00,047 --> 02:08:02,341
-Remember how great you were
-at taking care of the elderly?
+¿Recuerdas lo bien
+que cuidabas de los ancianos?
 
 1748
 02:08:05,052 --> 02:08:07,888
-Your deep love for Rin...
-for your comrades and friends...
+Sentías un gran amor por Rin,
+por tus compañeros y amigos...
 
 1749
 02:08:07,930 --> 02:08:11,392
-for the Hokage and
-all other shinobi...
+por el Hokage
+y por todos los demás shinobi.
 
 1750
 02:08:12,559 --> 02:08:16,067
-Once you fell into darkness,
-it would conversely transform
+Al caer en las tinieblas,
+ese amor se transformaría
 
 1751
 02:08:16,092 --> 02:08:18,636
-into an equally profound
-hatred for this world.
+en un odio igual de profundo
+hacia este mundo.
 
 1752
 02:08:18,975 --> 02:08:20,980
-That's the kind of guy you are.
+Así eres tú.
 
 1753
 02:08:22,577 --> 02:08:25,472
-I'll be taking back that left eye.
+Voy a recuperar el ojo izquierdo.
 
 1754
 02:08:33,288 --> 02:08:34,456
-This should do it!
+¡Con esto debería bastar!
 
 1755
 02:08:34,498 --> 02:08:35,916
-You can't move anymore.
+Ya no puedes moverte.
 
 1756
 02:08:36,143 --> 02:08:37,603
-I'm leaving him to you!
+¡Os lo dejo a vosotros!
 
 1757
 02:08:37,628 --> 02:08:39,713
-Right! You can count on me!
+¡Vale! ¡Cuenta conmigo!
 
 1758
 02:08:40,159 --> 02:08:43,841
-We don't know when Madara
-might emerge. Stay alert.
+No sabemos cuándo
+saldrá Madara. Estad atentos.
 
 1759
 02:08:47,080 --> 02:08:48,762
-What about his shadow?
+¿Y su sombra?
 
 1760
 02:08:48,843 --> 02:08:50,678
-I stopped him cold with
+La he inmovilizado del todo
 
 1761
 02:08:50,758 --> 02:08:52,009
-my Shadow Clones and
-Six Paths' Rods!
+con mis clones de sombra
+y las varas de los Seis Caminos.
 
 1762
 02:08:52,199 --> 02:08:53,075
-Naruto?
+¿Naruto?
 
 1763
 02:08:53,203 --> 02:08:54,322
-Hey, Sakura...
+Oye, Sakura...
 
 1764
 02:08:54,729 --> 02:08:55,814
-Let me do it!
+¡Déjame a mí!
 
 1765
 02:08:56,871 --> 02:08:58,664
-What are you trying to do, Naruto?
+¿Qué intentas hacer, Naruto?
 
 1766
 02:08:58,906 --> 02:08:59,674
-Hey!
+¡Eh!
 
 1767
 02:08:59,932 --> 02:09:01,308
-It's okay, it's okay.
+Tranquila, no pasa nada.
 
 1768
 02:09:09,950 --> 02:09:12,453
 Kakashi-sensei,
-try opening your eye.
+intenta abrir el ojo.
 
 1769
 02:09:17,875 --> 02:09:20,002
-No way! How did you do that?
+¡Imposible! ¿Cómo lo has hecho?
 
 1770
 02:09:20,836 --> 02:09:23,881
-It's really hard to explain in words...
+Es muy difícil
+explicarlo con palabras...
 
 1771
 02:09:23,985 --> 02:09:27,033
-But I took a part of Kakashi-sensei,
+He cogido una parte
+de Kakashi-sensei
 
 1772
 02:09:27,058 --> 02:09:29,408
-and then I kinda... um... uhh...
+y luego, pues... eh... esto...
 
 1773
 02:09:29,433 --> 02:09:31,894
-Hey, Naruto...
-I told everyone to stay alert!
+Naruto... ¡Os he dicho
+que estéis atentos!
 
 1774
 02:09:32,222 --> 02:09:33,223
-What?
+¿Qué?
 
 1775
 02:09:33,427 --> 02:09:35,632
-But it's the first time
-I'm hearing of it!
+¡Pues es la primera vez que lo oigo!
 
 1776
 02:09:35,715 --> 02:09:38,985
-Quit talking back
-for once, Naruto!
+¡Por una vez, no repliques, Naruto!
 
 1777
 02:09:39,357 --> 02:09:41,576
-Anyway, you'll have to explain
-about the eye later!
+En fin, ¡luego nos explicas lo del ojo!
 
 1778
 02:09:41,857 --> 02:09:44,860
-Madara stole Kakashi's eye
-and went to where Obito is.
+Madara le ha robado el ojo a Kakashi
+y se ha ido adonde está Obito.
 
 1779
 02:09:45,422 --> 02:09:47,713
-The next time he appears,
-he'll have both Rinnegan!
+¡La próxima vez que salga
+tendrá los dos Rinnegan!
 
 1780
 02:09:47,966 --> 02:09:49,467
-What? Really?
+¿Qué? ¿En serio?
 
 1781
 02:09:53,994 --> 02:09:57,706
-<i>Let's see, we'll start
-with the introductions.</i>
+<i>Veamos. Vamos a presentarnos.</i>
 
 1782
 02:09:58,015 --> 02:09:59,683
-<i>I'll go! I'll go!</i>
+<i>¡Yo! ¡Yo primero!</i>
 
 1783
 02:09:59,708 --> 02:10:01,460
-<i>I'm Naruto Uzumaki!</i>
+<i>¡Soy Naruto Uzumaki!</i>
 
 1784
 02:10:01,542 --> 02:10:03,335
-<i>I love instant cup ramen.</i>
+<i>Me encanta el ramen instantáneo
+de vaso.</i>
 
 1785
 02:10:03,879 --> 02:10:06,673
-<i>But I really love
-the ramen at Ichiraku</i>
+<i>¡Pero me gusta aún más
+el ramen de Ichiraku</i>
 
 1786
 02:10:06,715 --> 02:10:08,592
-<i>that Iruka-sensei treats me to
-even more!</i>
+<i>cuando me invita Iruka-sensei!</i>
 
 1787
 02:10:09,343 --> 02:10:11,178
-<i>I hate having to
-wait three minutes</i>
+<i>Odio esperar tres minutos</i>
 
 1788
 02:10:11,220 --> 02:10:12,930
-<i>after pouring the hot water
-into the cup.</i>
+<i>después de echar
+el agua caliente en el vaso.</i>
 
 1789
 02:10:13,340 --> 02:10:15,015
-<i>My future dream is...</i>
+<i>Mi sueño para el futuro es...</i>
 
 1790
 02:10:15,891 --> 02:10:17,267
-<i>to surpass the Hokage!</i>
+<i>¡superar al Hokage!</i>
 
 1791
 02:10:17,351 --> 02:10:19,937
-<i>And that's why I'm going to
-make everyone in the village...</i>
+<i>¡Y así haré que toda la villa...</i>
 
 1792
 02:10:20,139 --> 02:10:22,199
-<i>acknowledge me!</i>
+<i>me reconozca!</i>
 
 1793
 02:10:23,023 --> 02:10:24,733
-<i>My name is Sasuke Uchiha.</i>
+<i>Me llamo Sasuke Uchiha.</i>
 
 1794
 02:10:25,899 --> 02:10:29,319
-<i>There are lots of things I hate.
-And not many things I like.</i>
+<i>Odio muchas cosas.
+Hay pocas que me gusten.</i>
 
 1795
 02:10:30,739 --> 02:10:34,701
-<i>Also... I have no intention of
-saying I have a dream,</i>
+<i>Además... No pienso decir
+que tengo un sueño,</i>
 
 1796
 02:10:34,743 --> 02:10:35,786
-<i>but I do have an ambition.</i>
+<i>pero sí tengo una ambición.</i>
 
 1797
 02:10:38,059 --> 02:10:39,894
-<i>That is...</i>
+<i>Y es...</i>
 
 1798
 02:10:41,764 --> 02:10:43,099
-<i>to kill a certain man one day.</i>
+<i>matar algún día a cierto hombre.</i>
 
 1799
 02:10:43,585 --> 02:10:45,170
-<i>I'm Sakura Haruno.</i>
+<i>Soy Sakura Haruno.</i>
 
 1800
 02:10:45,759 --> 02:10:50,795
-<i>What I like... I mean,
-who I like is... um...</i>
+<i>Lo que me gusta... O sea,
+quien me gusta es... eh...</i>
 
 1801
 02:10:51,627 --> 02:10:53,759
-<i>My future dream is...</i>
+<i>Mi sueño para el futuro es...</i>
 
 1802
 02:11:00,227 --> 02:11:03,480
-<i>You've already surpassed
-the Hokage, Naruto.</i>
+<i>Ya has superado al Hokage, Naruto.</i>
 
 1803
 02:11:04,418 --> 02:11:07,818
-<i>You're a hero and
-everyone has acknowledged you.</i>
+<i>Eres un héroe
+y todos te lo reconocen.</i>
 
 1804
 02:11:07,946 --> 02:11:09,697
-<i>But becoming Hokage
-is still your dream.</i>
+<i>Pero aún sueñas con ser Hokage.</i>
 
 1805
 02:11:10,636 --> 02:11:11,989
-<i>And Sakura...</i>
+<i>Y Sakura...</i>
 
 1806
 02:11:12,281 --> 02:11:13,782
-<i>I bet your feelings for Sasuke</i>
+<i>Seguro que lo que sientes
+por Sasuke</i>
 
 1807
 02:11:13,824 --> 02:11:15,367
-<i>have changed from
-what they were back then.</i>
+<i>ha cambiado desde entonces.</i>
 
 1808
 02:11:15,605 --> 02:11:18,566
-<i>You still love him,
-but on a totally different level.</i>
+<i>Lo sigues queriendo,
+pero de otra forma.</i>
 
 1809
 02:11:19,663 --> 02:11:22,291
-<i>He tried to kill you,
-yet you still care for him.</i>
+<i>Intentó matarte
+y aun así te importa.</i>
 
 1810
 02:11:22,916 --> 02:11:26,211
-<i>You won't cut him off,
-no matter what.</i>
+<i>No vas a darle la espalda
+pase lo que pase.</i>
 
 1811
 02:11:26,754 --> 02:11:29,365
-<i>And you think it's your duty
-to save him from the darkness.</i>
+<i>Y crees que es tu deber
+rescatarlo de la oscuridad.</i>
 
 1812
 02:11:30,215 --> 02:11:32,092
-<i>That's how kind you are.</i>
+<i>Así de bondadosa eres.</i>
 
 1813
 02:11:33,343 --> 02:11:34,344
@@ -7942,29 +7927,29 @@ to save him from the darkness.</i>
 
 1814
 02:11:34,845 --> 02:11:37,264
-<i>Your dream was to kill Itachi.</i>
+<i>Tu sueño era matar a Itachi.</i>
 
 1815
 02:11:37,764 --> 02:11:41,184
-<i>Now that he's gone,
-what do you desire?</i>
+<i>Ahora que ya no está,
+¿qué deseas?</i>
 
 1816
 02:11:41,184 --> 02:11:42,895
-<i>What are you heading towards?</i>
+<i>¿Adónde quieres llegar?</i>
 
 1817
 02:11:43,984 --> 02:11:45,944
-<i>I was your teacher,</i>
+<i>Fui tu maestro,</i>
 
 1818
 02:11:46,148 --> 02:11:48,609
-<i>but it turned out that
-I didn't understand you at all.</i>
+<i>pero resulta que
+no te entendía en absoluto.</i>
 
 1819
 02:11:49,067 --> 02:11:50,861
-<i>Even now...</i>
+<i>Ni siquiera ahora...</i>
 
 1820
 02:11:51,778 --> 02:11:52,634
@@ -7972,151 +7957,150 @@ Sasuke...
 
 1821
 02:11:53,071 --> 02:11:54,656
-What is your dream now?
+¿Cuál es tu sueño ahora?
 
 1822
 02:12:00,307 --> 02:12:03,041
-It might be fate
+Quizá haya sido el destino
 
 1823
 02:12:03,375 --> 02:12:06,418
-that reunited the old
-Team 7 like this, Sasuke.
+quien ha reunido así
+al antiguo Equipo 7, Sasuke.
 
 1824
 02:12:07,210 --> 02:12:12,466
-If you don't want to say what
-you're thinking right now, that's fine.
+Si no quieres decir lo que piensas
+ahora mismo, no pasa nada.
 
 1825
 02:12:12,801 --> 02:12:17,889
-But the fact that we were
-once Team 7 is indisputable...
+Pero en su día fuimos
+el Equipo 7. Eso es indiscutible...
 
 1826
 02:12:18,680 --> 02:12:19,806
-Right?
+¿Verdad?
 
 1827
 02:12:22,446 --> 02:12:24,135
-In front! He's coming!
+¡De frente! ¡Ahí viene!
 
 1828
 02:12:24,895 --> 02:12:26,210
-You haven't forgotten the lesson
+¿Recordáis lo que aprendisteis
 
 1829
 02:12:26,235 --> 02:12:28,237
-from the very first mission
-to steal the bells, have you?
+en la primera misión,
+cuando teníais que quitarme los cascabeles?
 
 1830
 02:12:28,357 --> 02:12:29,203
-Yes!
+¡Sí!
 
 1831
 02:12:30,393 --> 02:12:31,728
-Of course not!
+¡Claro que sí!
 
 1832
 02:12:32,120 --> 02:12:33,330
-The answer is teamwork!
+¡La respuesta es trabajar en equipo!
 
 1833
 02:12:50,659 --> 02:12:57,583
-Then dying together can also
-be considered teamwork, eh?
+Entonces morir juntos también
+cuenta como trabajo en equipo, ¿eh?
 
 1834
 02:13:01,890 --> 02:13:05,060
-Madara... you have both Rinnegan.
+Madara... Tienes los dos Rinnegan.
 
 1835
 02:13:06,186 --> 02:13:08,897
-<i>His lower body has
-completely healed.</i>
+<i>La parte inferior de su cuerpo
+se ha curado del todo.</i>
 
 1836
 02:13:12,534 --> 02:13:13,392
-Obito!
+¡Obito!
 
 1837
 02:13:14,112 --> 02:13:18,617
-<i>Unfortunately, Obito is gone.</i>
+<i>Por desgracia, Obito ya no está.</i>
 
 1838
 02:13:18,782 --> 02:13:21,410
-<i>I've taken over his body now.</i>
+<i>Ahora su cuerpo es mío.</i>
 
 1839
 02:13:22,119 --> 02:13:27,457
-<i>Seems he was hoping
-to right his wrongs.</i>
+<i>Parece que esperaba
+enmendar sus errores.</i>
 
 1840
 02:13:28,595 --> 02:13:31,962
-<i>He was praying like
-a child, deep inside...</i>
+<i>En el fondo suplicaba como un niño...</i>
 
 1841
 02:13:32,004 --> 02:13:36,133
-<i>so that he could leave
-the future to you all.</i>
+<i>para poder dejar el futuro
+en vuestras manos.</i>
 
 1842
 02:13:36,657 --> 02:13:39,261
-<i>How convenient that would
-have been for him, right?</i>
+<i>Qué cómodo le habría resultado,
+¿verdad?</i>
 
 1843
 02:13:39,302 --> 02:13:41,930
-<i>Just like a spoiled brat.</i>
+<i>Como un mocoso malcriado.</i>
 
 1844
 02:13:57,356 --> 02:13:58,515
-<i>I can't blame her.</i>
+<i>No la culpo.</i>
 
 1845
 02:14:00,323 --> 02:14:01,825
-<i>Given the power of those eyes.</i>
+<i>Con el poder de esos ojos...</i>
 
 1846
 02:14:08,957 --> 02:14:11,710
-<i>I'm not retreating anymore.</i>
+<i>No pienso volver a retroceder.</i>
 
 1847
 02:14:13,143 --> 02:14:15,479
-I'll be the diversion.
-So follow me!
+Yo lo distraeré.
+¡Seguidme!
 
 1848
 02:14:15,881 --> 02:14:16,765
-Wait!
+¡Espera!
 
 1849
 02:14:20,982 --> 02:14:21,980
-<i>Sakura!</i>
+<i>¡Sakura!</i>
 
 1850
 02:14:27,851 --> 02:14:30,645
-<i>The same Mitotic Regeneration Jutsu</i>
+<i>La misma Regeneración Creadora</i>
 
 1851
 02:14:30,687 --> 02:14:32,731
-<i>as Hashirama's granddaughter.</i>
+<i>que la nieta de Hashirama.</i>
 
 1852
 02:14:34,941 --> 02:14:35,942
-What?!
+¡¿Qué?!
 
 1853
 02:14:36,651 --> 02:14:39,821
-<i>An invisible wall?!
-I can't reach him!</i>
+<i>¡¿Un muro invisible?!
+¡No puedo alcanzarle!</i>
 
 1854
 02:14:47,454 --> 02:14:48,580
-<i>What's happening?!</i>
+<i>¡¿Qué está pasando?!</i>
 
 1855
 02:14:53,668 --> 02:14:54,795
@@ -8124,98 +8108,97 @@ Sakura...
 
 1856
 02:14:55,545 --> 02:14:57,422
-Don't worry about me, Naruto.
+No te preocupes por mí, Naruto.
 
 1857
 02:14:58,799 --> 02:15:00,180
-I'm all right, so...
+Estoy bien, así que...
 
 1858
 02:15:01,289 --> 02:15:02,094
-Naruto!
+¡Naruto!
 
 1859
 02:15:02,790 --> 02:15:05,690
-Yeah, I know!
-There are more of them, right?
+¡Sí, lo sé!
+Hay más, ¿verdad?
 
 1860
 02:15:06,201 --> 02:15:08,842
-That left eye is a Rinnegan!
+¡Ese ojo izquierdo es un Rinnegan!
 
 1861
 02:15:15,565 --> 02:15:18,527
-<i>Madara's got four shadows now.</i>
+<i>Ahora Madara tiene cuatro sombras.</i>
 
 1862
 02:15:24,032 --> 02:15:25,951
-Enough with this sideshow.
+Ya está bien de numeritos.
 
 1863
 02:15:41,341 --> 02:15:42,968
-<i>What is he up to?</i>
+<i>¿Qué se trae entre manos?</i>
 
 1864
 02:15:45,692 --> 02:15:47,501
-<i>Planetary Devastation!</i>
+<i>¡Explosión de la Tierra,
+Estrella del Cielo!</i>
 
 1865
 02:15:59,484 --> 02:16:01,486
-Retreat for the time being!
+¡Retirada, de momento!
 
 1866
 02:16:01,528 --> 02:16:02,904
-What about Naruto and the others?!
+¡¿Y Naruto y los demás?!
 
 1867
 02:16:03,363 --> 02:16:05,907
-They will pull through,
-no matter what!
+¡Saldrán de esta, pase lo que pase!
 
 1868
 02:16:24,375 --> 02:16:27,262
-This is Six Paths' power?
+¿Este es el poder de los Seis Caminos?
 
 1869
 02:16:27,304 --> 02:16:30,098
-He's way bigger than before
-and there's more of 'em...
+Son mucho más grandes que antes,
+y hay más...
 
 1870
 02:16:30,410 --> 02:16:32,517
-Stop getting distracted
-by what's above!
+¡Deja de mirar arriba!
 
 1871
 02:16:32,559 --> 02:16:34,686
-His shadows are
-on the ground with us!
+¡Sus sombras están aquí abajo
+con nosotros!
 
 1872
 02:16:38,226 --> 02:16:41,764
-They're a bit more solid and
-larger than raindrops, but...
+Son algo más sólidas y grandes
+que las gotas de lluvia, pero...
 
 1873
 02:16:44,905 --> 02:16:45,864
-Here they come!
+¡Ahí vienen!
 
 1874
 02:16:46,069 --> 02:16:47,340
-The shadows as well!
+¡Y las sombras también!
 
 1875
 02:16:47,365 --> 02:16:48,761
-<i>Shadow Clone Jutsu!</i>
+<i>¡Técnica de Clones de Sombra!</i>
 
 1876
 02:16:50,262 --> 02:16:51,828
-Leave them to me!
+¡Dejádmelas a mí!
 
 1877
 02:17:02,422 --> 02:17:06,843
-<i>I guess I'll just record
-their final moments!</i>
+<i>Supongo que me limitaré
+a grabar sus últimos instantes.</i>
 
 1878
 02:17:09,429 --> 02:17:10,430
@@ -8223,118 +8206,117 @@ Kurama...
 
 1879
 02:17:10,805 --> 02:17:11,932
-<i>Yeah!</i>
+<i>¡Sí!</i>
 
 1880
 02:17:14,684 --> 02:17:15,734
-<i>Susano'o!</i>
+<i>¡Susanoo!</i>
 
 1881
 02:17:16,217 --> 02:17:19,022
-<i>Tailed Beast Bomb Rasen Shuriken!</i>
+<i>¡Rasen shuriken de Bijúdama!</i> {RASENBIJUDAMA}
 
 1882
 02:17:46,800 --> 02:17:49,261
-<i>Damn it!
-There's no end to them!</i>
+<i>¡Mierda!
+¡No se acaban nunca!</i>
 
 1883
 02:17:50,887 --> 02:17:51,972
-<i>Unbelievable...</i>
+<i>Increíble...</i>
 
 1884
 02:17:52,097 --> 02:17:53,640
-Damn you!
+¡Maldito!
 
 1885
 02:18:08,871 --> 02:18:11,491
-<i>According to that stone tablet.</i>
+<i>Según la tablilla de piedra,</i>
 
 1886
 02:18:11,533 --> 02:18:13,994
-<i>When the one who possesses
-the power of the Rinne,</i>
+<i>cuando quien posea
+el poder del Rinne</i>
 
 1887
 02:18:14,035 --> 02:18:15,787
-<i>should draw near the moon...</i>
+<i>se acerque a la luna...</i>
 
 1888
 02:18:16,232 --> 02:18:18,974
-<i>the eye that can reflect off
-of the moon,</i>
+<i>se abrirá el ojo cuyo reflejo
+en la luna</i>
 
 1889
 02:18:18,999 --> 02:18:21,919
-<i>and grant the infinite dream,
-shall open.</i>
+<i>concederá el sueño infinito.</i>
 
 1890
 02:18:27,924 --> 02:18:32,262
-Shine upon the world...
-Infinite Tsukuyomi.
+Ilumina el mundo...
+Tsukuyomi infinito.
 
 1891
 02:18:34,556 --> 02:18:35,765
-Wha—?!
+¡¿Qué...?!
 
 1892
 02:18:45,191 --> 02:18:46,318
-What is this?
+¿Qué es esto?
 
 1893
 02:18:48,069 --> 02:18:50,405
-It's finally started...
+Por fin ha empezado...
 
 1894
 02:18:51,183 --> 02:18:52,893
-I'm done with this!
+¡Se acabó!
 
 1895
 02:18:54,492 --> 02:18:57,749
-Then we don't need these vessels
-anymore either.
+Entonces tampoco necesitamos
+estos cuerpos.
 
 1896
 02:18:59,714 --> 02:19:00,715
-Again?!
+¡¿Otra vez?!
 
 1897
 02:19:02,526 --> 02:19:04,111
-What's all this shaking?
+¿Por qué tiembla todo?
 
 1898
 02:19:04,210 --> 02:19:06,129
-Over at 4 o'clock! Meteorites!
+¡A las cuatro! ¡Meteoritos!
 
 1899
 02:19:07,881 --> 02:19:09,507
-There are so many!
+¡Son un montón!
 
 1900
 02:19:09,883 --> 02:19:11,242
-Brace for impact!
+¡Preparaos para el impacto!
 
 1901
 02:19:13,928 --> 02:19:16,723
-What's happening over there?!
+¡¿Qué está pasando allí?!
 
 1902
 02:19:16,748 --> 02:19:18,124
-That's not normal!
+¡Eso no es normal!
 
 1903
 02:19:20,393 --> 02:19:23,146
-Something big is happening
-over there, that's for sure.
+Allí está pasando algo gordo,
+seguro.
 
 1904
 02:19:23,813 --> 02:19:26,775
-Most likely, it's something bad.
+Y seguramente sea malo.
 
 1905
 02:19:28,234 --> 02:19:29,277
-What's the matter, Kiba?!
+¡¿Qué pasa, Kiba?!
 
 1906
 02:19:29,903 --> 02:19:30,911
@@ -8342,201 +8324,199 @@ Shino...
 
 1907
 02:19:30,936 --> 02:19:32,938
-The moon! Look at the moon!
+¡La luna! ¡Mira la luna!
 
 1908
 02:19:34,991 --> 02:19:37,202
-This can't be!
+¡No puede ser!
 
 1909
 02:19:37,401 --> 02:19:38,986
-What is happening?
+¿Qué está pasando?
 
 1910
 02:19:45,902 --> 02:19:47,946
-<i>This is really bad.</i>
+<i>Esto pinta muy mal.</i>
 
 1911
 02:19:56,596 --> 02:20:00,350
-I'll pulverize all the meteorites
-with these next, so don't worry.
+Ahora pulverizaré todos
+los meteoritos con estos. Tranquilos.
 
 1912
 02:20:01,226 --> 02:20:03,311
-You two stick close to me
-and stay still!
+¡Los dos, quedaos cerca de mí
+y no os mováis!
 
 1913
 02:20:03,353 --> 02:20:04,354
-Okay!
+¡Vale!
 
 1914
 02:20:04,937 --> 02:20:06,773
-<i>I have to make sure
-I don't hit Sasuke!</i>
+<i>¡Tengo que evitar darle a Sasuke!</i>
 
 1915
 02:20:07,983 --> 02:20:08,698
-Go!
+¡Vamos!
 
 1916
 02:20:24,287 --> 02:20:26,184
-Sasuke, don't head down here
-so suddenly!
+¡Sasuke, no bajes tan de golpe!
 
 1917
 02:20:26,209 --> 02:20:28,128
-I could've hit you with
-a Rasen Shuriken—!
+¡Te podría haber dado
+con un Rasen shuriken...!
 
 1918
 02:20:32,340 --> 02:20:35,093
-Hey! Land more softly too!
+¡Eh! ¡Y aterriza más suave!
 
 1919
 02:20:35,260 --> 02:20:37,220
-Just shut up and stay still!
+¡Cállate y quédate quieto!
 
 1920
 02:20:47,625 --> 02:20:49,878
-Now! Become one!
+¡Ahora! ¡Uníos todos!
 
 1921
 02:21:24,809 --> 02:21:25,894
-Those eyes...
+Esos ojos...
 
 1922
 02:21:26,728 --> 02:21:28,771
-Don't tell me Madara's launched
-his jutsu already!
+¡No me digas que Madara
+ya ha lanzado su técnica!
 
 1923
 02:21:58,636 --> 02:22:01,680
-This light can penetrate and
-see through even shadows...
+Esta luz puede atravesar
+hasta las sombras...
 
 1924
 02:22:02,195 --> 02:22:03,864
-No one can hide from it.
+Nadie puede esconderse de ella.
 
 1925
 02:22:04,349 --> 02:22:05,558
-And now...
+Y ahora...
 
 1926
 02:22:07,267 --> 02:22:10,036
-<i>Divine Deep Forest Emergence!</i>
+<i>¡Divinidad: Advenimiento
+del Mar de Árboles!</i>
 
 1927
 02:22:42,720 --> 02:22:44,722
-Get a hold of yourself, Tsunade!
+¡Reacciona, Tsunade!
 
 1928
 02:22:45,153 --> 02:22:46,405
-What is going on?
+¿Qué pasa?
 
 1929
 02:22:53,856 --> 02:22:55,817
-<i>I can't move!</i>
+<i>¡No puedo moverme!</i>
 
 1930
 02:22:57,694 --> 02:22:58,861
-<i>Naruto!</i>
+<i>¡Naruto!</i>
 
 1931
 02:23:02,574 --> 02:23:04,284
-Naruto, don't do it right now!
+¡Naruto, ahora no!
 
 1932
 02:23:09,961 --> 02:23:14,382
-<i>The light can't penetrate
-that Susano'o?</i>
+<i>¿La luz no puede atravesar
+ese Susanoo?</i>
 
 1933
 02:23:20,625 --> 02:23:25,630
-<i>His Rinnegan can counter
-even this jutsu?</i>
+<i>¿Su Rinnegan puede contrarrestar
+hasta esta técnica?</i>
 
 1934
 02:23:27,141 --> 02:23:28,489
-Don't go outside right now.
+Ahora no salgáis.
 
 1935
 02:23:28,808 --> 02:23:31,227
-Without this Susano'o
-that my eye made,
+Sin el Susanoo
+que ha creado mi ojo,
 
 1936
 02:23:31,269 --> 02:23:33,479
-you'd get bound up in
-his genjutsu as well!
+¡también caeríais
+en su genjutsu!
 
 1937
 02:23:33,813 --> 02:23:36,482
-Also, his shadows are outside...
+Además, sus sombras siguen fuera...
 
 1938
 02:23:36,774 --> 02:23:38,776
-If you and I fall, it's all over!
+¡Si tú y yo caemos, se acabó!
 
 1939
 02:23:39,569 --> 02:23:40,695
-We need to bide our time.
+Tenemos que esperar el momento.
 
 1940
 02:23:46,159 --> 02:23:48,077
-<i>This is the Deep Forest Emergence!</i>
+<i>¡Es el Génesis de los Bosques!</i>
 
 1941
 02:23:48,341 --> 02:23:51,545
-<i>He's binding people using
-the Divine Tree's life energy!</i>
+<i>¡Los está atrapando con la energía
+vital del Árbol Divino!</i>
 
 1942
 02:23:57,295 --> 02:23:58,921
-Why am I not affected?!
+¡¿Por qué a mí no me afecta?!
 
 1943
 02:24:16,659 --> 02:24:17,701
-<i>Yamato!</i>
+<i>¡Yamato!</i>
 
 1944
 02:24:45,108 --> 02:24:47,586
-What's going on?!
+¡¿Qué pasa?!
 
 1945
 02:25:03,290 --> 02:25:05,208
-What's going on outside right now?
+¿Qué está pasando ahí fuera?
 
 1946
 02:25:08,157 --> 02:25:09,075
-Sasuke?
+¿Sasuke?
 
 1947
 02:25:09,117 --> 02:25:11,077
-What difference will it make,
-knowing that?
+¿Qué cambiaría si lo supieras?
 
 1948
 02:25:12,451 --> 02:25:14,661
-There is nothing
-you can do right now.
+Ahora mismo no puedes hacer nada.
 
 1949
 02:25:15,374 --> 02:25:17,126
-Sasuke... That's not the point.
+Sasuke... Ya lo sabemos.
 
 1950
 02:25:18,246 --> 02:25:20,540
-Naruto and I also want to know.
+Naruto y yo también
+queremos saberlo.
 
 1951
 02:25:22,092 --> 02:25:24,010
-In order to analyze our next move,
+Para decidir nuestro siguiente paso,
 
 1952
 02:25:24,507 --> 02:25:25,311
-Sakura is...
+Sakura...
 
 1953
 02:25:25,336 --> 02:25:26,337
@@ -8544,38 +8524,39 @@ Kakashi...
 
 1954
 02:25:26,686 --> 02:25:28,636
-You're being just like Sakura now.
+Ahora estás haciendo lo mismo
+que Sakura.
 
 1955
 02:25:29,262 --> 02:25:30,394
-Just be quiet for a bit.
+Cállate un momento.
 
 1956
 02:25:30,419 --> 02:25:31,718
-Hey, Sasuke!
+¡Eh, Sasuke!
 
 1957
 02:25:32,086 --> 02:25:33,838
-We need to work as a team!
+¡Tenemos que trabajar en equipo!
 
 1958
 02:25:34,434 --> 02:25:37,437
-Team 7 needs to work together
-to bring Madara down!
+¡El Equipo 7 tiene que unirse
+para derrotar a Madara!
 
 1959
 02:25:37,678 --> 02:25:40,515
-You're right.
-There's nothing I can do right now...
+Tienes razón.
+Ahora mismo no puedo hacer nada...
 
 1960
 02:25:40,648 --> 02:25:41,816
-Kakashi-sensei!
+¡Kakashi-sensei!
 
 1961
 02:25:42,525 --> 02:25:45,278
-If you can analyze what's outside
-with your left eye,
+Si tú puedes ver lo que pasa fuera
+con el ojo izquierdo,
 
 1962
 02:25:45,820 --> 02:25:47,071
@@ -8583,350 +8564,352 @@ Sasuke...
 
 1963
 02:25:47,383 --> 02:25:51,467
-you should be the one to lead Team 7...
+deberías dirigir el Equipo 7.
 
 1964
 02:25:51,492 --> 02:25:52,493
-Huh?!
+¡¿Eh?!
 
 1965
 02:25:53,100 --> 02:25:58,541
-I doubt he's better at planning
-than either you or Sakura!
+¡Dudo que se le dé mejor hacer planes
+que a ti o a Sakura!
 
 1966
 02:25:59,250 --> 02:26:01,002
-Although he may be
-better than me...
+Aunque igual se le da mejor que a mí...
 
 1967
 02:26:01,531 --> 02:26:02,491
-Anyway...
+En fin...
 
 1968
 02:26:02,920 --> 02:26:05,256
-Madara has activated his jutsu.
+Madara ha activado su técnica.
 
 1969
 02:26:06,235 --> 02:26:07,570
-It's a powerful genjutsu.
+Es un genjutsu muy potente.
 
 1970
 02:26:08,720 --> 02:26:13,225
-I suspect everyone outside
-has fallen under its spell.
+Sospecho que todos los de fuera
+han caído bajo su efecto.
 
 1971
 02:26:15,391 --> 02:26:16,684
-We might be the only ones
+Puede que seamos los únicos
 
 1972
 02:26:17,226 --> 02:26:18,561
-left unaffected.
+a los que no ha afectado.
 
 1973
 02:26:20,194 --> 02:26:21,606
-The Infinite Tsukuyomi, huh?
+El Tsukuyomi infinito, ¿eh?
 
 1974
 02:26:22,743 --> 02:26:24,745
-So right about now, everyone's...
+Así que ahora mismo están todos...
 
 1975
 02:26:25,943 --> 02:26:27,236
-Inside a dream.
+Dentro de un sueño.
 
 1976
 02:26:51,844 --> 02:26:52,845
-<i>Lord Kiba!</i>
+<i>¡Kiba!</i>
 
 1977
 02:26:54,392 --> 02:26:57,587
-I think I'll start by establishing
-a new holiday called Dog Day!
+¡Para empezar voy a declarar festivo
+el Día del Perro!
 
 1978
 02:26:59,393 --> 02:27:00,728
-It's the Hokage's Decree!
+¡Por decreto del Hokage!
 
 1979
 02:27:04,524 --> 02:27:06,818
-Everyone will own a dog!
+¡Todo el mundo tendrá un perro!
 
 1980
 02:27:07,109 --> 02:27:08,319
-Go get a dog!
+¡Id a por un perro!
 
 1981
 02:27:08,694 --> 02:27:10,446
-It's the Hokage's Decree!
+¡Por decreto del Hokage!
 
 1982
 02:27:17,078 --> 02:27:19,497
-I've finally found a new species!
+¡Por fin he encontrado
+una especie nueva!
 
 1983
 02:27:21,707 --> 02:27:22,708
-There, there...
+Ea, ea...
 
 1984
 02:27:27,588 --> 02:27:28,965
-<i>Wow!</i>
+<i>¡Hala!</i>
 
 1985
 02:27:29,924 --> 02:27:32,593
-What a feast! This looks so tasty!
+¡Menudo festín!
+¡Qué pinta tiene todo!
 
 1986
 02:27:32,635 --> 02:27:35,721
-I went all out and cooked
-all this just for you, dear!
+¡He tirado la casa por la ventana
+y lo he cocinado todo para ti, cariño!
 
 1987
 02:27:36,013 --> 02:27:38,516
-Looks like you've found a fan!
+¡Parece que tienes una admiradora!
 
 1988
 02:27:38,558 --> 02:27:40,229
-Thanks for the food!
+¡Gracias por la comida!
 
 1989
 02:27:43,437 --> 02:27:46,065
-<i>How many times
-do I have to tell you?!</i>
+<i>¡¿Cuántas veces te lo tengo que decir?!</i>
 
 1990
 02:27:46,315 --> 02:27:48,234
-If you're going to be late
-coming back from a mission,
+Si vas a volver tarde
+de una misión,
 
 1991
 02:27:48,276 --> 02:27:49,527
-let me know!
+¡avísame!
 
 1992
 02:27:50,152 --> 02:27:51,696
-I made dinner for nothing,
+He hecho la cena para nada.
 
 1993
 02:27:51,737 --> 02:27:53,531
-- Marriage is such a drag.
-- And you kept me waiting.
+- Qué rollo es casarse.
+- Y me has tenido esperando.
 
 1994
 02:27:53,573 --> 02:27:54,933
-I think I'll pass.
+Creo que paso.
 
 1995
 02:27:54,958 --> 02:27:57,535
-- Haven't you learned after all these years?
-- Yeah.
+- ¿No has aprendido en tantos años?
+- Ya.
 
 1996
 02:28:00,663 --> 02:28:02,582
-<i>I won't let you have Ino.</i>
+<i>No dejaré que te quedes con Ino.</i>
 
 1997
 02:28:03,403 --> 02:28:05,697
-Ino is my woman... Get lost!
+Ino es mi chica... ¡Lárgate!
 
 1998
 02:28:05,960 --> 02:28:07,795
-No, she is my woman.
+No, es mi chica.
 
 1999
 02:28:08,178 --> 02:28:10,762
-Stop fighting, both of you!
+¡Dejad de pelearos los dos!
 
 2000
 02:28:11,807 --> 02:28:13,642
-My daughter's so popular.
+Qué popular es mi hija.
 
 2001
 02:28:14,427 --> 02:28:17,597
-This is such a pain!
+¡Qué lata!
 
 2002
 02:28:22,226 --> 02:28:24,353
-<i>Great Leaf Hurricane!</i>
+<i>¡Gran Remolino de la Hoja!</i>
 
 2003
 02:28:29,859 --> 02:28:31,527
-Youth prevails!
+¡La juventud triunfa!
 
 2004
 02:28:31,839 --> 02:28:33,090
-Oh, Lee!
+¡Ay, Lee!
 
 2005
 02:28:34,557 --> 02:28:35,433
-I love you!
+¡Te quiero!
 
 2006
 02:28:35,656 --> 02:28:37,450
-S-Sakura!
+¡S-Sakura!
 
 2007
 02:28:40,119 --> 02:28:41,787
-- <i>Sai!</i>
-- <i>Sai!</i>
+- <i>¡Sai!</i>
+- <i>¡Sai!</i>
 
 2008
 02:28:42,269 --> 02:28:43,479
-Oh, Sai.
+Ah, Sai.
 
 2009
 02:28:43,664 --> 02:28:44,916
-Hey, Sai.
+Hola, Sai.
 
 2010
 02:28:45,003 --> 02:28:46,254
-Good morning, everyone.
+Buenos días a todos.
 
 2011
 02:28:46,344 --> 02:28:47,345
-'Morning.
+Buenas.
 
 2012
 02:28:47,571 --> 02:28:49,490
-You have a really nice smile,
-as usual.
+Qué sonrisa tan bonita tienes,
+como siempre.
 
 2013
 02:28:49,515 --> 02:28:50,337
-Do you think so?
+¿Tú crees?
 
 2014
 02:28:50,546 --> 02:28:52,481
-You really do have
-a beautiful smile, Sai.
+Es verdad que tienes
+una sonrisa preciosa, Sai.
 
 2015
 02:28:52,506 --> 02:28:53,716
-It is super cool!
+¡Mola un montón!
 
 2016
 02:28:53,758 --> 02:28:54,425
-Oh...
+Ah...
 
 2017
 02:28:54,450 --> 02:28:58,329
-Sai! Your smile's the best
-in the Hidden Leaf!
+¡Sai! ¡Tu sonrisa es la mejor
+de toda la Villa Oculta de la Hoja!
 
 2018
 02:29:03,717 --> 02:29:05,511
-<i>I've finally perfected it!</i>
+<i>¡Por fin la he perfeccionado!</i>
 
 2019
 02:29:06,812 --> 02:29:09,774
-It flies! It moves!
-My ultimate puppet!
+¡Vuela! ¡Se mueve!
+¡Mi marioneta definitiva!
 
 2020
 02:29:10,083 --> 02:29:11,918
-He embodies all the dreams
-of the Sand!
+¡Encarna todos los sueños de la Arena!
 
 2021
 02:29:12,087 --> 02:29:14,714
-You will be the guardian deity
-of the Sand!
+¡Serás la deidad guardiana
+de la Arena!
 
 2022
 02:29:19,317 --> 02:29:20,566
-Let's go!
+¡Vamos!
 
 2023
 02:29:27,917 --> 02:29:29,585
-<i>Elder Sister, Elder Sister!</i>
+<i>¡Hermana! ¡Hermana!</i>
 
 2024
 02:29:31,112 --> 02:29:33,906
-Please help me. I need your wisdom!
+Ayúdame, por favor.
+¡Necesito tu consejo!
 
 2025
 02:29:34,757 --> 02:29:37,176
-Calm down. What is it?
+Tranquilo. ¿Qué pasa?
 
 2026
 02:29:37,369 --> 02:29:38,162
-You see...
+Verás...
 
 2027
 02:29:38,187 --> 02:29:39,268
-Hold on!
+¡Un momento!
 
 2028
 02:29:39,293 --> 02:29:41,336
-Let me discuss something
-with you first!
+¡Antes tengo que hablar
+de algo contigo!
 
 2029
 02:29:41,597 --> 02:29:45,685
-You're the Kazekage now.
-Make your own decisions.
+Ahora eres el Kazekage.
+Decide por ti mismo.
 
 2030
 02:29:45,768 --> 02:29:46,560
-No!
+¡No!
 
 2031
 02:29:46,602 --> 02:29:49,063
-I really want to hear your opinion!
+¡De verdad quiero saber
+qué piensas!
 
 2032
 02:29:49,105 --> 02:29:50,477
-Me too! Please, Elder Sister!
+¡Yo también! ¡Por favor, hermana!
 
 2033
 02:29:50,544 --> 02:29:52,504
-It just has to be you!
-Elder Sister!
+¡Tiene que ser contigo!
+¡Hermana!
 
 2034
 02:29:52,733 --> 02:29:53,442
-Elder Sister!
+¡Hermana!
 
 2035
 02:29:53,484 --> 02:29:54,485
-Elder Sister!
+¡Hermana!
 
 2036
 02:29:58,002 --> 02:30:00,505
-My little brothers are so hopeless.
+Mis hermanos pequeños
+no tienen remedio.
 
 2037
 02:30:13,941 --> 02:30:16,152
-<i>And then Gaara—!</i>
+<i>¡Y entonces Gaara...!</i>
 
 2038
 02:30:17,181 --> 02:30:19,308
-Is that so? At the Academy?
+¿Ah, sí? ¿En la Academia?
 
 2039
 02:30:19,333 --> 02:30:20,125
-Uh-huh!
+¡Ajá!
 
 2040
 02:30:20,363 --> 02:30:21,262
-Lord Gaara.
+Gaara.
 
 2041
 02:30:23,178 --> 02:30:25,347
-Your friend is here to see you.
+Tu amigo ha venido a verte.
 
 2042
 02:30:25,897 --> 02:30:26,652
-Hey!
+¡Hola!
 
 2043
 02:30:28,080 --> 02:30:29,457
-What are we going to play today?
+¿A qué jugamos hoy?
 
 2044
 02:30:29,770 --> 02:30:31,355
-Let's go outside!
+¡Vamos fuera!
 
 2045
 02:30:31,543 --> 02:30:32,256
@@ -8934,27 +8917,27 @@ Gaara...
 
 2046
 02:30:34,337 --> 02:30:35,630
-Don't stay out too late.
+No vuelvas muy tarde.
 
 2047
 02:30:36,523 --> 02:30:37,186
-Uh-huh.
+Vale.
 
 2048
 02:30:51,417 --> 02:30:52,793
-So when can we get outta here?
+Entonces, ¿cuándo podemos salir?
 
 2049
 02:30:53,184 --> 02:30:55,436
-It seems the genjutsu
-is cast by the moonlight.
+Parece que el genjutsu
+se transmite por la luz de la luna.
 
 2050
 02:30:56,505 --> 02:30:58,966
-Which will gradually wane.
+Irá perdiendo intensidad.
 
 2051
 02:31:00,217 --> 02:31:02,178
-But as long as there's light,
-it's useless.
+Pero mientras haya luz,
+no podemos hacer nada.
 

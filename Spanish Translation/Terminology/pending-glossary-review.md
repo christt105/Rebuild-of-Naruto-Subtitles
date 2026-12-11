@@ -597,3 +597,39 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{CHOKUTOMOE}` - Choku Tomoe (S05E17)
+
+Rendered as «Choku Tomoe» with «patrón recto» in Madara's explanation (cue 42). Searches for «choku», «tomoe», «patrón recto» and «dibujo recto» did not verify a Planeta rendering.
+
+### `{BOMBAARENA}` - Sand Bomb: Salvo (S05E17)
+
+Rendered as «Salva de Bombas de Arena» (cue 94). Searches for «bomba de arena», «proyectil de arena», «ráfaga de arena» and «balas de arena» did not confirm Shukaku's wind technique. Manga vol. 16, archive p. 194, mentions sand bullets in a technique list.
+
+### `{MANOSDESIERTO}` - Desert Hands (S05E17)
+
+Rendered as «Manos del Desierto» (cue 205). Searches for «manos del desierto», «brazo de arena» and «garra de arena» did not verify Gaara's call here.
+
+### `{ZETSULENGUAS}` - Wicked Tongue and Wagging Tongues (S05E17)
+
+Rendered as «Lengua Viperina» and «Lenguas Largas» (cues 242-243) to keep White Zetsu's wordplay. Searches for «lengua viperina», «lengua malvada» and «lengua suelta» did not locate the epithets.
+
+### `{DOBLEDESCARGA}` - Double Blast (S05E17)
+
+Rendered as «Doble Descarga» (cue 466). Searches for «doble explosión», «doble cañón», «cañones gemelos», «cañón doble» and «sōma no kō» did not verify this particular call.
+
+### `{OLAARENA}` - Sand Wave (S05E17)
+
+Rendered as «Ola de Arena» (cue 624). Searches for «ola de arena», «oleada de arena» and «ola del desierto» did not confirm the diversion against Madara. Official character guide vol. 2, archive p. 284, describes an ola de arena in a different technique.
+
+### `{DIOSACONEJO}` - Rabbit Goddess (S05E17)
+
+Rendered as «Diosa Conejo» (cues 1227 and 1331). Searches for «diosa conejo», «diosa liebre», «diosa de los conejos», «diosa del conejo» and related combinations did not resolve this epithet. The label in the OCR for official character guide vol. 3, archive p. 217, only gives «diosa Kaguya».
+
+### `{RASENLAVA}` - Sage Art: Lava Style Rasen Shuriken (S05E17)
+
+Rendered as «Técnica ermitaña de fusión: Rasen shuriken de lava» (cue 1520). Searches for «rasen shuriken de lava», «rasen shuriken de fusión» and combinations of «rasen shuriken» with «lava» and «fusión» did not verify the full call. Official character guide vol. 3, archive p. 303, confirms «técnica de fusión» as an elemental category.
+
+### `{RASENBIJUDAMA}` - Tailed Beast Bomb Rasen Shuriken (S05E17)
+
+Rendered as «Rasen shuriken de Bijúdama» (cue 1881). Searches for «rasen shuriken de bijúdama» and «bijúdama rasen shuriken» yielded no matching technique. Official character guide vol. 3, archive pp. 283 and 302, uses bijúdama for the base attack and mentions a separate use alongside a Rasen shuriken.
