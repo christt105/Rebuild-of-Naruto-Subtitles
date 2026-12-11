@@ -597,3 +597,15 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{EDOTENSEI}` - Edo Tensei / Reanimation Jutsu (S05E18)
+
+The current glossary entry is provisional and uses «Reencarnación del Cadáver Vivo». Manga vol. 14, archive p. 42, and official character guide vol. 1, archive p. 182, confirm «Resurrección de ultratumba», used at cue 596. Review the glossary entry and earlier uses when resolving the tag.
+
+### `{DIMENSIONRAIZ}` - Root Time-Space (S05E18)
+
+Rendered as «Dimensión Raíz» (cues 690, 872 and 1069). Searches for «dimensión raíz», «dimensión primigenia», «dimensión de origen», «dimensión central», «dimensión principal», «dimensión original» and «espacio-tiempo del origen» did not verify the name of the dimension that connects Kaguya's other worlds.
+
+### `{RASENSUPERBIJU}` - Sage Art: Super Tailed Beast Rasen Shuriken (S05E18)
+
+Rendered as «Técnica ermitaña: Súper Rasen shuriken de los Bijū» (cue 1023), when Naruto launches a series of attacks using each Bijū's chakra. Searches for «súper rasen shuriken», «rasen shuriken de los bijú» and combined searches with «súper», «rasen shuriken», «bijú» and «nueve» did not verify the full call.
