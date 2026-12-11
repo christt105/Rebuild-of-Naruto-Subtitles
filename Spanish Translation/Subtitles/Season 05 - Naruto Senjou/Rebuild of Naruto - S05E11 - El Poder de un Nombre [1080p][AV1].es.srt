@@ -539,7 +539,7 @@ La verdad es que ya no puedo.
 
 127
 00:10:35,468 --> 00:10:36,703
-<i>¡Llamaradas Intensas!</i>
+<i>¡Fuego Aniquilador!</i>
 
 128
 00:10:42,350 --> 00:10:43,768
@@ -3921,7 +3921,7 @@ y centrarnos en lo que tenemos delante.
 
 915
 01:07:03,484 --> 01:07:04,296
-<i>¡Cable de Relámpagos! {CABLERAYO}</i>
+<i>¡Conjunción de Relámpagos!</i>
 
 916
 01:07:05,433 --> 01:07:07,518

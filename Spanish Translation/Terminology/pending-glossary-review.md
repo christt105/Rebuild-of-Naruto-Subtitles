@@ -499,7 +499,3 @@ Rendered «Bola de Pelo de Ratón» for Yugito's homing attack. Searches for «b
 ### `{MORDISCOINSECTO}` - Bug Bite (S05E11, cue 755)
 
 Rendered «Mordisco de Insecto» for the call during the Jinchūriki counterattack. Searches for «mordedura de insecto», «mordisco» and «picadura» did not identify the technique.
-
-### `{CABLERAYO}` - Lightning Cable (S05E11, cue 915)
-
-Rendered «Cable de Relámpagos» for Kakashi's lightning link with his shadow clone. Searches for «cable de relámpagos», «cable de rayo», «cuerda de relámpagos» and «raiden» did not identify a Planeta name for this move.
