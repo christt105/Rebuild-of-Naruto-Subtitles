@@ -656,3 +656,15 @@ Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». S
 ### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
 
 Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723. Manga vol. 59 p. 15 names the Hozuki water jets used later in this fight. There is no matching name for the balloons.
+
+### `{ROCASUPERPESO}` - Super Weighted Boulder Jutsu (S05E11, cue 492)
+
+Rendered «Técnica terrestre: Roca de Peso Súper Añadido». The Planeta guide vol. 3, archive p. 275, gives «Roca de Peso Añadido» for Ohnoki's base technique. Searches for «súper roca de peso añadido» and «roca de peso añadido» did not verify the stronger variant's full wording.
+
+### `{RATONPELO}` - Mouse Hairball (S05E11, cue 657)
+
+Rendered «Bola de Pelo de Ratón» for Yugito's homing attack. Searches for «bola de pelo», «pelota de pelo», «ratón» and «ratones» did not identify this technique in the Planeta manga or guides.
+
+### `{MORDISCOINSECTO}` - Bug Bite (S05E11, cue 755)
+
+Rendered «Mordisco de Insecto» for the call during the Jinchūriki counterattack. Searches for «mordedura de insecto», «mordisco» and «picadura» did not identify the technique.
