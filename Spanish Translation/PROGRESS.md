@@ -59,7 +59,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E03 | Secret S-Rank Mission | Misión Secreta de Rango S | Naruto Senjou | PR abierta | PR #84 |
 | S05E04 | Thank You | Gracias | Naruto Senjou | PR abierta | PR #88 |
 | S05E05 | Prelude to War | Preludio a la Guerra | Naruto Senjou | PR abierta | PR #79 |
-| S05E06 | The Great War Begins | Comienza la Gran Guerra | Naruto Senjou | Pendiente |  |
+| S05E06 | The Great War Begins | Comienza la Gran Guerra | Naruto Senjou | PR abierta | PR #85 |
 | S05E07 | Battlefield | Campo de Batalla | Naruto Senjou | Pendiente |  |
 | S05E08 | Nightfall | Anochecer | Naruto Senjou | Pendiente |  |
 | S05E09 | Swordsmen | Espadachines | Naruto Senjou | Pendiente |  |
