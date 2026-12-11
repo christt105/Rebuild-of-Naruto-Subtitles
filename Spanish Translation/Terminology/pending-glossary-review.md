@@ -597,3 +597,11 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{CASASHILERA}` - Wood Style: Row Houses Jutsu (S05E01, cue 196)
+
+Rendered «Técnica de madera: Casas en Hilera» for Yamato's reconstruction technique. Planeta searches for «casas en hilera», «serie de casas», «casas consecutivas» and «mokuton renchūka» did not verify the name. Official guide vol. 4, archive p. 306, describes Yamato's separate lodging technique and compares it with the four-pillar technique.
+
+### `{SEMILLASRASTREO}` - Signal Seeds (S05E01, cue 907)
+
+Rendered «semillas de rastreo» because the seeds are used to track Team Samui. Planeta searches for «semillas de señal», «semillas de rastreo» and «semillas de aviso» did not verify the name.
