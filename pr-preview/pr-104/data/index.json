@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:04:04.179715+00:00",
+  "generated_at": "2026-12-11T17:04:34.531807+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -1026,8 +1026,8 @@
       "title_en": "Shikamaru",
       "title_es": "Shikamaru",
       "season": "Naruto Hiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #104",
       "cue_count": 1556,
       "translated_count": 1543,
       "unresolved_tags": [
