@@ -407,7 +407,7 @@ Pues sí.
 96
 00:07:23,627 --> 00:07:29,283
 Pero incluso antes de entrar en la Academia,
-ya tenía la habilidad de un genin.
+ya tenía la habilidad de un Genin.
 
 97
 00:07:29,308 --> 00:07:32,144
@@ -485,7 +485,7 @@ que protegen a Nekomata.
 113
 00:08:33,806 --> 00:08:36,684
 ¿Podrá encargarse de ello
-un equipo de tres genin?
+un equipo de tres Genin?
 
 114
 00:08:37,384 --> 00:08:42,013
@@ -2808,7 +2808,7 @@ Gracias.
 642
 00:49:39,702 --> 00:49:44,499
 La Villa del Cerrojo ha capturado
-a uno de nuestros jonin, Riichi.
+a uno de nuestros Jonin, Riichi.
 
 643
 00:49:44,818 --> 00:49:45,986
@@ -4837,7 +4837,7 @@ una misión de rango S?
 
 1110
 01:24:57,675 --> 01:24:59,884
-¡Todavía somos genin!
+¡Todavía somos Genin!
 
 1111
 01:24:59,945 --> 01:25:03,032
