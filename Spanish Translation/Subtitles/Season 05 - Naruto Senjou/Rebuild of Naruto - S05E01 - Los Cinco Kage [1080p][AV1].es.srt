@@ -859,7 +859,8 @@ Yamato...
 
 196
 00:15:20,544 --> 00:15:23,047
-<i>¡Técnica de madera: Casas en Hilera!</i> {CASASHILERA}
+<i>¡Técnica de madera:
+Hogar de columnas encadenadas!</i>
 
 197
 00:15:31,180 --> 00:15:33,974
@@ -3942,8 +3943,8 @@ procurad mantener la calma, ¿entendido?
 
 907
 00:57:25,199 --> 00:57:27,827
-<i>Lo siento, pero os voy a colocar
-unas semillas de rastreo. {SEMILLASRASTREO}</i>
+<i>Lo siento, pero os he puesto
+un árbol comunicador.</i>
 
 908
 00:57:28,486 --> 00:57:30,697
@@ -5323,17 +5324,17 @@ Rara vez se reúnen los Cinco Kage.
 
 1221
 01:19:01,476 --> 01:19:02,894
-¿Qué les parece si,
+¿Qué os parece?
 
 1222
 01:19:03,200 --> 01:19:05,771
-hasta que acabemos con Akatsuki,
-fundamos
+Mientras Akatsuki siga en pie,
+podríamos formar
 
 1223
 01:19:06,241 --> 01:19:12,122
 el primer Ejército Ninja Aliado
-de las Cinco Villas Ocultas?
+de las Cinco Villas Ocultas.
 
 1224
 01:19:13,135 --> 01:19:14,720
@@ -5368,17 +5369,17 @@ para dirigir el ejército aliado?
 
 1231
 01:19:42,027 --> 01:19:44,738
-Dejarlo en manos de ustedes cinco
-solo provocará discusiones.
+Si lo dejo en vuestras manos,
+los cinco acabaréis discutiendo.
 
 1232
 01:19:45,181 --> 01:19:49,500
-Les pido que respeten
+Os pido que respetéis
 la postura de los países neutrales
 
 1233
 01:19:49,525 --> 01:19:52,704
-y me permitan proponer
+y me permitáis proponer
 
 1234
 01:19:52,883 --> 01:19:57,930
@@ -5400,7 +5401,7 @@ Lo decisivo es cómo emplearlo.
 
 1238
 01:20:17,062 --> 01:20:19,894
-¿Qué les parece si concedemos
+¿Qué os parece si concedemos
 el mando supremo
 
 1239
@@ -5410,7 +5411,7 @@ al Hokage?
 
 1240
 01:20:25,028 --> 01:20:29,574
-Si todos lo aprueban,
+Si todos estáis de acuerdo,
 aceptaré el nombramiento.
 
 1241
@@ -6343,8 +6344,8 @@ Claro. Pregunta lo que quieras, chaval.
 
 1452
 01:34:54,395 --> 01:34:57,564
-¿Cuándo abandonaron
-todos ustedes sus principios?
+¿Cuándo renunciasteis
+a vuestros principios?
 
 1453
 01:35:00,437 --> 01:35:01,980

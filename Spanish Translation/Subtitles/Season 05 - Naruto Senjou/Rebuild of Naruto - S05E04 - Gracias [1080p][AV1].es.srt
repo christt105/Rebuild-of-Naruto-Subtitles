@@ -293,8 +293,8 @@ Impresionante.
 
 70
 00:04:46,077 --> 00:04:48,746
-Es aún más resistente que mi Sello de Coraza
-de Acero. {CORAZAACERO}
+Es aún más resistente
+que mi Sello de la armadura.
 
 71
 00:04:49,580 --> 00:04:50,832
@@ -1191,7 +1191,7 @@ otro mote...
 
 284
 00:21:39,715 --> 00:21:43,010
-¡El Chile Rojo Picante! {CHILEROJO}
+¡El chile sangriento!
 
 285
 00:21:44,136 --> 00:21:46,662
@@ -1207,7 +1207,7 @@ Siempre andaba a tortas.
 
 288
 00:21:54,396 --> 00:21:57,607
-Como era de esperar, el Chile Rojo Picante
+Como era de esperar, el chile sangriento
 nunca perdía una pelea.
 
 289
@@ -1508,11 +1508,11 @@ Eso es...
 
 361
 00:27:43,495 --> 00:27:45,080
-<i>¡Andanada...</i>
+<i>¡Súper Rasengan...</i>
 
 362
 00:27:45,846 --> 00:27:47,765
-<i>de Rasengan Gigantes! {ANDANADARASENGAN}</i>
+<i>encadenados!</i>
 
 363
 00:27:59,969 --> 00:28:01,930
@@ -2808,12 +2808,12 @@ mando.</i>
 
 669
 00:52:36,194 --> 00:52:38,738
-La técnica que ha detenido el ataque del
-Kyubi
+La técnica que ha detenido
+el ataque del Kyubi…
 
 670
 00:52:39,080 --> 00:52:40,832
-¡tiene que ser la Barrera de Teletransporte! {BARRERATELETRANS}
+¡Tiene que ser la Barrera de espacio-tiempo!
 
 671
 00:52:41,073 --> 00:52:42,116

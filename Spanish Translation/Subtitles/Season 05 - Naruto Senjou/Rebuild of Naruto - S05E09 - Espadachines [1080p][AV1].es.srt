@@ -81,7 +81,7 @@ Nos ha llegado eso del cuartel general.
 
 19
 00:02:47,145 --> 00:02:49,961
-<i>La Resurrección de ultratumba... {EDOTENSEI}
+<i>La Resurrección de ultratumba...
 ¡Esa técnica es imperdonable!</i>
 
 20
@@ -908,7 +908,7 @@ Si no, van a saltar por los aires.
 
 209
 00:16:34,410 --> 00:16:35,828
-Gari, el de la técnica explosiva... {BAKUTON}
+Gari, el de las técnicas explosivas...
 
 210
 00:16:36,578 --> 00:16:38,372
@@ -1003,7 +1003,7 @@ Qué divertido...
 230
 00:17:56,200 --> 00:17:58,702
 ¿Con eso piensas defenderte
-de la técnica explosiva?
+de mis técnicas explosivas?
 
 231
 00:18:18,143 --> 00:18:20,869
@@ -1108,7 +1108,7 @@ Espadachines Ninja de la Niebla!
 254
 00:21:03,011 --> 00:21:06,348
 ¿Un forastero empuñando
-la espada del verdugo?
+el cuchillo cortacuellos?
 
 255
 00:21:07,453 --> 00:21:08,724
@@ -1121,7 +1121,7 @@ la espada del verdugo?
 257
 00:21:31,790 --> 00:21:35,544
 ¡Voy a matarte y a recuperar
-la espada del verdugo! {ESPADAVERDUGO}
+el cortacuellos!
 
 258
 00:21:36,545 --> 00:21:37,504
@@ -2834,12 +2834,12 @@ sin vuestros Bijū...</i>
 
 649
 00:48:52,429 --> 00:48:54,014
-¡Ya lo sé!
+<i>¡Ya lo sé!</i>
 
 650
 00:48:54,473 --> 00:48:56,475
-¡Como si me fuera a quedar quieto
-y dejar que me capturen!
+<i>¡Como si me fuera a quedar quieto
+y dejar que me capturen!</i>
 
 651
 00:48:56,733 --> 00:49:00,929
@@ -3005,11 +3005,11 @@ yo le presto oído.
 
 687
 00:51:00,140 --> 00:51:01,349
-<i>¡Rasenrangan! {RASENRANGAN}</i>
+<i>¡Rasen rangan!</i>
 
 688
 00:51:11,318 --> 00:51:12,819
-<i>¡Rasenkyugan! {RASENKYUGAN}</i>
+<i>¡Rasen kyûgan!</i>
 
 689
 00:51:19,409 --> 00:51:22,287
@@ -3035,7 +3035,7 @@ de los efectos de su ataque.
 
 694
 00:51:58,799 --> 00:52:01,677
-<i>¡Técnica de invocación: Caos! {INVOCACIONCAOS}</i>
+<i>¡Invocación: Demolición de la Torre!</i>
 
 695
 00:52:06,373 --> 00:52:07,499
@@ -5112,7 +5112,7 @@ más poderoso de los Uchiha...
 
 1178
 01:26:26,003 --> 01:26:27,768
-¿Shisui del Cuerpo Parpadeante? {E17SHISUI}
+¿Shisui el Instantáneo?
 
 1179
 01:26:29,058 --> 01:26:33,062

@@ -1215,8 +1215,7 @@ del capitán Yamato...</i>
 
 286
 00:21:02,261 --> 00:21:05,347
-<i>Nota... Sobre los clones parásito
-{CLONESPARASITO}.</i>
+<i>Nota sobre los dobles parasíticos.</i>
 
 287
 00:21:06,119 --> 00:21:08,914
@@ -1233,7 +1232,7 @@ y Killer Bee</i>
 
 290
 00:21:12,486 --> 00:21:14,697
-<i>al intercambiarse por un clon parásito</i>
+<i>al intercambiarse por un doble parasítico</i>
 
 291
 00:21:14,773 --> 00:21:16,817
@@ -3520,8 +3519,7 @@ a tu hermano mayor?!
 
 829
 00:51:49,149 --> 00:51:51,193
-¡Te vas a llevar la Garra de Hierro
-{GARRAHIERRO}!
+¡Te vas a llevar un Zarpazo de acero!
 
 830
 00:51:51,733 --> 00:51:54,111
@@ -3616,8 +3614,7 @@ Somos el mejor equipo.
 
 851
 00:53:33,296 --> 00:53:34,923
-Aunque lleve el Sello de la Armadura
-de Hierro {SELLOARMADURAHIERRO},
+Aunque lleve el Sello de la armadura,
 
 852
 00:53:35,018 --> 00:53:37,979
@@ -4077,8 +4074,8 @@ hasta el final!
 
 958
 01:00:58,154 --> 01:01:01,991
-¡Bee! Desde hoy irás a Unraikyo,
-el barranco del Trueno {UNRAIKYO},
+¡Bee! Desde hoy irás al Unraikyô,
+el Paso de las Tormentas,
 
 959
 01:01:02,033 --> 01:01:04,160

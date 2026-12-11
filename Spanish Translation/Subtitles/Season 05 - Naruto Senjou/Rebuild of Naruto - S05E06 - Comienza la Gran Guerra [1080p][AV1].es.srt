@@ -529,8 +529,7 @@ La equis marca la guarida del enemigo.
 
 122
 00:08:31,677 --> 00:08:33,930
-La llaman el Cementerio
-de la Montaña. {CEMENTERIOMONTE}
+La llaman el Cementerio del Monte.
 
 123
 00:08:34,493 --> 00:08:35,911
@@ -940,7 +939,7 @@ Habla a todos cuando estés listo.
 
 215
 00:14:35,165 --> 00:14:37,480
-<i>¡Invocación: Reencarnación del Cadáver Vivo! {EDOTENSEI}</i>
+<i>¡Técnica del hechicero: resurrección de ultratumba!</i>
 
 216
 00:14:57,058 --> 00:14:59,978
@@ -1094,7 +1093,7 @@ pero mi cuerpo se mueve solo.
 249
 00:18:53,257 --> 00:18:56,135
 Es la técnica prohibida…
-la Reencarnación del Cadáver Vivo.
+la Resurrección de ultratumba.
 
 250
 00:18:57,886 --> 00:19:02,182
@@ -2111,7 +2110,7 @@ Kabuto usa un ninjutsu de Orochimaru
 481
 00:36:11,794 --> 00:36:13,587
 conocido como
-Reencarnación del Cadáver Vivo.
+Resurrección de ultratumba.
 
 482
 00:36:14,380 --> 00:36:15,840
@@ -2583,8 +2582,7 @@ de la Técnica Secreta Roja.
 
 592
 00:43:52,671 --> 00:43:55,424
-Pero mi Técnica Secreta Negra
-ya supera a la suya.
+Pero mi Kurohigi ya supera a su técnica.
 
 593
 00:43:55,883 --> 00:43:58,969
@@ -2659,7 +2657,7 @@ detrás de esa roca!
 
 609
 00:45:03,793 --> 00:45:05,545
-<i>¡Técnica Secreta Negra: Salamandra! {NEGRASALAMANDRA}</i>
+<i>¡Kurohigi! ¡Salamandra!</i>
 
 610
 00:45:09,206 --> 00:45:10,207
@@ -2820,7 +2818,7 @@ que quiero enseñarte, hermano.</i>
 
 647
 00:47:27,932 --> 00:47:28,892
-<i>Técnica Secreta Negra…</i>
+<i>Kurohigi…</i>
 
 648
 00:47:33,225 --> 00:47:37,479
@@ -2846,8 +2844,7 @@ el arte definitivo tantas veces!
 
 653
 00:47:48,740 --> 00:47:49,950
-<i>¡Triple Golpe Negro
-del Mecanismo Secreto! {TRIPLEGOLPENEGRO}</i>
+<i>¡Tres golpes de mecanismo!</i>
 
 654
 00:47:58,750 --> 00:47:59,751
@@ -3092,7 +3089,7 @@ Es la víctima del sacrificio…
 709
 00:51:50,690 --> 00:51:53,902
 Había oído que no se podía morir
-con la Reencarnación del Cadáver Vivo.
+con la Resurrección de ultratumba.
 
 710
 00:51:54,501 --> 00:51:56,716
@@ -3117,8 +3114,8 @@ pero el bocazas sigue aquí.
 
 715
 00:52:06,456 --> 00:52:09,793
-Creíamos que la Reencarnación
-del Cadáver Vivo era perfecta,
+Creíamos que la Resurrección
+de ultratumba era perfecta,
 
 716
 00:52:09,835 --> 00:52:11,378
@@ -3160,7 +3157,7 @@ Ah, nada.
 
 725
 00:52:42,200 --> 00:52:43,535
-<i>La Reencarnación del Cadáver Vivo…</i>
+<i>La Resurrección de ultratumba…</i>
 
 726
 00:52:43,910 --> 00:52:46,746
@@ -3262,7 +3259,7 @@ para aumentar mi fuerza.
 748
 00:54:07,285 --> 00:54:10,121
 Así tendré más control sobre
-la Reencarnación del Cadáver Vivo.
+la Resurrección de ultratumba.
 
 749
 00:54:11,998 --> 00:54:14,376
@@ -3309,7 +3306,7 @@ Demuéstrame ahora mismo
 
 759
 00:54:43,759 --> 00:54:47,784
-que la Reencarnación del Cadáver Vivo
+que la Resurrección de ultratumba
 necesita cuerpos vivos.
 
 760
@@ -3391,7 +3388,7 @@ He matado a este.
 778
 00:55:52,849 --> 00:55:55,977
 Ahora usa al otro
-para la Reencarnación del Cadáver Vivo.
+para la Resurrección de ultratumba.
 
 779
 00:56:14,245 --> 00:56:15,747
@@ -3423,8 +3420,8 @@ su información genética.
 
 785
 00:56:38,937 --> 00:56:41,523
-Sin eso, la Reencarnación
-del Cadáver Vivo no funciona.
+Sin eso, la Resurrección
+de ultratumba no funciona.
 
 786
 00:56:41,856 --> 00:56:44,050
@@ -3475,7 +3472,7 @@ Entonces…
 
 796
 00:57:34,115 --> 00:57:38,161
-¿La Reencarnación del Cadáver Vivo
+¿La Resurrección de ultratumba
 no sirve con los cuatro primeros Hokage?
 
 797
@@ -3515,7 +3512,7 @@ en un recipiente para el alma de un muerto.
 805
 00:58:21,252 --> 00:58:23,462
 Con esto se completa
-la Reencarnación del Cadáver Vivo.
+la Resurrección de ultratumba.
 
 806
 00:58:27,045 --> 00:58:28,538
@@ -3626,7 +3623,7 @@ Es verdad.
 
 830
 00:59:46,013 --> 00:59:50,601
-La Reencarnación del Cadáver Vivo
+La Resurrección de ultratumba
 no tiene riesgos. Bueno, sí, uno.
 
 831
@@ -3692,7 +3689,7 @@ los sitios sombríos.
 845
 01:00:38,173 --> 01:00:41,426
 Aún no me has dicho cómo detener
-la Reencarnación del Cadáver Vivo.
+la Resurrección de ultratumba.
 
 846
 01:00:42,141 --> 01:00:43,851
@@ -3718,7 +3715,7 @@ Es bastante fácil.
 851
 01:00:55,026 --> 01:00:57,945
 Me manipulas a mí, que controlo
-la Reencarnación del Cadáver Vivo…
+la Resurrección de ultratumba…
 
 852
 01:00:57,987 --> 01:01:01,449
@@ -3758,7 +3755,7 @@ Me voy.
 860
 01:01:24,812 --> 01:01:28,101
 <i>Mientras tenga esa otra técnica
-y la Reencarnación del Cadáver Vivo,</i>
+y la Resurrección de ultratumba,</i>
 
 861
 01:01:28,142 --> 01:01:29,686
@@ -3857,7 +3854,7 @@ Refuerzos…
 
 883
 01:02:40,242 --> 01:02:41,577
-La Reencarnación del Cadáver Vivo…
+La Resurrección de ultratumba…
 
 884
 01:02:42,049 --> 01:02:45,428
@@ -4035,7 +4032,7 @@ una técnica, Haku.
 
 924
 01:05:52,865 --> 01:05:56,827
-Con la Reencarnación del Cadáver Vivo
+Con la Resurrección de ultratumba
 los muertos vuelven y no pueden morir.
 
 925
@@ -4174,7 +4171,7 @@ Este es el mundo de los vivos.
 956
 01:08:07,416 --> 01:08:10,252
 Estáis bajo los efectos
-de la Reencarnación del Cadáver Vivo.
+de la Resurrección de ultratumba.
 
 957
 01:08:10,920 --> 01:08:12,880
@@ -4824,8 +4821,8 @@ pero es un ninja renegado.
 
 1109
 01:17:35,532 --> 01:17:38,602
-Al fin conseguí la Cortacuellos
-y acabé perdiéndola.
+Al fin conseguí el cortacuellos
+y acabé perdiéndolo.
 
 1110
 01:17:42,240 --> 01:17:45,160
@@ -4855,7 +4852,7 @@ peor para nosotros.
 
 1116
 01:18:00,467 --> 01:18:02,594
-La Reencarnación del Cadáver Vivo
+La Resurrección de ultratumba
 se puede detener
 
 1117
@@ -5125,12 +5122,12 @@ Fuguki Suikazan.
 
 1178
 01:21:18,957 --> 01:21:22,502
-Y el que dominaba las siete espadas.
+Y el que dominaba las siete espadas,
 
 1179
 01:21:22,878 --> 01:21:25,463
-Conocido como el segundo Demonio,
-mi hermano mayor… {DEMONIOMANGETSU}
+mi hermano mayor, al que llamaban
+la reencarnación del demonio…
 
 1180
 01:21:26,548 --> 01:21:28,049
@@ -5171,11 +5168,11 @@ Esa espada tiene un poder.
 
 1189
 01:21:57,662 --> 01:21:59,664
-La Cortacuellos corta de cuajo
+La hoja del cuchillo cortacuellos
 
 1190
 01:21:59,706 --> 01:22:01,166
-y no se mella.
+no se mella.
 
 1191
 01:22:01,819 --> 01:22:04,530
@@ -5250,8 +5247,8 @@ Maki, quédate detrás de mí
 
 1208
 01:23:56,781 --> 01:23:59,534
-Tal como estás ahora,
-no puedes vencerme.
+<i>Tal como estás ahora,
+no puedes vencerme.</i>
 
 1209
 01:24:00,076 --> 01:24:01,327
@@ -5400,7 +5397,7 @@ Bien…
 
 1244
 01:26:56,169 --> 01:26:58,963
-La Reencarnación del Cadáver Vivo…
+La Resurrección de ultratumba…
 ¡Es imperdonable!
 
 1245
@@ -5533,8 +5530,7 @@ Parece que han detectado al Segundo Tsuchikage.
 
 1276
 01:29:42,543 --> 01:29:44,629
-Y eso que lo llamaban
-el Hombre sin Presencia. {HOMBRESINPRESENCIA}
+Y eso que lo llamaban el no-hombre.
 
 1277
 01:29:46,464 --> 01:29:48,508
@@ -5733,7 +5729,7 @@ muerto en mi época.
 1322
 01:32:45,226 --> 01:32:48,896
 Pero conocí a un shinobi capaz de usar
-la Reencarnación del Cadáver Vivo.
+la Resurrección de ultratumba.
 
 1323
 01:32:50,383 --> 01:32:51,899
@@ -5759,7 +5755,7 @@ el Segundo Hokage,
 
 1328
 01:33:10,918 --> 01:33:12,837
-pero esta Reencarnación del Cadáver Vivo…
+pero esta Resurrección de ultratumba…
 
 1329
 01:33:13,629 --> 01:33:16,257

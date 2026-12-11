@@ -346,7 +346,7 @@ Era un tipo especial de clon.
 
 81
 00:06:49,200 --> 00:06:53,246
-Un clon parasitario {CLONPARASITO}
+Un doble parasítico
 que puedo controlar a distancia.
 
 82
@@ -565,11 +565,11 @@ de lo que es la juventud!
 
 131
 00:09:42,415 --> 00:09:43,874
-<i>¡Roca de la Hoja…</i>
+<i>¡Destrozarrocas…</i>
 
 132
 00:09:43,916 --> 00:09:45,918
-<i>Cuadrado Aplastante! {ROCAHOJA}</i>
+<i>de la Hoja!</i>
 
 133
 00:09:52,711 --> 00:09:54,755
@@ -2212,12 +2212,12 @@ y me hubiera apartado de la explosión,</i>
 
 508
 00:39:50,978 --> 00:39:53,564
-¡Además, solo eres capaz
+<i>¡Además, solo eres capaz</i>
 
 509
 00:39:53,589 --> 00:39:55,424
-de atravesar objetos
-durante cinco minutos!
+<i>de atravesar objetos
+durante cinco minutos!</i>
 
 510
 00:39:57,322 --> 00:39:58,323
@@ -2280,7 +2280,7 @@ por lo que creían!</i>
 523
 00:41:40,200 --> 00:41:42,452
 <i>Se ha deshecho mi Técnica
-del Emisario de Papel Sagrado. {EMISARIOPAPEL}</i>
+del mensajero divino.</i>
 
 524
 00:41:43,646 --> 00:41:47,441
@@ -2367,8 +2367,8 @@ El Izanagi es la aplicación práctica
 
 543
 00:43:03,429 --> 00:43:07,375
-de lo que ya conoces como la Creación
-de Todas las Cosas de Rikudô Sennin. {CREACIONTOTAL}
+de la potestad de creación infinita
+de Rikudô Sennin, que ya conoces.
 
 544
 00:43:08,596 --> 00:43:11,891
@@ -3634,7 +3634,7 @@ por los aires a lo grande.
 833
 01:04:01,717 --> 01:04:04,678
 Es una técnica de Orochimaru:
-la Reencarnación del Cadáver Vivo. {EDOTENSEI}
+la Resurrección de ultratumba.
 
 834
 01:04:04,731 --> 01:04:06,942

@@ -84,11 +84,6 @@ Kiba and Akamaru's transformation before the new Fang Over Fang (cues 236-237). 
 
 Rechecked against the local archive on 2026-12-08. Official guide vol. 1, OCR p. 196, names the older Multiplicación Bestial and shows both partners using Técnica animal. Official guide vol. 2, OCR p. 233, covers the later wolf transformation. Neither source distinguishes the two mirrored calls at S01E15 cues 236-237, so both remain provisional.
 
-### `{E17SHISUI}` - Shisui of the Body Flicker (S01E17)
-Shisui's epithet "Shisui of the Body Flicker" (cue 257), with "Body Flicker" referring to the high-speed movement jutsu. Rendered "Shisui del Cuerpo Parpadeante", a literal translation. The official Spain rendering of "Body Flicker" is unverified.
-
-Rechecked against the local archive on 2026-12-08. Manga vol. 25, OCR p. 92, describes Shisui's feared speed in the matching scene without an epithet. Official guide vol. 1, OCR p. 198, verifies Técnica instantánea for the generic jutsu, and the Shisui profile in vol. 3, OCR p. 57, gives no corresponding nickname.
-
 ### `{NUDOMARIPOSA}` - Reverse butterfly knot (S02E01, cue 24)
 
 Rendered as «nudo ninja de mariposa invertida». No Planeta OCR match for «mariposa invertida», «nudo mariposa» or «nudo ninja».
@@ -179,7 +174,7 @@ Rendered as «Curry de la Vida» for Sansho's dish, matching the Spanish episode
 
 ### `{COLMILLORAYO}` - Lightning Fang (S02E03, cue 488)
 
-Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga».
+Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo relámpago», «colmillos rayo», «kaminari kiba» or «raiga». S05E09 cue 376 reuses the call. Manga vol. 55 p. 160 names Ameyuri’s swords, without naming this attack.
 
 ### `{FUNERALTRUENO}` - Thunder Funeral: Banquet of Lightning (S02E03, cue 525)
 
@@ -598,198 +593,66 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
 
-### `{CASASHILERA}` - Wood Style: Row Houses Jutsu (S05E01, cue 196)
-
-Rendered «Técnica de madera: Casas en Hilera» for Yamato's reconstruction technique. Planeta searches for «casas en hilera», «serie de casas», «casas consecutivas» and «mokuton renchūka» did not verify the name. Official guide vol. 4, archive p. 306, describes Yamato's separate lodging technique and compares it with the four-pillar technique.
-
-### `{SEMILLASRASTREO}` - Signal Seeds (S05E01, cue 907)
-
-Rendered «semillas de rastreo» because the seeds are used to track Team Samui. Planeta searches for «semillas de señal», «semillas de rastreo» and «semillas de aviso» did not verify the name.
-
-### `{SUPERESPADAVIBRANTE}` - Super Vibrato Lightning Blade (S05E02, cues 430 and 437)
-
-Rendered «Espada Relámpago Supervibrante» for Bee's weapon reinforced with vibrating lightning chakra. Planeta searches for «supervibrato», «vibrato», «supervibrante», «espada de alta frecuencia» and «espada vibratoria» did not verify a technique name. Manga vol. 50, archive p. 126, mentions the vibration in dialogue.
-
-### `{ENTERRADORES}` - Undertaker Squad (S05E02, cue 482)
-
-Rendered «Escuadrón de Enterradores», the nickname Fu gives the Mist tracking unit. Planeta searches for «enterradores», «escuadrón de inhumación», «escuadra funeraria», «equipo funerario» and «unidad de exequias» did not verify the nickname.
-
-### `{CORAZAACERO}` - Steel Shell Seal (S05E04, cue 70)
-
-Rendered as «Sello de Coraza de Acero», the seal that contains the Hachibi inside Killer Bee. Planeta searches for «sello de coraza», «sello de la armadura», «sello de acero», «sello de hierro» and «sello acorazado» did not verify the name.
-
-### `{CHILEROJO}` - Red-Hot Habanero (S05E04, cues 284 and 288)
-
-Rendered as «el Chile Rojo Picante». Kushina's profile in official character guide vol. 3, archive p. 28, confirms «el chile» as the beginning of the nickname. The OCR omits the rest, and searches for «habanero», «chile rojo», «guindilla» and «pimiento picante» did not establish the full wording.
-
-### `{ANDANADARASENGAN}` - Sage Art: Massive Rasengan Barrage (S05E04, cues 360-362)
-
-Rendered as «Técnica ermitaña: Andanada de Rasengan Gigantes». Official character guide vol. 3, archive pp. 307-308, verifies the preceding «Múltiples Rasengan Encadenados» and describes a Sage Mode volley of multiple Súper Rasengan, but the OCR does not preserve the full heading for the latter. Planeta searches for «andanada de rasengan», «ráfaga de rasengan», «súper rasengan encadenados» and «tarengan» did not verify the full call.
-
-### `{BARRERATELETRANS}` - Teleportation Barrier (S05E04, cue 670)
-
-Rendered as «Barrera de Teletransporte». Official character guide vol. 3, archive pp. 174 and 271, verifies «Técnica del Dios Relámpago» for Minato's main technique. Searches for «barrera de teletransporte», «barrera espaciotemporal», «barrera del dios» and «relámpago guiado» did not verify the name of the barrier that redirects the Kyubi's attack.
-
-### `{CLONPARASITO}` - Parasitic Clone (S05E05, cue 81)
-
-Rendered «clon parasitario». Searches for «clon parasitario» and Zetsu's parasitism did not identify this decoy in Planeta. Official guide vol. 3, archive p. 294, describes a spore technique and does not name this clone.
-
-### `{ROCAHOJA}` - Leaf Rock Crushing Square (S05E05, cues 131-132)
-
-Rendered «Roca de la Hoja: Cuadrado Aplastante». Searches for «roca de la Hoja», «rectángulo» and «aplastamiento» did not verify Guy's attack at the waterfall.
-
-### `{EMISARIOPAPEL}` - Sacred Paper Emissary Jutsu (S05E05, cue 523)
-
-Rendered «Técnica del Emisario de Papel Sagrado». Searches for «emisario de papel», «papel del ángel» and «océano de papel» did not verify this technique. Official guide vol. 3, archive p. 337, names «Danza de hojas de papel ceremoniales», Konan's separate paper transformation.
-
-### `{CREACIONTOTAL}` - Creation of All Things (S05E05, cue 543)
-
-Rendered «Creación de Todas las Cosas». Searches for «creación de todas las cosas», «creación de todo» and «creación del universo» gave no Planeta name for this technique. The nearby «Sello de toda creación» entry in official guide vol. 3, archive p. 339, names a sealing technique.
-
-### `{EDOTENSEI}` - Edo Tensei (S05E05, cue 833)
-
-The subtitles retain the glossary's provisional «Reencarnación del Cadáver Vivo» pending review. Planeta uses «Resurrección de ultratumba» in manga vol. 14, archive pp. 2 and 42, and «Técnica del hechicero: resurrección de ultratumba» in official guide vol. 1, archive p. 182.
-
-### `{CEMENTERIOMONTE}` - Mountain Graveyard (S05E06, cue 122)
-
-Rendered «Cementerio de la Montaña». Searches for «cementerio de la montaña», «cementerio montañoso» and «cementerio del monte» did not verify the full name. Official guide vol. 3, archive p. 223, shows the line on the map, but the indexed text ends after «el cementerio del».
-
-### `{EDOTENSEI}` - Edo Tensei (S05E06, cue 215)
-
-The subtitles retain the glossary's provisional «Reencarnación del Cadáver Vivo» pending review. Planeta uses «Resurrección de ultratumba» in manga vol. 14, archive pp. 2 and 42, and «Técnica del hechicero: resurrección de ultratumba» in official guide vol. 1, archive p. 182. Cue 215 names the invocation explicitly.
-
-### `{NEGRASALAMANDRA}` - Black Secret Technique: Salamander (S05E06, cue 609)
-
-Rendered «Técnica Secreta Negra: Salamandra». Official guide vol. 3, archive p. 87, confirms the puppet name. Manga vol. 28, archive p. 180, also gives the meaning of Sanshôu. Searches for «técnica secreta negra», «salamandra mecanismo» and «sanshôu» did not verify the full call.
-
-### `{TRIPLEGOLPENEGRO}` - Triple Iron Maiden (S05E06, cue 653)
-
-Rendered «Triple Golpe Negro del Mecanismo Secreto», extending the fixed glossary name for the single-target move. Searches for «golpe negro triple», «triple golpe negro» and «triple doncella de hierro» did not establish the three-target variant. Official guide vol. 2, archive p. 218, covers the single-target technique.
-
-### `{DEMONIOMANGETSU}` - Second Coming of the Demon (S05E06, cue 1179)
-
-Rendered «el segundo Demonio», retaining the English line's reference to Mangetsu. Searches for «segundo demonio» and «reencarnación del demonio» did not confirm the epithet for Mangetsu. Official guide vol. 4, archive p. 340, uses a similar expression for Suigetsu.
-
-### `{HOMBRESINPRESENCIA}` - Null Man (S05E06, cue 1276)
-
-Rendered «el Hombre sin Presencia», referring to Mu's ability to conceal both himself and his chakra. Searches for «hombre nulo», «hombre inexistente», «hombre vacío» and «hombre sin presencia» did not verify the epithet. Official guide vol. 3, archive p. 297, describes the ability.
-
-### `{NUBELLAMAS}` - Cloud Style: Flame Slice (S05E07, cue 844)
-
-Rendered «Técnica de la Nube: Corte de Llamas» for Atsui's attack. Searches for «técnica de nube», «corte de llamas», «corte ígneo» and «corte de fuego» did not verify this particular call.
-
 ### `{DOBLEPANTERA}` - Double Black Panthers (S05E07, cue 1085)
 
-Rendered «Doble Pantera Negra». Official guide vol. 3, archive p. 305, confirms «Diferencia de Manchas Negras» for Darui's single panther. Searches for «doble pantera», «pantera negra doble» and «doble diferencia» did not identify this variant.
-
-### `{GARRAHIERRO}` - Raikage's Iron Claw (S05E07, cue 1440)
-
-Rendered «Garra de Hierro del Raikage» for the punishment Hachibi expects Bee to receive. Searches for «garra de hierro», «garra férrea» and «abrazo de acero» did not confirm the name.
-
-### `{VIENTOPOLVO}` - Wind Style: Dust Storm Jutsu (S05E07, cue 1585)
-
-Rendered «Técnica de viento: Tormenta de Polvo» for Asuma's attack. Searches for «tormenta de polvo», «nube de polvo» and «cortina de polvo» did not identify this call. Official guide vol. 3, archive p. 322, describes a dust cloud in a different technique.
-
-### `{TRASPASOMULTIPLE}` - Mind Transfer Clone Jutsu (S05E07, cue 1732)
-
-Rendered «Técnica del Traspaso Mental a Múltiples Objetivos» for Ino's simultaneous takeover, using the established name of the base technique. Searches for «traspaso mental simultáneo», «traspaso mental de clon», «traspaso mental de clones» and «técnica del traspaso mental doble» did not verify the variant.
-
-### `{CLONESPARASITO}` - Parasitic Clones (S05E08, cue 286)
-
-Rendered «clones parásito» for the heading of Yamato's report on Zetsu's doubles. Searches for «clon parásito», «copia parásita» and «duplicación parasitaria» did not verify the name. Official guide vol. 3, archive pp. 112–113, describes Zetsu's mimicry. The «Técnica de Polinización» on archive p. 294 describes the chakra-draining spores rather than the doubles.
+Rendered «Doble Pantera Negra». Official guide vol. 3, archive p. 305, confirms «Diferencia de Manchas Negras» for Darui's single panther. Searches for «doble pantera», «pantera negra doble» and «doble diferencia» did not identify this variant. Manga vol. 56 p. 184 names the single panther, Diferencia de manchas negras. The double attack has no matching printed call.
 
 ### `{ARTEMAS}` - Super Ultimate Art (S05E08, cues 378, 460, 515, 539 and 597)
 
-Rendered «Arte Más que Definitivo» for the new work Deidara sets out to create. Official guide vol. 4, archive pp. 109 and 263, supports «Arte Definitivo» for C0. Searches for «arte definitivo supremo» and «arte más que definitivo» did not verify a separate rendering for the new work.
+Rendered «Arte Más que Definitivo» for the new work Deidara sets out to create. Official guide vol. 4, archive pp. 109 and 263, supports «Arte Definitivo» for C0. Searches for «arte definitivo supremo» and «arte más que definitivo» did not verify a separate rendering for the new work. The search for arte supremo also failed to identify a separate name for the work in this episode.
 
 ### `{OCULTACIONESCARCHA}` - Hidden Frost Jutsu (S05E08, cue 466)
 
-Rendered «Técnica de Ocultación en la Escarcha» for Chukichi's call. Searches for «ocultación en la escarcha», «técnica de la escarcha» and «Chûkichi» did not verify this particular call.
-
-### `{GARRAHIERRO}` - Raikage's Iron Claw (S05E08, cue 829)
-
-Rendered «Garra de Hierro» for A's punishment. Searches for «garra de hierro», «garra férrea», «garra de acero» and «garra del Raikage» did not verify the name. This is the same term and review code as in S05E07.
-
-### `{SELLOARMADURAHIERRO}` - Iron Armor Seal (S05E08, cue 851)
-
-Rendered «Sello de la Armadura de Hierro» for the seal placed on Bee. Searches for «sello de la armadura de hierro», «sello de hierro», «sello de la coraza», «sello metálico» and «sello de acero» did not verify this seal.
-
-### `{UNRAIKYO}` - Unraikyo, the Cloud Thunder Ravine (S05E08, cue 958)
-
-Kept «Unraikyo» and rendered the explanatory name «barranco del Trueno». Searches for «Unraikyo», its accented variants, «valle del trueno», «barranco del trueno» and «quebrada del trueno» did not verify a Planeta rendering.
-
-### `{EDOTENSEI}` - Reanimation Jutsu (S05E09, cue 19)
-
-Rendered «Resurrección de ultratumba», following the season terminology. Planeta manga vol. 14, archive p. 42, and official guide vol. 1, archive p. 182, confirm this rendering. Review alongside the provisional glossary entry «Reencarnación del Cadáver Vivo».
+Rendered «Técnica de Ocultación en la Escarcha» for Chukichi's call. Searches for «ocultación en la escarcha», «técnica de la escarcha» and «Chûkichi» did not verify this particular call. Searching escarcha also returned the country on the map in official guide vol. 3 p. 223. A place name gives no evidence for Chukichi’s call.
 
 ### `{AGUJASKUSHIMARU}` - Needle Senbon (S05E09, cue 186)
 
-Rendered «Arte ninja: Ráfaga de Agujas». Searches for «aguja senbon», «mil agujas» and «aguja kushimaru» did not verify this call. Official guide vol. 3, archive p. 95, identifies Kushimaru's sword Nuibari. The pending Senbon Rainstorm entry describes a different move.
-
-### `{BAKUTON}` - Explosion Style (S05E09, cue 209)
-
-Rendered «técnica explosiva» for Gari's ability. Searches for «bakuton», «gari explosión» and «gari explosiva» did not verify its name. «Técnica explosiva» also matches unrelated water techniques in the guide index.
+Rendered «Arte ninja: Ráfaga de Agujas». Searches for «aguja senbon», «mil agujas» and «aguja kushimaru» did not verify this call. Official guide vol. 3, archive p. 95, identifies Kushimaru's sword Nuibari. The pending Senbon Rainstorm entry describes a different move. Manga vol. 55 p. 162 introduces Kushimaru and his weapon. It gives no name for this volley.
 
 ### `{CORRIBARRO}` - Earth Style: Mud Slide (S05E09, cue 222)
 
-Rendered «Técnica terrestre: Corrimiento de Barro» for Monga's attack. Searches for «corrimiento barro» and «deslizamiento barro» did not identify this call. Manga vol. 45, archive p. 187, identifies the separate defensive move Doryúheki as Muro de Barro.
-
-### `{ESPADAVERDUGO}` - Executioner's Blade (S05E09, cue 257)
-
-Rendered «espada del verdugo» for Zabuza's sword. Searches for «espada verdugo», «decapitadora» and «kubikiri» did not verify the weapon's name. The dialogue uses the name descriptively.
+Rendered «Técnica terrestre: Corrimiento de Barro» for Monga's attack. Searches for «corrimiento barro» and «deslizamiento barro» did not identify this call. Manga vol. 45, archive p. 187, identifies the separate defensive move Doryúheki as Muro de Barro. A further search for avalancha barro gave no match for Monga’s attack.
 
 ### `{ARANANUIBARI}` - Long Blade: Stitching Spider (S05E09, cue 306)
 
-Rendered «Araña Tejedora». Searches for «araña costura», «araña tejedora» and «araña coser» did not identify the move. Official guide vol. 3, archive p. 95, identifies Nuibari and its attached thread.
+Rendered «Araña Tejedora». Searches for «araña costura», «araña tejedora» and «araña coser» did not identify the move. Official guide vol. 3, archive p. 95, identifies Nuibari and its attached thread. Manga vol. 55 p. 162 identifies the sword and its sewing function. It gives no name for the spider move.
 
 ### `{SHIBUKIEXPLOSIONES}` - Multiple Explosions of Death (S05E09, cue 308)
 
-Rendered «Explosiones Mortales Múltiples». Searches for «explosiones mortales», «explosiones jinpachi» and «explosiones shibuki» did not identify the move. Official guide vol. 3, archive p. 191, names the sword Shibuki (Salpicadura).
+Rendered «Explosiones Mortales Múltiples». Searches for «explosiones mortales», «explosiones jinpachi» and «explosiones shibuki» did not identify the move. Official guide vol. 3, archive p. 191, names the sword Shibuki (Salpicadura). A search under the sword name Shibuki also yielded no name for the multiple-explosion attack.
 
 ### `{PUERTATRUENO}` - Thunder Gate (S05E09, cues 380 and 538)
 
-Rendered «Técnica de rayo: Puerta del Trueno». Searches for «puerta trueno» and «raimon» did not verify Ameyuri Ringo's attack.
+Rendered «Técnica de rayo: Puerta del Trueno». Searches for «puerta trueno» and «raimon» did not verify Ameyuri Ringo's attack. The additional search for Raimon yielded no printed call for Ameyuri.
 
 ### `{KIBADESCARGA}` - Lightning Sword Style: Thunderbolt (S05E09, cue 488)
 
-Rendered «Estilo de la espada de rayo: Descarga Eléctrica». Searches for «raigeki», «descarga ameyuri» and «relámpago kiba» did not identify the move. Official guide vol. 3, archive p. 205, names her twin blades Kiba (Colmillo).
+Rendered «Estilo de la espada de rayo: Descarga Eléctrica». Searches for «raigeki», «descarga ameyuri» and «relámpago kiba» did not identify the move. Official guide vol. 3, archive p. 205, names her twin blades Kiba (Colmillo). Manga vol. 55 p. 160 names Kiba’s blades. It gives no title for this discharge.
 
 ### `{TAJONIEBLA}` - Hidden Mist Slice (S05E09, cues 491 and 496)
 
-Rendered «Tajo de la Niebla Oculta», retaining «Kai» on Omoi's modified version. Searches for «tajo niebla», «corte niebla» and «omoi niebla» did not verify either call.
+Rendered «Tajo de la Niebla Oculta», retaining «Kai» on Omoi's modified version. Searches for «tajo niebla», «corte niebla» and «omoi niebla» did not verify either call. Searching corte niebla also yielded no matching Omoi call.
 
 ### `{CARGAPROFUNDA}` - Depth Charge (S05E09, cue 500)
 
-Rendered «Técnica de rayo: Carga de Profundidad». Searches for «carga profundidad», «carga submarina» and «bakurai» did not verify the move.
-
-### `{RASENRANGAN}` - Rasenrangan (S05E09, cue 687)
-
-Retained the Japanese attack name. Searches for «rasenrangan», «torbellino rasengan» and «rasengan revuelto» did not identify this variant. The Rasengan Planetario in official guide vol. 3, archive p. 308, describes a different move.
-
-### `{RASENKYUGAN}` - Rasenkyugan (S05E09, cue 688)
-
-Retained the Japanese attack name. Searches for «rasenkyugan», «rasengan succión» and «rasengan absorción» did not identify this variant.
-
-### `{INVOCACIONCAOS}` - Summoning, Mayhem Jutsu (S05E09, cue 694)
-
-Rendered «Técnica de invocación: Caos». Searches for «invocación caos», «invocación destrucción» and «invocación tumulto» did not identify Naruto's Gamahiro summoning call. Official guide vol. 3, archive p. 83, identifies Gamahiro.
+Rendered «Técnica de rayo: Carga de Profundidad». Searches for «carga profundidad», «carga submarina» and «bakurai» did not verify the move. A further search for carga submarina did not identify this technique.
 
 ### `{PIEDRASVOLADORAS}` - Earth Style: Flying Stones (S05E09, cue 877)
 
-Rendered «Técnica terrestre: Piedras Voladoras». Searches for «piedras voladoras» and «rocas voladoras» did not identify the attack in the Hayate encounter.
+Rendered «Técnica terrestre: Piedras Voladoras». Searches for «piedras voladoras» and «rocas voladoras» did not identify the attack in the Hayate encounter. The search for rocas voladoras also found no printed call for the confrontation with Hayate.
 
 ### `{CASTILLOKIKYO}` - Kikyo Castle (S05E09, cue 953)
 
-Rendered «castillo de Kikyo». Searches for «castillo kikyô» and «castillo kikyo» did not verify the location's rendering.
+Rendered «castillo de Kikyo». Searches for «castillo kikyô» and «castillo kikyo» did not verify the location's rendering. A search for castillo found Tanzaku (official guide vol. 2 p. 306). It is a different location.
 
 ### `{TSUKIKAGE}` - Moonlit Night: Secret Sword: Tsukikage (S05E09, cues 998-999)
 
-Rendered «Noche de luna... Espada secreta: Tsukikage». Searches for «espada tsukikage», «noche luna hayate» and «sombra de luna hayate» did not identify this anime technique.
+Rendered «Noche de luna... Espada secreta: Tsukikage». Searches for «espada tsukikage», «noche luna hayate» and «sombra de luna hayate» did not identify this anime technique. Searching sombra lunar also failed to identify Hayate’s attack.
 
 ### `{ESEMATSU}` - Reverse Secret White Technique: Esematsu's Ten Puppets (S05E10, cues 17-18)
 
-Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». Searches for «Esematsu», «Esematsu jikki», «shirohigi» and «diez marionetas» did not verify this variation. The Union of the Ten of Chikamatsu in official guide vol. 4, archive p. 270, concerns Chiyo's separate set of puppets.
+Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». Searches for «Esematsu», «Esematsu jikki», «shirohigi» and «diez marionetas» did not verify this variation. The Union of the Ten of Chikamatsu in official guide vol. 4, archive p. 270, concerns Chiyo's separate set of puppets. The search for diez marionetas leads to Chiyo’s Chikamatsu puppets. It provides no evidence for the reversed technique.
 
 ### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
 
-Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723.
+Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723. Manga vol. 59 p. 15 names the Hozuki water jets used later in this fight. There is no matching name for the balloons.

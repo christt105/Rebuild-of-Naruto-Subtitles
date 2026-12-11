@@ -3689,8 +3689,8 @@ Siento cortarte el rollo, hermana, pero...
 
 844
 00:58:16,743 --> 00:58:18,495
-<i>¡Técnica de la Nube:
-Corte de Llamas {NUBELLAMAS}!</i>
+<i>¡Estilo de las Nubes:
+Corte flamígero!</i>
 
 845
 00:58:19,746 --> 00:58:22,415
@@ -6227,8 +6227,8 @@ para ir tras Naruto?</i>
 
 1440
 01:39:34,468 --> 01:39:37,137
-<i>Luego te cae la Garra de Hierro
-del Raikage {GARRAHIERRO},</i>
+<i>Luego te cae un Zarpazo de acero
+del Raikage,</i>
 
 1441
 01:39:37,179 --> 01:39:38,305
@@ -6836,8 +6836,7 @@ Esto... ¡No puedo con esto!
 
 1585
 01:50:48,226 --> 01:50:50,562
-<i>¡Técnica de viento:
-Tormenta de Polvo {VIENTOPOLVO}!</i>
+<i>¡Técnica del polvo de viento!</i>
 
 1586
 01:50:52,248 --> 01:50:52,914
@@ -7469,8 +7468,7 @@ Deberíamos ir a ayudar.
 
 1732
 02:01:32,078 --> 02:01:33,955
-<i>¡Técnica del Traspaso Mental
-a Múltiples Objetivos {TRASPASOMULTIPLE}!</i>
+<i>¡Técnica del Traspaso Mental!</i>
 
 1733
 02:01:46,230 --> 02:01:47,564
