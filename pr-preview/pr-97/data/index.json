@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:03:45.505234+00:00",
+  "generated_at": "2026-12-11T12:05:50.196071+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -978,8 +978,8 @@
       "title_en": "She of the Beginning",
       "title_es": "Ella, la del Principio",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "PR abierta",
+      "notes": "PR #97",
       "cue_count": 1188,
       "translated_count": 1174,
       "unresolved_tags": [
