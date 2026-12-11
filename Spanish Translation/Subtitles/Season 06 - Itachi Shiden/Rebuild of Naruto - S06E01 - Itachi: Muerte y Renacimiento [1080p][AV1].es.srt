@@ -44,8 +44,8 @@ Es una guerra entre naciones.
 
 12
 00:01:43,230 --> 00:01:47,150
-Por eso se matan entre desconocidos sin
-ningún sentido.
+Por eso se matan unos a otros sin
+conocerse, sin ningún sentido.
 
 13
 00:01:48,817 --> 00:01:50,402
@@ -4710,7 +4710,7 @@ Ven conmigo.
 
 1127
 01:15:44,518 --> 01:15:46,228
-Estoy agotado de la misión.
+Estoy agotado después de la misión.
 
 1128
 01:15:47,003 --> 01:15:49,380
@@ -6272,7 +6272,7 @@ saliste con vida.</i>
 
 1497
 01:43:20,791 --> 01:43:21,959
-<i>Eso fue a mala fe.</i>
+<i>Lo hiciste a mala fe.</i>
 
 1498
 01:43:22,181 --> 01:43:23,807
@@ -7513,8 +7513,7 @@ hm.
 
 1795
 02:05:11,310 --> 02:05:14,554
-Hace poco se fundó una Villa Oculta llamada
-Villa del Sonido.
+Hace poco se fundó la Villa Oculta del Sonido.
 
 1796
 02:05:16,268 --> 02:05:20,617
@@ -7897,7 +7896,7 @@ Porque, a diferencia de ti...
 
 1888
 02:11:39,328 --> 02:11:42,123
-para mí es más hermano que tú para él...
+yo sí lo considero un hermano...
 
 1889
 02:11:47,545 --> 02:11:50,840

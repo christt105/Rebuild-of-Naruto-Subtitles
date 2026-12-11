@@ -597,3 +597,23 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
 Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+
+### `{BOMBADEAGUA}` - Water Style: Water Bomb Jutsu (S06E01, cue 264)
+
+Rendered as «Técnica acuática: Bomba de Agua» for the seal identified in the Academy lesson. Searches for «bomba de agua», «bomba acuática» and «suidan» did not verify the name. The official guide vol. 2, archive p. 237, identifies the toad's separate Balas de Agua technique. Guide vol. 3, archive p. 321, also lists a technique under Balas de Agua without tying it to this Academy lesson.
+
+### `{CLONESRESIDUALES}` - Afterimage Clones (S06E01, cue 779)
+
+Rendered as «clones de imagen residual» for the images left by Shisui's high-speed movement. Searches for «clones de imágenes residuales», «imagen residual», «zanzo bunshin» and «clon de posimagen» did not verify the name. Official guide vol. 1, archive p. 198, verifies Técnica instantánea for the underlying movement technique.
+
+### `{TIFONSUPREMO}` - Wind Style: Supreme Typhoon (S06E01, cue 1435)
+
+Rendered as «Técnica de viento: Tifón Supremo». Searches for «tifón supremo», «gran tifón», «taifu ikka» and «cortar el tifón» did not verify the name. The official guide vol. 3, archive p. 339, lists Gran ruptura for a different wind technique.
+
+### `{GRANDUNAESTE}` - Great Sand Dune of the East (S06E01, cue 1599)
+
+Rendered as «Gran Duna del Este» for the landmark near Orochimaru's hideout. Searches for «gran duna oriental», «gran duna» and «gran duna del este» gave no Planeta matches.
+
+### `{UNIDADDEMOLICIONES}` - Demolitions Unit (S06E01, cue 1618)
+
+Rendered as «Unidad de Demoliciones» for Deidara's former unit in the Stone. Searches for «unidad de demolición», «brigada de demolición», «unidad de explosivos», «escuadrón de explosivos» and «bakuhabutai» did not verify its name.
