@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:20:01.709816+00:00",
+  "generated_at": "2026-12-12T09:37:01.746804+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -1026,11 +1026,15 @@
       "title_en": "Itachi Death and Rebirth",
       "title_es": "Itachi: Muerte y Renacimiento",
       "season": "Itachi Shiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #105], [PR #110]",
       "cue_count": 1928,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1900,
+      "unresolved_tags": [
+        "CLONESRESIDUALES",
+        "GRANDUNAESTE",
+        "TIFONSUPREMO"
+      ],
       "srt_error": null
     },
     {
@@ -1038,11 +1042,25 @@
       "title_en": "Sasuke",
       "title_es": "Sasuke",
       "season": "Naruto Hiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #102], [PR #110]",
       "cue_count": 1214,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1202,
+      "unresolved_tags": [
+        "ALDEABAMBU",
+        "AUN",
+        "BANDARAYO",
+        "CHICOHURACAN",
+        "COLISEO",
+        "GRANIZOAGUA",
+        "HUMANOEXP",
+        "KETSURYUGAN",
+        "MERCADERMUERTE",
+        "RAIMEIRELAMPAGO",
+        "SUZURANLLAMA",
+        "VALLEINFIERNO",
+        "VENDAVALDEV"
+      ],
       "srt_error": null
     },
     {
@@ -1050,11 +1068,16 @@
       "title_en": "Shikamaru",
       "title_es": "Shikamaru",
       "season": "Naruto Hiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #104], [PR #110]",
       "cue_count": 1556,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1543,
+      "unresolved_tags": [
+        "FUSHU",
+        "MATADEMONIOS",
+        "PLATAASCENDENTE",
+        "TOBARI"
+      ],
       "srt_error": null
     },
     {
@@ -1062,11 +1085,17 @@
       "title_en": "The Wedding",
       "title_es": "La Boda",
       "season": "Naruto Hiden",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #107], [PR #110]",
       "cue_count": 2724,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 2705,
+      "unresolved_tags": [
+        "AMAGURIAMA",
+        "BAILENUBE",
+        "INVOCINSECTOS",
+        "SAMBAARENA",
+        "SORAKU"
+      ],
       "srt_error": null
     },
     {
@@ -1074,11 +1103,13 @@
       "title_en": "The 7th Hokage and the Scarlet Spring",
       "title_es": "El Séptimo Hokage y la Primavera Escarlata",
       "season": "Naruto Next Generations",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #103], [PR #110]",
       "cue_count": 1779,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1765,
+      "unresolved_tags": [
+        "REINAGULA"
+      ],
       "srt_error": null
     },
     {
@@ -1086,18 +1117,39 @@
       "title_en": "Boruto Naruto the Movie (Extended)",
       "title_es": "Boruto: La Película de Naruto (Extendida)",
       "season": "Naruto Next Generations",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "[PR #108], [PR #110]",
       "cue_count": 3809,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 3768,
+      "unresolved_tags": [
+        "ALASHIERRO",
+        "BOLARELAMPAGO",
+        "CORTEHUESOS",
+        "FORMACIONGENBU",
+        "INUKAITAKERU",
+        "MANUALESTRATEGIA",
+        "MARCAARENA",
+        "PALACIODRAGON",
+        "PUNOHIERRO",
+        "RAFAGABORUTO",
+        "RASENGANINVISIBLE",
+        "RELAMPAGOPURPURA",
+        "SELLADOCENIZA",
+        "SEPULTURASERPIENTES",
+        "SERPIENTEELECTRICA",
+        "SHURIKENRELAMPAGO",
+        "SOBRECARGA",
+        "SUBARUBOSHI",
+        "TRANSFORMACIONERMITANA",
+        "TRENTRUENO"
+      ],
       "srt_error": null
     }
   ],
   "totals": {
     "episodes": 73,
     "cues_total": 98189,
-    "cues_translated": 83987,
-    "unresolved_tags": 162
+    "cues_translated": 96870,
+    "unresolved_tags": 206
   }
 }

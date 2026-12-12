@@ -1112,7 +1112,8 @@
           861,
           991,
           1684,
-          1809
+          1809,
+          1882
         ],
         "S07E03": [
           5,
@@ -1175,9 +1176,9 @@
           178,
           287,
           291,
+          326,
           336,
           339,
-          702,
           780,
           957,
           1181,
@@ -1185,8 +1186,10 @@
           1319,
           1658,
           1693,
+          1694,
           1740,
-          1742
+          1742,
+          1764
         ],
         "S08E02": [
           83,
@@ -1199,6 +1202,7 @@
           257,
           332,
           642,
+          648,
           670,
           672,
           768,
@@ -1210,6 +1214,7 @@
           945,
           1031,
           1035,
+          1197,
           1211,
           1222,
           1405,
@@ -1229,6 +1234,7 @@
           3140,
           3166,
           3178,
+          3314,
           3451,
           3604,
           3782,
@@ -2889,14 +2895,17 @@
           800,
           861,
           991,
+          1437,
           1438,
+          1456,
           1471,
           1491,
           1627,
           1636,
           1666,
           1684,
-          1809
+          1809,
+          1882
         ],
         "S07E02": [
           381,
@@ -2965,7 +2974,7 @@
           1582,
           1592,
           1596,
-          1613,
+          1614,
           1632,
           1680,
           1681,
@@ -2981,7 +2990,7 @@
           1853,
           2004,
           2088,
-          2089,
+          2090,
           2264,
           2280,
           2310,
@@ -3007,9 +3016,9 @@
           224,
           287,
           291,
+          326,
           336,
           339,
-          702,
           780,
           957,
           1181,
@@ -3018,8 +3027,10 @@
           1658,
           1664,
           1693,
+          1694,
           1740,
-          1742
+          1742,
+          1764
         ],
         "S08E02": [
           83,
@@ -3033,6 +3044,7 @@
           257,
           332,
           642,
+          648,
           670,
           672,
           768,
@@ -3045,6 +3057,7 @@
           1031,
           1035,
           1180,
+          1197,
           1211,
           1222,
           1405,
@@ -3080,6 +3093,7 @@
           3166,
           3170,
           3178,
+          3314,
           3354,
           3360,
           3409,
@@ -4745,7 +4759,6 @@
           334,
           341,
           502,
-          697,
           737,
           772,
           835,
@@ -4761,14 +4774,11 @@
           1340,
           1376,
           1410,
-          1413,
-          1416,
-          1417,
           1442,
           1477,
           1562,
           1698,
-          1795,
+          1711,
           1805,
           1848,
           1886,
@@ -4871,7 +4881,10 @@
           1288,
           1350,
           1394,
+          1672,
+          1679,
           1682,
+          1696,
           1773,
           1776,
           1805,
@@ -4879,7 +4892,9 @@
           1816,
           1817,
           1834,
+          1879,
           1921,
+          2002,
           2183,
           2204,
           2308,
@@ -6586,12 +6601,11 @@
           79,
           81,
           82,
-          83,
           96,
           104,
+          149,
           699,
           737,
-          738,
           987,
           1006,
           1008,
@@ -6661,7 +6675,7 @@
           3174,
           3176,
           3181,
-          3188,
+          3189,
           3191,
           3281,
           3389,
@@ -6711,7 +6725,9 @@
         "S05E16",
         "S05E17",
         "S05E18",
-        "S05E19"
+        "S05E19",
+        "S06E01",
+        "S08E02"
       ],
       "cues": {
         "S03E02": [
@@ -7061,6 +7077,21 @@
         "S05E19": [
           65,
           274
+        ],
+        "S06E01": [
+          1441,
+          1460,
+          1490,
+          1814
+        ],
+        "S08E02": [
+          1244,
+          1245,
+          1248,
+          1251,
+          1264,
+          1267,
+          1309
         ]
       }
     },
@@ -7104,7 +7135,11 @@
         "S05E16",
         "S05E17",
         "S05E18",
-        "S05E19"
+        "S05E19",
+        "S06E01",
+        "S07E03",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E09": [
@@ -7441,6 +7476,31 @@
           428,
           523,
           560
+        ],
+        "S06E01": [
+          1374,
+          1375,
+          1382,
+          1385,
+          1459,
+          1460
+        ],
+        "S07E03": [
+          1061,
+          1065,
+          1066,
+          1071,
+          1544
+        ],
+        "S08E01": [
+          767
+        ],
+        "S08E02": [
+          1242,
+          1243,
+          1249,
+          1276,
+          1284
         ]
       }
     },
@@ -8807,7 +8867,6 @@
           1056,
           1115,
           1145,
-          1147,
           1154,
           1185,
           1313,
@@ -9775,7 +9834,7 @@
           2422,
           2424,
           2445,
-          2486,
+          2485,
           2494,
           2495,
           2716,
@@ -10201,7 +10260,9 @@
         "S05E11",
         "S05E13",
         "S05E14",
-        "S05E18"
+        "S05E18",
+        "S06E01",
+        "S08E01"
       ],
       "cues": {
         "S01E17": [
@@ -10266,6 +10327,12 @@
         ],
         "S05E18": [
           374
+        ],
+        "S06E01": [
+          1468
+        ],
+        "S08E01": [
+          759
         ]
       }
     },
@@ -10489,7 +10556,9 @@
         "S05E16",
         "S05E17",
         "S05E18",
-        "S05E19"
+        "S05E19",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S04E15": [
@@ -10565,6 +10634,12 @@
         ],
         "S05E19": [
           514
+        ],
+        "S08E01": [
+          1525
+        ],
+        "S08E02": [
+          3446
         ]
       }
     },
@@ -11088,7 +11163,8 @@
         "S05E11",
         "S05E13",
         "S05E15",
-        "S05E18"
+        "S05E18",
+        "S06E01"
       ],
       "cues": {
         "S01E04": [
@@ -11148,6 +11224,9 @@
         ],
         "S05E18": [
           1108
+        ],
+        "S06E01": [
+          1058
         ]
       }
     },
@@ -11332,7 +11411,8 @@
       "verified": false,
       "episodes": [
         "S04E22",
-        "S05E09"
+        "S05E09",
+        "S08E02"
       ],
       "cues": {
         "S04E22": [
@@ -11341,6 +11421,10 @@
         ],
         "S05E09": [
           1274
+        ],
+        "S08E02": [
+          10,
+          3435
         ]
       }
     },
@@ -11396,7 +11480,8 @@
         "S04E18",
         "S04E22",
         "S05E08",
-        "S05E09"
+        "S05E09",
+        "S08E01"
       ],
       "cues": {
         "S01E05": [
@@ -11434,6 +11519,9 @@
         ],
         "S05E09": [
           637
+        ],
+        "S08E01": [
+          124
         ]
       }
     },
@@ -11571,7 +11659,10 @@
         "S05E15",
         "S05E16",
         "S05E17",
-        "S05E18"
+        "S05E18",
+        "S06E01",
+        "S07E02",
+        "S08E02"
       ],
       "cues": {
         "S01E01": [
@@ -11723,6 +11814,21 @@
         ],
         "S05E18": [
           227
+        ],
+        "S06E01": [
+          361
+        ],
+        "S07E02": [
+          41
+        ],
+        "S08E02": [
+          528,
+          1733,
+          2306,
+          2776,
+          2815,
+          2847,
+          2884
         ]
       }
     },
@@ -11749,7 +11855,8 @@
         "S05E04",
         "S05E09",
         "S05E11",
-        "S05E18"
+        "S05E18",
+        "S08E01"
       ],
       "cues": {
         "S01E01": [
@@ -11810,6 +11917,9 @@
         ],
         "S05E18": [
           671
+        ],
+        "S08E01": [
+          1524
         ]
       }
     },
@@ -11827,7 +11937,8 @@
         "S03E03",
         "S04E01",
         "S04E04",
-        "S05E18"
+        "S05E18",
+        "S08E01"
       ],
       "cues": {
         "S01E01": [
@@ -11859,6 +11970,9 @@
         "S05E18": [
           452,
           484
+        ],
+        "S08E01": [
+          1772
         ]
       }
     },
@@ -11906,7 +12020,11 @@
         "S04E05",
         "S04E15",
         "S04E22",
-        "S05E12"
+        "S05E12",
+        "S06E01",
+        "S07E02",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E02": [
@@ -11954,6 +12072,22 @@
         ],
         "S05E12": [
           1388
+        ],
+        "S06E01": [
+          214,
+          1007,
+          1349,
+          1455
+        ],
+        "S07E02": [
+          145
+        ],
+        "S08E01": [
+          998
+        ],
+        "S08E02": [
+          2528,
+          2777
         ]
       }
     },
@@ -12139,7 +12273,8 @@
       "episodes": [
         "S01E03",
         "S02E03",
-        "S04E05"
+        "S04E05",
+        "S06E01"
       ],
       "cues": {
         "S01E03": [
@@ -12151,6 +12286,9 @@
         ],
         "S04E05": [
           743
+        ],
+        "S06E01": [
+          1434
         ]
       }
     },
@@ -12329,7 +12467,9 @@
         "S05E15",
         "S05E16",
         "S05E17",
-        "S05E18"
+        "S05E18",
+        "S06E01",
+        "S07E04"
       ],
       "cues": {
         "S01E04": [
@@ -12512,6 +12652,12 @@
         "S05E18": [
           169,
           1176
+        ],
+        "S06E01": [
+          107
+        ],
+        "S07E04": [
+          1786
         ]
       }
     },
@@ -12662,11 +12808,15 @@
       "source": "Wikipedia ES - Anexo:Ninjutsu (Naruto) H-Z (clan Sasori/Kankuro)",
       "verified": false,
       "episodes": [
-        "S05E06"
+        "S05E06",
+        "S08E02"
       ],
       "cues": {
         "S05E06": [
           655
+        ],
+        "S08E02": [
+          2488
         ]
       }
     },
@@ -12683,7 +12833,8 @@
         "S04E03",
         "S04E06",
         "S05E06",
-        "S05E10"
+        "S05E10",
+        "S08E02"
       ],
       "cues": {
         "S01E11": [
@@ -12717,6 +12868,9 @@
         "S05E10": [
           2,
           41
+        ],
+        "S08E02": [
+          2505
         ]
       }
     },
@@ -12741,7 +12895,10 @@
         "S04E01",
         "S04E09",
         "S04E10",
-        "S05E07"
+        "S05E07",
+        "S07E02",
+        "S07E03",
+        "S08E01"
       ],
       "cues": {
         "S01E05": [
@@ -12792,6 +12949,15 @@
         ],
         "S05E07": [
           1565
+        ],
+        "S07E02": [
+          92
+        ],
+        "S07E03": [
+          773
+        ],
+        "S08E01": [
+          333
         ]
       }
     },
@@ -12842,7 +13008,11 @@
         "S04E09",
         "S04E10",
         "S05E07",
-        "S05E15"
+        "S05E15",
+        "S07E02",
+        "S07E03",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E05": [
@@ -12880,6 +13050,21 @@
         "S05E15": [
           515,
           1152
+        ],
+        "S07E02": [
+          54
+        ],
+        "S07E03": [
+          1284,
+          1323
+        ],
+        "S08E01": [
+          747
+        ],
+        "S08E02": [
+          1171,
+          2135,
+          2163
         ]
       }
     },
@@ -12892,7 +13077,10 @@
       "episodes": [
         "S01E15",
         "S04E03",
-        "S05E07"
+        "S05E07",
+        "S07E03",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E15": [
@@ -12905,6 +13093,17 @@
         ],
         "S05E07": [
           1572
+        ],
+        "S07E03": [
+          1323
+        ],
+        "S08E01": [
+          747
+        ],
+        "S08E02": [
+          1171,
+          2135,
+          2163
         ]
       }
     },
@@ -12939,7 +13138,8 @@
         "S01E08",
         "S01E15",
         "S04E10",
-        "S05E07"
+        "S05E07",
+        "S08E02"
       ],
       "cues": {
         "S01E05": [
@@ -12963,6 +13163,9 @@
         "S05E07": [
           1140,
           1673
+        ],
+        "S08E02": [
+          2197
         ]
       }
     },
@@ -13756,6 +13959,7 @@
           204,
           207,
           211,
+          212,
           218,
           219,
           227,
@@ -14321,9 +14525,10 @@
           926
         ],
         "S06E01": [
-          716,
           717,
+          722,
           800,
+          861,
           991
         ],
         "S07E02": [
@@ -14333,14 +14538,11 @@
           99
         ],
         "S07E03": [
-          5,
-          12,
-          32,
           89,
-          263,
           306,
           312,
-          1231
+          1231,
+          1261
         ],
         "S07E04": [
           1,
@@ -14356,9 +14558,8 @@
           119,
           215,
           276,
-          283,
           383,
-          388,
+          404,
           425,
           499,
           509,
@@ -14371,6 +14572,7 @@
           785,
           850,
           875,
+          890,
           957,
           961,
           1046,
@@ -14383,6 +14585,7 @@
           1582,
           1583,
           1634,
+          1681,
           1718,
           1728,
           1733,
@@ -14391,7 +14594,6 @@
           1754,
           1757,
           1758,
-          1821,
           1860,
           1916,
           1918,
@@ -14407,6 +14609,7 @@
           2240,
           2275,
           2287,
+          2310,
           2317,
           2322,
           2323,
@@ -14433,18 +14636,30 @@
         ],
         "S08E01": [
           12,
+          38,
           75,
-          339
+          336,
+          339,
+          1181,
+          1201
         ],
         "S08E02": [
-          130,
+          83,
+          93,
+          127,
+          160,
+          161,
           240,
-          332,
-          642,
-          670,
-          672,
-          847,
-          3125
+          244,
+          908,
+          919,
+          945,
+          1035,
+          1707,
+          2841,
+          2881,
+          3125,
+          3140
         ]
       }
     },
@@ -14502,8 +14717,7 @@
         "S05E16",
         "S05E17",
         "S06E01",
-        "S08E01",
-        "S08E02"
+        "S08E01"
       ],
       "cues": {
         "S01E01": [
@@ -14939,26 +15153,14 @@
           653
         ],
         "S06E01": [
-          103,
-          109,
-          133,
-          138,
           161,
           184,
-          186,
-          188,
           229,
-          235,
-          238
+          235
         ],
         "S08E01": [
           768,
           780
-        ],
-        "S08E02": [
-          1252,
-          3178,
-          3442
         ]
       }
     },
@@ -14976,7 +15178,8 @@
         "S04E22",
         "S05E01",
         "S05E08",
-        "S05E14"
+        "S05E14",
+        "S08E01"
       ],
       "cues": {
         "S01E01": [
@@ -15007,6 +15210,11 @@
         ],
         "S05E14": [
           1321
+        ],
+        "S08E01": [
+          3,
+          4,
+          5
         ]
       }
     },
@@ -15017,13 +15225,19 @@
       "source": "naruto.fandom.com/es (nombre del objeto, uso consistente)",
       "verified": false,
       "episodes": [
-        "S01E01"
+        "S01E01",
+        "S07E04"
       ],
       "cues": {
         "S01E01": [
           1084,
           1085,
           1098
+        ],
+        "S07E04": [
+          258,
+          301,
+          315
         ]
       }
     },
@@ -15127,7 +15341,8 @@
         "S04E11",
         "S04E22",
         "S05E06",
-        "S05E18"
+        "S05E18",
+        "S06E01"
       ],
       "cues": {
         "S01E03": [
@@ -15159,6 +15374,9 @@
         ],
         "S05E18": [
           1051
+        ],
+        "S06E01": [
+          1059
         ]
       }
     },
@@ -15207,7 +15425,8 @@
         "S04E08",
         "S04E09",
         "S04E19",
-        "S04E20"
+        "S04E20",
+        "S06E01"
       ],
       "cues": {
         "S01E03": [
@@ -15238,6 +15457,10 @@
         ],
         "S04E20": [
           640
+        ],
+        "S06E01": [
+          1256,
+          1263
         ]
       }
     },
@@ -15299,7 +15522,8 @@
         "S01E02",
         "S01E08",
         "S01E10",
-        "S05E07"
+        "S05E07",
+        "S08E02"
       ],
       "cues": {
         "S01E01": [
@@ -15334,6 +15558,10 @@
         "S05E07": [
           445,
           460
+        ],
+        "S08E02": [
+          36,
+          37
         ]
       }
     },
@@ -15381,7 +15609,8 @@
         "S01E03",
         "S01E06",
         "S01E08",
-        "S01E10"
+        "S01E10",
+        "S08E01"
       ],
       "cues": {
         "S01E01": [
@@ -15400,6 +15629,11 @@
         ],
         "S01E10": [
           544
+        ],
+        "S08E01": [
+          40,
+          1115,
+          1754
         ]
       }
     },
@@ -15429,7 +15663,8 @@
         "S04E14",
         "S04E18",
         "S05E05",
-        "S05E09"
+        "S05E09",
+        "S07E03"
       ],
       "cues": {
         "S01E03": [
@@ -15493,6 +15728,11 @@
         "S05E09": [
           186,
           291
+        ],
+        "S07E03": [
+          269,
+          270,
+          274
         ]
       }
     },
@@ -15532,7 +15772,10 @@
         "S05E16",
         "S05E17",
         "S05E18",
-        "S05E19"
+        "S05E19",
+        "S06E01",
+        "S07E03",
+        "S08E02"
       ],
       "cues": {
         "S01E04": [
@@ -15630,6 +15873,18 @@
         "S05E19": [
           324,
           757
+        ],
+        "S06E01": [
+          1910
+        ],
+        "S07E03": [
+          364
+        ],
+        "S08E02": [
+          3344,
+          3487,
+          3488,
+          3797
         ]
       }
     },
@@ -15721,7 +15976,8 @@
         "S04E12",
         "S05E05",
         "S05E06",
-        "S05E17"
+        "S05E17",
+        "S08E02"
       ],
       "cues": {
         "S01E07": [
@@ -15766,6 +16022,9 @@
         ],
         "S05E17": [
           2002
+        ],
+        "S08E02": [
+          2459
         ]
       }
     },
@@ -15909,7 +16168,8 @@
         "S05E02",
         "S05E06",
         "S05E07",
-        "S05E15"
+        "S05E15",
+        "S07E03"
       ],
       "cues": {
         "S01E05": [
@@ -15940,6 +16200,9 @@
         ],
         "S05E15": [
           135
+        ],
+        "S07E03": [
+          1339
         ]
       }
     },
@@ -16175,7 +16438,8 @@
       "episodes": [
         "S01E06",
         "S01E07",
-        "S01E08"
+        "S01E08",
+        "S08E02"
       ],
       "cues": {
         "S01E06": [
@@ -16187,6 +16451,9 @@
         ],
         "S01E08": [
           813
+        ],
+        "S08E02": [
+          75
         ]
       }
     },
@@ -16231,7 +16498,11 @@
         "S05E13",
         "S05E14",
         "S05E15",
-        "S05E17"
+        "S05E17",
+        "S06E01",
+        "S07E02",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E02": [
@@ -16374,6 +16645,26 @@
         ],
         "S05E17": [
           53
+        ],
+        "S06E01": [
+          214,
+          1007,
+          1349,
+          1455,
+          1496
+        ],
+        "S07E02": [
+          145,
+          147
+        ],
+        "S08E01": [
+          998
+        ],
+        "S08E02": [
+          385,
+          523,
+          2528,
+          2777
         ]
       }
     },
@@ -16416,7 +16707,11 @@
         "S04E09",
         "S04E10",
         "S05E07",
-        "S05E15"
+        "S05E15",
+        "S07E02",
+        "S07E03",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E05": [
@@ -16454,6 +16749,21 @@
         "S05E15": [
           515,
           1152
+        ],
+        "S07E02": [
+          54
+        ],
+        "S07E03": [
+          1284,
+          1323
+        ],
+        "S08E01": [
+          747
+        ],
+        "S08E02": [
+          1171,
+          2135,
+          2163
         ]
       }
     },
@@ -16630,7 +16940,8 @@
         "S01E11",
         "S04E07",
         "S04E08",
-        "S05E06"
+        "S05E06",
+        "S08E02"
       ],
       "cues": {
         "S01E07": [
@@ -16649,6 +16960,10 @@
         ],
         "S05E06": [
           298
+        ],
+        "S08E02": [
+          2568,
+          2571
         ]
       }
     },
@@ -16724,7 +17039,8 @@
         "S04E04",
         "S04E05",
         "S04E06",
-        "S04E10"
+        "S04E10",
+        "S08E02"
       ],
       "cues": {
         "S01E07": [
@@ -16755,6 +17071,9 @@
         "S04E10": [
           263,
           269
+        ],
+        "S08E02": [
+          2026
         ]
       }
     },
@@ -16834,7 +17153,8 @@
         "S05E03",
         "S05E06",
         "S05E10",
-        "S05E13"
+        "S05E13",
+        "S08E02"
       ],
       "cues": {
         "S01E08": [
@@ -16880,6 +17200,9 @@
         ],
         "S05E13": [
           41
+        ],
+        "S08E02": [
+          2476
         ]
       }
     },
@@ -17000,7 +17323,9 @@
         "S04E13",
         "S05E01",
         "S05E11",
-        "S05E18"
+        "S05E18",
+        "S07E02",
+        "S08E02"
       ],
       "cues": {
         "S01E08": [
@@ -17072,6 +17397,12 @@
         ],
         "S05E18": [
           211
+        ],
+        "S07E02": [
+          96
+        ],
+        "S08E02": [
+          3416
         ]
       }
     },
@@ -17527,7 +17858,10 @@
         "S05E06",
         "S05E07",
         "S05E09",
-        "S05E15"
+        "S05E15",
+        "S06E01",
+        "S08E01",
+        "S08E02"
       ],
       "cues": {
         "S01E01": [
@@ -17644,6 +17978,18 @@
         ],
         "S05E15": [
           955
+        ],
+        "S06E01": [
+          1848
+        ],
+        "S08E01": [
+          302,
+          303
+        ],
+        "S08E02": [
+          1170,
+          1542,
+          2066
         ]
       }
     },
@@ -17777,7 +18123,8 @@
       ],
       "episodes": [
         "S01E11",
-        "S01E16"
+        "S01E16",
+        "S07E03"
       ],
       "cues": {
         "S01E11": [
@@ -17786,6 +18133,9 @@
         "S01E16": [
           683,
           711
+        ],
+        "S07E03": [
+          277
         ]
       }
     },
@@ -17820,7 +18170,8 @@
         "S01E12",
         "S04E10",
         "S05E01",
-        "S05E11"
+        "S05E11",
+        "S07E02"
       ],
       "cues": {
         "S01E12": [
@@ -17834,6 +18185,9 @@
         ],
         "S05E11": [
           129
+        ],
+        "S07E02": [
+          131
         ]
       }
     },
@@ -18043,7 +18397,9 @@
         "S01E16",
         "S02E04",
         "S04E03",
-        "S05E01"
+        "S05E01",
+        "S07E03",
+        "S08E02"
       ],
       "cues": {
         "S01E10": [
@@ -18062,6 +18418,13 @@
         "S05E01": [
           1716,
           1788
+        ],
+        "S07E03": [
+          1280,
+          1326
+        ],
+        "S08E02": [
+          2564
         ]
       }
     },
@@ -18374,7 +18737,9 @@
       "verified": true,
       "episodes": [
         "S01E08",
-        "S01E15"
+        "S01E15",
+        "S07E04",
+        "S08E01"
       ],
       "cues": {
         "S01E08": [
@@ -18385,6 +18750,14 @@
           235,
           355,
           363
+        ],
+        "S07E04": [
+          1139,
+          1147,
+          1157
+        ],
+        "S08E01": [
+          176
         ]
       }
     },
@@ -18656,7 +19029,11 @@
         "S05E11",
         "S05E12",
         "S05E14",
-        "S05E16"
+        "S05E16",
+        "S07E02",
+        "S07E03",
+        "S07E04",
+        "S08E02"
       ],
       "cues": {
         "S01E01": [
@@ -18780,6 +19157,26 @@
           709,
           713,
           737
+        ],
+        "S07E02": [
+          9,
+          27
+        ],
+        "S07E03": [
+          316,
+          890,
+          1087,
+          1090,
+          1122,
+          1126,
+          1299
+        ],
+        "S07E04": [
+          925,
+          1508
+        ],
+        "S08E02": [
+          1583
         ]
       }
     },
@@ -18862,7 +19259,8 @@
       "episodes": [
         "S01E16",
         "S02E04",
-        "S05E01"
+        "S05E01",
+        "S07E03"
       ],
       "cues": {
         "S01E16": [
@@ -18873,6 +19271,9 @@
         ],
         "S05E01": [
           1788
+        ],
+        "S07E03": [
+          1326
         ]
       }
     },
@@ -18979,7 +19380,8 @@
       "verified": true,
       "episodes": [
         "S01E16",
-        "S04E06"
+        "S04E06",
+        "S06E01"
       ],
       "cues": {
         "S01E16": [
@@ -18987,6 +19389,9 @@
         ],
         "S04E06": [
           361
+        ],
+        "S06E01": [
+          1645
         ]
       }
     },
@@ -19054,7 +19459,9 @@
         "S01E17",
         "S03E02",
         "S04E15",
-        "S04E16"
+        "S04E16",
+        "S06E01",
+        "S07E02"
       ],
       "cues": {
         "S01E17": [
@@ -19068,6 +19475,16 @@
         ],
         "S04E16": [
           227
+        ],
+        "S06E01": [
+          134,
+          169,
+          1119
+        ],
+        "S07E02": [
+          250,
+          1209,
+          1213
         ]
       }
     },
@@ -19080,7 +19497,8 @@
       "episodes": [
         "S01E17",
         "S05E12",
-        "S05E14"
+        "S05E14",
+        "S06E01"
       ],
       "cues": {
         "S01E17": [
@@ -19093,6 +19511,10 @@
         ],
         "S05E14": [
           208
+        ],
+        "S06E01": [
+          1036,
+          1134
         ]
       }
     },
@@ -19497,7 +19919,8 @@
       "episodes": [
         "S04E17",
         "S04E19",
-        "S04E23"
+        "S04E23",
+        "S06E01"
       ],
       "cues": {
         "S04E17": [
@@ -19512,6 +19935,9 @@
         ],
         "S04E23": [
           341
+        ],
+        "S06E01": [
+          1008
         ]
       }
     },
@@ -19522,11 +19948,15 @@
       "source": "Manga vol. 44, archive p. 58. Shikamaru names the team when asked to take it the code. The door sign names its workplace sala de códigos on archive p. 90. Review code: {CRIPTOHOJA}.",
       "verified": true,
       "episodes": [
-        "S04E21"
+        "S04E21",
+        "S08E02"
       ],
       "cues": {
         "S04E21": [
           230
+        ],
+        "S08E02": [
+          981
         ]
       }
     },
@@ -19950,7 +20380,7 @@
     },
     {
       "japanese": "",
-      "english": "Shisui of the Body Flicker",
+      "english": "Shisui of the Body Flicker / the Teleporter of the Leaf",
       "spanish_es": "Shisui el Instantáneo",
       "source": "Manga vol. 58 p. 105. Bee recognizes Shisui by this epithet when Itachi identifies his eye. Review code: {E17SHISUI}.",
       "verified": true,
@@ -20079,7 +20509,7 @@
       "japanese": "",
       "english": "Water Style: Water Bomb Jutsu",
       "spanish_es": "Técnica acuática: Balas de agua",
-      "source": "Manga vol. 64 pp. 83 and 176. The notes give Suidan no jutsu on printed p. 88 during the allied attack. Review code: {E15AGUA}.",
+      "source": "Manga vol. 64 pp. 83 and 176. The notes give Suidan no jutsu on printed p. 88 during the allied attack. Official guide vol. 3 p. 321 identifies the basic water technique. Review codes: {E15AGUA}, {BOMBADEAGUA}.",
       "verified": true,
       "episodes": [
         "S01E11",
@@ -20387,6 +20817,192 @@
           547
         ]
       }
+    },
+    {
+      "japanese": "",
+      "english": "Demolitions Unit",
+      "spanish_es": "tropa de explosivos",
+      "source": "Official guide vol. 3 p. 84. Gari and Deidara are explicitly identified as members of this unit of the Stone. Review code: {UNIDADDEMOLICIONES}.",
+      "verified": true,
+      "episodes": [
+        "S06E01"
+      ],
+      "cues": {
+        "S06E01": [
+          1618
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Village Hidden in the Hot Springs",
+      "spanish_es": "Villa Oculta del Agua Caliente",
+      "source": "Official guide vol. 4 p. 146. Hidan’s profile names his village. Review code: {ALDEATERMAL}.",
+      "verified": true,
+      "episodes": [
+        "S05E06",
+        "S07E02"
+      ],
+      "cues": {
+        "S05E06": [
+          124
+        ],
+        "S07E02": [
+          166
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Vapor Style: Solid Fog Jutsu / Boil Release: Skilled Mist Technique",
+      "spanish_es": "Técnica de ebullición: Niebla habilidosa",
+      "source": "Official guide vol. 3 p. 293 and manga vol. 50 pp. 185-186. The guide names the acidic mist that melts Sasuke’s defences. Review code: {NIEBLASOLIDA}.",
+      "verified": true,
+      "episodes": [
+        "S05E01",
+        "S07E02"
+      ],
+      "cues": {
+        "S05E01": [
+          1928
+        ],
+        "S07E02": [
+          489
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Land of Steam / Land of Hot Water",
+      "spanish_es": "País del Agua Caliente",
+      "source": "Manga vol. 55 p. 44 and official guide vol. 3 p. 214. Both name the country of the feudal lord. Review code: {PAISVAPOR}.",
+      "verified": true,
+      "episodes": [
+        "S05E06",
+        "S07E02"
+      ],
+      "cues": {
+        "S05E06": [
+          125,
+          321
+        ],
+        "S07E02": [
+          649,
+          684,
+          1080
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Land of Silence",
+      "spanish_es": "País del Silencio",
+      "source": "Planeta Cómic, La historia secreta de Shikamaru, publisher’s synopsis (https://www.planetadelibros.com/libro-naruto-la-historia-secreta-de-shikamaru-novela/360903). Review code: {PAISSILENCIO}.",
+      "verified": true,
+      "episodes": [
+        "S07E03"
+      ],
+      "cues": {
+        "S07E03": [
+          164,
+          172,
+          176,
+          180,
+          198,
+          206,
+          399,
+          431,
+          505,
+          535,
+          893,
+          921,
+          922
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Insect User",
+      "spanish_es": "ninja usuario de insectos",
+      "source": "Official guide vol. 3 p. 23. Shibi Aburame’s profile gives the term for the specialty. Review code: {NINJAINSECTOS}.",
+      "verified": true,
+      "episodes": [
+        "S07E04"
+      ],
+      "cues": {
+        "S07E04": [
+          1672,
+          1679,
+          1696,
+          1879,
+          2002
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Shikoro Pass",
+      "spanish_es": "paso de Shikoro",
+      "source": "Naruto: Historia especial (vol. 72 + 1), p. 57. The lunch delivery scene names the pass Naruto is heading toward. Review code: {PASOSHIKORO}.",
+      "verified": true,
+      "episodes": [
+        "S08E01"
+      ],
+      "cues": {
+        "S08E01": [
+          708
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Scientific Ninja Tool",
+      "spanish_es": "herramienta científica ninja",
+      "source": "Planeta Cómic, Boruto vol. 2, publisher’s synopsis of the Chunin exam (https://www.planetadelibros.com/libro-boruto-n-0220/265126). Review code: {HERRAMIENTANINJA}.",
+      "verified": true,
+      "episodes": [
+        "S08E02"
+      ],
+      "cues": {
+        "S08E02": [
+          176,
+          762,
+          1191,
+          1361,
+          2936,
+          2972,
+          2974,
+          2978,
+          3366,
+          3463,
+          3465,
+          3657
+        ]
+      }
+    },
+    {
+      "japanese": "",
+      "english": "Wind Style: Gale Palm",
+      "spanish_es": "Técnica de viento: Vientos violentos",
+      "source": "Manga vol. 41 pp. 70 and 184. Nagato uses the move with Konan’s paper shuriken. Official guide vol. 4 p. 301 also names it. Review code: {PALMAVENDAVAL}.",
+      "verified": true,
+      "episodes": [
+        "S04E17",
+        "S04E23",
+        "S08E02"
+      ],
+      "cues": {
+        "S04E17": [
+          499
+        ],
+        "S04E23": [
+          342
+        ],
+        "S08E02": [
+          522,
+          2296
+        ]
+      }
     }
   ],
   "pending_tags": [
@@ -20618,11 +21234,14 @@
     },
     {
       "code": "INVOCINSECTOS",
-      "title": "Insect Summoning Jutsu (S02E02, cue 440)",
-      "body": "Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru».",
+      "title": "Insect Summoning Jutsu (S02E02, cue 440, S07E04, cue 1786)",
+      "body": "Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru». The beekeeper repeats the call in S07E04. Guide vol. 3 p. 23 identifies insect users but gives no name for this summon.",
       "cues": {
         "S02E02": [
           440
+        ],
+        "S07E04": [
+          1786
         ]
       }
     },
@@ -20761,11 +21380,14 @@
     },
     {
       "code": "BOLARELAMPAGO",
-      "title": "Lightning Ball (S02E03, cue 587)",
-      "body": "Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack.",
+      "title": "Lightning Ball (S02E03, cue 587, and S08E02, cue 2458)",
+      "body": "Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack or the lightning ball in the Chunin exam. The ball also forms part of the separately tagged shuriken combination in S08E02 cue 2822.",
       "cues": {
         "S02E03": [
           587
+        ],
+        "S08E02": [
+          2458
         ]
       }
     },
@@ -22043,6 +22665,449 @@
       "cues": {
         "S05E19": [
           451
+        ]
+      }
+    },
+    {
+      "code": "CLONESRESIDUALES",
+      "title": "Afterimage Clones (S06E01, cue 779)",
+      "body": "Rendered as «clones de imagen residual» for the images left by Shisui's high-speed movement. Searches for «clones de imágenes residuales», «imagen residual», «zanzo bunshin» and «clon de posimagen» did not verify the name. Official guide vol. 1, archive p. 198, verifies Técnica instantánea for the underlying movement technique.",
+      "cues": {
+        "S06E01": [
+          779
+        ]
+      }
+    },
+    {
+      "code": "TIFONSUPREMO",
+      "title": "Wind Style: Supreme Typhoon (S06E01, cue 1435)",
+      "body": "Rendered as «Técnica de viento: Tifón Supremo». Searches for «tifón supremo», «gran tifón», «taifu ikka» and «cortar el tifón» did not verify the name. The official guide vol. 3, archive p. 339, lists Gran ruptura for a different wind technique.",
+      "cues": {
+        "S06E01": [
+          1435
+        ]
+      }
+    },
+    {
+      "code": "GRANDUNAESTE",
+      "title": "Great Sand Dune of the East (S06E01, cue 1599)",
+      "body": "Rendered as «Gran Duna del Este» for the landmark near Orochimaru's hideout. Searches for «gran duna oriental», «gran duna» and «gran duna del este» gave no Planeta matches.",
+      "cues": {
+        "S06E01": [
+          1599
+        ]
+      }
+    },
+    {
+      "code": "AUN",
+      "title": "Aun Gate (S07E02, cue 10)",
+      "body": "Use “puerta Aun”. Naruto: Historia especial p. 51 glosses the letters on the Leaf gate, and manga vol. 23 p. 182 explains the Buddhist term A-Un when discussing Sakon and Ukon. Neither passage gives the gate a Spanish name.",
+      "cues": {
+        "S07E02": [
+          10
+        ]
+      }
+    },
+    {
+      "code": "HUMANOEXP",
+      "title": "Exploding Human (S07E02, cue 44 and later)",
+      "body": "Use “humano explosivo” for victims of Chino's technique. No matching Planeta OCR result for “humanos explosivos”.",
+      "cues": {
+        "S07E02": [
+          44
+        ]
+      }
+    },
+    {
+      "code": "GRANIZOAGUA",
+      "title": "Water Style: Rain Hail (S07E02, cues 143–144)",
+      "body": "Use “Técnica acuática: granizada”. The Planeta OCR search for “lluvia de granizo” did not identify Chino's technique.",
+      "cues": {
+        "S07E02": [
+          144
+        ]
+      }
+    },
+    {
+      "code": "ALDEABAMBU",
+      "title": "Bamboo Village (S07E02, cue 170 and later)",
+      "body": "Use “Villa del Bambú”, following the project's naming convention. Neither “villa del bambú” nor “aldea del bambú” found a matching Planeta OCR entry.",
+      "cues": {
+        "S07E02": [
+          170
+        ]
+      }
+    },
+    {
+      "code": "BANDARAYO",
+      "title": "Lightning Gang (S07E02, cue 189 and later)",
+      "body": "Use “Banda del Rayo”, the group's name. No matching Planeta OCR result for “banda del rayo”.",
+      "cues": {
+        "S07E02": [
+          189
+        ]
+      }
+    },
+    {
+      "code": "MERCADERMUERTE",
+      "title": "Merchant of Death (S07E02, cue 310)",
+      "body": "Use “Mercader de la Muerte” for Oyashiro's epithet. No matching Planeta OCR result for that wording.",
+      "cues": {
+        "S07E02": [
+          310
+        ]
+      }
+    },
+    {
+      "code": "COLISEO",
+      "title": "Coliseum (S07E02, cue 411 and later)",
+      "body": "Use “Coliseo” for the arena's proper name. No matching Planeta OCR result for “coliseo”.",
+      "cues": {
+        "S07E02": [
+          411
+        ]
+      }
+    },
+    {
+      "code": "RAIMEIRELAMPAGO",
+      "title": "Raimei, the Black Lightning Flash (S07E02, cue 426)",
+      "body": "Use “Raimei, el Relámpago Negro”. No matching Planeta OCR result for “Raimei” or “relámpago negro”.",
+      "cues": {
+        "S07E02": [
+          426
+        ]
+      }
+    },
+    {
+      "code": "SUZURANLLAMA",
+      "title": "Suzuran, the Eerie Flame of the White Moon (S07E02, cue 429)",
+      "body": "Use “Suzuran, la Llama Siniestra de la Luna Blanca”. No matching Planeta OCR result for “Suzuran” or “llama siniestra”.",
+      "cues": {
+        "S07E02": [
+          429
+        ]
+      }
+    },
+    {
+      "code": "KETSURYUGAN",
+      "title": "Ketsuryugan (S07E02, cue 615 and later)",
+      "body": "Keep “Ketsuryugan” for the Chinoike clan's eye technique, following the pattern for Sharingan. Neither name returned a match in the Planeta OCR index.",
+      "cues": {
+        "S07E02": [
+          615
+        ]
+      }
+    },
+    {
+      "code": "VALLEINFIERNO",
+      "title": "Hell Valley (S07E02, cue 631 and later)",
+      "body": "Use “Valle del Infierno”. Neither “valle del infierno” nor “valle infernal” returned a matching Planeta OCR entry.",
+      "cues": {
+        "S07E02": [
+          631
+        ]
+      }
+    },
+    {
+      "code": "VENDAVALDEV",
+      "title": "Severe Wind Destruction / Typhoon Style: High Wind Destruction (S07E02, cues 749–750 and 806)",
+      "body": "Use “vendaval devastador”, with “Técnica de tifón” in the full call. Planeta OCR searches for “técnica de tifón” and “destrucción de viento” did not identify Fuushin's technique. The English cues vary the wording, but both calls refer to his wind attack.",
+      "cues": {
+        "S07E02": [
+          749
+        ]
+      }
+    },
+    {
+      "code": "CHICOHURACAN",
+      "title": "the Hurricane Kid (S07E02, cue 792)",
+      "body": "Use “el Chico Huracán” for Fuushin's arena nickname. The Planeta OCR search for “niño huracán” did not identify it.",
+      "cues": {
+        "S07E02": [
+          792
+        ]
+      }
+    },
+    {
+      "code": "TOBARI",
+      "title": "Village of Tobari (S07E03, cue 375 and later)",
+      "body": "Use “Villa de Tobari”, preserving the English spelling of the name and following the project's naming convention. “Tobari” returned no Planeta OCR match.",
+      "cues": {
+        "S07E03": [
+          375
+        ]
+      }
+    },
+    {
+      "code": "MATADEMONIOS",
+      "title": "demon killer (S07E03, cue 414)",
+      "body": "Use “Matademonios” as the name of the shógi move. No matching Planeta OCR result for “mata demonios” or “matademonios”.",
+      "cues": {
+        "S07E03": [
+          414
+        ]
+      }
+    },
+    {
+      "code": "FUSHU",
+      "title": "Fushu Castle (S07E03, cues 727–732)",
+      "body": "Keep “Castillo Fushu” as the name and translate the characters' explanation of the term in the next cues. “Fushu” and “castillo fushu” returned no Planeta OCR match.",
+      "cues": {
+        "S07E03": [
+          727
+        ]
+      }
+    },
+    {
+      "code": "PLATAASCENDENTE",
+      "title": "Climbing Silver (S07E03, cues 1144 and 1153)",
+      "body": "Use “plata ascendente” for the shógi strategy and “plata” for the piece in move sequences. No matching Planeta OCR result for “plata ascendente” or “general de plata”.",
+      "cues": {
+        "S07E03": [
+          1144
+        ]
+      }
+    },
+    {
+      "code": "AMAGURIAMA",
+      "title": "Amaguriama (S07E04, cue 1023)",
+      "body": "Keep “Amaguriama”, the shop name as written in the subtitle. No matching Planeta OCR result for “Amaguriama”. Official character guide vol. 4, archive p. 112, mentions amaguri chestnuts as a food, without naming the shop.",
+      "cues": {
+        "S07E04": [
+          1023
+        ]
+      }
+    },
+    {
+      "code": "BAILENUBE",
+      "title": "Hidden Cloud Dance (S07E04, cues 1519, 1522 and 1545)",
+      "body": "Use “Baile de la Nube” for the dance Killer Bee proposes. “Baile de la Nube” and “Danza de la Nube” did not identify the dance in the Planeta OCR archive.",
+      "cues": {
+        "S07E04": [
+          1519
+        ]
+      }
+    },
+    {
+      "code": "SAMBAARENA",
+      "title": "Hidden Sand Samba (S07E04, cue 1546)",
+      "body": "Use “Samba de la Arena” for the suggested counter to the Raikage's dance. “Samba de la Arena” returned no Planeta OCR match.",
+      "cues": {
+        "S07E04": [
+          1546
+        ]
+      }
+    },
+    {
+      "code": "SORAKU",
+      "title": "Soraku (S07E04, cue 1761 and later)",
+      "body": "Keep “Soraku” for the settlement near the beekeeper's bamboo grove. “Soraku” returned no Planeta OCR match.",
+      "cues": {
+        "S07E04": [
+          1761
+        ]
+      }
+    },
+    {
+      "code": "REINAGULA",
+      "title": "Legendary Queen of Gluttony (S08E01, cues 252-253, 267 and 273)",
+      "body": "Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be Hinata. Rendered as «Legendaria Reina de la Gula», shortened in Boruto's follow-up. The local Spanish manga and guide search for «reina de la gula» returned no match. Manga vol. 44 p. 91 contains «gula» in an unrelated annotation.",
+      "cues": {
+        "S08E01": [
+          252,
+          253,
+          267,
+          273
+        ]
+      }
+    },
+    {
+      "code": "PALACIODRAGON",
+      "title": "Palace of the Dragon King (S08E02, cue 54)",
+      "body": "Rendered «Palacio del Rey Dragón» for Urashiki's place of confinement for Toneri. Planeta archive searches for «palacio del rey dragón» and «ryugujo» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          54
+        ]
+      }
+    },
+    {
+      "code": "TRENTRUENO",
+      "title": "Thunder Train (S08E02, cues 204-205)",
+      "body": "Rendered «Tren del Trueno» for the train robbed in Team 7's mission. Planeta archive searches for «tren del trueno» and «tren relámpago» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          204
+        ]
+      }
+    },
+    {
+      "code": "SERPIENTEELECTRICA",
+      "title": "Snake Lightning (S08E02, cue 520)",
+      "body": "Rendered «Serpiente Eléctrica» for Mitsuki's counterattack. Planeta archive searches for «serpiente eléctrica» and «serpiente de trueno» did not identify this technique.",
+      "cues": {
+        "S08E02": [
+          520
+        ]
+      }
+    },
+    {
+      "code": "FORMACIONGENBU",
+      "title": "Genbu Winter Wind Emperor Formation (S08E02, cue 1542)",
+      "body": "Rendered «Formación del Emperador del Viento Invernal Genbu» for the Genbu Trio's interrupted call. The Planeta archive finds other uses of «Genbu» (official guide vol. 3, OCR p. 208), with no match for this move or «viento invernal».",
+      "cues": {
+        "S08E02": [
+          1542
+        ]
+      }
+    },
+    {
+      "code": "MANUALESTRATEGIA",
+      "title": "Shinobi Military Strategy Handbook (S08E02, cues 1581 and 1591)",
+      "body": "Rendered «Manual de Estrategia Militar Shinobi» for the textbook named in the first Chunin exam, shortened in Sarada's reply. Planeta archive searches for «manual de estrategia», «manual de estrategia militar» and «manual de estrategia shinobi» did not verify the title.",
+      "cues": {
+        "S08E02": [
+          1581
+        ]
+      }
+    },
+    {
+      "code": "SOBRECARGA",
+      "title": "Lightning Style: Overdrive (S08E02, cue 2073)",
+      "body": "Rendered «Técnica de trueno: Sobrecarga» for Mitsuki's use of lightning chakra to increase his speed. Planeta archive searches for «sobrecarga», «sobremarcha» and «sobremarcha de trueno» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2073
+        ]
+      }
+    },
+    {
+      "code": "SEPULTURASERPIENTES",
+      "title": "Striking Shadow Snake Burial (S08E02, cue 2571)",
+      "body": "Rendered «Sepultura de las Serpientes de las Sombras» after the established «Serpientes de las Sombras». Planeta archive searches for «sepultura de serpientes» and «entierro serpientes» did not verify the variant.",
+      "cues": {
+        "S08E02": [
+          2571
+        ]
+      }
+    },
+    {
+      "code": "MARCAARENA",
+      "title": "Iron Sand Marking (S08E02, cue 2607)",
+      "body": "Rendered «marca de arena ferruginosa» for Shinki's magnetic mark. Official guide vol. 4, OCR pp. 258-259, verifies the material name. Searches for «marca de arena ferruginosa» and «sello de arena ferruginosa» did not identify this mark.",
+      "cues": {
+        "S08E02": [
+          2607
+        ]
+      }
+    },
+    {
+      "code": "TRANSFORMACIONERMITANA",
+      "title": "Sage Transformation (S08E02, cue 2614)",
+      "body": "Mitsuki says «tendré que transformarme en ermitaño». Official guide vol. 3 p. 107 uses the verb for Jugo. Manga vol. 61 pp. 73-74 describes his clan’s absorption of natural energy and distinguishes Kabuto’s sage mode. Vol. 68 p. 9 describes Jugo’s power in Sasuke’s Susanoo. These passages support the wording of the action, but leave the name for Mitsuki’s transformation unconfirmed.",
+      "cues": {
+        "S08E02": [
+          2614
+        ]
+      }
+    },
+    {
+      "code": "PUNOHIERRO",
+      "title": "Black Iron Fist (S08E02, cues 2788 and 2793)",
+      "body": "Rendered «Puño de Hierro Negro» for Shinki's attack and defence technique. Planeta archive searches for «puño de hierro negro» and «puño negro de hierro» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2788
+        ]
+      }
+    },
+    {
+      "code": "SHURIKENRELAMPAGO",
+      "title": "Lightning Ball Shuriken Jutsu (S08E02, cue 2822)",
+      "body": "Rendered «Shuriken de Bola de Relámpago» for Boruto's improvised combination with Sarada. Planeta archive search for «shuriken de bola de relámpago» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2822
+        ]
+      }
+    },
+    {
+      "code": "ALASHIERRO",
+      "title": "Iron Sand: Black Iron Wings (S08E02, cue 2865)",
+      "body": "Rendered «Arena ferruginosa: Alas de Hierro Negro» for Shinki's attack. Planeta archive searches for «alas de hierro negro» and «alas negras de hierro» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2865
+        ]
+      }
+    },
+    {
+      "code": "RAFAGABORUTO",
+      "title": "Boruto Stream (S08E02, cues 2885 and 2892-2894)",
+      "body": "Rendered «Ráfaga de Boruto» for Boruto's wind-propelled attack, with the call split across the existing cues. Planeta archive searches for «ráfaga Boruto» and «corriente Boruto» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2885
+        ]
+      }
+    },
+    {
+      "code": "RELAMPAGOPURPURA",
+      "title": "Purple Lightning (S08E02, cues 2914 and 2916)",
+      "body": "Rendered «Relámpago Púrpura» for the Sixth Hokage's technique used in the final. Planeta archive searches for «relámpago púrpura», «rayo púrpura» and «shiden» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          2914
+        ]
+      }
+    },
+    {
+      "code": "SUBARUBOSHI",
+      "title": "Ameno Subaruboshinomikoto (S08E02, cue 3054)",
+      "body": "Retains the baseline's spelling of Urashiki's spoken technique. A Planeta archive search for «Ameno Subaruboshinomikoto» did not verify the transcription.",
+      "cues": {
+        "S08E02": [
+          3054
+        ]
+      }
+    },
+    {
+      "code": "CORTEHUESOS",
+      "title": "Bloody Mist Sword Art: Bone Mutilation (S08E02, cue 3353)",
+      "body": "Rendered «Arte de espada de la Niebla Sangrienta: Corte de Huesos» for Chojuro's sword attack. Planeta archive searches for «mutilación ósea», «corte de huesos» and «honekiri» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          3353
+        ]
+      }
+    },
+    {
+      "code": "SELLADOCENIZA",
+      "title": "Lava Style: Ash Stone Sealing Jutsu (S08E02, cues 3356-3357)",
+      "body": "Rendered «Técnica de fusión: Sellado de Piedra de Ceniza» for Kurotsuchi's call. Planeta archive searches for «sellado de piedra de ceniza» and «piedra de ceniza» did not identify this call. Official guide vol. 3, OCR p. 328, gives «Técnica de fusión: Cal concentrada» for a related technique.",
+      "cues": {
+        "S08E02": [
+          3357
+        ]
+      }
+    },
+    {
+      "code": "INUKAITAKERU",
+      "title": "Inukai Takeru no Mikoto (S08E02, cue 3436)",
+      "body": "Retains the baseline's spelling of Momoshiki's spoken technique. A Planeta archive search for «Inukai Takeru no Mikoto» did not verify the transcription.",
+      "cues": {
+        "S08E02": [
+          3436
+        ]
+      }
+    },
+    {
+      "code": "RASENGANINVISIBLE",
+      "title": "Vanishing Rasengan (S08E02, cues 3523-3524)",
+      "body": "Rendered «Rasengan Invisible» for the Rasengan that continues its path after vanishing from sight. Planeta archive searches for «Rasengan invisible» and «Rasengan evanescente» did not verify the name.",
+      "cues": {
+        "S08E02": [
+          3523
         ]
       }
     }
