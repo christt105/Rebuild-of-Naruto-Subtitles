@@ -783,3 +783,11 @@ Use “ninja de los insectos” for the specialty Shino shares with the beekeepe
 ### `{SORAKU}` - Soraku (S07E04, cue 1761 and later)
 
 Keep “Soraku” for the settlement near the beekeeper's bamboo grove. “Soraku” returned no Planeta OCR match.
+
+### `{REINAGULA}` - Legendary Queen of Gluttony (S08E01, cues 252-253, 267 and 273)
+
+Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be Hinata. Rendered as «Legendaria Reina de la Gula», shortened in Boruto's follow-up. The local Spanish manga and guide search for «reina de la gula» returned no match.
+
+### `{PASOSHIKORO}` - Shikoro Pass (S08E01, cue 708)
+
+Mitsuki names the pass Naruto is heading toward. Rendered as «paso de Shikoro», preserving the English baseline's proper name. The local Spanish manga and guide search for «Shikoro» returned no match.
