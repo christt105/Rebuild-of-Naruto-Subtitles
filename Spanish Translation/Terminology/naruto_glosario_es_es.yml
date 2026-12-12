@@ -237,7 +237,7 @@
 - japanese: "穢土転生"
   english: "Edo Tensei / Reanimation Jutsu"
   spanish_es: "Resurrección de ultratumba"
-  source: "Manga vol. 14 p. 42 and vol. 55 p. 186. Official guide vol. 1 p. 182 gives the full summoning call. Review code: {EDOTENSEI}."
+  source: "Manga vol. 14 p. 42 and vol. 55 p. 186. Official guide vol. 1 p. 182 gives the full summoning call. Review codes: {E16EDO}, {EDOTENSEI}."
   verified: true
 
 - japanese: "(no aplica, apodo/broma de Kakashi)"
@@ -654,9 +654,9 @@
   verified: true
 
 - japanese: "和解の印"
-  english: "Seal of Reconciliation"
-  spanish_es: "el Sello de la Reconciliacion"
-  source: "naruto.fandom.com/es, titulo de episodio real confirmado"
+  english: "Seal of Reconciliation / Unison Sign"
+  spanish_es: "sello de la reconciliación"
+  source: "Manga vol. 72 p. 124. Naruto recalls the academy gesture at the end of the duel. Review codes: {E15RECONCILIA}, {SELLOR}."
   verified: true
 
 - japanese: "(apodo, no japones)"
@@ -1679,4 +1679,184 @@
   english: "Shisui of the Body Flicker"
   spanish_es: "Shisui el Instantáneo"
   source: "Manga vol. 58 p. 105. Bee recognizes Shisui by this epithet when Itachi identifies his eye. Review code: {E17SHISUI}."
+  verified: true
+
+- japanese: ""
+  english: "Super Weighted Boulder Jutsu"
+  spanish_es: "Técnica de la roca de peso superañadido"
+  source: "Manga vol. 59 p. 177. The translation notes identify Ohnoki's strengthened rock technique. Review code: {ROCASUPERPESO}."
+  verified: true
+
+- japanese: ""
+  english: "Mouse Hairball"
+  spanish_es: "bola de pelo de rata"
+  source: "Manga vol. 59 p. 169. Bee recognizes Yugito's homing attack. Review code: {RATONPELO}."
+  verified: true
+
+- japanese: ""
+  english: "Bug Bite"
+  spanish_es: "Insecto devorador"
+  source: "Manga vol. 60 p. 15. The call immediately precedes the cat claws and leech attacks. Review code: {MORDISCOINSECTO}."
+  verified: true
+
+- japanese: ""
+  english: "Little Toe Attack"
+  spanish_es: "ataque del dedo pequeño"
+  source: "Manga vol. 62 p. 79. Guy strikes the statue's toe. Review code: {ATAQUEMENIQUE}."
+  verified: true
+
+- japanese: ""
+  english: "Super Mini Tailed Beast Bomb"
+  spanish_es: "Super-mini-bijúdama"
+  source: "Manga vol. 62 p. 126. Naruto calls the miniature attack against the statue. Review code: {SUPERMINIBIJUDAMA}."
+  verified: true
+
+- japanese: ""
+  english: "Super Fire Style Genjutsu Slice Giant Shuriken Two-Step Drop Jutsu"
+  spanish_es: "Técnica suprema física, corte ilusorio superígneo del gran shuriken y la doble caída"
+  source: "Manga vol. 65 p. 96. Young Hashirama names the technique he wants to develop with Madara. Review code: {SUPERTECNICAHASHIRAMA}."
+  verified: true
+
+- japanese: ""
+  english: "Chojo Kebutsu: Artifacts of the Buddha"
+  spanish_es: "Buda transformado en la cima"
+  source: "Manga vol. 65 pp. 148 and 181. The panel and the translation notes name the attack. Review code: {CHOJOKEBUTSU}."
+  verified: true
+
+- japanese: ""
+  english: "Tenth Edict on Enlightenment"
+  spanish_es: "Regreso a la sociedad de Kuoan"
+  source: "Manga vol. 65 pp. 150 and 181. The notes explain the reference to the tenth oxherding picture. Review code: {EDICTOILUMINACION}."
+  verified: true
+
+- japanese: ""
+  english: "Water Style: Water Bomb Jutsu"
+  spanish_es: "Técnica acuática: Balas de agua"
+  source: "Manga vol. 64 pp. 83 and 176. The notes give Suidan no jutsu on printed p. 88 during the allied attack. Review code: {E15AGUA}."
+  verified: true
+
+- japanese: ""
+  english: "Fire Style: Majestic Flame Jutsu"
+  spanish_es: "Técnica ígnea: Llamaradas intensas"
+  source: "Manga vol. 64 pp. 84 and 176. The notes give Gôen no jutsu on printed p. 89 when the Sarutobi attack. Review code: {E15SARUTOBI}."
+  verified: true
+
+- japanese: ""
+  english: "Wood Style: Wood Clone Jutsu"
+  spanish_es: "Técnica de madera: Multiplicación de madera"
+  source: "Manga vol. 66 pp. 80 and 178 identify Mokubunshin no jutsu. Official guide vol. 3 p. 340 indexes the technique. Review code: {E15CLONMADERA}."
+  verified: true
+
+- japanese: ""
+  english: "Three-Way Deadlock Summoning"
+  spanish_es: "triple invocación vinculada"
+  source: "Manga vol. 66 p. 112. The three summons appear together on the battlefield. Review code: {E15TRIPLE}."
+  verified: true
+
+- japanese: ""
+  english: "Scorch Style Nimbus Gale Jet Black Arrow Formation Zero"
+  spanish_es: "Técnica ardiente: Vendaval halo de luz flecha azabache tipo cero"
+  source: "Manga vol. 66 p. 123. Minato proposes the long name and immediately retracts it. Review code: {E15FLECHANEGRA}."
+  verified: true
+
+- japanese: ""
+  english: "Scorch Style Nimbus Tempest"
+  spanish_es: "Técnica incandescente: Vendaval de halo de luz"
+  source: "Manga vol. 67 pp. 70 and 175. Minato uses the short name during the exchange of positions. Review code: {E16NIMBO}."
+  verified: true
+
+- japanese: ""
+  english: "Six Crimson Ray Formation"
+  spanish_es: "Formación de seis soles rojos"
+  source: "Manga vol. 67 p. 175. The notes identify Obito's six-sided barrier separately from the four-Hokage formation. Review code: {E16BARRERA}."
+  verified: true
+
+- japanese: ""
+  english: "Nunoboko"
+  spanish_es: "espada Nunoboko"
+  source: "Manga vol. 68 pp. 60 and 61. Obito names the Sage's sword and describes its power. Review code: {E16NUNOBOKO}."
+  verified: true
+
+- japanese: ""
+  english: "Choku Tomoe"
+  spanish_es: "cenefas rectas"
+  source: "Manga vol. 68 p. 165. Madara describes the pattern in Sasuke's eyes. Review code: {CHOKUTOMOE}."
+  verified: true
+
+- japanese: ""
+  english: "Wind Style: Sand Bomb Salvo"
+  spanish_es: "Técnica de viento: Perdigones de arena"
+  source: "Manga vol. 69 p. 9. Shukaku calls the move against Madara. The unrelated gloss for Sasandan on p. 200 conflicts with the panel. Review code: {BOMBAARENA}."
+  verified: true
+
+- japanese: ""
+  english: "Desert Hands"
+  spanish_es: "Desierto-tipo contrario"
+  source: "Manga vol. 69 p. 43. Gaara counters the chains pulling Shukaku away. Review code: {MANOSDESIERTO}."
+  verified: true
+
+- japanese: ""
+  english: "Wicked Tongue / Wagging Tongues"
+  spanish_es: "Lengua viperina / Lengua parlanchina"
+  source: "Manga vol. 69 p. 62. White Zetsu gives both nicknames in the same speech bubble. Review code: {ZETSULENGUAS}."
+  verified: true
+
+- japanese: ""
+  english: "Double Blast"
+  spanish_es: "¡Dos regalitos!"
+  source: "Manga vol. 69 p. 104. Suigetsu taunts his opponent as he fires with both hands. Review code: {DOBLEDESCARGA}."
+  verified: true
+
+- japanese: ""
+  english: "Sand Wave"
+  spanish_es: "Onda del desierto"
+  source: "Manga vol. 69 p. 140. Gaara calls the attack alongside Kamui and Rasengan. Review code: {OLAARENA}."
+  verified: true
+
+- japanese: ""
+  english: "Rabbit Goddess"
+  spanish_es: "diosa conejo"
+  source: "Manga vol. 70 p. 33 and official guide vol. 3 p. 217. Hagoromo recalls the name people gave his mother. Review code: {DIOSACONEJO}."
+  verified: true
+
+- japanese: ""
+  english: "Sage Art: Lava Style Rasen Shuriken"
+  spanish_es: "Técnica de ermitaño: Rasen shuriken de fusión"
+  source: "Manga vol. 70 p. 79. Naruto uses Son's chakra against Madara. Review code: {RASENLAVA}."
+  verified: true
+
+- japanese: ""
+  english: "Tailed Beast Bomb Rasen Shuriken"
+  spanish_es: "Bijúdama Rasen Shuriken"
+  source: "Manga vol. 70 p. 195. The translation notes identify the technique on printed p. 147. Review code: {RASENBIJUDAMA}."
+  verified: true
+
+- japanese: ""
+  english: "Root Time-Space"
+  spanish_es: "espacio primigenio"
+  source: "Manga vol. 71 p. 86. Black Zetsu identifies the space connected to Kaguya's other five worlds. Review code: {DIMENSIONRAIZ}."
+  verified: true
+
+- japanese: ""
+  english: "Sage Art: Super Tailed Beast Rasen Shuriken"
+  spanish_es: "Técnica ermitaña: Súper-Bijū Rasengan shuriken"
+  source: "Manga vol. 71 p. 153. Naruto launches the nine attacks together. The panel spells this particular call with Rasengan. Review code: {RASENSUPERBIJU}."
+  verified: true
+
+- japanese: ""
+  english: "Shinobi's Three Taboos / Three Prohibitions of Shinobi"
+  spanish_es: "las tres prohibiciones ninja"
+  source: "Manga vol. 17 p. 110 and official guide vol. 2 p. 305. Jiraiya teaches Naruto the three prohibitions. Review code: {TABU}."
+  verified: true
+
+- japanese: ""
+  english: "Suirendo"
+  spanish_es: "cueva de la cortina de agua"
+  source: "Manga vol. 72 p. 26. Son Goku names the place where he plans to return. Review code: {SUIRENDO}."
+  verified: true
+
+- japanese: ""
+  english: "Indra's Arrow"
+  spanish_es: "Flecha de Indra"
+  source: "Manga vol. 72 p. 111. Sasuke identifies the arrow he has just fired at Naruto. Review code: {FLECHAINDRA}."
   verified: true

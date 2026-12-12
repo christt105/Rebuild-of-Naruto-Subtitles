@@ -64,15 +64,15 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E08 | Nightfall | Anochecer | Naruto Senjou | Fusionado | PR #94, PR #106 |
 | S05E09 | Swordsmen | Espadachines | Naruto Senjou | Fusionado | PR #81, PR #106 |
 | S05E10 | Reinforcements | Refuerzos | Naruto Senjou | Fusionado | PR #87, PR #106 |
-| S05E11 | The Power of a Name | El Poder de un Nombre | Naruto Senjou | Pendiente |  |
-| S05E12 | Eyes That See in the Dark | Ojos que Ven en la Oscuridad | Naruto Senjou | Pendiente |  |
-| S05E13 | The Risk of Reanimation | El Riesgo de la Reanimación | Naruto Senjou | Pendiente |  |
-| S05E14 | Sasuke's Answer | La Respuesta de Sasuke | Naruto Senjou | Pendiente |  |
-| S05E15 | The Allied Shinobi Forces | La Alianza Shinobi | Naruto Senjou | Pendiente |  |
-| S05E16 | The Ten-Tails Jinchuriki | El Jinchūriki del Diez Colas | Naruto Senjou | Pendiente |  |
-| S05E17 | Madara Uchiha | Madara Uchiha | Naruto Senjou | Pendiente |  |
-| S05E18 | She of the Beginning | Ella, la del Principio | Naruto Senjou | Pendiente |  |
-| S05E19 | Revolution | Revolución | Naruto Senjou | Pendiente |  |
+| S05E11 | The Power of a Name | El Poder de un Nombre | Naruto Senjou | Fusionado | PR #82, PR #109 |
+| S05E12 | Eyes That See in the Dark | Ojos que Ven en la Oscuridad | Naruto Senjou | Fusionado | PR #91, PR #109 |
+| S05E13 | The Risk of Reanimation | El Riesgo de la Reanimación | Naruto Senjou | Fusionado | PR #86, PR #109 |
+| S05E14 | Sasuke's Answer | La Respuesta de Sasuke | Naruto Senjou | Fusionado | PR #95, PR #109 |
+| S05E15 | The Allied Shinobi Forces | La Alianza Shinobi | Naruto Senjou | Fusionado | PR #83, PR #109 |
+| S05E16 | The Ten-Tails Jinchuriki | El Jinchūriki del Diez Colas | Naruto Senjou | Fusionado | PR #93, PR #109 |
+| S05E17 | Madara Uchiha | Madara Uchiha | Naruto Senjou | Fusionado | PR #92, PR #109 |
+| S05E18 | She of the Beginning | Ella, la del Principio | Naruto Senjou | Fusionado | PR #97, PR #109 |
+| S05E19 | Revolution | Revolución | Naruto Senjou | Fusionado | PR #80, PR #109 |
 | S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | Pendiente |  |
 | S07E02 | Sasuke | Sasuke | Naruto Hiden | Pendiente |  |
 | S07E03 | Shikamaru | Shikamaru | Naruto Hiden | Pendiente |  |

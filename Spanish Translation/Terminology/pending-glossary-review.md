@@ -64,11 +64,6 @@ S01E11, cues 1249, 1295, 1307 and 1316. Only cue 1249 is tagged. The subtitles r
 
 Rechecked against the local archive on 2026-12-08. Manga vol. 16, OCR p. 194, and official guide vol. 2, OCR p. 201, confirmed Dos Mil Golpes Encadenados, now used at cue 1312. Gran golpe cuádruple in guide vol. 1, OCR p. 164, is the separate basic Uzumaki Naruto Combo. Clone Body Slam, the scroll and handbook names, and the 4,000-hit extension remain provisional.
 
-### `{TABU}` - Shinobi's Three Taboos (S01E12)
-Jiraiya's lesson to Naruto about "the 'Shinobi's Three Taboos'" (alcohol, women, money), cues 772-782 and reprised at cue 820. Rendered "los Tres Tabúes del Shinobi". No source found; appears to be filler-episode invented terminology, not core canon vocabulary. Checked 2026-09-24: "tabú" appears several times in the guide but always as a generic word (Naruto's fox secret, Chōji's weight, etc.), never as "Tres Tabúes del Shinobi" — consistent with this being filler-invented.
-
-Rechecked against the local archive on 2026-12-08. Searches for the three taboos and for the combined alcohol, women and money wording gave no match for this title.
-
 ### `{DARKNIN}` - the legendary "Dark Ninja" (S01E12)
 Epithet of the thug gang's leader, a former Chunin of the Hidden Stone Village: "the legendary 'Dark Ninja'" (cue 837). Rendered "el legendario 'Ninja de las Tinieblas'". Minor one-off filler character; no source found. Checked 2026-09-24 against the manga/guide OCR database: no hit.
 
@@ -591,7 +586,7 @@ Rendered «Técnica de la Furia» for the forbidden Tsuchigumo technique. The Pl
 
 ### `{KYUSUKEVELOZ}` - Kyusuke the Swift (S04E23, cue 403)
 
-Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz.
+Rendered “Kyusuke el Veloz” for his introduction, which links the epithet to his speed as a scout. No match in the Planeta manga and guide OCR for Kyusuke, Kyúsuke, Kyuusuke or Kyusuke Veloz. The introduction recurs in S05E13, cue 1159. Searches for Kyusuke, Kyûsuke and the epithet did not locate a printed name for the scout.
 
 ### `{DOBLEPANTERA}` - Double Black Panthers (S05E07, cue 1085)
 
@@ -656,3 +651,11 @@ Rendered «Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu». S
 ### `{GLOBOSAGUA}` - Water Balloon Jutsu (S05E10, cue 670)
 
 Rendered «Técnica de Globos de Agua». Searches for «globo de agua», «globos de agua», «mizufûsen» and «globos agua mizukage» did not verify Gengetsu's technique. The water balloons in manga vol. 17 are training props. This call is distinct from the Hozuki clan's Chorro de Agua at cue 723. Manga vol. 59 p. 15 names the Hozuki water jets used later in this fight. There is no matching name for the balloons.
+
+### `{E15TIERRA}` - Earth Style Barrier (S05E15, cue 872)
+
+Rendered «Barrera terrestre», matching Shikamaru's preceding description of the simple defensive walls that shinobi from other villages can raise. Searches for «barrera terrestre», «muro de tierra» and «muralla de tierra» did not verify a specific technique name for that call. Manga vol. 66 p. 50 describes a simple wall any shinobi can raise. The allied wall appears on p. 54 without a spoken name.
+
+### `{HONOIKAZUCHI}` - Inferno Style: Honoikazuchi (S05E19, cue 451)
+
+Rendered «Técnica flamígera: Honoikazuchi». Manga vol. 50, archive p. 184, verifies «técnica flamígera» for Enton. Searches for «Honoikazuchi», «Hono Ikazuchi», «Takemikazuchi» and «relámpago de fuego» did not verify the full attack name. Manga vol. 72 p. 196 names Kagutsuchi in the final duel. Neither the scene nor the notes identify this separate Honoikazuchi call.

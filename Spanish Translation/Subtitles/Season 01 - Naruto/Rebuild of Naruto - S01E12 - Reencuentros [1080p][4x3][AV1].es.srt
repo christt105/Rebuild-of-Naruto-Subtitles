@@ -3378,12 +3378,12 @@ Puedes gastarte esto...
 772
 00:59:43,162 --> 00:59:47,166
 ¡Recuerda que los shinobi deben respetar
-los "Tres Tabúes del Shinobi"! {TABU}
+las tres prohibiciones ninja!
 
 773
 00:59:47,500 --> 00:59:50,670
-¿Los Tres Tabúes del Shinobi...?
-¿Qué es eso?
+¿Las tres prohibiciones ninja...?
+¿Y eso qué es?
 
 774
 00:59:50,920 --> 00:59:52,714
@@ -3391,12 +3391,11 @@ los "Tres Tabúes del Shinobi"! {TABU}
 
 775
 00:59:52,964 --> 00:59:54,650
-Los "tres tabúes" son
-las tres tentaciones
+Son las tres tentaciones
 
 776
 00:59:54,674 --> 00:59:57,343
-¡que llevan a la ruina a los shinobi!
+que llevan a la ruina a los shinobi.
 
 777
 00:59:57,616 --> 01:00:02,246
@@ -3597,7 +3596,7 @@ hartado del festival?
 
 820
 01:03:13,456 --> 01:03:17,043
-¡Repite otra vez esos tres Tabúes del Shinobi!
+¡Repíteme las tres prohibiciones ninja!
 
 821
 01:03:17,502 --> 01:03:20,421

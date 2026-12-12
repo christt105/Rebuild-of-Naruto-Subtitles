@@ -1,142 +1,140 @@
 1
 00:00:12,178 --> 00:00:14,431
-<i>What is a clan?</i>
+<i>¿Qué es un clan?</i>
 
 2
 00:00:21,070 --> 00:00:22,622
-<i>What is a village?</i>
+<i>¿Qué es una villa?</i>
 
 3
 00:00:25,649 --> 00:00:28,459
-<i>What is... a shinobi?</i>
+<i>¿Qué es... un shinobi?</i>
 
 4
 00:00:35,952 --> 00:00:36,995
-What am I?
+¿Qué soy yo?
 
 5
 00:00:46,896 --> 00:00:48,147
-Found you!
+¡Te encontramos!
 
 6
 00:00:51,885 --> 00:00:52,886
-You guys...?
+¿Vosotros...?
 
 7
 00:00:55,856 --> 00:00:57,941
-What are you doing here?
+¿Qué hacéis aquí?
 
 8
 00:00:59,083 --> 00:01:00,793
-Stopping the Reanimation.
+Anular la Resurrección de ultratumba.
 
 9
 00:01:01,561 --> 00:01:02,312
-Huh?
+¿Eh?
 
 10
 00:01:04,397 --> 00:01:05,648
-This is Kabuto?
+¿Este es Kabuto?
 
 11
 00:01:06,524 --> 00:01:07,859
-He's kind of gross, huh?
+Es un poco asqueroso, ¿eh?
 
 12
 00:01:09,027 --> 00:01:12,029
-This one coming out of
-his gut looks like a huge—
+Lo que le sale de la tripa
+parece un enorme...
 
 13
 00:01:12,054 --> 00:01:14,014
-Just leave him be.
+Dejadlo en paz.
 
 14
 00:01:16,425 --> 00:01:17,551
-She's alive.
+Está viva.
 
 15
 00:01:18,369 --> 00:01:21,206
-What do you want with me
-at this point?
+¿Qué queréis de mí a estas alturas?
 
 16
 00:01:21,915 --> 00:01:23,750
-Why'd you go out of your way
-to look for me?
+¿Por qué os habéis molestado en buscarme?
 
 17
 00:01:23,917 --> 00:01:26,878
-Oh yeah! That's right. See...
+¡Ah, sí! Es verdad. Mira...
 
 18
 00:01:27,987 --> 00:01:30,613
-We found something incredible
-in one of the hideouts.
+Encontramos algo increíble
+en uno de los escondites.
 
 19
 00:01:31,073 --> 00:01:32,291
-Now let's see...
+A ver...
 
 20
 00:01:32,967 --> 00:01:36,637
-Earlier, you said that you and Itachi
-stopped the Reanimation, right?
+Antes has dicho que Itachi y tú
+detuvisteis la Resurrección de ultratumba.
 
 21
 00:01:38,848 --> 00:01:42,602
-But I don't think it worked
-on the reanimated Madara.
+Pero con Madara no parece
+que haya funcionado.
 
 22
 00:01:44,278 --> 00:01:45,571
-I see.
+Ya veo.
 
 23
 00:01:46,356 --> 00:01:47,899
-So it hasn't been stopped.
+Así que sigue activa.
 
 24
 00:01:48,399 --> 00:01:52,112
-I'm talking to Sasuke!
-Don't interrupt me.
+¡Estoy hablando con Sasuke!
+¡No me interrumpas!
 
 25
 00:01:52,529 --> 00:01:54,614
-Anyway, never mind that.
+Bueno, da igual.
 
 26
 00:01:54,740 --> 00:01:55,741
-Look!
+¡Mira!
 
 27
 00:01:56,908 --> 00:01:58,159
-Look, look!
+¡Mira, mira!
 
 28
 00:02:05,625 --> 00:02:07,127
-See! Amazing, right?!
+¿A que es increíble?
 
 29
 00:02:07,669 --> 00:02:11,214
-With this, Taka can rule
-the shinobi world!
+¡Con esto, Taka puede dominar
+el mundo ninja!
 
 30
 00:02:11,256 --> 00:02:12,382
-This is it...
+Es esto...
 
 31
 00:02:15,802 --> 00:02:19,889
-I have to meet up with someone.
+Tengo que ver a alguien.
 
 32
 00:02:21,015 --> 00:02:22,016
-I'm leaving.
+Me voy.
 
 33
 00:02:22,183 --> 00:02:23,726
-Huh? Who?
+¿Eh? ¿A quién?
 
 34
 00:02:24,561 --> 00:02:25,687
@@ -144,349 +142,334 @@ Orochimaru.
 
 35
 00:02:26,062 --> 00:02:26,896
-Huh?!
+¿¡Qué!?
 
 36
 00:02:26,938 --> 00:02:28,606
-What are you talking about?
+¿De qué estás hablando?
 
 37
 00:02:28,648 --> 00:02:31,309
-You're the one who killed
-Orochimaru, right?
+Tú mataste a Orochimaru, ¿no?
 
 38
 00:02:31,776 --> 00:02:34,112
-With a man that tenacious...
-do you really think
+Con lo correoso que es...
+¿De verdad crees
 
 39
 00:02:34,154 --> 00:02:36,030
-he would die so easily?
+que moriría tan fácilmente?
 
 40
 00:02:39,033 --> 00:02:42,078
-And even if I do find him vile...
+Y por mucho asco que me dé...
 
 41
 00:02:42,120 --> 00:02:44,038
-I need him to do something for me.
+necesito que haga algo por mí.
 
 42
 00:02:44,831 --> 00:02:47,000
-It's time to see the all-knowing.
+Es hora de ver a los que lo saben todo.
 
 43
 00:02:48,001 --> 00:02:50,461
-What do you mean,
-“see” Orochimaru?
+¿Cómo que vas a ver a Orochimaru?
 
 44
 00:02:50,753 --> 00:02:53,214
-Who is this all-knowing person?
+¿Y quién es ese que lo sabe todo?
 
 45
 00:02:54,599 --> 00:02:56,634
-You don't need to know.
+No necesitas saberlo.
 
 46
 00:03:00,763 --> 00:03:03,224
-What? I don't get it.
+¿Qué? No lo entiendo.
 
 47
 00:03:03,933 --> 00:03:05,351
-In any case,
+En cualquier caso,
 
 48
 00:03:05,534 --> 00:03:08,077
-Orochimaru must never be resurrected!
+¡Orochimaru no debe resucitar jamás!
 
 49
 00:03:08,646 --> 00:03:10,899
-You probably want to ask
-Orochimaru for help
+Lo que quieres es pedirle a Orochimaru
 
 50
 00:03:10,940 --> 00:03:13,443
-in using the power of the scroll, right?
+que te ayude con el poder
+del pergamino, ¿verdad?
 
 51
 00:03:13,776 --> 00:03:16,988
-Just give it time and
-you'll figure it out.
+Dale tiempo y lo averiguarás tú solo.
 
 52
 00:03:17,272 --> 00:03:20,942
-That's why we looked for you and...
+Por eso te buscamos y...
 
 53
 00:03:20,967 --> 00:03:23,803
-There are still things only
-Orochimaru can do.
+Aún hay cosas que solo Orochimaru
+puede hacer.
 
 54
 00:03:24,362 --> 00:03:26,489
-Sasuke, tell me...
+Sasuke, dime...
 
 55
 00:03:26,789 --> 00:03:31,002
-You were Orochimaru's
-favorite pupil, right?
+Eras el alumno favorito de Orochimaru, ¿no?
 
 56
 00:03:31,226 --> 00:03:32,394
-So why can't you...?
+Entonces, ¿por qué no puedes...?
 
 57
 00:03:32,419 --> 00:03:33,420
-Suigetsu!
+¡Suigetsu!
 
 58
 00:03:34,756 --> 00:03:35,757
-Listen.
+Escucha.
 
 59
 00:03:36,115 --> 00:03:37,774
-Huh? What?
+¿Eh? ¿Qué?
 
 60
 00:03:38,384 --> 00:03:40,386
-Don't underestimate Orochimaru.
+No subestimes a Orochimaru.
 
 61
 00:03:43,523 --> 00:03:44,657
-Idiot!
+¡Idiota!
 
 62
 00:03:44,682 --> 00:03:46,559
-I don't underestimate him!
+¡No lo subestimo!
 
 63
 00:03:46,643 --> 00:03:48,519
-It's the exact opposite!
+¡Todo lo contrario!
 
 64
 00:03:48,719 --> 00:03:50,805
-You were able to bring
-down Orochimaru
+Solo pudiste derrotar a Orochimaru
 
 65
 00:03:50,937 --> 00:03:52,449
-only because both his arms
+porque el Sello del Demonio Mortal
 
 66
 00:03:52,474 --> 00:03:55,257
-were useless from
-the Reaper Death Seal, that's all.
+le había inutilizado los dos brazos.
 
 67
 00:03:55,902 --> 00:03:57,779
-You're the one
-who's underestimating him!
+¡Tú eres el que lo subestima!
 
 68
 00:03:58,321 --> 00:04:02,492
-Even if he is revived,
-his arms will probably still be useless.
+Aunque vuelva a la vida, seguramente
+seguirá sin poder usar los brazos.
 
 69
 00:04:02,742 --> 00:04:04,410
-But he'll still be dangerous.
+Pero seguirá siendo peligroso.
 
 70
 00:04:04,786 --> 00:04:07,205
-He's going to come after
-your body again!
+¡Volverá a ir a por tu cuerpo!
 
 71
 00:04:07,956 --> 00:04:11,042
-If he finds out about this war,
-he's going to want to be a part of it.
+¡Y si se entera de la guerra,
+querrá meterse en ella!
 
 72
 00:04:11,125 --> 00:04:13,419
-He wants to destroy the Leaf too!
+¡Él también quiere destruir la Hoja!
 
 73
 00:04:14,295 --> 00:04:18,424
-And that means that Team Taka
-will get mixed up in this war!
+¡Eso significa que el equipo Taka
+acabará metido en esta guerra!
 
 74
 00:04:19,217 --> 00:04:20,301
-Are you okay with that?
+¿Te parece bien?
 
 75
 00:04:23,012 --> 00:04:25,223
-We succeeded in beating
-our superiors.
+Conseguimos derrotar a nuestros superiores.
 
 76
 00:04:25,473 --> 00:04:27,766
-It's our time now!
+¡Ahora nos toca a nosotros!
 
 77
 00:04:29,727 --> 00:04:32,864
-Who'd want to see Orochimaru now?
+¿Quién querría ver ahora a Orochimaru?
 
 78
 00:04:32,889 --> 00:04:34,756
-Hasn't he caused us
-enough trouble?
+¿No nos ha dado ya bastantes problemas?
 
 79
 00:04:34,781 --> 00:04:36,556
-Shut up, Suigetsu.
+Cállate, Suigetsu.
 
 80
 00:04:38,211 --> 00:04:42,671
-Slice off and bring me
-a piece of Kabuto's flesh.
+Corta un trozo de carne de Kabuto
+y tráemelo.
 
 81
 00:04:43,182 --> 00:04:44,329
-Huh?
+¿Eh?
 
 82
 00:04:45,300 --> 00:04:49,096
-You don't listen to me,
-but you expect me to listen to you?
+¿Tú no me haces caso
+y esperas que yo te lo haga a ti?
 
 83
 00:04:49,289 --> 00:04:51,082
-I'll do it.
+Lo haré yo.
 
 84
 00:04:52,959 --> 00:04:54,544
-It's always like this...
+Siempre pasa lo mismo...
 
 85
 00:04:55,503 --> 00:04:57,630
-Jugo, are you okay with this?
+Jugo, ¿te parece bien esto?
 
 86
 00:04:58,231 --> 00:05:00,233
-Orochimaru's going to
-be resurrected, you know...
+Orochimaru va a resucitar, ¿sabes?
 
 87
 00:05:00,925 --> 00:05:01,926
-I don't care.
+Me da igual.
 
 88
 00:05:02,218 --> 00:05:04,220
-Sasuke's will is Kimimaro's will.
+La voluntad de Sasuke es la de Kimimaro.
 
 89
 00:05:05,221 --> 00:05:06,431
-I will abide by it.
+La respetaré.
 
 90
 00:05:13,904 --> 00:05:15,232
-You're just the same.
+Tú igual.
 
 91
 00:05:15,515 --> 00:05:17,358
-What is going on with all of this?
+¿Qué demonios está pasando?
 
 92
 00:05:18,784 --> 00:05:21,870
-In my clan, we call it Sage Transformation.
+En mi clan lo llamamos
+transformación en ermitaño.
 
 93
 00:05:23,322 --> 00:05:25,199
-My transformation originally
-was the same thing.
+Mi transformación original
+era lo mismo.
 
 94
 00:05:25,950 --> 00:05:29,078
-But in all of my clones, it's called
-the Curse Mark Transformation.
+Pero en mis clones se conoce
+como transformación del Sello Maldito.
 
 95
 00:05:46,362 --> 00:05:48,322
-I'm going to seal your Curse Mark.
+Voy a anular el poder de tu sello.
 
 96
 00:05:49,807 --> 00:05:51,058
-<i>Curse Sealing!</i>
+<i>¡Anulación del sello!</i>
 
 97
 00:05:54,453 --> 00:05:57,748
-<i>So the reverse of it is:
-Curse Unsealing!</i>
+<i>Así que lo contrario sería...
+¡Reactivación del sello!</i>
 
 98
 00:06:24,217 --> 00:06:25,259
-Who could have imagined...
+Quién iba a imaginar...
 
 99
 00:06:25,718 --> 00:06:30,223
-that it would be you who
-would facilitate my return!
+¡que tú me ayudarías a volver!
 
 100
 00:06:45,738 --> 00:06:48,616
-H-Hello there! Long time no see.
+¡H-Hola! ¡Cuánto tiempo!
 
 101
 00:07:03,297 --> 00:07:06,676
-Orochimaru, there's something
-I want you to do for me.
+Orochimaru, quiero que hagas
+algo por mí.
 
 102
 00:07:07,234 --> 00:07:10,279
-Don't bother explaining.
+Ahórrate la explicación.
 
 103
 00:07:11,755 --> 00:07:14,216
-I've been watching from
-inside Anko this whole time.
+Lo he visto todo desde dentro de Anko.
 
 104
 00:07:14,809 --> 00:07:18,312
-I secured my Sage Jutsu chakra
-into those Curse Marks.
+Guardé el chakra de mis técnicas
+de ermitaño en esos Sellos Malditos.
 
 105
 00:07:18,855 --> 00:07:21,816
-They are like pieces of
-my consciousness.
+Son como fragmentos de mi conciencia.
 
 106
 00:07:22,358 --> 00:07:24,735
-Then you know about the war too?
+¿Entonces sabes lo de la guerra?
 
 107
 00:07:25,403 --> 00:07:26,404
-Of course.
+Por supuesto.
 
 108
 00:07:27,447 --> 00:07:30,833
-I just have one thing to say
-about that, Suigetsu.
+Solo quiero decirte una cosa
+al respecto, Suigetsu.
 
 109
 00:07:31,433 --> 00:07:32,243
-Huh?
+¿Eh?
 
 110
 00:07:33,076 --> 00:07:36,538
-I have absolutely no interest
-in this war.
+Esta guerra no me interesa lo más mínimo.
 
 111
 00:07:37,239 --> 00:07:38,017
-Huh?!
+¿¡Eh!?
 
 112
 00:07:38,875 --> 00:07:42,003
-It's someone else's war.
+Es la guerra de otros.
 
 113
 00:07:42,670 --> 00:07:45,506
-The only thing I'm interested
-in right now...
+Lo único que me interesa ahora mismo...
 
 114
 00:07:45,965 --> 00:07:47,508
@@ -494,86 +477,83 @@ Sasuke...
 
 115
 00:07:47,633 --> 00:07:50,470
-is your young body!
+¡es tu joven cuerpo!
 
 116
 00:07:52,597 --> 00:07:54,515
-I told you!
+¡Te lo dije!
 
 117
 00:07:54,656 --> 00:07:59,661
-Having said that, I don't currently
-have the power to steal it.
+Dicho esto, ahora mismo
+no tengo poder para arrebatártelo.
 
 118
 00:07:59,686 --> 00:08:01,214
-<i>I wouldn't be so sure...</i>
+<i>Yo no estaría tan seguro...</i>
 
 119
 00:08:05,493 --> 00:08:07,578
-What is your intent
-in meeting with them?
+¿Qué quieres conseguir al verlos?
 
 120
 00:08:08,554 --> 00:08:11,474
-There's too much that I don't know.
+Hay demasiadas cosas que no sé.
 
 121
 00:08:12,474 --> 00:08:14,184
-So I plan to ask them everything.
+Así que pienso preguntárselo todo.
 
 122
 00:08:15,069 --> 00:08:16,245
-Everything?
+¿Todo?
 
 123
 00:08:16,704 --> 00:08:18,998
-There's no need to know it all.
+No hace falta saberlo todo.
 
 124
 00:08:19,373 --> 00:08:21,334
-You're still a child.
+Aún eres un crío.
 
 125
 00:08:21,542 --> 00:08:22,627
-You're wrong.
+Te equivocas.
 
 126
 00:08:24,212 --> 00:08:27,006
-<i>If I had been open
-with you from the start...</i>
+<i>Si desde el principio
+hubiera sido sincero contigo...</i>
 
 127
 00:08:27,381 --> 00:08:30,685
-<i>and looked you straight in the eyes
-and told you the truth.</i>
+<i>y te hubiera mirado a los ojos
+para decirte la verdad...</i>
 
 128
 00:08:31,427 --> 00:08:33,179
-I'm not a child anymore.
+Ya no soy un crío.
 
 129
 00:08:34,755 --> 00:08:36,090
-I can't stay a child.
+No puedo seguir siéndolo.
 
 130
 00:08:38,183 --> 00:08:40,352
-<i>And no matter what you do
-from here on out...</i>
+<i>Y hagas lo que hagas a partir de ahora...</i>
 
 131
 00:08:43,064 --> 00:08:45,691
-I want to know what started it all.
+Quiero saber cómo empezó todo.
 
 132
 00:08:46,425 --> 00:08:50,262
-What I'm supposed to be,
-what I'm supposed to do.
+Qué se supone que debo ser,
+qué se supone que debo hacer.
 
 133
 00:08:51,030 --> 00:08:53,167
-Are you questioning
-your vengeance?
+¿Dudas de tu venganza?
 
 134
 00:08:53,699 --> 00:08:54,784
@@ -581,1995 +561,1900 @@ No...
 
 135
 00:08:55,192 --> 00:08:58,153
-Not my quest for
-vengeance itself.
+De mi venganza en sí, no.
 
 136
 00:08:58,913 --> 00:09:00,614
-Reuniting with Itachi
-made my hatred
+Volver a ver a Itachi
+hizo que mi odio
 
 137
 00:09:00,639 --> 00:09:03,434
-towards the Hidden Leaf
-grow even stronger.
+hacia la Villa Oculta de la Hoja
+creciera aún más.
 
 138
 00:09:05,878 --> 00:09:06,879
-It's just...
+Es solo que...
 
 139
 00:09:07,789 --> 00:09:09,483
-I want to understand
-how even in death,
+quiero entender cómo Itachi,
+incluso después de morir,
 
 140
 00:09:09,508 --> 00:09:12,303
-Itachi could still consider
-himself a Leaf shinobi,
+podía seguir considerándose
+un shinobi de la Hoja
 
 141
 00:09:12,726 --> 00:09:14,520
-and care about and
-try to protect the village
+y preocuparse por la villa
+e intentar protegerla
 
 142
 00:09:14,545 --> 00:09:16,338
-that dishonored his name.
+después de que manchara su nombre.
 
 143
 00:09:17,223 --> 00:09:21,519
-Who was Itachi? What is a clan?
-What is a village?
+¿Quién era Itachi? ¿Qué es un clan?
+¿Qué es una villa?
 
 144
 00:09:21,852 --> 00:09:23,104
-And so...
+Y por eso...
 
 145
 00:09:23,320 --> 00:09:26,623
-I want to know everything,
-so I can finally have the answer.
+quiero saberlo todo para encontrar
+de una vez la respuesta.
 
 146
 00:09:27,181 --> 00:09:28,542
-I need to see with my own eyes and
+Tengo que verlo con mis propios ojos
 
 147
 00:09:28,567 --> 00:09:30,152
-decide with my own mind
-what I must do.
+y decidir por mí mismo qué debo hacer.
 
 148
 00:09:34,615 --> 00:09:39,245
-<i>He's no longer the Sasuke
-who was manipulated by Itachi...</i>
+<i>Ya no es el Sasuke
+al que manipulaba Itachi...</i>
 
 149
 00:09:39,287 --> 00:09:40,997
-<i>or me... or Tobi.</i>
+<i>ni yo... ni Tobi.</i>
 
 150
 00:09:50,464 --> 00:09:52,633
-<i>What a strange sensation.</i>
+<i>Qué sensación tan extraña.</i>
 
 151
 00:09:53,926 --> 00:09:56,887
-He's going to absorb all of
-Kabuto's power, and then kill him!
+¡Va a absorber todo el poder
+de Kabuto y luego lo matará!
 
 152
 00:09:56,929 --> 00:09:58,472
-You better stay alert.
+Más te vale estar alerta.
 
 153
 00:09:58,647 --> 00:10:00,314
-He might try and catch you
-off guard too!
+¡También podría pillarte desprevenido!
 
 154
 00:10:01,225 --> 00:10:04,854
-The current you... isn't half bad.
+El Sasuke de ahora... no está nada mal.
 
 155
 00:10:20,243 --> 00:10:22,411
-Didn't I tell you?
-He did absorb his power!
+¿No te lo dije?
+¡Sí que ha absorbido su poder!
 
 156
 00:10:22,529 --> 00:10:24,031
-No, you're wrong.
+No, te equivocas.
 
 157
 00:10:24,707 --> 00:10:26,250
-He undid the Sage Transformation.
+Ha deshecho la transformación en ermitaño.
 
 158
 00:10:26,292 --> 00:10:29,003
-He's taken back his own chakra
-that was inside Kabuto.
+Ha recuperado su propio chakra,
+que estaba dentro de Kabuto.
 
 159
 00:10:29,386 --> 00:10:31,763
-He didn't touch Kabuto's chakra.
+No ha tocado el chakra de Kabuto.
 
 160
 00:10:32,381 --> 00:10:34,925
-Fine, I'll help you.
+De acuerdo, te ayudaré.
 
 161
 00:10:35,877 --> 00:10:37,219
-Come along.
+Venid conmigo.
 
 162
 00:10:37,720 --> 00:10:38,846
-Where are we going?
+¿Adónde vamos?
 
 163
 00:10:40,556 --> 00:10:42,892
-Someplace you're very familiar with.
+A un lugar que conoces muy bien.
 
 164
 00:10:46,519 --> 00:10:48,605
-Let's be on our way.
+Pongámonos en marcha.
 
 165
 00:12:27,455 --> 00:12:29,123
-I-Is that...?!
+¡¿E-Eso es...?!
 
 166
 00:12:29,373 --> 00:12:30,332
-That's the...!
+¡Es...!
 
 167
 00:12:30,541 --> 00:12:31,959
-<i>There's no mistaking it.</i>
+<i>No hay duda.</i>
 
 168
 00:12:41,886 --> 00:12:44,222
-<i>What is this chakra?</i>
+<i>¿Qué es ese chakra?</i>
 
 169
 00:12:44,555 --> 00:12:46,182
-<i>They all sense the chakra,</i>
+<i>Todos sienten ese chakra,</i>
 
 170
 00:12:46,290 --> 00:12:50,628
-<i>even though none of them
-are sensory types.</i>
+<i>aunque ninguno sea un ninja sensorial.</i>
 
 171
 00:12:51,729 --> 00:12:53,205
-<i>This chakra is...</i>
+<i>Ese chakra es...</i>
 
 172
 00:12:55,357 --> 00:12:56,358
-Let's go.
+Vamos.
 
 173
 00:12:56,459 --> 00:12:58,611
-Hurry and
-lead the way, Orochimaru.
+Date prisa y guíanos, Orochimaru.
 
 174
 00:12:59,862 --> 00:13:01,947
-<i>It looks like he's a bit concerned...</i>
+<i>Parece que Naruto...</i>
 
 175
 00:13:03,475 --> 00:13:04,742
-<i>about Naruto.</i>
+<i>le preocupa un poco.</i>
 
 176
 00:13:09,622 --> 00:13:13,334
-This place sure has changed a lot too.
+Este sitio también ha cambiado mucho.
 
 177
 00:13:14,953 --> 00:13:16,754
-What's up with Sasuke?
+¿Qué le pasa a Sasuke?
 
 178
 00:13:17,605 --> 00:13:20,424
-He's just like how I was before
-I wanted to destroy Leaf.
+Está como yo justo antes de decidir
+que destruiría la Hoja.
 
 179
 00:13:20,966 --> 00:13:21,967
-How so?
+¿En qué sentido?
 
 180
 00:13:22,468 --> 00:13:26,096
-Even if both he and the village
-have changed,
+Aunque tanto él como la villa
+hayan cambiado,
 
 181
 00:13:26,505 --> 00:13:28,974
-this place is still his homeland.
+esta sigue siendo su tierra.
 
 182
 00:13:29,558 --> 00:13:32,603
-He needs some time to reaffirm
-his decision and resolve,
+Necesita tiempo para reafirmarse
+en su decisión,
 
 183
 00:13:32,819 --> 00:13:37,008
-through immersing himself in sentimentality
-and by retracing the past.
+sumergirse en sus recuerdos
+y volver sobre sus pasos.
 
 184
 00:13:41,853 --> 00:13:42,979
-Hmm...
+Hm...
 
 185
 00:13:44,031 --> 00:13:45,741
-So you're over it already?
+¿Y tú ya lo has superado?
 
 186
 00:13:47,326 --> 00:13:49,036
-The whole immerse yourself
-in sentimentality
+Eso de sumergirte en tus recuerdos
 
 187
 00:13:49,061 --> 00:13:50,979
-to affirm your resolve
-to destroy the Leaf thing.
+para reafirmar tu decisión
+de destruir la Hoja.
 
 188
 00:13:53,791 --> 00:13:54,892
-Hey, come to think of it,
+Oye, ahora que lo pienso,
 
 189
 00:13:54,917 --> 00:13:58,576
-we were all your cream of
-the crop subordinates, right?
+éramos tus mejores subordinados, ¿no?
 
 190
 00:13:59,220 --> 00:14:02,307
-And now...
-we're inside of the Leaf...
+Y ahora... estamos dentro de la Hoja...
 
 191
 00:14:02,925 --> 00:14:05,636
-All the strong ones are gone
-because they're away fighting.
+Todos los fuertes están fuera luchando.
 
 192
 00:14:06,387 --> 00:14:10,683
-Isn't this the perfect opportunity for you?
+¿No es la oportunidad perfecta para ti?
 
 193
 00:14:12,126 --> 00:14:13,377
-Perhaps, indeed...
+Puede que sí...
 
 194
 00:14:14,027 --> 00:14:15,987
-Except for one thing...
+Salvo por una cosa...
 
 195
 00:14:18,274 --> 00:14:20,651
-You're no longer Hebi.
+Ya no sois Hebi.
 
 196
 00:14:22,278 --> 00:14:23,279
-So this is it...
+Así que es aquí...
 
 197
 00:14:23,696 --> 00:14:25,573
-This place seems to be untouched.
+Parece que nadie lo ha tocado.
 
 198
 00:14:25,914 --> 00:14:27,207
-It's in shambles.
+Está hecho polvo.
 
 199
 00:14:27,408 --> 00:14:29,952
-Well, I suppose it is way outside
-the village.
+Bueno, está bastante lejos de la villa.
 
 200
 00:14:32,246 --> 00:14:33,247
-Which one is it?
+¿Cuál es?
 
 201
 00:14:33,914 --> 00:14:36,542
-Let's see, it should be
-around here somewhere.
+A ver... Debería de estar por aquí.
 
 202
 00:14:42,506 --> 00:14:43,507
-There it is.
+Ahí está.
 
 203
 00:14:44,425 --> 00:14:46,343
-This place gives me the creeps...
+Este sitio me da escalofríos...
 
 204
 00:14:46,853 --> 00:14:49,231
-If we've found what we were
-looking for, let's get out of here!
+Si ya hemos encontrado lo que buscábamos,
+¡larguémonos de aquí!
 
 205
 00:14:50,205 --> 00:14:51,780
-Yes, let's go...
+Sí, vamos...
 
 206
 00:14:53,851 --> 00:14:56,687
-to where all the secrets sleep.
+adonde duermen todos los secretos.
 
 207
 00:15:04,135 --> 00:15:07,096
-Oh, you use a jutsu to remove
-the entry stone...
+Ah, usas una técnica
+para mover la piedra de la entrada...
 
 208
 00:15:08,532 --> 00:15:11,493
-There's not even a trace of
-the Uchiha's Nakano Shrine...
+No queda ni rastro del santuario Nakano
+de los Uchiha...
 
 209
 00:15:12,253 --> 00:15:15,247
-The exterior doesn't matter.
-What's important is what's beneath.
+Lo de fuera da igual.
+Lo importante está debajo.
 
 210
 00:15:15,706 --> 00:15:16,707
-Let's go.
+Vamos.
 
 211
 00:15:22,546 --> 00:15:24,006
-Well then, I'm going to get started.
+Bien, pues voy a empezar.
 
 212
 00:15:26,950 --> 00:15:28,577
-It's best if you stand back.
+Será mejor que os apartéis.
 
 213
 00:15:46,695 --> 00:15:49,198
-<i>In order to perform
-what is written in the scroll,</i>
+<i>Para hacer lo que dice el pergamino,</i>
 
 214
 00:15:49,616 --> 00:15:52,493
-<i>first, the Death God's Mask
-is necessary.</i>
+<i>primero se necesita
+la máscara del Demonio Mortal.</i>
 
 215
 00:15:53,118 --> 00:15:55,955
-<i>That is located in
-the Uzumaki Clan's Noh Mask Hall</i>
+<i>Está en el salón de máscaras del teatro nō
+del clan Uzumaki,</i>
 
 216
 00:15:55,996 --> 00:15:57,790
-<i>on the outskirts of the Leaf Village.</i>
+<i>a las afueras de la Villa de la Hoja.</i>
 
 217
 00:15:57,998 --> 00:16:01,669
-<i>Then one must allow the Death God
-of the Reaper Death Seal</i>
+<i>Después hay que dejar que el demonio
+del Sello del Demonio Mortal</i>
 
 218
 00:16:01,710 --> 00:16:03,629
-<i>to possess oneself and
-guide it forth.</i>
+<i>te posea, y hacerlo aparecer.</i>
 
 219
 00:16:04,404 --> 00:16:07,708
-<i>Slice open the Death God's abdomen
-and the seal will come undone.</i>
+<i>El sello se deshace
+abriéndole el vientre al demonio.</i>
 
 220
 00:16:09,134 --> 00:16:13,055
-<i>Though I shall then end up
-a human sacrifice.</i>
+<i>Aunque eso me convertirá
+en un sacrificio humano.</i>
 
 221
 00:16:16,600 --> 00:16:19,103
-<i>However, it will also allow me
-to get back</i>
+<i>Pero también me permitirá recuperar</i>
 
 222
 00:16:19,144 --> 00:16:22,022
-<i>both of my arms from inside
-the Death God's stomach.</i>
+<i>mis dos brazos del vientre del demonio.</i>
 
 223
 00:16:25,234 --> 00:16:26,235
-They're mine again!
+¡Ya vuelven a ser míos!
 
 224
 00:16:27,528 --> 00:16:30,123
-<i>And if I can regain the power
-that lies in those arms,</i>
+<i>Y si recupero el poder de esos brazos,</i>
 
 225
 00:16:30,548 --> 00:16:32,523
-<i>I can perform the Reanimation.</i>
+<i>podré usar la Resurrección de ultratumba.</i>
 
 226
 00:16:32,731 --> 00:16:33,624
-<i>That's right...</i>
+<i>Así es...</i>
 
 227
 00:16:34,076 --> 00:16:35,619
-<i>I can revive those four.</i>
+<i>Puedo resucitar a esos cuatro.</i>
 
 228
 00:16:36,995 --> 00:16:38,872
-<i>Of course, in that case,</i>
+<i>Claro que, en ese caso,</i>
 
 229
 00:16:38,897 --> 00:16:41,149
-<i>you're well aware of what will
-then become necessary...</i>
+<i>sabéis de sobra qué vamos a necesitar...</i>
 
 230
 00:16:42,710 --> 00:16:45,754
-<i>You're planning on using us as sacrifices
-for the Reanimation, aren't you?!</i>
+<i>¡Pretendes usarnos como sacrificios
+para la Resurrección de ultratumba!</i>
 
 231
 00:16:47,922 --> 00:16:49,400
-<i>That's not such a bad idea,</i>
+<i>No es mala idea,</i>
 
 232
 00:16:49,425 --> 00:16:52,136
-<i>but we've actually got something
-even better than you guys.</i>
+<i>pero tenemos algo mejor que vosotros.</i>
 
 233
 00:16:52,845 --> 00:16:55,264
-<i>Though it's still invisible
-to you yet.</i>
+<i>Aunque aún no podáis verlo.</i>
 
 234
 00:16:57,132 --> 00:17:00,635
 Jugo, Sasuke, Suigetsu...
-Get ready!
+¡Preparaos!
 
 235
 00:17:01,103 --> 00:17:02,037
-Got it.
+Entendido.
 
 236
 00:17:03,731 --> 00:17:08,235
-<i>Jugo, use your Sage Transformation
-power on Sasuke.</i>
+<i>Jugo, usa el poder de tu transformación
+en ermitaño sobre Sasuke.</i>
 
 237
 00:17:15,167 --> 00:17:18,962
-<i>When you do, the Zetsu that Tobi
-placed on Sasuke to watch him</i>
+<i>Así, los Zetsu que Tobi puso en Sasuke
+para vigilarlo</i>
 
 238
 00:17:19,121 --> 00:17:22,791
-<i>should respond and
-rise to the surface.</i>
+<i>deberían reaccionar y salir a la superficie.</i>
 
 239
 00:17:22,925 --> 00:17:24,843
-Damn it! How did you—?!
+¡Mierda! ¿Cómo has...?
 
 240
 00:17:24,910 --> 00:17:29,748
-I know your Hashirama cells inside
-and out from my experiments.
+Conozco vuestras células de Hashirama
+al dedillo por mis experimentos.
 
 241
 00:17:31,842 --> 00:17:34,553
-Including how to detect you,
-of course.
+Y sé cómo detectaros, por supuesto.
 
 242
 00:17:35,804 --> 00:17:40,726
-Six of you, huh? Tobi sure
-wasn't taking any chances!
+¿Seis? ¡Tobi no quería correr riesgos!
 
 243
 00:17:42,644 --> 00:17:45,230
-<i>When I reclaimed and
-reabsorbed my chakra from Kabuto,</i>
+<i>Cuando recuperé y volví a absorber
+mi chakra de Kabuto,</i>
 
 244
 00:17:45,514 --> 00:17:48,233
-<i>all his intel was transferred
-inside me.</i>
+<i>también recibí toda su información.</i>
 
 245
 00:17:48,984 --> 00:17:51,779
-<i>And he'd thoroughly
-investigated the six Zetsu</i>
+<i>Y había investigado a fondo
+a los seis Zetsu</i>
 
 246
 00:17:51,820 --> 00:17:54,239
-<i>that had been attached to Sasuke.</i>
+<i>que estaban adheridos a Sasuke.</i>
 
 247
 00:17:54,990 --> 00:17:58,202
-<i>I possess those four's DNA as well,</i>
+<i>También tengo el ADN de esos cuatro.</i>
 
 248
 00:17:58,903 --> 00:18:01,455
-<i>since I love collecting and
-storing knowledge too.</i>
+<i>A mí también me encanta
+reunir y guardar conocimientos.</i>
 
 249
 00:18:03,089 --> 00:18:07,049
 Suigetsu, Jugo...
-Take care of the remaining two.
+Encargaos de los otros dos.
 
 250
 00:18:07,402 --> 00:18:09,880
-Okay, Lord Orochimaru!
+¡Entendido, Orochimaru!
 
 251
 00:18:14,751 --> 00:18:16,461
-<i>Reanimation Jutsu!</i>
+<i>¡Resurrección de ultratumba!</i>
 
 252
 00:18:25,562 --> 00:18:27,064
-Now, here I come!
+¡Allá voy!
 
 253
 00:18:34,446 --> 00:18:36,949
-They, who are all-knowing...
+Los que lo saben todo...
 
 254
 00:18:45,540 --> 00:18:47,334
-The previous Hokage!
+¡Los anteriores Hokage!
 
 255
 00:18:50,170 --> 00:18:52,881
-That's the First Hokage?
+¿Ese es el Primer Hokage?
 
 256
 00:18:53,674 --> 00:18:57,302
-The real Hashirama who's been
-hailed as the God of Shinobi?
+¿El verdadero Hashirama,
+el dios de los ninjas?
 
 257
 00:19:00,556 --> 00:19:03,016
-Don't tell me it's that
-shinobi Orochimaru again!
+¡No me digas que ha sido
+otra vez ese tal Orochimaru!
 
 258
 00:19:03,441 --> 00:19:04,534
-What do you mean?
+¿A qué te refieres?
 
 259
 00:19:05,644 --> 00:19:10,065
-The Reaper Death Sea that held us captive...
+El Sello del Demonio Mortal
+que nos tenía atrapados...
 
 260
 00:19:10,107 --> 00:19:12,526
-it appears someone has undone it.
+Parece que alguien lo ha deshecho.
 
 261
 00:19:13,110 --> 00:19:15,612
-And then performed
-the Reanimation Jutsu.
+Y luego ha usado
+la Resurrección de ultratumba.
 
 262
 00:19:15,946 --> 00:19:16,947
-Don't tell me...
+No me digas...
 
 263
 00:19:17,197 --> 00:19:19,199
-you found out how to undo
-that Sealing Jutsu?
+¿Has descubierto cómo deshacer
+esa técnica de sellado?
 
 264
 00:19:19,867 --> 00:19:21,618
-How did you do that Orochimaru?
+¿Cómo lo has hecho, Orochimaru?
 
 265
 00:19:22,327 --> 00:19:25,789
-You underestimate me, Minato.
+Me subestimas, Minato.
 
 266
 00:19:26,331 --> 00:19:28,667
-Originally a Sealing Jutsu
-of the Uzumaki Clan...
+Era una técnica de sellado del clan Uzumaki.
 
 267
 00:19:29,300 --> 00:19:33,805
-I've been researching the ruins
-and scattered documents
+Desde que perdí mis técnicas,
+he investigado las ruinas
 
 268
 00:19:33,881 --> 00:19:38,177
-of the now extinct clan
-ever since I lost my jutsu.
+y los documentos dispersos
+de ese clan ya extinto.
 
 269
 00:19:39,720 --> 00:19:40,721
-Lord First...
+Primer Hokage...
 
 270
 00:19:41,404 --> 00:19:44,514
-It appears we've been recalled
-into the world of the living.
+Parece que nos han traído de vuelta
+al mundo de los vivos.
 
 271
 00:19:47,077 --> 00:19:48,328
-Who the hell are you?!
+¿Y tú quién demonios eres?
 
 272
 00:19:51,106 --> 00:19:52,691
-Oh, uh...
+Ah, esto...
 
 273
 00:19:54,735 --> 00:19:56,361
-The Fourth Hokage, sir.
+Soy el Cuarto Hokage, señor.
 
 274
 00:19:56,862 --> 00:19:59,031
-Oh? The Fourth Hokage,
-you say?
+¿Ah, sí? ¿El Cuarto Hokage?
 
 275
 00:19:59,056 --> 00:20:00,432
-I see!
+¡Ya veo!
 
 276
 00:20:01,833 --> 00:20:04,127
-So the village has
-remained stable!
+¡Así que la villa sigue en pie!
 
 277
 00:20:04,745 --> 00:20:09,166
-Well, I'm not actually sure
-if it has or not.
+Bueno, en realidad no sé
+cómo estarán las cosas.
 
 278
 00:20:09,491 --> 00:20:13,587
-Because I died and was sealed away
-much earlier than Lord Third.
+Morí y me sellaron mucho antes
+que al Tercer Hokage.
 
 279
 00:20:14,321 --> 00:20:16,239
-Huh? Is that so...
+Ah, ¿sí? Ya veo...
 
 280
 00:20:16,882 --> 00:20:20,166
-In a separate incident than when
-I was sealed away with Sarutobi?
+¿No fue cuando me sellaron
+junto a Sarutobi?
 
 281
 00:20:20,343 --> 00:20:22,512
-Yes...
-a completely separate incident.
+Sí... Fue en otra ocasión.
 
 282
 00:20:22,870 --> 00:20:24,372
-So who's the Fifth Hokage?
+Entonces, ¿quién es el Quinto Hokage?
 
 283
 00:20:24,681 --> 00:20:27,142
-Your granddaughter,
-Princess Tsunade.
+Tu nieta, la princesa Tsunade.
 
 284
 00:20:30,036 --> 00:20:32,205
-Tsuna, huh?
+¿Tsuna, eh?
 
 285
 00:20:32,689 --> 00:20:35,108
-Is the village okay?
+¿Está bien la villa?
 
 286
 00:20:35,192 --> 00:20:37,194
-Is there something to be
-worried about?
+¿Hay algún motivo para preocuparse?
 
 287
 00:20:37,361 --> 00:20:40,322
-She was my first grandchild,
-so I spoiled her rotten!
+¡Fue mi primera nieta
+y la consentí demasiado!
 
 288
 00:20:40,388 --> 00:20:44,434
-In the end, she even picked up
-my gambling habit...
+Al final hasta se aficionó
+al juego como yo...
 
 289
 00:20:49,056 --> 00:20:50,640
-<i>He's not what I expected</i>
+<i>No me esperaba esto</i>
 
 290
 00:20:50,874 --> 00:20:53,460
-<i>of someone considered to be
-the God of shinobi!</i>
+<i>de alguien al que llaman
+el dios de los ninjas.</i>
 
 291
 00:20:54,127 --> 00:20:55,921
-<i>How do I put it?</i>
+<i>¿Cómo decirlo?</i>
 
 292
 00:20:58,465 --> 00:21:00,550
-The Reanimation Jutsu again...
+Otra vez la Resurrección de ultratumba...
 
 293
 00:21:01,051 --> 00:21:04,054
-I can't believe the jutsu I created
-would be used so casually.
+No me puedo creer que usen
+una técnica mía tan a la ligera.
 
 294
 00:21:04,596 --> 00:21:07,641
-It's not a complex jutsu.
+No es una técnica complicada.
 
 295
 00:21:08,767 --> 00:21:11,854
-However, you should not have
-created it in the first place.
+Pero para empezar
+nunca debiste crearla.
 
 296
 00:21:13,054 --> 00:21:14,138
-Lord Second...
+Segundo Hokage...
 
 297
 00:21:14,298 --> 00:21:17,009
-Many of your policies and jutsu
-that you developed
+Muchas de las medidas que tomaste
+y de las técnicas que desarrollaste
 
 298
 00:21:17,159 --> 00:21:20,913
-ended up causing problems
-later on down the line.
+acabaron causando problemas
+con el tiempo.
 
 299
 00:21:21,530 --> 00:21:22,605
-Even now...
+Y todavía hoy...
 
 300
 00:21:22,630 --> 00:21:23,631
-Why you!
+¡Serás...!
 
 301
 00:21:23,782 --> 00:21:25,701
-Are you planning on attacking
-the Leaf again?!
+¡¿Piensas atacar la Hoja otra vez?!
 
 302
 00:21:27,703 --> 00:21:32,958
-I took away your jutsu
-in exchange for my own life.
+Di mi vida para privarte de tus técnicas.
 
 303
 00:21:33,458 --> 00:21:35,335
-Yet you still—!
+¡Y aun así...!
 
 304
 00:21:35,836 --> 00:21:39,405
-And this time you revived me,
-your former master,
+Y esta vez me has devuelto a la vida a mí,
+tu antiguo maestro,
 
 305
 00:21:39,430 --> 00:21:41,348
-to pit me against the Leaf!
+¡para enfrentarme a la Hoja!
 
 306
 00:21:42,634 --> 00:21:44,553
-Conflict, no matter what the era.
+Siempre hay conflictos,
+sea cual sea la época.
 
 307
 00:21:45,095 --> 00:21:47,639
-It certainly cannot be called
-that great a jutsu.
+Desde luego, no se puede decir
+que sea una gran técnica.
 
 308
 00:21:48,382 --> 00:21:50,968
-Tobirama, that's why I told you
-that time to...
+Tobirama, por eso te dije en su día que...
 
 309
 00:21:50,993 --> 00:21:52,537
-Will you be quiet, big brother?
+¿Te quieres callar, hermano?
 
 310
 00:21:53,261 --> 00:21:55,138
-I am trying to talk to
-this brat right now.
+Estoy hablando con este mocoso.
 
 311
 00:21:55,256 --> 00:21:56,940
-But I...
+Pero yo...
 
 312
 00:21:56,982 --> 00:21:57,983
-Shut up!
+¡Cállate!
 
 313
 00:22:00,836 --> 00:22:03,798
-So not dignified for
-the God of Shinobi!
+¡Vaya poca dignidad
+para el dios de los ninjas!
 
 314
 00:22:04,256 --> 00:22:06,008
-Please do not misunderstand.
+Por favor, no me malinterpretéis.
 
 315
 00:22:06,783 --> 00:22:10,120
-I don't have any more leanings
-in that direction.
+Ya no tengo esas intenciones.
 
 316
 00:22:10,996 --> 00:22:13,957
-Haven't you noticed that I'm not
-suppressing your personalities?
+¿No habéis notado que os dejo
+conservar vuestra personalidad?
 
 317
 00:22:14,624 --> 00:22:16,960
-There are certain circumstances
-at play this time.
+Esta vez se dan ciertas circunstancias.
 
 318
 00:22:17,711 --> 00:22:21,506
-I'm merely creating a stage for
-discourse per his strong desire.
+Solo he preparado este encuentro
+porque él quería hablar con vosotros.
 
 319
 00:22:23,342 --> 00:22:27,554
-I'm Sasuke Uchiha and I want to
-ask you Hokage some things.
+Soy Sasuke Uchiha y quiero
+haceros unas preguntas a los Hokage.
 
 320
 00:22:28,430 --> 00:22:29,848
-Is that you Sasuke?
+¿Eres tú, Sasuke?
 
 321
 00:22:30,265 --> 00:22:32,476
-You belong to the Uchiha?
+¿Eres del clan Uchiha?
 
 322
 00:22:32,893 --> 00:22:34,519
-Of course, you'd stick with
-a scoundrel.
+Normal que te juntes con un canalla.
 
 323
 00:22:34,811 --> 00:22:38,273
-Tobirama! I told you to stop
-saying such things!
+¡Tobirama! ¡Ya te he dicho
+que no digas esas cosas!
 
 324
 00:22:38,373 --> 00:22:39,582
-You're too soft, big brother!
+¡Eres demasiado blando, hermano!
 
 325
 00:22:39,858 --> 00:22:41,318
-Never mind me.
+No me hagáis caso.
 
 326
 00:22:42,152 --> 00:22:43,195
-Lord Third...
+Tercer Hokage...
 
 327
 00:22:43,419 --> 00:22:45,004
-Why did you make Itachi do what he did?
+¿Por qué obligaste a Itachi
+a hacer lo que hizo?
 
 328
 00:22:45,864 --> 00:22:48,909
-So, you've learned of what happened.
+Así que ya sabes lo que pasó.
 
 329
 00:22:51,161 --> 00:22:55,624
-I... killed Itachi to avenge
-the Uchiha Clan.
+Yo... maté a Itachi
+para vengar al clan Uchiha.
 
 330
 00:22:58,585 --> 00:23:01,963
-Afterward, I learned the truth
-from Tobi and Danzo.
+Después, Tobi y Danzo
+me contaron la verdad.
 
 331
 00:23:02,589 --> 00:23:05,509
-And I leaned towards swearing
-vengeance against the Leaf.
+Y estuve a punto de jurar venganza
+contra la Hoja.
 
 332
 00:23:08,119 --> 00:23:10,538
-However, I want to hear it
-straight from your mouth.
+Pero quiero oírlo de tus propios labios.
 
 333
 00:23:11,139 --> 00:23:13,850
-Everything regarding Itachi.
+Todo lo que tenga que ver con Itachi.
 
 334
 00:23:15,126 --> 00:23:16,502
-So it came to that...
+Así que llegamos a esto...
 
 335
 00:23:22,942 --> 00:23:25,194
-Not only did I have him
-kill his brethren...
+Le ordené que matara a los suyos,
 
 336
 00:23:25,779 --> 00:23:28,107
-I also had him bear
-the false charge of traitor...
+que cargara con la fama de traidor...
 
 337
 00:23:28,132 --> 00:23:32,178
-and spy on the Akatsuki all by himself.
+y que espiara él solo a Akatsuki.
 
 338
 00:23:32,727 --> 00:23:34,855
-From the time he was a small child,
+Desde bien pequeño,
 
 339
 00:23:34,880 --> 00:23:37,145
-Itachi paid attention
-to the teachings and signs
+Itachi prestó atención a las enseñanzas
+y a las advertencias
 
 340
 00:23:37,170 --> 00:23:39,380
-of our predecessors that
-no one else gave heed to.
+de nuestros predecesores
+que los demás pasaban por alto.
 
 341
 00:23:39,668 --> 00:23:45,416
-He was a sensitive child who understood
-our village's past and our shinobi.
+Era un niño sensible que comprendía
+el pasado de la Villa y de sus shinobi.
 
 342
 00:23:46,082 --> 00:23:47,291
-And perhaps due to that,
+Y quizá por eso
 
 343
 00:23:47,509 --> 00:23:51,096
-the trappings of a clan
-never bound Itachi.
+Itachi nunca se dejó encerrar
+en los límites de su clan.
 
 344
 00:23:51,179 --> 00:23:55,600
-He was able to think ahead about
-the future of shinobi and of the village.
+Era capaz de pensar en el futuro
+de los shinobi y de la Villa.
 
 345
 00:23:55,600 --> 00:23:58,854
-And constantly had misgivings
-regarding those futures.
+Y ese futuro le preocupaba constantemente.
 
 346
 00:23:59,279 --> 00:24:04,117
-Even at the age of seven,
-he thought like a Hokage.
+Ya con siete años pensaba como un Hokage.
 
 347
 00:24:05,009 --> 00:24:08,388
-We left everything to Itachi
-in his hands alone...
+Lo dejamos todo en manos de Itachi...
 
 348
 00:24:08,413 --> 00:24:11,541
-and he executed
-his missions perfectly.
+y cumplió sus misiones a la perfección.
 
 349
 00:24:12,267 --> 00:24:15,392
-He killed his entire clan
-and stopped a revolt.
+Mató a todo su clan y frenó una revuelta.
 
 350
 00:24:15,662 --> 00:24:18,457
-Prevented a coming war
-all by himself.
+Evitó él solo una guerra inminente.
 
 351
 00:24:18,631 --> 00:24:23,094
-He even infiltrated the Akatsuki as
-a spy to protect the village.
+Hasta se infiltró en Akatsuki
+para proteger la Villa.
 
 352
 00:24:24,179 --> 00:24:29,142
-On the condition that I protect you
-within the village.
+Con la condición de que yo
+te protegiera dentro de ella.
 
 353
 00:24:30,469 --> 00:24:32,053
-So it's all true.
+Así que todo es verdad.
 
 354
 00:24:33,054 --> 00:24:35,849
-This is part of the Uchiha's cursed fate.
+Forma parte del destino maldito
+de los Uchiha.
 
 355
 00:24:38,560 --> 00:24:40,562
-I can't believe they're on
-the brink of extinction.
+No me puedo creer
+que estén al borde de la extinción.
 
 356
 00:24:42,096 --> 00:24:44,182
-So they even plotted a coup...
+Así que hasta planearon un golpe...
 
 357
 00:24:45,859 --> 00:24:48,528
-I'd envisioned that it might come
-to something like that.
+Me imaginé que podía llegar a ocurrir.
 
 358
 00:24:49,379 --> 00:24:52,632
-The rebellious elements bearing
-Madara's will had been smoldering.
+Los rebeldes que heredaron
+la voluntad de Madara seguían al acecho.
 
 359
 00:24:53,700 --> 00:24:56,995
-But you're the one who drove
-the Uchiha to it, Lord Second...
+Pero tú empujaste a los Uchiha
+a eso, Segundo Hokage...
 
 360
 00:24:57,311 --> 00:24:59,690
-It could be said that
-the seeds got sown
+Podríamos decir que la semilla se plantó
 
 361
 00:24:59,715 --> 00:25:02,209
-with the Uchiha Police Force
-that you created.
+con el cuerpo de policía de los Uchiha
+que tú creaste.
 
 362
 00:25:02,267 --> 00:25:03,393
-What did you say?
+¿Qué has dicho?
 
 363
 00:25:04,002 --> 00:25:08,673
-Those who crack down on crime
-tend to be easily disliked.
+Es fácil que caigan mal
+quienes persiguen a los delincuentes.
 
 364
 00:25:09,098 --> 00:25:10,516
-The more authority
-such a group has,
+Cuanta más autoridad tiene un grupo así,
 
 365
 00:25:10,641 --> 00:25:13,352
-the more conceited it can get.
+más arrogante puede volverse.
 
 366
 00:25:14,429 --> 00:25:16,765
-By building the Police Station
-next to the prison
+Al construir la comisaría junto a la cárcel
 
 367
 00:25:16,806 --> 00:25:19,509
-under the pretext of facilitating
-the monitoring of criminals,
+con el pretexto
+de vigilar mejor a los delincuentes,
 
 368
 00:25:19,534 --> 00:25:23,480
-you conspicuously pushed the
-Uchiha Clan to the outskirts of the village.
+relegaste descaradamente al clan Uchiha
+a las afueras de la villa.
 
 369
 00:25:25,131 --> 00:25:28,009
-That's what fostered
-the adherents to Madara.
+Así ganaron fuerza los seguidores de Madara.
 
 370
 00:25:31,253 --> 00:25:32,296
-Tobirama!
+¡Tobirama!
 
 371
 00:25:32,614 --> 00:25:35,033
-Did I not emphasize to you
-over and over again
+¿Cuántas veces te insistí
 
 372
 00:25:35,075 --> 00:25:36,451
-not to slight the Uchiha?
+en que no menospreciaras a los Uchiha?
 
 373
 00:25:36,702 --> 00:25:39,204
-But I gave them positions that
-they were eminently qualified for.
+Les di un puesto para el que
+estaban más que cualificados.
 
 374
 00:25:39,246 --> 00:25:41,346
-And I believed that even if
-another Madara were to emerge,
+Y pensé que, si aparecía otro Madara,
 
 375
 00:25:41,371 --> 00:25:43,614
-he could be dealt with right away.
+podríamos actuar de inmediato.
 
 376
 00:25:44,709 --> 00:25:48,129
-As you well know, older brother,
-the Uchiha are...
+Como bien sabes, hermano, los Uchiha...
 
 377
 00:25:49,931 --> 00:25:51,825
-... a clan possessed by evil!
+¡son un clan poseído por el mal!
 
 378
 00:25:55,303 --> 00:25:58,348
-It's like Madara left
-a psychological scar upon you.
+Se diría que Madara te dejó
+una herida difícil de cerrar.
 
 379
 00:25:58,682 --> 00:26:01,059
-To cause such fear of the Uchiha.
+Por eso temes tanto a los Uchiha.
 
 380
 00:26:01,434 --> 00:26:04,770
-You stripling.
-You do not know Madara.
+Mocoso. Tú no conoces a Madara.
 
 381
 00:26:05,605 --> 00:26:08,650
-Second Hokage,
-a question for you...
+Segundo Hokage, una pregunta...
 
 382
 00:26:09,509 --> 00:26:13,137
-What is it about the Uchiha Clan?
-What do you know?
+¿Qué pasa con el clan Uchiha?
+¿Qué sabes de ellos?
 
 383
 00:26:19,476 --> 00:26:22,181
-The Senju and Uchiha Clans
+Los clanes Senju y Uchiha
 
 384
 00:26:22,663 --> 00:26:25,457
-share a long history
-of battling each other.
+llevan mucho tiempo enfrentándose.
 
 385
 00:26:26,375 --> 00:26:29,712
-We were once bitter enemies.
+Fuimos enemigos acérrimos.
 
 386
 00:26:30,797 --> 00:26:32,257
-I know that already...
+Eso ya lo sé...
 
 387
 00:26:32,841 --> 00:26:35,677
-What did you mean about
-the Uchiha being possessed by evil?
+¿Qué querías decir con que
+los Uchiha están poseídos por el mal?
 
 388
 00:26:38,263 --> 00:26:40,723
-There used to be a thought that
-in contrast to the Senju Clan,
+Antes se creía que los Senju
 
 389
 00:26:40,890 --> 00:26:43,059
-who based their strength in love
-as opposed to jutsu...
+basaban su fuerza en el amor,
+por encima de las técnicas...
 
 390
 00:26:43,602 --> 00:26:47,856
-The basis of the Uchiha Clan's
-strength was the power of their jutsu.
+y que la fuerza de los Uchiha
+residía en el poder de sus técnicas.
 
 391
 00:26:48,607 --> 00:26:50,817
-However, the truth
-is actually different.
+Pero la verdad es otra.
 
 392
 00:26:52,819 --> 00:26:55,405
-There is no clan that feels
-deeper love than the Uchiha.
+Ningún clan siente un amor
+más profundo que los Uchiha.
 
 393
 00:26:55,947 --> 00:26:59,034
-And that is why the Uchiha have
-suppressed and sealed it away.
+Por eso los Uchiha lo han reprimido
+y mantenido bajo llave.
 
 394
 00:27:00,034 --> 00:27:01,494
-What do you mean?!
+¡¿Qué quieres decir?!
 
 395
 00:27:02,187 --> 00:27:05,482
-Once a member of the Uchiha
-knows love, it's almost as if
+Cuando un Uchiha conoce el amor,
 
 396
 00:27:05,573 --> 00:27:08,993
-all of his or her previously
-checked emotions are released.
+es como si se liberaran
+todas las emociones que había reprimido.
 
 397
 00:27:09,586 --> 00:27:12,881
-They awaken a profound love and
-power that exceeds even the Senju's.
+Despiertan un amor y un poder
+que superan incluso a los de los Senju.
 
 398
 00:27:13,340 --> 00:27:14,883
-But why is that a problem?
+¿Y por qué es un problema?
 
 399
 00:27:15,350 --> 00:27:17,519
-It should help things go smoothly
-with the Senju too...
+Eso debería facilitar
+el trato con los Senju...
 
 400
 00:27:18,245 --> 00:27:20,247
-This super-strong
-power of love, right?
+Con ese poder tan grande del amor, ¿no?
 
 401
 00:27:21,181 --> 00:27:23,433
-Except it is quite problematic.
+Pues da muchos problemas.
 
 402
 00:27:24,601 --> 00:27:28,480
-This great power hides within it
-the possibility of going out of control.
+Ese gran poder encierra el riesgo
+de descontrolarse.
 
 403
 00:27:30,357 --> 00:27:32,208
-When an Uchiha who has known
-love loses that deep love,
+Cuando un Uchiha que ha conocido
+un amor tan profundo lo pierde,
 
 404
 00:27:32,233 --> 00:27:38,322
-it is replaced by an even
-stronger hate that changes them.
+lo sustituye un odio aún mayor
+que lo transforma.
 
 405
 00:27:39,548 --> 00:27:41,467
-I've seen it happen
-quite a few times.
+Lo he visto pasar unas cuantas veces.
 
 406
 00:27:42,035 --> 00:27:45,497
-And that's when
-a special condition emerges.
+Y entonces ocurre algo singular.
 
 407
 00:27:46,130 --> 00:27:47,465
-Condition?
+¿Cómo?
 
 408
 00:27:48,124 --> 00:27:51,461
-When an Uchiha writhes
-in agony over the loss
+Cuando un Uchiha se retuerce de dolor
 
 409
 00:27:51,503 --> 00:27:54,798
-of a great love or disappointment
-in themselves,
+por perder un gran amor
+o por sentirse decepcionado consigo mismo,
 
 410
 00:27:54,839 --> 00:27:57,175
-a unique chakra is released
-inside their brain and
+su cerebro libera un chakra especial
 
 411
 00:27:57,217 --> 00:28:00,595
-reacts with the optic nerves and
-changes appear in that person's eyes.
+que reacciona con los nervios ópticos
+y provoca cambios en sus ojos.
 
 412
 00:28:01,388 --> 00:28:03,640
-The eyes that reflect the heart.
+Los ojos que reflejan el corazón.
 
 413
 00:28:03,807 --> 00:28:05,642
-This is what we call the Sharingan.
+A eso lo llamamos Sharingan.
 
 414
 00:28:07,519 --> 00:28:10,438
-The Sharingan taps into
-the power of that person's heart,
+El Sharingan extrae su poder
+del corazón de esa persona,
 
 415
 00:28:10,480 --> 00:28:15,443
-rapidly increasing their strength,
-along with the power of their hate.
+y su fuerza aumenta deprisa
+a medida que crece su odio.
 
 416
 00:28:16,769 --> 00:28:20,038
-There were many sensitive
-individuals among the Uchiha,
+Entre los Uchiha había muchos
+especialmente sensibles.
 
 417
 00:28:20,063 --> 00:28:22,065
-and nearly all who were
-exposed to strong emotions
+Casi todos los que sintieron
+emociones intensas
 
 418
 00:28:22,215 --> 00:28:24,593
-were taken over by darkness
-and fell to evil.
+sucumbieron a la oscuridad
+y cayeron en el mal.
 
 419
 00:28:25,011 --> 00:28:28,339
-The deeper the darkness gets the
-greater the visual prowess becomes,
+Cuanto más profunda es la oscuridad,
+más crece su poder ocular,
 
 420
 00:28:28,364 --> 00:28:30,106
-until the person can
-no longer be stopped.
+hasta que ya nadie puede detenerlos.
 
 421
 00:28:30,131 --> 00:28:31,382
-Just like Madara.
+Como le pasó a Madara.
 
 422
 00:28:32,902 --> 00:28:35,562
-Madara cared deeply
-for his younger brother...
+Madara quería muchísimo a su hermano menor...
 
 423
 00:28:36,506 --> 00:28:39,050
-His love was, perhaps, greater
-than your brother's love for you.
+Quizá incluso más
+de lo que tu hermano te quería a ti.
 
 424
 00:28:39,426 --> 00:28:42,053
-I thought I had arranged
-and guided things as such
+Creí que lo había dispuesto todo
 
 425
 00:28:42,078 --> 00:28:44,914
-that the Uchiha's power could
-be harnessed to serve the village.
+para encauzar el poder de los Uchiha
+al servicio de la villa.
 
 426
 00:28:45,515 --> 00:28:49,102
-Although if they self-destructed
-for the sake of the village,
+Aunque si acababan destruyéndose
+por el bien de la villa,
 
 427
 00:28:49,144 --> 00:28:50,770
-then so be it.
+pues qué le íbamos a hacer.
 
 428
 00:28:51,396 --> 00:28:54,107
-Either way, in the end, they were
-of use to the Leaf Village.
+De un modo u otro, al final sirvieron
+a la Villa de la Hoja.
 
 429
 00:28:54,274 --> 00:28:56,860
-Tobirama! Stop talking like that!
+¡Tobirama, deja de hablar así!
 
 430
 00:28:57,110 --> 00:29:00,447
-You are speaking to
-an innocent Uchiha child!
+¡Estás hablando con un niño inocente
+del clan Uchiha!
 
 431
 00:29:00,780 --> 00:29:02,282
-What is all-important
-is the village.
+Lo que importa por encima de todo
+es la villa.
 
 432
 00:29:02,682 --> 00:29:03,808
-The village is the keystone.
+La villa es el pilar que lo sostiene todo.
 
 433
 00:29:04,351 --> 00:29:06,061
-I know that you know
-that too older brother.
+Sé que tú también lo sabes, hermano.
 
 434
 00:29:06,710 --> 00:29:07,878
-It doesn't bother me.
+No me molesta.
 
 435
 00:29:08,379 --> 00:29:11,455
-I am neither innocent nor a child.
+No soy inocente ni soy un niño.
 
 436
 00:29:12,992 --> 00:29:14,577
-<i>It's not the standard pattern...</i>
+<i>No es el dibujo habitual...</i>
 
 437
 00:29:15,211 --> 00:29:17,172
-<i>It's the Mangekyo Sharingan...</i>
+<i>Es el Mangekyō Sharingan...</i>
 
 438
 00:29:18,856 --> 00:29:21,734
-First Hokage... I ask you this...
+Primer Hokage... Quiero preguntarte...
 
 439
 00:29:22,818 --> 00:29:24,319
-What does it mean to be a village?
+¿Qué significa ser una villa?
 
 440
 00:29:25,180 --> 00:29:28,349
-And what does it mean
-to be a shinobi?
+¿Y qué significa ser un shinobi?
 
 441
 00:29:30,268 --> 00:29:33,521
-What is a village,
-and what are shinobi?
+¿Qué es una villa? ¿Qué son los shinobi?
 
 442
 00:29:33,813 --> 00:29:38,318
-My older brother Itachi, despite
-having been used by the Leaf,
+Mi hermano Itachi,
+aunque la Hoja lo utilizó,
 
 443
 00:29:38,417 --> 00:29:40,127
-defended the village with his life.
+defendió la villa con su vida.
 
 444
 00:29:40,528 --> 00:29:43,239
-He died a proud Leaf shinobi.
+Murió orgulloso de ser
+un shinobi de la Hoja.
 
 445
 00:29:44,925 --> 00:29:47,111
-So what exactly is this village,
-that one strives to protect
+¿Qué es entonces esa villa
+que uno se empeña en proteger
 
 446
 00:29:47,136 --> 00:29:49,803
-even if it means killing one's kin?
+aunque le cueste matar a los suyos?
 
 447
 00:29:49,828 --> 00:29:51,071
-Even if it means their own death?
+¿Aunque le cueste la vida?
 
 448
 00:29:52,380 --> 00:29:55,084
-And what are shinobi who've
-created such circumstances
+¿Y qué clase de shinobi
+crean esas circunstancias
 
 449
 00:29:55,126 --> 00:29:57,545
-and consider them acceptable?
+y las dan por buenas?
 
 450
 00:29:59,122 --> 00:30:02,717
-I'll listen to your response
-and find out the truth,
+Escucharé tu respuesta
+y averiguaré la verdad.
 
 451
 00:30:02,759 --> 00:30:04,469
-and then I'll make my decision...
+Entonces decidiré...
 
 452
 00:30:07,329 --> 00:30:09,373
-Whether or not to declare
-vengeance against the Leaf.
+si debo vengarme de la Hoja...
 
 453
 00:30:09,766 --> 00:30:10,892
-Or...
+o...
 
 454
 00:30:13,695 --> 00:30:15,947
-You brat possessed
-with the Uchiha evil!
+¡Mocoso poseído por el mal de los Uchiha!
 
 455
 00:30:16,898 --> 00:30:18,149
-In that case I shall...
+En ese caso...
 
 456
 00:30:22,195 --> 00:30:23,147
-Lord Second!
+¡Segundo Hokage!
 
 457
 00:30:25,240 --> 00:30:26,241
-Tobirama!
+¡Tobirama!
 
 458
 00:30:30,462 --> 00:30:33,631
-<i>Now we're talking presence!</i>
+<i>¡Esto sí que impone!</i>
 
 459
 00:30:37,861 --> 00:30:38,904
-Lower your finger.
+Baja el dedo.
 
 460
 00:30:41,840 --> 00:30:42,924
-All right...
+De acuerdo...
 
 461
 00:30:43,216 --> 00:30:45,718
-Don't get your chakra
-so riled up, brother.
+No agites tanto tu chakra, hermano.
 
 462
 00:30:48,888 --> 00:30:50,723
-Sorry about that!
+¡Perdonad!
 
 463
 00:30:54,435 --> 00:30:55,728
-Wow, that's incredible!
+¡Qué pasada!
 
 464
 00:30:56,062 --> 00:30:59,065
-<i>You haven't changed a bit,
-Lord Hashirama...</i>
+<i>No has cambiado nada, Hashirama...</i>
 
 465
 00:31:05,321 --> 00:31:08,575
-Well then, Sasuke,
-you had a good older brother.
+Bien, Sasuke,
+tu hermano era un buen hombre.
 
 466
 00:31:09,033 --> 00:31:10,910
-He was a greater shinobi
-than I ever was!
+¡Fue mejor shinobi que yo!
 
 467
 00:31:10,952 --> 00:31:13,037
-I don't mind telling you more
-about the village,
+Puedo contarte más sobre la villa,
 
 468
 00:31:13,037 --> 00:31:14,539
-but it will take a while.
+pero llevará un rato.
 
 469
 00:31:14,873 --> 00:31:16,457
-If possible, could you
-please tell the child
+Si es posible, te agradecería
+que le contaras al chico
 
 470
 00:31:16,457 --> 00:31:18,751
-everything he wants
-to know quickly?
+todo lo que quiere saber cuanto antes.
 
 471
 00:31:19,377 --> 00:31:21,087
-We don't have much time.
+No tenemos mucho tiempo.
 
 472
 00:31:21,896 --> 00:31:23,189
-No time?
+¿No hay tiempo?
 
 473
 00:31:23,381 --> 00:31:25,091
-We're in the middle of a war.
+Estamos en plena guerra.
 
 474
 00:31:25,425 --> 00:31:27,343
-Madara Uchiha has been revived
+Madara Uchiha ha vuelto a la vida
 
 475
 00:31:27,385 --> 00:31:30,179
-and apparently intends to erase
-all the shinobi of this world.
+y parece que quiere borrar del mapa
+a todos los shinobi del mundo.
 
 476
 00:31:34,475 --> 00:31:36,853
-Always conflict,
-no matter what the era.
+Siempre hay conflictos,
+sea cual sea la época.
 
 477
 00:31:40,690 --> 00:31:43,818
-I definitely feel
-some powerful chakra
+Desde luego, noto un chakra muy poderoso
 
 478
 00:31:44,027 --> 00:31:46,070
-in the direction of 2 o'clock.
+a las dos en punto.
 
 479
 00:31:47,162 --> 00:31:49,999
-<i>This is Naruto and
-Nine-Tails' chakra.</i>
+<i>Es el chakra de Naruto y del Kyubi.</i>
 
 480
 00:31:50,274 --> 00:31:51,317
-<i>I see</i>
+<i>Ya veo.</i>
 
 481
 00:31:51,701 --> 00:31:52,885
-<i>So you did it, Naruto!</i>
+<i>¡Así que lo has conseguido, Naruto!</i>
 
 482
 00:31:53,494 --> 00:31:55,997
-<i>And you're fighting together...
-even now!</i>
+<i>¡Y estáis luchando juntos... ahora mismo!</i>
 
 483
 00:31:58,532 --> 00:31:59,992
-It seems to be true.
+Parece que es verdad.
 
 484
 00:32:00,810 --> 00:32:02,854
-I'm definitely sensing
-Madara's chakra.
+Noto claramente el chakra de Madara.
 
 485
 00:32:03,295 --> 00:32:05,547
-Then we ought to head
-to the battlefield.
+Entonces debemos ir al campo de batalla.
 
 486
 00:32:05,924 --> 00:32:09,719
-As all of you are under the control
-of my Reanimation Jutsu,
+Estáis todos bajo el control
+de mi Resurrección de ultratumba.
 
 487
 00:32:09,820 --> 00:32:12,013
-your movements can be restricted.
+Puedo restringir vuestros movimientos.
 
 488
 00:32:12,379 --> 00:32:13,714
-If you insist,
+Si insistís,
 
 489
 00:32:13,890 --> 00:32:15,934
-you may head to the battlefield
-after we finish talking.
+podréis ir al campo de batalla
+cuando acabemos de hablar.
 
 490
 00:32:15,975 --> 00:32:17,435
-Talk later!
+¡Ya hablaremos luego!
 
 491
 00:32:18,061 --> 00:32:19,938
-Do you truly understand
+¿Eres consciente de la gravedad
 
 492
 00:32:20,071 --> 00:32:22,490
-the gravity of Madara
-having been revived?
+de que Madara haya vuelto a la vida?
 
 493
 00:32:23,175 --> 00:32:25,151
-I'm sticking with this child.
+Yo estoy con este chico.
 
 494
 00:32:25,643 --> 00:32:27,478
-If Sasuke isn't satisfied
-with your explanation,
+Si a Sasuke no le convence
+vuestra explicación,
 
 495
 00:32:27,895 --> 00:32:32,983
-I may use all of you to destroy
-the Leaf now.
+puede que os use para destruir la Hoja.
 
 496
 00:32:33,760 --> 00:32:35,178
-The timing couldn't be better.
+No podría haber mejor momento.
 
 497
 00:32:41,626 --> 00:32:42,877
-This jutsu—!
+¡Esta técnica...!
 
 498
 00:32:43,352 --> 00:32:44,645
-Orochimaru, was it?
+Orochimaru, ¿verdad?
 
 499
 00:32:45,112 --> 00:32:46,946
-You seem to be
-misunderstanding something.
+Me parece que no entiendes una cosa.
 
 500
 00:32:48,432 --> 00:32:51,310
-The fact that you've upped
-the precision of the Reanimation
+Has hecho más precisa
+la Resurrección de ultratumba.
 
 501
 00:32:51,335 --> 00:32:53,545
-since the last time shall
-be your downfall.
+Eso será tu perdición.
 
 502
 00:32:54,973 --> 00:32:57,392
-Now that we've been revived
-at close to our original power...
+Ahora que hemos resucitado
+casi con toda nuestra fuerza...
 
 503
 00:32:57,741 --> 00:33:00,578
-I am not someone who can be bound
+alguien como tú no puede retenerme
 
 504
 00:33:00,603 --> 00:33:04,524
-by the Reanimation of
-one such as you.
+con la Resurrección de ultratumba.
 
 505
 00:33:05,600 --> 00:33:06,642
-Do not forget,
+No olvides
 
 506
 00:33:06,667 --> 00:33:08,836
-I am the one who devised
-this jutsu in the first place.
+que fui yo quien ideó esta técnica.
 
 507
 00:33:09,153 --> 00:33:11,823
-Older brother, you must agree
-that we have no choice.
+Hermano, reconocerás
+que no tenemos elección.
 
 508
 00:33:12,198 --> 00:33:13,408
-I will take action!
+¡Voy a actuar!
 
 509
 00:33:16,786 --> 00:33:20,289
-Sarutobi, you sure raised
-quite a shinobi.
+Sarutobi, has formado a todo un shinobi.
 
 510
 00:33:20,565 --> 00:33:24,151
-It is an honor to be praised
-by the God of shinobi himself.
+Es un honor que me elogie
+el mismísimo dios de los ninjas.
 
 511
 00:33:28,314 --> 00:33:31,609
-He's acquired my cells and
-enhanced his power to bind us!
+¡Ha conseguido mis células
+para reforzar el poder con que nos retiene!
 
 512
 00:33:31,875 --> 00:33:34,836
-Tobirama...
-Your instincts have dulled a bit.
+Tobirama... Has perdido algo de instinto.
 
 513
 00:33:35,346 --> 00:33:36,389
-<i>Damn him...</i>
+<i>Maldito sea...</i>
 
 514
 00:33:36,681 --> 00:33:38,474
-<i>Taking a closer look,</i>
+<i>Ahora que me fijo mejor,</i>
 
 515
 00:33:38,499 --> 00:33:41,252
-<i>most of his body is composed
-of my older brother's cells...</i>
+<i>casi todo su cuerpo está hecho
+de células de mi hermano...</i>
 
 516
 00:33:42,336 --> 00:33:43,796
-<i>First Hokage Hashirama...</i>
+<i>Hashirama, el Primer Hokage...</i>
 
 517
 00:33:44,731 --> 00:33:46,566
-<i>He's different.</i>
+<i>Él es distinto.</i>
 
 518
 00:33:47,025 --> 00:33:50,403
-<i>He could undo my binding
-at any time...</i>
+<i>Podría librarse de mi control
+en cualquier momento...</i>
 
 519
 00:33:51,012 --> 00:33:53,055
-<i>I have to be careful not
-to let down my guard.</i>
+<i>No debo bajar la guardia.</i>
 
 520
 00:33:53,832 --> 00:33:56,042
-Orochimaru... Do not fret.
+Orochimaru... No te inquietes.
 
 521
 00:33:56,484 --> 00:34:00,372
-My priority is to undo the ill
-feelings that are binding this child.
+Mi prioridad es librar al chico
+del rencor que le tiene atado.
 
 522
 00:34:00,830 --> 00:34:05,585
-I don't know what he will decide
-after he is done listening to me...
+No sé qué decidirá
+después de escucharme...
 
 523
 00:34:05,626 --> 00:34:07,503
-But if we ignore him now,
+Pero si ahora le damos la espalda,
 
 524
 00:34:07,545 --> 00:34:10,548
-he will definitely become
-the next Madara.
+acabará convirtiéndose
+en el próximo Madara.
 
 525
 00:34:11,474 --> 00:34:15,553
-If that happens, ending the war
-and winning will be meaningless.
+En ese caso, ¿de qué serviría
+ganar y acabar con la guerra?
 
 526
 00:34:19,039 --> 00:34:20,791
-Do as you please, older brother.
+Haz lo que quieras, hermano.
 
 527
 00:34:21,934 --> 00:34:23,436
-Now then...
+Bien, pues...
 
 528
 00:34:23,478 --> 00:34:26,230
-Where should I start?
+¿Por dónde empiezo?
 
 529
 00:34:27,772 --> 00:34:29,733
-<i>Yes...</i>
+<i>Ya sé...</i>
 
 530
 00:34:36,824 --> 00:34:38,618
-This time, I'll reach
-the other side for sure.
+Esta vez llego al otro lado seguro.
 
 531
 00:34:46,709 --> 00:34:48,711
-Just aim it a little higher
-than you'd expect.
+Apunta un poco más alto de lo que creas.
 
 532
 00:34:49,337 --> 00:34:50,338
-That's the trick.
+Ese es el truco.
 
 533
 00:34:51,497 --> 00:34:53,439
-I don't need you to tell me that.
+No hace falta que me lo digas.
 
 534
 00:34:53,925 --> 00:34:56,010
-It will reach the other side
-if I put my all into it!
+¡Si tiro con todas mis fuerzas, llegará!
 
 535
 00:34:56,476 --> 00:34:57,844
-Who the hell are you anyway?
+Y tú, ¿quién demonios eres?
 
 536
 00:34:59,639 --> 00:35:03,309
-Right now, I'm just your rival
-at stone skipping.
+Ahora mismo solo soy tu rival
+haciendo saltar piedras.
 
 537
 00:35:04,059 --> 00:35:05,619
-Though mine has already
-reached the other side.
+Aunque la mía ya ha llegado al otro lado.
 
 538
 00:35:07,063 --> 00:35:11,776
-<i>That was the first time
-I encountered Madara Uchiha.</i>
+<i>Aquella fue la primera vez
+que me encontré con Madara Uchiha.</i>
 
 539
 00:35:12,360 --> 00:35:14,320
-I asked you who you are!
+¡Te he preguntado quién eres!
 
 540
 00:35:14,803 --> 00:35:16,263
-It's Hashirama.
+Me llamo Hashirama.
 
 541
 00:35:16,405 --> 00:35:18,241
-I can't tell you my last name
-due to reasons...
+Por ciertos motivos
+no puedo decirte mi apellido...
 
 542
 00:35:19,117 --> 00:35:20,284
-Hashirama, eh?
+Hashirama, ¿eh?
 
 543
 00:35:21,119 --> 00:35:23,412
-Well, just watch.
-I'm going to make it this time.
+Bueno, tú mira.
+Esta vez lo voy a conseguir.
 
 544
 00:35:26,874 --> 00:35:28,251
-<i>The way he throws...</i>
+<i>Esa forma de lanzar...</i>
 
 545
 00:35:28,376 --> 00:35:31,003
-<i>I'm sure...
-It's the shuriken jutsu!</i>
+<i>Seguro que es la técnica del shuriken.</i>
 
 546
 00:35:38,219 --> 00:35:42,515
-Hey! You stood behind me
-on purpose to distract me!
+¡Eh! ¡Te has puesto detrás a propósito
+para distraerme!
 
 547
 00:35:42,965 --> 00:35:47,446
-I'm the type that can't even pee
-when someone's standing behind me!
+¡Yo no puedo ni mear
+con alguien a mi espalda!
 
 548
 00:35:51,656 --> 00:35:52,657
-S-Sorry!
+¡P-Perdona!
 
 549
 00:35:54,694 --> 00:35:57,655
-Hey... Don't take it so seriously...
+Eh... No te lo tomes tan en serio...
 
 550
 00:35:59,740 --> 00:36:01,909
-Sorry, I was just making excuses...
+Perdona, solo estaba poniendo excusas...
 
 551
 00:36:02,160 --> 00:36:04,787
-I... I didn't know...
+Yo... no sabía...
 
 552
 00:36:05,737 --> 00:36:08,433
-That you had such an annoying
-bad habit...
+que tuvieras una manía tan molesta...
 
 553
 00:36:09,541 --> 00:36:12,001
-I can't tell if you're a nice guy
-or a nasty guy!
+¡No sé si eres majo o un capullo!
 
 554
 00:36:13,753 --> 00:36:16,881
-One thing for sure! I'm better
-than you at stone skipping!
+¡Lo que está claro es que yo
+hago saltar mejor las piedras!
 
 555
 00:36:17,091 --> 00:36:19,510
-Want me to skip you instead?
+¿Quieres que te haga saltar a ti?
 
 556
 00:36:20,778 --> 00:36:23,906
-S-Sorry... I didn't mean to upset you.
+P-Perdona... No quería molestarte.
 
 557
 00:36:24,481 --> 00:36:28,568
-To make amends,
-I'll let you throw me into the river.
+Para compensarte,
+te dejaré tirarme al río.
 
 558
 00:36:29,486 --> 00:36:30,529
-Go ahead, throw me.
+Venga, tírame.
 
 559
 00:36:30,837 --> 00:36:34,800
-Do you even notice
-your own annoying gloominess?
+¿Tú te das cuenta
+de lo plasta que te pones?
 
 560
 00:36:35,401 --> 00:36:38,730
-I just... hope I reach
-the opposite shore...
+Solo... espero llegar a la otra orilla...
 
 561
 00:36:39,113 --> 00:36:41,616
-You're a real eyesore!
-Get lost!
+¡No te aguanto! ¡Piérdete!
 
 562
 00:36:42,759 --> 00:36:43,701
-Well then...
+Pues me voy...
 
 563
 00:36:43,909 --> 00:36:45,577
-Wait a second!
+¡Espera un segundo!
 
 564
 00:36:45,745 --> 00:36:48,789
-Which is it?
-Why don't you be more clear?
+¿En qué quedamos?
+¿Puedes aclararte?
 
 565
 00:36:48,873 --> 00:36:50,750
-Th-That's...
+E-Eso es...
 
 566
 00:36:55,713 --> 00:36:56,714
-That's...!
+¡Es...!
 
 567
 00:37:02,762 --> 00:37:05,264
-Are you... a shinobi?
+¿Eres... un shinobi?
 
 568
 00:37:08,434 --> 00:37:11,646
-This location will become
-a battlefield soon. Go home.
+Pronto habrá una batalla aquí.
+Vuelve a casa.
 
 569
 00:37:13,147 --> 00:37:15,316
-<i>This is a Hagoromo Clan crest...</i>
+<i>Es el emblema del clan Hagoromo...</i>
 
 570
 00:37:15,774 --> 00:37:17,867
-Sorry, but I've got to go...
+Perdona, pero tengo que irme...
 
 571
 00:37:20,354 --> 00:37:21,355
-So long...
+Hasta otra...
 
 572
 00:37:21,697 --> 00:37:22,698
-Uh...
+Bueno...
 
 573
 00:37:23,291 --> 00:37:24,459
-It's Madara.
+Soy Madara.
 
 574
 00:37:25,618 --> 00:37:26,661
@@ -2577,34 +2462,32 @@ Madara...
 
 575
 00:37:26,994 --> 00:37:29,822
-Not revealing one's family name
-to a stranger...
+No revelar el apellido a un desconocido...
 
 576
 00:37:30,831 --> 00:37:32,166
-is shinobi law.
+es la ley de los shinobi.
 
 577
 00:37:34,460 --> 00:37:35,586
-I knew it...
+Ya lo sabía...
 
 578
 00:37:35,927 --> 00:37:37,373
-You're a shinobi too.
+Tú también eres shinobi.
 
 579
 00:37:41,509 --> 00:37:43,511
-<i>Our personalities differed,</i>
+<i>Teníamos un carácter muy distinto,</i>
 
 580
 00:37:43,820 --> 00:37:47,390
-<i>and yet I sensed
-a mysterious kinship with him.</i>
+<i>pero sentía una extraña afinidad con él.</i>
 
 581
 00:37:48,057 --> 00:37:51,686
-<i>I felt I knew why he'd come down
-to the river too.</i>
+<i>Me parecía saber también
+por qué venía al río.</i>
 
 582
 00:38:12,380 --> 00:38:13,381
@@ -2612,622 +2495,601 @@ Kawarama...
 
 583
 00:38:15,092 --> 00:38:16,384
-Shinobi do not cry!
+¡Los shinobi no lloran!
 
 584
 00:38:17,269 --> 00:38:20,022
-Shinobi are born into this world
-to fight and die in battle.
+Los shinobi nacen para luchar
+y morir en combate.
 
 585
 00:38:21,132 --> 00:38:24,552
-Be grateful that we have
-even a piece of his corpse!
+¡Da gracias por tener
+siquiera un trozo de su cadáver!
 
 586
 00:38:25,794 --> 00:38:30,774
-For our enemy this time includes the Uchiha
-Clan in addition to the Hagoromo Clan!
+¡Esta vez, además de los Hagoromo,
+nos enfrentamos a los Uchiha!
 
 587
 00:38:31,767 --> 00:38:34,228
-They are particularly merciless!
+¡Son especialmente despiadados!
 
 588
 00:38:35,813 --> 00:38:37,690
-Kawarama was just seven years old!
+¡Kawarama solo tenía siete años!
 
 589
 00:38:38,024 --> 00:38:41,610
-How long... will this kind
-of fighting continue?!
+¡¿Hasta cuándo vamos a seguir
+luchando así?!
 
 590
 00:38:41,652 --> 00:38:44,530
-Until the very last foe
-has been vanquished.
+Hasta que caiga el último enemigo.
 
 591
 00:38:44,779 --> 00:38:48,626
-The path to a battle-free world
-is not easily made!
+¡No es fácil llegar
+a un mundo sin batallas!
 
 592
 00:38:49,744 --> 00:38:52,538
-And children must be sacrificed?
+¿Y hay que sacrificar niños?
 
 593
 00:38:57,376 --> 00:38:59,587
-I will not allow Kawarama
-to be disrespected!
+¡No consentiré que le faltes
+al respeto a Kawarama!
 
 594
 00:39:00,212 --> 00:39:03,758
-He fought and died as
-a full-fledged shinobi!
+¡Luchó y murió como todo un shinobi!
 
 595
 00:39:04,008 --> 00:39:05,343
-He was not a child!
+¡No era ningún niño!
 
 596
 00:39:13,142 --> 00:39:15,436
-Older brother Hashirama, are you okay?
+Hashirama, hermano, ¿estás bien?
 
 597
 00:39:15,853 --> 00:39:19,732
-You know what happens
-when we defy Father.
+Ya sabes lo que pasa
+cuando desafiamos a padre.
 
 598
 00:39:22,818 --> 00:39:23,944
-<i>I... don't want...</i>
+<i>No quiero...</i>
 
 599
 00:39:25,045 --> 00:39:28,507
-<i>either of you, Itama or Tobirama...</i>
+<i>que ni tú ni Tobirama, Itama...</i>
 
 600
 00:39:29,241 --> 00:39:32,078
-<i>to die in vain!</i>
+<i>muráis en vano.</i>
 
 601
 00:39:33,621 --> 00:39:36,415
-The Senju, the clan of love? As if!
+¿Los Senju, el clan del amor? ¡Y una mierda!
 
 602
 00:39:36,440 --> 00:39:38,358
-A full-fledged shinobi, my ass!
+¡Y una mierda que fuera todo un shinobi!
 
 603
 00:39:38,809 --> 00:39:42,713
-All of this is just grown-ups
-driving kids to their deaths!
+¡Aquí los adultos mandan
+a los críos a morir!
 
 604
 00:39:43,214 --> 00:39:46,717
-We're doing exactly
-the same thing as the Uchiha!
+¡Hacemos exactamente
+lo mismo que los Uchiha!
 
 605
 00:39:47,267 --> 00:39:49,061
-That's how we honor our opponents.
+Así es como honramos a nuestros adversarios.
 
 606
 00:39:49,970 --> 00:39:53,808
-Even an infant wielding a weapon
-is deemed an enemy.
+Hasta un bebé armado es un enemigo.
 
 607
 00:39:54,225 --> 00:39:58,771
-And to raise one's child to become
-full-fledged is a parent's love!
+¡Un padre demuestra su amor
+criando a su hijo para que se valga solo!
 
 608
 00:39:59,146 --> 00:40:02,900
-So in order to become full-fledged,
-you have to die?!
+¡¿Así que para valerte solo
+tienes que morir?!
 
 609
 00:40:02,941 --> 00:40:04,427
-We kill and are killed so much,
+Matamos y nos matan tanto
 
 610
 00:40:04,452 --> 00:40:06,695
-you can't even keep track
-of all the grudges!
+que ya no sabemos a quién guardamos rencor.
 
 611
 00:40:07,029 --> 00:40:09,073
-And it's too risky to even reveal
-our family names!
+¡Y es demasiado peligroso
+revelar siquiera nuestro apellido!
 
 612
 00:40:10,185 --> 00:40:13,369
-There's something totally wrong
-about a ninja world like this!
+¡Algo va muy mal en un mundo ninja así!
 
 613
 00:40:13,661 --> 00:40:16,571
-Children like you are called brats!
+¡Mocosos como tú sobran!
 
 614
 00:40:16,596 --> 00:40:17,639
-Father...
+Padre...
 
 615
 00:40:18,040 --> 00:40:20,543
-Older Brother's depressed again...
+Mi hermano está otra vez abatido.
 
 616
 00:40:20,709 --> 00:40:22,253
-So please forgive him.
+Por favor, perdónalo.
 
 617
 00:40:29,627 --> 00:40:32,213
-Hashirama, go and cool your head.
+Hashirama, vete a despejarte.
 
 618
 00:40:39,395 --> 00:40:41,063
-Grown-ups are stupid.
+Los adultos son idiotas.
 
 619
 00:40:41,797 --> 00:40:46,569
-If they want to stop the fighting,
-they should make a pact...
+Si quieren dejar de luchar,
+deberían llegar a un acuerdo...
 
 620
 00:40:46,894 --> 00:40:49,905
-But... what about avenging
-our parents and brothers...
+Pero... ¿qué hay de vengar
+a nuestros padres y hermanos...
 
 621
 00:40:50,105 --> 00:40:51,940
-and all our friends who were killed?
+y a todos los amigos que han matado?
 
 622
 00:40:52,282 --> 00:40:55,118
-Keep saying stuff like that
-and you'll end up dead too.
+Sigue hablando así y acabarás muerto tú también.
 
 623
 00:40:55,786 --> 00:40:57,997
-You and the adults are both hotheaded.
+Tienes tan poca cabeza como los adultos.
 
 624
 00:40:58,323 --> 00:40:59,165
-Sorry...
+Perdona...
 
 625
 00:40:59,707 --> 00:41:02,001
-A true shinobi must suppress
-their emotions,
+Un shinobi de verdad
+debe contener sus emociones,
 
 626
 00:41:02,160 --> 00:41:07,063
-create strict rules, follow them,
-and avoid unnecessary conflict.
+fijar normas estrictas, cumplirlas
+y evitar conflictos innecesarios.
 
 627
 00:41:11,010 --> 00:41:12,678
-Can't a true pact...
+¿No podemos llegar a un acuerdo de verdad?
 
 628
 00:41:14,197 --> 00:41:16,348
-an alliance be achieved?
+¿Formar una alianza?
 
 629
 00:41:19,902 --> 00:41:21,611
-What's a true pact?
+¿Qué es un acuerdo de verdad?
 
 630
 00:41:26,901 --> 00:41:28,569
-<i>During the Era of Warring States,</i>
+<i>En la época de los clanes en guerra,</i>
 
 631
 00:41:28,652 --> 00:41:31,354
-<i>the average life expectancy
-of both shinobi and citizens</i>
+<i>la esperanza de vida de los shinobi
+y de la población civil</i>
 
 632
 00:41:31,379 --> 00:41:33,089
-<i>was around 30 years.</i>
+<i>rondaba los treinta años.</i>
 
 633
 00:41:40,638 --> 00:41:43,850
-<i>And the reason
-the average was so low was...</i>
+<i>Era tan baja porque...</i>
 
 634
 00:41:58,766 --> 00:41:59,767
-Itama!
+¡Itama!
 
 635
 00:42:00,227 --> 00:42:03,646
-<i>The deaths of many young children.</i>
+<i>morían muchos niños pequeños.</i>
 
 636
 00:42:03,729 --> 00:42:04,730
-Itama!
+¡Itama!
 
 637
 00:42:32,474 --> 00:42:34,742
-Hey, long time no see!
+¡Eh, cuánto tiempo!
 
 638
 00:42:36,011 --> 00:42:37,012
-Umm...
+Esto...
 
 639
 00:42:37,972 --> 00:42:38,973
-It's Hashirama.
+Me llamo Hashirama.
 
 640
 00:42:39,831 --> 00:42:43,793
-So, Hashirama...
-You seem awfully down.
+Hashirama... Pareces bastante triste.
 
 641
 00:42:44,353 --> 00:42:45,396
-What happened?
+¿Qué ha pasado?
 
 642
 00:42:46,037 --> 00:42:47,372
-What's with you!
+¡Qué pesado!
 
 643
 00:42:47,823 --> 00:42:48,824
-I'm fine!
+¡Estoy bien!
 
 644
 00:42:49,174 --> 00:42:52,467
-Liar... You can talk to me, you know.
+Mentiroso... Puedes hablar conmigo.
 
 645
 00:42:53,628 --> 00:42:54,254
-It's nothing...
+No es nada...
 
 646
 00:42:54,529 --> 00:42:56,367
-Come on, tell me.
+Venga, cuéntamelo.
 
 647
 00:42:57,116 --> 00:42:59,159
-I said it's nothing.
+Te digo que no es nada.
 
 648
 00:42:59,535 --> 00:43:03,004
-Hey, stop dragging this out!
-I promise I'll listen!
+¡Deja de darle vueltas!
+¡Te prometo que te escucharé!
 
 649
 00:43:03,571 --> 00:43:05,316
-It's really nothing...
+De verdad, no es nada...
 
 650
 00:43:06,157 --> 00:43:07,241
-Nothing at all.
+Absolutamente nada.
 
 651
 00:43:07,266 --> 00:43:09,116
-Out with it!
+¡Suéltalo ya!
 
 652
 00:43:11,880 --> 00:43:13,698
-What's the matter?
+¿Qué te pasa?
 
 653
 00:43:16,719 --> 00:43:19,179
-My little brother... died.
+Mi hermano pequeño... ha muerto.
 
 654
 00:43:23,142 --> 00:43:25,144
-I come to the river
+Vengo al río
 
 655
 00:43:25,436 --> 00:43:28,606
-because I feel like
-all the haze in my heart
+porque cuando miro el agua
 
 656
 00:43:28,606 --> 00:43:30,816
-gets washed away as
-I stare at the water.
+siento que la corriente se lleva
+lo que me pesa en el pecho.
 
 657
 00:43:32,350 --> 00:43:33,560
-So that's what happened...
+Así que era eso...
 
 658
 00:43:35,571 --> 00:43:37,239
-Your name's Madara, right...?
+Te llamas Madara, ¿verdad?
 
 659
 00:43:38,307 --> 00:43:40,059
-I wonder if you're like me...
+Me pregunto si eres como yo...
 
 660
 00:43:43,578 --> 00:43:45,371
-Do you have siblings?
+¿Tienes hermanos?
 
 661
 00:43:46,206 --> 00:43:47,958
-I'm one of five.
+Somos cinco.
 
 662
 00:43:49,100 --> 00:43:50,435
-Well, there used to be five of us.
+Bueno, éramos cinco.
 
 663
 00:43:54,465 --> 00:43:55,549
-Used to?
+¿Erais?
 
 664
 00:43:56,258 --> 00:43:57,760
-We're shinobi.
+Somos shinobi.
 
 665
 00:43:58,260 --> 00:44:00,095
-We never know when
-we're going to die.
+Nunca sabemos cuándo vamos a morir.
 
 666
 00:44:00,638 --> 00:44:03,182
-If there were a way where
-neither side had to die...
+Si hubiera una manera
+de que ninguno tuviera que morir...
 
 667
 00:44:03,891 --> 00:44:07,811
-It would be where both sides revealed their
-insides, and hid nothing from each other...
+sería mostrándonos lo que llevamos dentro,
+sin escondernos nada...
 
 668
 00:44:08,261 --> 00:44:10,930
-And poured each other drinks
-and drank together like brothers.
+Y sirviéndonos sake
+para beber juntos como hermanos.
 
 669
 00:44:12,031 --> 00:44:13,867
-But that's impossible...
+Pero eso es imposible...
 
 670
 00:44:14,659 --> 00:44:19,372
-Because one can't look deep into
-another's heart, right down to their guts.
+No podemos ver lo que otro lleva dentro,
+hasta las entrañas, ¿verdad?
 
 671
 00:44:22,125 --> 00:44:24,794
-In reality, they could be as mad as hell.
+Igual siente una rabia tremenda.
 
 672
 00:44:27,189 --> 00:44:28,523
-Isn't it possible...
+¿No se puede...?
 
 673
 00:44:29,007 --> 00:44:31,342
-to really show how you feel
-without showing your guts?
+¿Mostrar lo que de verdad sientes
+sin tener que enseñar las entrañas?
 
 674
 00:44:32,628 --> 00:44:33,796
-I don't know...
+No lo sé...
 
 675
 00:44:34,129 --> 00:44:35,373
-But every time I come here,
+Pero cada vez que vengo aquí
 
 676
 00:44:35,398 --> 00:44:38,396
-I pray for some way
-to make it happen.
+rezo para encontrar la forma.
 
 677
 00:44:43,931 --> 00:44:48,018
-I finally got it to go
-in the right direction.
+Por fin he logrado lanzarla
+en la dirección correcta.
 
 678
 00:44:48,735 --> 00:44:50,236
-You're not the only one...
+No eres el único...
 
 679
 00:44:50,854 --> 00:44:51,855
-Me too...
+Yo también...
 
 680
 00:44:52,398 --> 00:44:53,857
-It reached.
+Ha llegado.
 
 681
 00:44:57,361 --> 00:44:59,238
-<i>In all honesty, I was shocked...</i>
+<i>La verdad es que me quedé de piedra...</i>
 
 682
 00:44:59,755 --> 00:45:02,633
-<i>That one person understood
-how I felt</i>
+<i>Había alguien que entendía
+cómo me sentía</i>
 
 683
 00:45:02,950 --> 00:45:04,952
-<i>despite all the people
-that didn't.</i>
+<i>entre tanta gente que no lo entendía.</i>
 
 684
 00:45:05,694 --> 00:45:11,033
-<i>So there was another foolish kid,
-who thought as I did,</i>
+<i>Había otro crío ingenuo, como yo,</i>
 
 685
 00:45:11,066 --> 00:45:12,651
-<i>to try to change this war-torn era.</i>
+<i>dispuesto a cambiar aquella época
+devastada por la guerra.</i>
 
 686
 00:45:13,735 --> 00:45:16,972
-<i>Maybe shocked isn't the right word...</i>
+<i>Quizá «de piedra» no sea la mejor forma
+de decirlo...</i>
 
 687
 00:45:17,423 --> 00:45:20,759
-<i>To me, Madara was a gift
-from the divine.</i>
+<i>Para mí, Madara fue un regalo del cielo.</i>
 
 688
 00:45:21,677 --> 00:45:25,989
-In your case... I can tell without
-looking into your insides that...
+En tu caso, sin ver tus entrañas
+ya te puedo decir que...
 
 689
 00:45:26,163 --> 00:45:26,782
-What?
+¿Qué?
 
 690
 00:45:27,349 --> 00:45:30,686
-That your hairdo and outfit
-are totally lame!
+¡Tu peinado y tu ropa dan pena!
 
 691
 00:45:34,923 --> 00:45:38,802
-<i>Not that we thought alike
-in every respect...</i>
+<i>Aunque tampoco pensábamos igual en todo...</i>
 
 692
 00:45:39,653 --> 00:45:42,239
-<i>After that, we started
-meeting up every now and then,</i>
+<i>A partir de entonces,
+nos veíamos de vez en cuando,</i>
 
 693
 00:45:43,247 --> 00:45:45,625
-<i>still without knowing
-each other's family names...</i>
+<i>aún sin saber el apellido del otro...</i>
 
 694
 00:45:46,243 --> 00:45:48,787
-<i>We'd spar and
-compare our shinobi skills</i>
+<i>Practicábamos y comparábamos
+nuestras habilidades de shinobi</i>
 
 695
 00:45:49,455 --> 00:45:52,249
-<i>or talk about the future...</i>
+<i>o hablábamos del futuro...</i>
 
 696
 00:45:54,133 --> 00:45:55,468
-Taijutsu and kumite.
+Taijutsu y kumite.
 
 697
 00:45:56,211 --> 00:45:59,339
-Nice job pulling a draw against me!
+¡Tiene mérito que hayas empatado conmigo!
 
 698
 00:45:59,673 --> 00:46:01,675
-It's not a draw...
+No hemos empatado...
 
 699
 00:46:02,050 --> 00:46:03,427
-I'm still standing.
+Yo sigo en pie.
 
 700
 00:46:03,552 --> 00:46:04,244
-Huh?
+¿Eh?
 
 701
 00:46:05,036 --> 00:46:06,079
-Ouch!
+¡Ay!
 
 702
 00:46:08,432 --> 00:46:11,435
-What were you saying?
-How's this not a draw?
+¿Qué decías?
+¿Cómo que no hemos empatado?
 
 703
 00:46:12,594 --> 00:46:13,720
-When did you...?
+¿Cuándo has...?
 
 704
 00:46:15,855 --> 00:46:18,065
-I threw it the instant
-you knocked me back.
+La tiré justo cuando me empujaste.
 
 705
 00:46:18,650 --> 00:46:21,069
-I'm not going to be
-beaten that easily.
+No me vas a ganar tan fácilmente.
 
 706
 00:46:25,540 --> 00:46:28,692
-But the question is, how do
-we change things concretely?
+La cuestión es:
+¿cómo cambiamos las cosas de verdad?
 
 707
 00:46:29,578 --> 00:46:31,288
-We've got to have
-a vision for the future.
+Tenemos que pensar en el futuro.
 
 708
 00:46:32,272 --> 00:46:35,025
-The first steps are for us to
-not give up on our ideals
+Lo primero es no renunciar a nuestros ideales
 
 709
 00:46:35,167 --> 00:46:37,484
-and to get a lot stronger.
+y hacernos mucho más fuertes.
 
 710
 00:46:38,127 --> 00:46:40,687
-Weak pups barking
-won't change a thing.
+Los ladridos de unos cachorros
+no van a cambiar nada.
 
 711
 00:46:41,089 --> 00:46:46,094
-Right. If we master all sorts
-of jutsu and get stronger,
+Eso es. Si dominamos todo tipo
+de técnicas y nos hacemos fuertes,
 
 712
 00:46:46,345 --> 00:46:49,765
-the adults won't be able
-to ignore our words anymore.
+los adultos ya no podrán ignorarnos.
 
 713
 00:46:50,874 --> 00:46:53,793
-We have to master many jutsu
-and cover any weaknesses.
+Tenemos que aprender muchas técnicas
+y cubrir nuestros puntos débiles.
 
 714
 00:46:56,438 --> 00:47:01,151
-Well... I am stronger than most adults
-around me already.
+Bueno... Yo ya soy más fuerte
+que casi todos los adultos de por aquí.
 
 715
 00:47:01,443 --> 00:47:03,695
-No kidding? I'm impressed.
+¿En serio? Qué pasada.
 
 716
 00:47:14,998 --> 00:47:16,375
-You really can't, eh...?
+De verdad que no puedes, ¿eh?
 
 717
 00:47:16,458 --> 00:47:19,067
-Stop standing behind me!
+¡Deja de ponerte detrás de mí!
 
 718
 00:47:19,211 --> 00:47:20,546
-I found your weakness...
+Ya he encontrado tu punto débil...
 
 719
 00:47:20,571 --> 00:47:23,491
-I'm going to throw you into
-the exact spot I peed!
+¡Voy a tirarte justo donde he meado!
 
 720
 00:47:24,875 --> 00:47:26,960
-Take this! It's my Water Style!
+¡Toma! ¡Mi técnica acuática!
 
 721
 00:47:27,678 --> 00:47:29,972
-Disgusting! Don't whip it around!
+¡Qué asco! ¡No lo agites!
 
 722
 00:47:30,955 --> 00:47:34,251
-<i>Each time we met,
-we became closer friends.</i>
+<i>Con cada encuentro
+nos hacíamos más amigos.</i>
 
 723
 00:47:40,598 --> 00:47:41,599
@@ -3235,154 +3097,145 @@ Madara...
 
 724
 00:47:41,642 --> 00:47:43,691
-I came up with an amazing jutsu!
+¡Se me ha ocurrido una técnica increíble!
 
 725
 00:47:44,111 --> 00:47:45,821
-Let's master it together!
+¡Aprendámosla juntos!
 
 726
 00:47:46,655 --> 00:47:48,907
-Really? Show me.
+¿En serio? Enséñamela.
 
 727
 00:47:49,132 --> 00:47:50,250
-A secret taijutsu technique,
+¡Técnica suprema física!
 
 728
 00:47:50,275 --> 00:47:53,612
-a Super Fire Style Genjutsu Slice
-Giant Shuriken Two-Step Drop Jutsu!
+¡Corte ilusorio superígneo del gran shuriken
+y la doble caída!
 
 729
 00:47:53,920 --> 00:47:55,880
-Nope... I can't visualize it at all.
+No... No consigo imaginármela.
 
 730
 00:47:56,582 --> 00:48:00,127
-I mean, which is it?
-Taijutsu or genjutsu?
+A ver, ¿en qué quedamos?
+¿Taijutsu o genjutsu?
 
 731
 00:48:00,702 --> 00:48:03,204
-In the first place,
-the name is too long!
+¡Para empezar, el nombre es larguísimo!
 
 732
 00:48:03,871 --> 00:48:05,274
-Who can remember such
-a long name?
+¿Quién se va a acordar
+de un nombre tan largo?
 
 733
 00:48:05,649 --> 00:48:07,442
-Well, let me explain it...
+Bueno, deja que te la explique...
 
 734
 00:48:07,801 --> 00:48:08,802
-Never mind!
+¡Déjalo!
 
 735
 00:48:08,910 --> 00:48:11,078
-Today, I'm challenging you
-to cliff climbing!
+¡Hoy te reto a escalar el acantilado!
 
 736
 00:48:13,940 --> 00:48:15,358
-Quit getting depressed
-all the time!
+¡Deja de deprimirte por todo!
 
 737
 00:48:15,851 --> 00:48:17,352
-That's your weakness.
+Ese es tu punto débil.
 
 738
 00:48:18,228 --> 00:48:21,189
-And your weakness is
-to judge too quickly...
+Y el tuyo es precipitarte...
 
 739
 00:48:22,607 --> 00:48:27,278
-I'm just psyching you out...
-before cliff climbing!
+Solo te distraía antes de subir.
 
 740
 00:48:27,403 --> 00:48:28,738
-Huh? Hey you!
+¿Eh? ¡Oye, tú!
 
 741
 00:48:30,157 --> 00:48:31,158
-See you later!
+¡Hasta luego!
 
 742
 00:48:31,241 --> 00:48:33,035
-You were just pretending, huh?!
+¡Así que era todo cuento!
 
 743
 00:48:37,456 --> 00:48:38,498
-I win...
+He ganado...
 
 744
 00:48:39,166 --> 00:48:42,544
-That's to be expected...
-You started before me!
+¡Normal! ¡Has salido antes!
 
 745
 00:48:51,762 --> 00:48:53,931
-What a sweeping view of the forest!
+¡Se ve todo el bosque!
 
 746
 00:48:54,389 --> 00:48:56,850
-Yeah, you can see really far!
+Sí, ¡se ve lejísimos!
 
 747
 00:48:57,726 --> 00:49:00,228
-I know my eyesight's just
-as good as yours.
+Seguro que tengo tan buena vista como tú.
 
 748
 00:49:00,687 --> 00:49:01,688
-Want to challenge me?
+¿Quieres que compitamos?
 
 749
 00:49:02,189 --> 00:49:03,732
-What makes you say
-that all of a sudden?
+¿A qué viene eso de repente?
 
 750
 00:49:04,274 --> 00:49:06,026
-You sound really proud
-of your eyes.
+Pareces muy orgulloso de tu vista.
 
 751
 00:49:06,318 --> 00:49:09,071
-Well sure! I have Sha...
+¡Claro! Tengo el Sha...
 
 752
 00:49:13,700 --> 00:49:14,701
-What's the matter?
+¿Qué pasa?
 
 753
 00:49:15,076 --> 00:49:18,371
-No... never mind.
-I guess it's not all that.
+Nada... Déjalo.
+Tampoco es para tanto.
 
 754
 00:49:18,704 --> 00:49:21,957
-What is it? You're being awfully
-candid for once.
+¿Qué te pasa? Para variar,
+estás siendo muy sincero.
 
 755
 00:49:23,335 --> 00:49:25,337
-If I were better,
-my siblings wouldn't be dead.
+Si fuera más fuerte,
+mis hermanos seguirían vivos.
 
 756
 00:49:26,487 --> 00:49:28,489
-I couldn't even protect them.
+Ni siquiera pude protegerlos.
 
 757
 00:49:29,791 --> 00:49:32,878
-So I shouldn't... shouldn't...
+Así que no debería... no debería...
 
 758
 00:49:35,046 --> 00:49:36,047
@@ -3390,220 +3243,208 @@ Madara...
 
 759
 00:49:44,138 --> 00:49:45,139
-Sorry...
+Perdona...
 
 760
 00:49:45,357 --> 00:49:48,777
-I brought back some memories
-for you too, huh.
+También a ti te he traído recuerdos, ¿no?
 
 761
 00:49:50,645 --> 00:49:53,690
-So... you don't have
-any more siblings?
+Entonces... ¿no te quedan hermanos?
 
 762
 00:49:54,199 --> 00:49:57,411
-No... I have
-one younger brother left.
+No... Me queda un hermano pequeño.
 
 763
 00:50:00,038 --> 00:50:03,458
-And I'll protect him,
-no matter what!
+¡Y lo protegeré pase lo que pase!
 
 764
 00:50:05,919 --> 00:50:07,170
-What about you?
+¿Y tú?
 
 765
 00:50:07,796 --> 00:50:09,297
-I have one brother left too.
+A mí también me queda uno.
 
 766
 00:50:09,931 --> 00:50:12,683
-And I intend to protect him too,
-no matter what.
+Y también lo protegeré pase lo que pase.
 
 767
 00:50:15,137 --> 00:50:19,266
-I've decided!
-Let's build our settlement here!
+¡Ya lo he decidido!
+¡Construyamos aquí nuestra villa!
 
 768
 00:50:19,307 --> 00:50:20,308
-Huh?
+¿Eh?
 
 769
 00:50:20,392 --> 00:50:24,271
-And make it, so kids won't
-have to kill each other!
+¡Hagamos que los niños
+no tengan que matarse entre sí!
 
 770
 00:50:24,528 --> 00:50:28,908
-We'll create a school where kids
-can train and grow up stronger!
+¡Crearemos una escuela para que entrenen
+y crezcan más fuertes!
 
 771
 00:50:29,467 --> 00:50:33,012
-Assign missions that fit an
-individual's abilities and strengths!
+¡Daremos a cada uno misiones
+acordes con lo que sepa hacer!
 
 772
 00:50:33,438 --> 00:50:37,401
-Have superiors who can properly
-assign ranks to missions!
+¡Y habrá superiores que clasifiquen
+bien las misiones por rango!
 
 773
 00:50:38,243 --> 00:50:39,870
-It will be a place where kids
+Será un sitio donde no tengan
+que mandar a los niños
 
 774
 00:50:39,895 --> 00:50:41,772
-don't have to be sent
-into harsh battlefronts.
+a luchar en el frente.
 
 775
 00:50:43,089 --> 00:50:46,234
-You're pretty much
-the only one spouting nonsense.
+Eres el único que dice esas burradas.
 
 776
 00:50:46,877 --> 00:50:48,336
-Well then, what about you?
+Bien, ¿y tú qué piensas?
 
 777
 00:50:49,813 --> 00:50:51,022
-It doesn't sound bad at all.
+No suena nada mal.
 
 778
 00:50:51,297 --> 00:50:52,715
-Then it's decided!
+¡Entonces, decidido!
 
 779
 00:50:52,883 --> 00:50:55,636
-Yeah... If that settlement
-gets built here,
+Sí... Si construimos aquí la villa,
 
 780
 00:50:55,661 --> 00:50:57,538
-then I could watch over
-my little brother,
+podré estar pendiente
+de mi hermano pequeño
 
 781
 00:50:57,679 --> 00:51:00,932
-and protect him in this place
-where you can see everything!
+y protegerlo desde aquí arriba,
+donde se ve todo.
 
 782
 00:51:07,004 --> 00:51:10,883
-<i>That was where the Leaf Village
-would eventually stand.</i>
+<i>Allí acabaría levantándose
+la Villa de la Hoja.</i>
 
 783
 00:51:12,652 --> 00:51:15,072
-<i>I made a resolution that day.</i>
+<i>Aquel día tomé una decisión.</i>
 
 784
 00:51:15,781 --> 00:51:19,242
-<i>To endure for
-the sake of my vision.</i>
+<i>Resistiría para cumplir mi sueño.</i>
 
 785
 00:51:24,965 --> 00:51:26,399
-We both made it.
+Los dos hemos llegado.
 
 786
 00:51:27,250 --> 00:51:30,212
-That stone...
-is perfect for rock skipping.
+Esa piedra es perfecta
+para hacerla rebotar.
 
 787
 00:51:31,046 --> 00:51:33,548
-Hang on to it until
-we meet next time!
+¡Guárdala hasta la próxima vez!
 
 788
 00:51:50,089 --> 00:51:51,298
-What is it, Tobirama?
+¿Qué pasa, Tobirama?
 
 789
 00:51:52,317 --> 00:51:54,653
-Older Brother... Come with me.
+Hermano... Ven conmigo.
 
 790
 00:52:01,952 --> 00:52:05,372
-Hashirama, this boy you've been
-meeting up with...
+Hashirama, ese chico
+con el que te estás viendo...
 
 791
 00:52:06,456 --> 00:52:07,624
-How did you...?
+¿Cómo has...?
 
 792
 00:52:07,958 --> 00:52:11,294
-Father ordered me to tail you...
+Padre me ordenó que te siguiera...
 
 793
 00:52:11,461 --> 00:52:12,462
-You?
+¿Tú?
 
 794
 00:52:12,721 --> 00:52:14,222
-I have better sensory skills
-than you.
+Tengo mejores habilidades sensoriales que tú.
 
 795
 00:52:16,348 --> 00:52:19,393
-You've been going out
-quite often lately,
+Últimamente salías mucho,
 
 796
 00:52:20,011 --> 00:52:22,139
-so I knew something was up.
+así que supuse que tramabas algo.
 
 797
 00:52:23,473 --> 00:52:25,934
-I checked up on that boy.
+He investigado a ese chico.
 
 798
 00:52:26,476 --> 00:52:29,104
-He belongs to the Uchiha Clan.
+Es del clan Uchiha.
 
 799
 00:52:30,647 --> 00:52:33,984
-He has killed adults from our clan.
+Ha matado a adultos de nuestro clan.
 
 800
 00:52:34,609 --> 00:52:38,029
-It seems he was born
-with natural shinobi talent.
+Parece que tiene un talento nato
+como shinobi.
 
 801
 00:52:40,014 --> 00:52:41,724
-<i>So I was right...</i>
+<i>Así que tenía razón...</i>
 
 802
 00:52:43,118 --> 00:52:46,288
-Given your lack of surprise...
+No pareces sorprendido...
 
 803
 00:52:47,113 --> 00:52:49,057
-Don't tell me
-the two of you already
+No me digas que los dos
+ya conocíais
 
 804
 00:52:49,082 --> 00:52:50,801
-knew each other's clan names.
+el apellido del otro.
 
 805
 00:52:50,826 --> 00:52:52,369
-No... I didn't know.
+No... No lo sabía.
 
 806
 00:52:53,253 --> 00:52:54,713
-He probably
-doesn't know mine either.
+Seguramente él tampoco sepa el mío.
 
 807
 00:52:55,046 --> 00:52:56,047
@@ -3611,123 +3452,119 @@ Hashirama.
 
 808
 00:52:56,173 --> 00:52:58,967
-Do you know what this means?
+¿Sabes lo que eso significa?
 
 809
 00:53:01,511 --> 00:53:05,015
-The Senju and Uchiha Clans
-are bitter enemies.
+Los clanes Senju y Uchiha
+son enemigos acérrimos.
 
 810
 00:53:06,099 --> 00:53:08,476
-I haven't told anyone
-in our clan yet...
+Aún no se lo he dicho a nadie del clan...
 
 811
 00:53:09,060 --> 00:53:13,481
-If we're not careful,
-you could be branded a traitor.
+Si no vamos con cuidado,
+podrían tacharte de traidor.
 
 812
 00:53:14,524 --> 00:53:16,693
-If you don't want to be accused
-of being an enemy spy...
+Si no quieres que te acusen
+de espiar para el enemigo...
 
 813
 00:53:17,319 --> 00:53:21,406
-the next time you see that boy,
-follow him.
+la próxima vez que veas a ese chico, síguelo.
 
 814
 00:53:21,664 --> 00:53:24,251
-And bring back intel
-about the Uchiha Clan.
+Y tráenos información sobre el clan Uchiha.
 
 815
 00:53:24,701 --> 00:53:26,036
-This is a mission.
+Es una misión.
 
 816
 00:53:26,953 --> 00:53:28,872
-If he should notice you...
+Si se da cuenta...
 
 817
 00:53:30,665 --> 00:53:31,666
-kill him!
+¡mátalo!
 
 818
 00:53:40,351 --> 00:53:41,551
-W-Wait...
+E-Espera...
 
 819
 00:53:42,077 --> 00:53:44,329
-A-Are you sure he's an Uchiha?
+¿E-Estás seguro de que es un Uchiha?
 
 820
 00:53:44,804 --> 00:53:45,805
-Yes...
+Sí...
 
 821
 00:53:46,348 --> 00:53:48,443
-If he's found out that you're Senju,
+Si ha descubierto que eres un Senju,
 
 822
 00:53:48,583 --> 00:53:52,003
-he'll pretend to let his guard down
-to steal intel on us.
+fingirá bajar la guardia
+para sacarnos información.
 
 823
 00:53:52,729 --> 00:53:54,113
-Do not trust him.
+No te fíes de él.
 
 824
 00:53:54,589 --> 00:53:56,382
-No, he's not like that...
+No, él no es así...
 
 825
 00:53:57,234 --> 00:54:00,528
-You'd trust the clan who killed
-your younger brother?
+¿Te fías del clan
+que mató a tu hermano pequeño?
 
 826
 00:54:01,863 --> 00:54:06,660
-You have no idea what's
-deep inside his gut!
+¡No sabes qué lleva dentro!
 
 827
 00:54:06,868 --> 00:54:11,248
-If he tricks you, you'll be putting
-the entire Senju Clan at risk.
+Si te engaña, pondrás en peligro
+a todo el clan Senju.
 
 828
 00:54:11,297 --> 00:54:12,298
-That's not...
+No es eso...
 
 829
 00:54:12,790 --> 00:54:16,210
-Just in case, Tobirama and I
-will come along. Understood?
+Por si acaso, Tobirama y yo te acompañaremos.
+¿Entendido?
 
 830
 00:54:17,712 --> 00:54:18,797
-Answer me!
+¡Contesta!
 
 831
 00:54:19,756 --> 00:54:20,757
-Yes.
+Sí.
 
 832
 00:54:55,500 --> 00:54:57,043
-I know it's right off the bat,
+Sé que acabo de llegar,
 
 833
 00:54:57,127 --> 00:54:59,754
-but how about we just skip stones
-instead of exchanging greetings?
+pero ¿saltamos piedras
+y nos ahorramos el saludo?
 
 834
 00:55:00,005 --> 00:55:01,006
-Yeah...
+Sí...
 
 835
 00:55:17,063 --> 00:55:18,064
@@ -3735,40 +3572,37 @@ Hashirama...
 
 836
 00:55:18,565 --> 00:55:20,309
-Sorry. I can't stay today...
+Perdona. Hoy no puedo quedarme...
 
 837
 00:55:21,008 --> 00:55:22,593
-I just remembered something
-I have to do.
+Me acabo de acordar
+de que tengo algo que hacer.
 
 838
 00:55:24,703 --> 00:55:28,791
-O-Oh yeah?
-I'm going to head home then.
+¿A-Ah, sí?
+Pues entonces me vuelvo a casa.
 
 839
 00:55:36,156 --> 00:55:38,409
-That speed!
-He's planning to run!
+¡Qué rápido! ¡Intenta huir!
 
 840
 00:55:38,710 --> 00:55:40,378
-Damn Hashirama!
-He warned him!
+¡Maldito Hashirama! ¡Le ha avisado!
 
 841
 00:55:41,120 --> 00:55:42,121
-Let's go, Tobirama!
+¡Vamos, Tobirama!
 
 842
 00:55:42,412 --> 00:55:43,413
-Yes!
+¡Sí!
 
 843
 00:55:53,433 --> 00:55:56,102
-Seems like we're both
-on the same page.
+Parece que hemos pensado lo mismo.
 
 844
 00:55:56,127 --> 00:55:57,128
@@ -3776,135 +3610,135 @@ Butsuma Senju.
 
 845
 00:55:57,562 --> 00:55:59,189
-And Tobirama, I believe.
+Y Tobirama, si no me equivoco.
 
 846
 00:55:59,989 --> 00:56:02,574
-Indeed, Tajima Uchiha.
+Así es, Tajima Uchiha.
 
 847
 00:56:03,083 --> 00:56:04,460
-And Izuna, right?
+E Izuna, ¿verdad?
 
 848
 00:56:09,865 --> 00:56:13,369
-<i>It seemed the Uchiha coincidentally
-had the same idea.</i>
+<i>Se ve que a los Uchiha
+se les había ocurrido lo mismo.</i>
 
 849
 00:56:14,245 --> 00:56:16,206
-<i>Exactly the same circumstances.</i>
+<i>En las mismas circunstancias.</i>
 
 850
 00:56:18,174 --> 00:56:22,754
-<i>Butsuma Senju and Tajima Uchiha
-both knew from numerous prior clashes</i>
+<i>Por sus muchos combates anteriores,
+Butsuma Senju y Tajima Uchiha sabían</i>
 
 851
 00:56:22,837 --> 00:56:25,632
-<i>that they possessed
-practically equal strength.</i>
+<i>que tenían prácticamente la misma fuerza.</i>
 
 852
 00:56:31,429 --> 00:56:32,430
-- Stop!
-- Stop!
+- ¡Parad!
+- ¡Parad!
 
 853
 00:56:34,540 --> 00:56:39,003
-<i>Shinobi are trained to keep
-their hearts in check on the battlefield,</i>
+<i>Un shinobi aprende a dominar
+sus emociones en el campo de batalla,</i>
 
 854
 00:56:39,028 --> 00:56:40,071
-<i>no matter what happens.</i>
+<i>pase lo que pase.</i>
 
 855
 00:56:41,147 --> 00:56:43,900
-<i>A single moment of emotion
-can lead to vulnerability</i>
+<i>Ceder un solo instante a la emoción
+puede dejarlo indefenso</i>
 
 856
 00:56:44,133 --> 00:56:46,427
-<i>and mean the difference
-between life and death.</i>
+<i>y marcar la diferencia
+entre la vida y la muerte.</i>
 
 857
 00:56:46,852 --> 00:56:47,853
-<i>However...</i>
+<i>Sin embargo...</i>
 
 858
 00:56:48,755 --> 00:56:50,965
-<i>The two adults were well aware...</i>
+<i>Los dos adultos sabían muy bien</i>
 
 859
 00:56:51,716 --> 00:56:54,218
-<i>that if their own child were killed
-right before their eyes,</i>
+<i>que si mataban a su hijo
+delante de sus propios ojos,</i>
 
 860
 00:56:54,536 --> 00:56:59,165
-<i>it would likely, no matter how slight,
-unbalance their heart.</i>
+<i>perderían la compostura,
+aunque fuera solo un instante.</i>
 
 861
 00:57:00,074 --> 00:57:01,092
-<i>Meaning...</i>
+<i>Es decir...</i>
 
 862
 00:57:01,292 --> 00:57:04,763
-<i>whoever could land the first strike
-would determine the outcome.</i>
+<i>Quien asestara el primer golpe
+decidiría el resultado.</i>
 
 863
 00:57:23,064 --> 00:57:25,090
-I'll never forgive anyone who lays
-a hand on my little brother,
+Jamás perdonaré a quien le ponga
+una mano encima a mi hermano,
 
 864
 00:57:25,115 --> 00:57:26,507
-no matter who they are!
+¡sea quien sea!
 
 865
 00:57:26,960 --> 00:57:28,290
-Same here!
+¡Yo tampoco!
 
 866
 00:57:33,032 --> 00:57:34,033
-Hey, Hashirama...
+Oye, Hashirama...
 
 867
 00:57:34,242 --> 00:57:35,243
-What is it?
+¿Qué?
 
 868
 00:57:36,335 --> 00:57:39,338
-Maybe it just isn't possible for us...
+Quizá no sea posible
+que lleguemos...
 
 869
 00:57:40,498 --> 00:57:41,749
-to reach that...
+a alcanzar...
 
 870
 00:57:45,044 --> 00:57:46,379
-pipe dream of ours...
+ese sueño imposible.
 
 871
 00:57:47,755 --> 00:57:49,382
-Madara... What are you...?
+Madara... ¿Qué estás...?
 
 872
 00:57:50,350 --> 00:57:53,895
-It may have been brief,
-but it was fun... Hashirama.
+Ha sido breve,
+pero me he divertido, Hashirama.
 
 873
 00:57:56,389 --> 00:57:57,599
-Three against three...
+Tres contra tres...
 
 874
 00:57:58,475 --> 00:58:00,768
-Can we take them, Madara?
+¿Podemos con ellos, Madara?
 
 875
 00:58:00,851 --> 00:58:01,478
@@ -3912,66 +3746,65 @@ No...
 
 876
 00:58:01,811 --> 00:58:03,188
-Hashirama is stronger than me.
+Hashirama es más fuerte que yo.
 
 877
 00:58:03,897 --> 00:58:05,732
-If we fight, we'll lose.
+Si luchamos, perderemos.
 
 878
 00:58:05,940 --> 00:58:07,734
-There's a kid stronger than you, Brother?
+¿Hay un crío más fuerte que tú, hermano?
 
 879
 00:58:08,234 --> 00:58:10,403
-I see, quite impressive.
+Ya veo. Impresionante.
 
 880
 00:58:11,946 --> 00:58:12,947
-Let's retreat!
+¡Retirémonos!
 
 881
 00:58:13,281 --> 00:58:14,282
-So long.
+Hasta otra.
 
 882
 00:58:15,116 --> 00:58:16,159
-Madara!
+¡Madara!
 
 883
 00:58:16,341 --> 00:58:19,970
-You... really haven't given up, have you?
+No... no te has rendido de verdad, ¿no?
 
 884
 00:58:20,705 --> 00:58:22,707
-You've gotten to the same point I...
+Has llegado tan lejos como yo...
 
 885
 00:58:22,749 --> 00:58:24,209
-You are Senju.
+Eres un Senju.
 
 886
 00:58:26,085 --> 00:58:27,587
-I truly wish it wasn't so.
+Ojalá no lo fueras.
 
 887
 00:58:29,088 --> 00:58:31,216
-My brothers were killed
-by the Senju.
+Los Senju mataron a mis hermanos.
 
 888
 00:58:31,874 --> 00:58:34,502
-And your brothers, by the Uchiha...
+Y los Uchiha, a los tuyos...
 
 889
 00:58:39,182 --> 00:58:43,269
-So there's no need to show
-our guts to each other.
+No hace falta que nos mostremos
+lo que llevamos dentro.
 
 890
 00:58:44,445 --> 00:58:47,532
-Our next meeting will likely be
-on the battlefield...
+La próxima vez seguramente nos veamos
+en el campo de batalla...
 
 891
 00:58:48,233 --> 00:58:49,734
@@ -3979,104 +3812,102 @@ Hashirama Senju.
 
 892
 00:58:51,927 --> 00:58:55,222
-I'm... Madara Uchiha.
+Soy... Madara Uchiha.
 
 893
 00:58:55,915 --> 00:58:58,293
-Father! Look at Big Brother's eyes!
+¡Padre! ¡Mira los ojos de mi hermano!
 
 894
 00:59:00,453 --> 00:59:02,997
-We may not have obtained
-any intel on the Senju...
+Puede que no hayamos conseguido
+información de los Senju...
 
 895
 00:59:03,039 --> 00:59:06,167
-but it seems we gained something
-valuable from this, after all.
+pero al final parece
+que hemos ganado algo valioso.
 
 896
 00:59:07,710 --> 00:59:10,921
-He awakened his Sharingan... just now?
+¿Acaba de despertar el Sharingan?
 
 897
 00:59:14,542 --> 00:59:15,960
-<i>At that moment,</i>
+<i>En aquel momento</i>
 
 898
 00:59:16,135 --> 00:59:20,932
-<i>I felt like I understood what awakening
-the Sharingan truly signified.</i>
+<i>me pareció entender de verdad
+qué significaba despertar el Sharingan.</i>
 
 899
 00:59:28,356 --> 00:59:31,025
-<i>He decided to completely
-sever ties with his friend.</i>
+<i>Había decidido romper por completo
+con su amigo.</i>
 
 900
 00:59:31,109 --> 00:59:33,236
-<i>To erase me from his life.</i>
+<i>Borrarme de su vida.</i>
 
 901
 00:59:37,365 --> 00:59:42,078
-<i>After that, we battled.
-We fought each other day after day.</i>
+<i>Después combatimos.
+Luchamos día tras día.</i>
 
 902
 00:59:42,328 --> 00:59:43,413
-<i>And before we knew it,</i>
+<i>Y, antes de darnos cuenta,</i>
 
 903
 00:59:43,496 --> 00:59:46,958
-<i>we'd each become the leaders
-of our respective clans.</i>
+<i>los dos nos habíamos convertido
+en jefes de nuestros clanes.</i>
 
 904
 00:59:55,258 --> 00:59:57,302
-<i>We were at the furthest place possible...</i>
+<i>Estábamos lo más lejos posible...</i>
 
 905
 00:59:58,094 --> 01:00:00,597
-<i>from the dream that
-we wanted to fulfill.</i>
+<i>del sueño que queríamos cumplir.</i>
 
 906
 01:00:33,463 --> 01:00:34,464
-<i>Fire Style:</i>
+<i>¡Técnica ígnea:</i>
 
 907
 01:00:34,505 --> 01:00:35,840
-<i>Fireball Jutsu!</i>
+<i>Gran bola de fuego!</i>
 
 908
 01:00:35,865 --> 01:00:37,701
-<i>Water Style:
-Water Dragon Missile!</i>
+<i>¡Técnica acuática: Dragón de Agua!</i>
 
 909
 01:00:52,773 --> 01:00:54,316
-<i>A blind attack...</i>
+<i>Un ataque a ciegas...</i>
 
 910
 01:00:54,901 --> 01:00:57,653
-<i>I pity the misfortune of the ones
-who do not have the Sharingan.</i>
+<i>Qué lástima me dan
+quienes no tienen el Sharingan.</i>
 
 911
 01:01:00,063 --> 01:01:01,273
-<i>Flying Raijin Slice!</i>
+<i>¡Corte del dios relámpago!</i>
 
 912
 01:01:07,497 --> 01:01:08,498
-Izuna!
+¡Izuna!
 
 913
 01:01:11,000 --> 01:01:12,001
-Hang in there!
+¡Aguanta!
 
 914
 01:01:12,351 --> 01:01:13,310
-I swear I'll save you!
+¡Juro que te salvaré!
 
 915
 01:01:26,289 --> 01:01:27,491
@@ -4084,187 +3915,187 @@ Hashirama...
 
 916
 01:01:29,477 --> 01:01:32,438
-Madara... You cannot defeat me.
+Madara... No puedes derrotarme.
 
 917
 01:01:34,098 --> 01:01:37,059
-<i>But I had never abandoned our dream.</i>
+<i>Pero yo nunca renuncié a nuestro sueño.</i>
 
 918
 01:01:42,748 --> 01:01:45,167
-Why don't we end this?
+¿Por qué no ponemos fin a esto?
 
 919
 01:01:46,411 --> 01:01:49,247
-If the two strongest shinobi clans,
-the Uchiha and Senju, join forces,
+Si los dos clanes shinobi más fuertes,
+los Uchiha y los Senju, unen sus fuerzas,
 
 920
 01:01:49,748 --> 01:01:53,376
-nations will not be able to find other
-shinobi clans that can stand against us...
+los países no encontrarán otros clanes
+shinobi que puedan hacerles frente...
 
 921
 01:01:54,176 --> 01:01:56,345
-The conflict will eventually
-start to die down.
+Con el tiempo, el conflicto se irá apagando.
 
 922
 01:01:57,963 --> 01:01:58,973
-Come on.
+Vamos.
 
 923
 01:02:17,316 --> 01:02:18,651
-No... Big Brother...
+No... Hermano...
 
 924
 01:02:19,235 --> 01:02:20,236
-Izuna!
+¡Izuna!
 
 925
 01:02:21,738 --> 01:02:23,865
-Do not be deceived by them...
+No dejes que te engañen...
 
 926
 01:02:24,982 --> 01:02:25,983
-Izuna!
+¡Izuna!
 
 927
 01:02:26,475 --> 01:02:32,147
-Have you forgotten that these bastards
-killed our brethren... killed the Uchiha?
+¿Has olvidado que esos cabrones
+mataron a los nuestros, a los Uchiha?
 
 928
 01:03:09,777 --> 01:03:15,074
-<i>It was clear to all that the Uchiha Clan
-was in an unfavorable position.</i>
+<i>Todo el mundo veía
+que los Uchiha estaban en desventaja.</i>
 
 929
 01:03:15,941 --> 01:03:20,004
-<i>In fact, defectors to the Senju
-soon began showing up.</i>
+<i>De hecho, pronto hubo desertores
+que se pasaron a los Senju.</i>
 
 930
 01:03:28,137 --> 01:03:32,099
-<i>And that's about when
-Madara changed as well.</i>
+<i>Fue por entonces
+cuando Madara también cambió.</i>
 
 931
 01:03:32,934 --> 01:03:36,604
-<i>He had obtained
-the Eternal Mangekyo Sharingan.</i>
+<i>Había conseguido
+el Mangekyō Sharingan eterno.</i>
 
 932
 01:03:37,013 --> 01:03:38,014
-Those eyes...
+Esos ojos...
 
 933
 01:03:38,981 --> 01:03:40,316
-What happened to Izuna?
+¿Qué le ha pasado a Izuna?
 
 934
 01:03:41,184 --> 01:03:43,986
-My little brother ended up dying
-from that day's wounds...
+Mi hermano murió
+por las heridas de aquel día...
 
 935
 01:03:45,045 --> 01:03:48,173
-Leaving me powers that
-will help protect the Uchiha!
+¡Y me dejó este poder
+para que protegiera a los Uchiha!
 
 936
 01:03:49,200 --> 01:03:51,536
-I sent you a cease-fire agreement!
+¡Te mandé una propuesta de tregua!
 
 937
 01:03:52,370 --> 01:03:55,665
-If you truly want to protect the Uchiha,
-let's stop fighting!
+¡Si de verdad quieres proteger a los Uchiha,
+dejemos de luchar!
 
 938
 01:04:02,004 --> 01:04:03,381
-Hashirama!
+¡Hashirama!
 
 939
 01:04:11,188 --> 01:04:13,899
-<i>Wood Style: Deep Forest Bloom!</i>
+<i>¡Técnica de madera:
+Mundo de árboles y flores!</i>
 
 940
 01:04:47,574 --> 01:04:49,117
-Poison Pollen eh?
+¿Polen venenoso, eh?
 
 941
 01:04:50,011 --> 01:04:51,053
-Enough, Madara!
+¡Basta, Madara!
 
 942
 01:04:51,962 --> 01:04:53,714
-Fighting is meaningless!
+¡Luchar no tiene sentido!
 
 943
 01:04:55,099 --> 01:04:56,100
-Meaningless?
+¿Que no tiene sentido?
 
 944
 01:04:57,076 --> 01:04:59,093
-Then why did Izuna die?
+Entonces, ¿por qué murió Izuna?
 
 945
 01:05:00,922 --> 01:05:05,176
-It's because...
-because you bastards killed him!
+¡Porque... porque vosotros lo matasteis,
+cabrones!
 
 946
 01:05:31,210 --> 01:05:32,378
-<i>Wood Golem Jutsu!</i>
+<i>¡Técnica de madera: Hombre de madera!</i>
 
 947
 01:05:56,744 --> 01:05:58,621
-Hashirama!
+¡Hashirama!
 
 948
 01:07:07,081 --> 01:07:09,640
-Madara, we were friends!
+¡Madara, éramos amigos!
 
 949
 01:07:11,027 --> 01:07:12,570
-And we shared the same dream!
+¡Y compartíamos el mismo sueño!
 
 950
 01:07:17,241 --> 01:07:18,242
-Hashirama!
+¡Hashirama!
 
 951
 01:07:19,076 --> 01:07:21,120
-How long will you keep saying
-such juvenile things?
+¿Hasta cuándo vas a seguir
+diciendo esas niñerías?
 
 952
 01:07:33,507 --> 01:07:36,352
-It's just not possible to show
-our guts to each other!
+¡No podemos mostrarnos
+lo que llevamos dentro!
 
 953
 01:07:36,377 --> 01:07:37,969
-Don't you get it?
+¿Es que no lo entiendes?
 
 954
 01:07:43,967 --> 01:07:45,277
-Hashirama!
+¡Hashirama!
 
 955
 01:07:45,452 --> 01:07:46,953
-Madara!
+¡Madara!
 
 956
 01:08:03,678 --> 01:08:05,931
-<i>At the end of a battle
-that lasted a whole day...</i>
+<i>Al final de una batalla
+que duró un día entero...</i>
 
 957
 01:08:06,165 --> 01:08:09,126
-<i>Madara's back touched
-the ground for the very first time.</i>
+<i>la espalda de Madara tocó el suelo
+por primera vez.</i>
 
 958
 01:08:22,589 --> 01:08:23,632
@@ -4272,683 +4103,659 @@ Madara...
 
 959
 01:08:23,891 --> 01:08:24,975
-You're finished.
+Estás acabado.
 
 960
 01:08:25,726 --> 01:08:26,727
-Wait, Tobirama.
+Espera, Tobirama.
 
 961
 01:08:31,574 --> 01:08:32,575
-Why, Elder Brother?!
+¡¿Por qué, hermano?!
 
 962
 01:08:33,242 --> 01:08:34,368
-This is our chance!
+¡Es nuestra oportunidad!
 
 963
 01:08:35,118 --> 01:08:36,355
-No one touches him!
+¡Que nadie lo toque!
 
 964
 01:08:39,915 --> 01:08:42,543
-Just get it over with, Hashirama.
+Acaba de una vez, Hashirama.
 
 965
 01:08:45,121 --> 01:08:48,249
-It would be an honor to die
-by your hand.
+Sería un honor morir a tus manos.
 
 966
 01:08:49,158 --> 01:08:50,558
-Stop posturing.
+Deja de hacerte el duro.
 
 967
 01:08:51,252 --> 01:08:53,003
-If I kill the clan leader of the Uchiha,
+Si mato al jefe del clan Uchiha,
 
 968
 01:08:53,087 --> 01:08:56,298
-it will only incite the young ones
-who follow you.
+solo avivaré las ganas de luchar
+de los jóvenes que te siguen.
 
 969
 01:08:56,549 --> 01:09:00,636
-There isn't anyone left with such guts
-among the Uchiha anymore.
+Ya no queda ningún Uchiha
+con tantas agallas.
 
 970
 01:09:01,202 --> 01:09:02,495
-Sure there are.
+Claro que quedan.
 
 971
 01:09:03,271 --> 01:09:06,233
-Perhaps not right now, but in time.
+Quizá ahora no, pero los habrá.
 
 972
 01:09:06,651 --> 01:09:10,135
-Come on...
-Why don't we end this war?
+Vamos... ¿Por qué no acabamos con esta guerra?
 
 973
 01:09:11,571 --> 01:09:13,115
-We made a promise, remember?
+Hicimos una promesa, ¿recuerdas?
 
 974
 01:09:13,823 --> 01:09:15,950
-To create the ideal village someday.
+Algún día crearíamos la villa ideal.
 
 975
 01:09:18,069 --> 01:09:22,574
-Can't we go back to those days...
-and skip rocks together?
+¿No podemos volver a aquellos días
+y hacer saltar piedras juntos?
 
 976
 01:09:23,908 --> 01:09:25,744
-That's just impossible.
+Eso es imposible.
 
 977
 01:09:26,912 --> 01:09:29,665
-You and I are no longer the same.
+Tú y yo ya no somos los de antes.
 
 978
 01:09:30,716 --> 01:09:32,801
-<i>Let's build our settlement here!</i>
+<i>¡Construyamos aquí nuestra villa!</i>
 
 979
 01:09:33,234 --> 01:09:37,321
-<i>Heh... You're pretty much the only one
-spouting such nonsense.</i>
+<i>Je... Eres el único
+que dice esas burradas.</i>
 
 980
 01:09:37,840 --> 01:09:39,266
-<i>Well then, what about you?</i>
+<i>Bien, ¿y tú qué piensas?</i>
 
 981
 01:09:40,551 --> 01:09:42,970
-<i>Yeah... If that settlement gets built here,</i>
+<i>Sí... Si construimos aquí la villa,</i>
 
 982
 01:09:43,179 --> 01:09:45,097
-<i>then I could watch over
-my little brother,</i>
+<i>podré estar pendiente
+de mi hermano pequeño</i>
 
 983
 01:09:45,389 --> 01:09:48,601
-<i>and protect him in this place
-where you can see to no end!</i>
+<i>y protegerlo desde aquí arriba,
+donde se ve todo.</i>
 
 984
 01:09:49,851 --> 01:09:53,896
-I don't have a single brother left.
+No me queda ni un hermano.
 
 985
 01:09:54,732 --> 01:09:56,567
-I have nothing to protect.
+No tengo nada que proteger.
 
 986
 01:09:57,359 --> 01:10:00,779
-And... I just can't trust you.
+Y... no puedo fiarme de ti.
 
 987
 01:10:01,664 --> 01:10:05,084
-Is there any way I can
-convince you to trust us?
+¿Hay algo que pueda hacer
+para que confíes en nosotros?
 
 988
 01:10:10,497 --> 01:10:13,667
-Well, there is a way to
-show each other our guts...
+Bueno, hay una manera
+de ver lo que llevamos dentro...
 
 989
 01:10:14,460 --> 01:10:16,837
-Either kill your brother...
+Mata a tu hermano...
 
 990
 01:10:17,671 --> 01:10:19,715
-or kill yourself right now.
+o mátate tú ahora mismo.
 
 991
 01:10:20,716 --> 01:10:25,179
-And then we'll be even.
-I'd be willing to trust your clan.
+Y estaremos en paz.
+Entonces confiaré en tu clan.
 
 992
 01:10:25,588 --> 01:10:28,224
-Kill your little brother or kill yourself?
+¿Matar a tu hermano pequeño o matarte?
 
 993
 01:10:28,758 --> 01:10:30,935
-How dare you say
-something so ridicu-
+¡Cómo te atreves a decir
+semejante estupidez...!
 
 994
 01:10:31,685 --> 01:10:32,811
-I agree.
+Acepto.
 
 995
 01:10:33,187 --> 01:10:34,605
-This is crazy!
+¡Esto es una locura!
 
 996
 01:10:35,231 --> 01:10:36,899
-So what are you going
-to do, Elder Brother?
+¿Y qué vas a hacer, hermano?
 
 997
 01:10:36,924 --> 01:10:38,467
-Are you going to kill me now?
+¿Vas a matarme ahora?
 
 998
 01:10:38,950 --> 01:10:41,828
-Or are you going to die
-for this guy's nonsense?
+¿O vas a morir por las tonterías de este?
 
 999
 01:10:42,387 --> 01:10:45,030
-It's idiotic. Don't listen to him!
+¡Es una idiotez! ¡No le hagas caso!
 
 1000
 01:10:49,961 --> 01:10:51,337
-Thank you, Madara.
+Gracias, Madara.
 
 1001
 01:10:52,256 --> 01:10:54,500
-You really are kindhearted.
+De verdad tienes buen corazón.
 
 1002
 01:10:56,627 --> 01:10:59,289
-<i>Madara had given me a choice,</i>
+<i>Madara me había dado a elegir.</i>
 
 1003
 01:10:59,496 --> 01:11:02,263
-<i>an option where I wouldn't have
-to kill my little brother.</i>
+<i>Me había ofrecido una salida
+que me permitía salvar a mi hermano.</i>
 
 1004
 01:11:03,000 --> 01:11:04,444
-<i>He knew all too well...</i>
+<i>Sabía demasiado bien...</i>
 
 1005
 01:11:04,703 --> 01:11:07,846
-<i>how an older brother feels
-towards his younger siblings.</i>
+<i>lo que siente un hermano mayor
+por sus hermanos pequeños.</i>
 
 1006
 01:11:08,931 --> 01:11:10,140
-Listen, Tobirama...
+Escúchame, Tobirama...
 
 1007
 01:11:10,641 --> 01:11:14,103
-Etch these words into your heart,
-for these are my final words...
+Graba estas palabras en tu corazón.
+Son las últimas que te diré...
 
 1008
 01:11:14,436 --> 01:11:15,422
-Brother...
+Hermano...
 
 1009
 01:11:16,371 --> 01:11:18,332
-Words that I shall be exchanging
-with my life.
+Palabras que pagaré con mi vida.
 
 1010
 01:11:18,765 --> 01:11:20,600
-You too, my fellow clan members.
+Y vosotros también, compañeros del clan.
 
 1011
 01:11:22,152 --> 01:11:25,030
-After my death, do not kill Madara.
+Cuando muera, no matéis a Madara.
 
 1012
 01:11:25,505 --> 01:11:28,542
-I forbid any fighting between
-the Uchiha and Senju.
+Prohíbo que vuelva a haber combates
+entre los Uchiha y los Senju.
 
 1013
 01:11:29,475 --> 01:11:30,560
-Swear this right now...
+Juradlo ahora mismo...
 
 1014
 01:11:30,811 --> 01:11:33,491
-upon the lives of your ancestors,
-and your grandchildren yet unborn.
+por la vida de vuestros antepasados
+y de vuestros nietos aún por nacer.
 
 1015
 01:11:37,251 --> 01:11:38,252
-Farewell...
+Adiós...
 
 1016
 01:12:09,683 --> 01:12:10,809
-Enough...
+Basta...
 
 1017
 01:12:11,744 --> 01:12:14,163
-I have now seen your guts.
+Ya he visto lo que llevas dentro.
 
 1018
 01:12:17,800 --> 01:12:19,400
-<i>It was like a dream...</i>
+<i>Era como un sueño...</i>
 
 1019
 01:12:20,493 --> 01:12:23,037
-<i>The Uchiha and the Senju
-formed an alliance.</i>
+<i>Los Uchiha y los Senju
+formaron una alianza.</i>
 
 1020
 01:12:23,255 --> 01:12:26,216
-<i>There would no longer
-be any casualties,</i>
+<i>Se acabaron las bajas</i>
 
 1021
 01:12:26,774 --> 01:12:28,761
-<i>nor would any more children
-have to die.</i>
+<i>y ningún niño más tendría que morir.</i>
 
 1022
 01:12:31,430 --> 01:12:36,143
-<i>And so, we began building our village.</i>
+<i>Así empezamos a construir nuestra villa.</i>
 
 1023
 01:12:38,561 --> 01:12:40,956
-<i>Later, we would ally
-with the Land of Fire,</i>
+<i>Más tarde nos aliamos
+con el País del Fuego</i>
 
 1024
 01:12:41,189 --> 01:12:43,699
-<i>and the creation of
-a peaceful state</i>
+<i>y empezamos a crear un estado en paz</i>
 
 1025
 01:12:43,724 --> 01:12:46,512
-<i>where nation and village stood
-on equal footing began.</i>
+<i>en el que el país y la villa
+estaban en pie de igualdad.</i>
 
 1026
 01:12:49,573 --> 01:12:51,241
-<i>In any case, it was like a dream.</i>
+<i>Era todo como un sueño.</i>
 
 1027
 01:13:04,463 --> 01:13:06,673
-I thought we were just talking
-about our dream.
+Pensé que nuestro sueño
+se quedaría en palabras.
 
 1028
 01:13:08,759 --> 01:13:11,553
-They say where there's a will,
-there's a way...
+Dicen que querer es poder...
 
 1029
 01:13:11,953 --> 01:13:13,037
-And yet, I...
+Y, sin embargo, yo...
 
 1030
 01:13:13,472 --> 01:13:15,182
-That dream is now becoming reality.
+Nuestro sueño se está haciendo realidad.
 
 1031
 01:13:16,266 --> 01:13:18,977
-The leader of shinobi who protects
-the Land of Fire from the shadows.
+El jefe de los shinobi
+que protege al País del Fuego en la sombra.
 
 1032
 01:13:19,353 --> 01:13:21,647
-The Fire Shadow, or Hokage. Well?
+La Sombra del Fuego. Hokage. ¿Qué te parece?
 
 1033
 01:13:21,897 --> 01:13:22,981
-What's that supposed to be?
+¿Y eso qué significa?
 
 1034
 01:13:23,273 --> 01:13:26,527
-The Land of Fire requests that we select
-someone who will lead the Village.
+El País del Fuego nos pide que elijamos
+a alguien para dirigir la villa.
 
 1035
 01:13:27,694 --> 01:13:31,156
-I'm considering naming you
-to be our leader... the Hokage.
+Estoy pensando en proponerte como jefe...
+como Hokage.
 
 1036
 01:13:32,766 --> 01:13:34,893
-You no longer have any siblings left...
+Ya no te quedan hermanos...
 
 1037
 01:13:34,918 --> 01:13:38,838
-But I'd like you to think of all
-the village shinobi as your siblings.
+Pero me gustaría que vieras
+a cada shinobi de la villa como un hermano.
 
 1038
 01:13:39,498 --> 01:13:42,298
-I want you to protect them
-with all your might.
+Quiero que los protejas
+con todas tus fuerzas.
 
 1039
 01:13:45,546 --> 01:13:48,340
-Even though I couldn't protect
-my own Uchiha brethren?
+¿Aunque no pudiera proteger
+ni a mis hermanos Uchiha?
 
 1040
 01:13:51,951 --> 01:13:53,995
-There's no time to
-get weak right now!
+¡Ahora no es momento de venirse abajo!
 
 1041
 01:13:55,222 --> 01:13:57,324
-In addition to the Uchiha and Senju,
+Además de los Uchiha y los Senju,
 
 1042
 01:13:57,599 --> 01:14:01,228
-it seems the Sarutobi and
-the Shimura Clans also want to join.
+parece que los clanes Sarutobi
+y Shimura también quieren unirse.
 
 1043
 01:14:03,464 --> 01:14:06,166
-Are you kidding? Are you serious?!
+¿Estás de broma? ¡¿En serio?!
 
 1044
 01:14:06,191 --> 01:14:07,985
-And there are many others!
+¡Y muchos más!
 
 1045
 01:14:08,068 --> 01:14:10,404
-This village is going to
-keep on expanding!
+¡La villa seguirá creciendo!
 
 1046
 01:14:10,963 --> 01:14:13,507
-We're going to need to come up
-with a name for the village too...
+También tendremos que buscarle
+un nombre a la villa...
 
 1047
 01:14:14,116 --> 01:14:15,451
-Any thoughts?
+¿Se te ocurre algo?
 
 1048
 01:14:26,386 --> 01:14:27,512
-How about...
+¿Qué tal...?
 
 1049
 01:14:27,596 --> 01:14:30,349
-The Village... Hidden in the Leaves?
+¿La Villa Oculta de la Hoja?
 
 1050
 01:14:32,259 --> 01:14:35,053
-It's too simple...
-It's not imaginative.
+Es demasiado simple...
+No tiene imaginación.
 
 1051
 01:14:35,137 --> 01:14:36,555
-You just described exactly what you saw.
+Te has limitado a decir
+lo que tenías delante.
 
 1052
 01:14:36,930 --> 01:14:38,640
-How's it different from "Hokage"?!
+¿Y en qué se diferencia de «Hokage»?
 
 1053
 01:14:38,724 --> 01:14:42,102
-And you still have that habit
-of getting depressed easily!
+¡Y sigues viniéndote abajo por todo!
 
 1054
 01:14:43,729 --> 01:14:45,605
-<i>It took a long time, but it felt like</i>
+<i>Tardamos mucho,
+pero me parecía</i>
 
 1055
 01:14:45,630 --> 01:14:48,214
-<i>we were back to being
-the friends we once were.</i>
+<i>que volvíamos a ser
+los amigos de antes.</i>
 
 1056
 01:14:50,460 --> 01:14:52,921
-So you're saying
-the role of the Hokage
+¿Entonces el Hokage tiene que
 
 1057
 01:14:52,946 --> 01:14:56,241
-is to stay in the village
-and protect everyone?
+quedarse en la villa y proteger a todos?
 
 1058
 01:14:56,700 --> 01:14:58,243
-There's that...
+Eso también...
 
 1059
 01:14:58,243 --> 01:15:00,370
-But he'll be even more significant.
+Pero será aún más importante.
 
 1060
 01:15:00,662 --> 01:15:05,501
-As village-building picks up speed,
-the Hokage will get busier too.
+Cuanto más crezca la villa,
+más ocupado estará el Hokage.
 
 1061
 01:15:06,627 --> 01:15:08,837
-That's why I want to
-have your likeness
+Por eso quiero que tu cara
 
 1062
 01:15:08,921 --> 01:15:11,173
-carved into this cliff at our feet.
+quede tallada en el acantilado
+que tenemos a los pies.
 
 1063
 01:15:12,549 --> 01:15:14,801
-As a symbol of
-our village's protector!
+¡Como símbolo de quien protege la villa!
 
 1064
 01:15:17,262 --> 01:15:18,521
-You've got to be kidding!
+¡Estarás de broma!
 
 1065
 01:15:19,323 --> 01:15:20,991
-Although... your face is a bit too stern...
+Aunque tienes una cara un poco seria...
 
 1066
 01:15:21,016 --> 01:15:23,268
-so it will have to be touched up
-here and there.
+Habrá que retocarla por aquí y por allá.
 
 1067
 01:15:23,268 --> 01:15:26,313
-Well, it beats that
-gloomy look of yours!
+¡Mejor que esa cara de pena que pones tú!
 
 1068
 01:15:27,564 --> 01:15:29,608
-Do I really look that gloomy?
+¿Tanta cara de pena tengo?
 
 1069
 01:15:31,443 --> 01:15:34,321
-Yeah... It's pretty bad.
+Sí... Da bastante pena.
 
 1070
 01:15:35,155 --> 01:15:36,239
-Is that so?
+¿Ah, sí?
 
 1071
 01:15:38,750 --> 01:15:39,960
-There you are!
+¡Aquí estáis!
 
 1072
 01:15:40,760 --> 01:15:42,637
-What are you dawdling here for?
+¿Qué hacéis perdiendo el tiempo aquí?
 
 1073
 01:15:43,497 --> 01:15:46,500
-The Feudal Lords from the Land of Fire
-will be here soon for the conference!
+¡Los señores feudales del País del Fuego
+están a punto de llegar a la reunión!
 
 1074
 01:15:46,875 --> 01:15:47,876
-It's Tobirama...
+Es Tobirama...
 
 1075
 01:15:59,471 --> 01:16:00,472
-For Hokage?!
+¡¿Hokage?!
 
 1076
 01:16:01,557 --> 01:16:02,975
-That's not your choice!
+¡Eso no lo decides tú!
 
 1077
 01:16:03,767 --> 01:16:06,520
-To propose Madara as
-a candidate for leader is fine...
+Proponer a Madara como candidato a jefe
+me parece bien...
 
 1078
 01:16:07,537 --> 01:16:10,165
-But the final decision will be made
-with the top officials,
+Pero la decisión final se tomará
+con los altos cargos,
 
 1079
 01:16:10,190 --> 01:16:12,901
-after consulting with the Land of Fire
-and the people of the village!
+¡después de consultar al País del Fuego
+y a los habitantes de la villa!
 
 1080
 01:16:13,068 --> 01:16:14,695
-Things are different from Father's era!
+¡Esto ha cambiado desde los tiempos de padre!
 
 1081
 01:16:15,612 --> 01:16:16,421
-But...
+Pero...
 
 1082
 01:16:16,446 --> 01:16:20,117
-Besides, Madara Uchiha being chosen
-as the leader won't happen.
+Además, no van a elegir jefe a Madara Uchiha.
 
 1083
 01:16:20,993 --> 01:16:22,077
-Everyone knows...
+Todo el mundo sabe...
 
 1084
 01:16:22,735 --> 01:16:25,405
-You are the one who founded
-this settlement, Big Brother.
+que fuiste tú quien fundó la villa, hermano.
 
 1085
 01:16:26,206 --> 01:16:28,875
-Even those from
-the Uchiha say as much.
+Hasta los Uchiha lo reconocen.
 
 1086
 01:16:29,793 --> 01:16:33,297
-Furthermore, haven't you heard
-the rumors about them?
+Además, ¿no has oído
+lo que se dice de ellos?
 
 1087
 01:16:34,689 --> 01:16:36,284
-The stronger their hate,
+Cuanto más fuerte es su odio,
 
 1088
 01:16:36,407 --> 01:16:38,859
-the stronger their visual prowess
-manifests itself.
+más poderoso se vuelve su poder ocular.
 
 1089
 01:16:39,436 --> 01:16:40,812
-The Sharingan is such a power.
+Así funciona el Sharingan.
 
 1090
 01:16:41,846 --> 01:16:44,182
-They're unpredictable.
+Son imprevisibles.
 
 1091
 01:16:45,075 --> 01:16:46,285
-For the future of the village...
+Por el futuro de la villa...
 
 1092
 01:16:46,310 --> 01:16:48,186
-Stop talking like that, Tobirama!
+¡Deja de hablar así, Tobirama!
 
 1093
 01:17:04,293 --> 01:17:06,295
-I just felt someone's presence.
+Acabo de notar una presencia.
 
 1094
 01:17:07,289 --> 01:17:09,625
-Tobirama, you would know.
+Tobirama, tú también la habrás notado.
 
 1095
 01:17:10,250 --> 01:17:13,045
-No... I'm not molding chakra right now.
+No... Ahora mismo no estoy
+concentrando chakra.
 
 1096
 01:17:13,311 --> 01:17:15,120
-Don't change the subject, Big Brother!
+¡No cambies de tema, hermano!
 
 1097
 01:17:24,389 --> 01:17:27,225
-From now on,
-things will be run democratically.
+A partir de ahora, las decisiones
+se tomarán democráticamente.
 
 1098
 01:17:27,559 --> 01:17:28,935
-Any objections?
+¿Alguna objeción?
 
 1099
 01:17:29,728 --> 01:17:31,229
-No... That's fine.
+No... Está bien.
 
 1100
 01:17:36,158 --> 01:17:39,120
-<i>And so...
-I became the First Hokage.</i>
+<i>Y así... me convertí en el Primer Hokage.</i>
 
 1101
 01:17:41,381 --> 01:17:44,467
-This is the stone tablet that has been
-passed down the Uchiha for generations.
+Esta es la lápida que los Uchiha
+han transmitido durante generaciones.
 
 1102
 01:17:44,951 --> 01:17:46,912
-It's never been shown
-to an outsider before.
+Nunca se la hemos mostrado
+a nadie de fuera del clan.
 
 1103
 01:17:47,245 --> 01:17:51,124
-The special text requires
-visual prowess to decipher.
+Para descifrar el texto
+hace falta poder ocular.
 
 1104
 01:17:53,335 --> 01:17:56,338
-This is what I'm able
-to decipher so far...
+Esto es lo que he podido descifrar:
 
 1105
 01:17:57,464 --> 01:18:01,510
-"One god seeking stability
-split into Yin and Yang.
+«Un dios en busca de estabilidad
+se dividió en yin y yang.
 
 1106
 01:18:01,968 --> 01:18:03,929
-"And it is these opposites together
-that give rise
+De la unión de estos dos opuestos
 
 1107
 01:18:03,929 --> 01:18:05,639
-"to all things in this universe."
+surge todo lo que existe en el universo».
 
 1108
 01:18:07,716 --> 01:18:09,802
-This is a universal truth.
+Es una verdad universal.
 
 1109
 01:18:10,919 --> 01:18:14,966
-In short, it states that
-true happiness can be found
+En resumen, dice que la verdadera felicidad
 
 1110
 01:18:15,182 --> 01:18:17,499
-when two opposing powers
-cooperate together.
+surge cuando dos poderes opuestos colaboran.
 
 1111
 01:18:18,417 --> 01:18:20,878
-However, it could be
-interpreted differently.
+Pero se puede interpretar de otra forma.
 
 1112
 01:18:25,450 --> 01:18:26,576
@@ -4956,48 +4763,45 @@ Hashirama...
 
 1113
 01:18:26,660 --> 01:18:28,453
-Do you think I'm blind
-to what's happening?
+¿Crees que no veo lo que está pasando?
 
 1114
 01:18:29,371 --> 01:18:33,375
-Leave Tobirama to me.
-I can't do this without you.
+Déjame a Tobirama.
+No puedo hacer esto sin ti.
 
 1115
 01:18:34,334 --> 01:18:38,130
-Help me as the Hokage's right hand...
-and as a brother!
+Ayúdame como mano derecha del Hokage...
+¡y como hermano!
 
 1116
 01:18:39,339 --> 01:18:41,717
-The people will eventually
-recognize your merits!
+¡La gente acabará reconociendo tus méritos!
 
 1117
 01:18:42,449 --> 01:18:44,218
-And then,
-I'll name you Second Hokage.
+Entonces te nombraré Segundo Hokage.
 
 1118
 01:18:44,386 --> 01:18:48,181
-After you, I suspect Tobirama
-will probably become the Hokage.
+Sospecho que, después de ti,
+Tobirama será el Hokage.
 
 1119
 01:18:49,474 --> 01:18:51,977
-When he does, the Uchiha
-will be eventually eliminated.
+Y cuando lo sea,
+acabará eliminando a los Uchiha.
 
 1120
 01:18:52,688 --> 01:18:57,442
-Knowing this, I've reached out to
-other Uchiha about leaving the village.
+Por eso he hablado con otros Uchiha
+de abandonar la villa.
 
 1121
 01:18:57,950 --> 01:19:00,318
-But it seems no one is willing
-to follow me.
+Pero parece que nadie
+está dispuesto a seguirme.
 
 1122
 01:19:01,378 --> 01:19:02,379
@@ -5005,365 +4809,351 @@ Madara...
 
 1123
 01:19:03,554 --> 01:19:05,515
-I couldn't protect
-my younger brother...
+No pude proteger a mi hermano pequeño...
 
 1124
 01:19:06,382 --> 01:19:09,051
-And it seems I won't be able
-to keep the promise I made him...
+Y parece que tampoco voy a cumplir
+la promesa que le hice...
 
 1125
 01:19:09,410 --> 01:19:10,744
-that I would protect the clan.
+de proteger al clan.
 
 1126
 01:19:11,997 --> 01:19:14,750
-I'm not even trusted
-by the clan I want to protect.
+Ni siquiera confía en mí
+el clan al que quiero proteger.
 
 1127
 01:19:15,375 --> 01:19:16,527
-That's not true!
+¡Eso no es verdad!
 
 1128
 01:19:16,710 --> 01:19:17,594
-Everyone is...
+Todos...
 
 1129
 01:19:17,619 --> 01:19:20,188
-Perhaps that time, the ultimatum
-I should have given you was
+Quizá aquel día debí darte
+un único ultimátum:
 
 1130
 01:19:20,213 --> 01:19:22,048
-"to kill your younger brother."
+«Mata a tu hermano pequeño».
 
 1131
 01:19:23,925 --> 01:19:25,677
-You call me your brother.
+Me llamas hermano.
 
 1132
 01:19:25,761 --> 01:19:28,847
-But which of us would you kill
-for the sake of the village?
+Pero ¿a cuál de los dos matarías
+por el bien de la villa?
 
 1133
 01:19:34,185 --> 01:19:36,604
-I'd like to think that
-I know you pretty well.
+Me gusta pensar que te conozco bien.
 
 1134
 01:19:37,388 --> 01:19:38,681
-I've had enough.
+Ya he tenido suficiente.
 
 1135
 01:19:40,317 --> 01:19:41,902
-I'm going to leave the village.
+Me voy de la villa.
 
 1136
 01:19:43,436 --> 01:19:45,563
-I've found a different path to take.
+He encontrado otro camino.
 
 1137
 01:19:46,439 --> 01:19:48,858
-It became clear to me because
-we showed each other our guts...
+Lo vi claro cuando nos mostramos
+lo que llevábamos dentro...
 
 1138
 01:19:49,658 --> 01:19:53,078
-Cooperation is merely
-a quiet form of conflict.
+La cooperación es solo
+una forma callada de conflicto.
 
 1139
 01:19:53,705 --> 01:19:54,772
-You're wrong!
+¡Te equivocas!
 
 1140
 01:19:55,165 --> 01:19:56,625
-I won't let it be like that.
+No dejaré que sea así.
 
 1141
 01:19:57,459 --> 01:19:59,836
-Hashirama, it's what
-you make of reality.
+Hashirama, la realidad es como tú la ves.
 
 1142
 01:20:00,837 --> 01:20:02,839
-Let's stop being slaves to it.
+Dejemos de ser sus esclavos.
 
 1143
 01:20:03,465 --> 01:20:07,385
-It's healthier to view this world
-as merely a sideshow...
+Es más sano ver este mundo
+como un simple espectáculo...
 
 1144
 01:20:07,594 --> 01:20:10,055
-Have you been listening
-to me, Madara?!
+¡¿Me estás escuchando, Madara?!
 
 1145
 01:20:10,780 --> 01:20:13,574
-You are the only one
-who's an even match for me.
+Eres el único que puede
+medirse conmigo de igual a igual.
 
 1146
 01:20:16,144 --> 01:20:19,481
-I'm looking forward
-to the battles we'll fight...
+Estoy deseando que nos enfrentemos...
 
 1147
 01:20:19,564 --> 01:20:22,192
-up until the time
-I achieve my true dream.
+hasta que alcance mi verdadero sueño.
 
 1148
 01:20:30,534 --> 01:20:32,160
-What is your true dream?
+¿Cuál es tu verdadero sueño?
 
 1149
 01:20:33,111 --> 01:20:36,198
-I thought everything we've aimed for
-is here in this village!
+¡Creía que todo lo que queríamos
+estaba aquí, en esta villa!
 
 1150
 01:20:37,123 --> 01:20:38,875
-You just can't see it...
+No llegas a verlo...
 
 1151
 01:20:39,501 --> 01:20:43,171
-What's beyond this...
-A dream far in the future.
+Lo que hay más allá...
+Un sueño lejano.
 
 1152
 01:20:48,218 --> 01:20:51,137
-Then tell me about your dreams
-of the far future.
+Entonces cuéntame ese sueño
+de un futuro lejano.
 
 1153
 01:20:52,556 --> 01:20:54,699
-If it's connected to
-this village's dreams,
+Si tiene algo que ver
+con el futuro de la villa,
 
 1154
 01:20:54,724 --> 01:20:58,403
-I need your strength as a leader,
-as a senior member.
+necesito tu fuerza como líder,
+como uno de sus mayores.
 
 1155
 01:20:59,178 --> 01:21:01,514
-And... as a friend.
+Y... como amigo.
 
 1156
 01:21:05,335 --> 01:21:06,577
-There is no connection.
+No tiene nada que ver.
 
 1157
 01:21:07,487 --> 01:21:09,656
-And you'll never reach it.
+Y tú jamás podrás alcanzarlo.
 
 1158
 01:21:10,949 --> 01:21:13,034
-Chasing after me is useless.
+De nada sirve que me sigas.
 
 1159
 01:21:13,785 --> 01:21:15,495
-You, of all people, should know.
+Tú mejor que nadie deberías saberlo.
 
 1160
 01:21:15,996 --> 01:21:18,915
-No one is capable of
-catching me from behind.
+Nadie es capaz de pillarme por la espalda.
 
 1161
 01:21:22,960 --> 01:21:25,588
-<i>Upon saying those words,
-Madara left the village.</i>
+<i>Dicho esto, Madara se marchó de la villa.</i>
 
 1162
 01:21:42,647 --> 01:21:44,858
-<i>We had come this far together.</i>
+<i>Habíamos llegado juntos hasta allí.</i>
 
 1163
 01:21:45,634 --> 01:21:49,387
-<i>And now, Madara was gone from
-the village we had created together.</i>
+<i>Y ahora Madara había abandonado
+la villa que construimos entre los dos.</i>
 
 1164
 01:21:52,391 --> 01:21:53,767
-<i>But in the world,</i>
+<i>En el resto del mundo,</i>
 
 1165
 01:21:54,075 --> 01:21:58,364
-<i>everyone respected and copied
-our village system of Allied Ninja Clans</i>
+<i>todos respetaron y copiaron
+nuestro sistema de villas de clanes aliados.</i>
 
 1166
 01:21:58,572 --> 01:22:00,348
-<i>which had been created</i>
+<i>Había nacido de la unión</i>
 
 1167
 01:22:00,373 --> 01:22:04,002
-<i>by the former warring rivals,
-the Uchiha and Senju, joining forces.</i>
+<i>de dos antiguos enemigos,
+los Uchiha y los Senju.</i>
 
 1168
 01:22:06,488 --> 01:22:08,231
-<i>Villages like the Village Hidden
-in the Leaves</i>
+<i>La Villa Oculta de la Hoja
+nació en el País del Fuego</i>
 
 1169
 01:22:08,256 --> 01:22:11,819
-<i>which began in the Land of Fire,
-and its one leader system,</i>
+<i>y su modelo, con una villa y un solo jefe,</i>
 
 1170
 01:22:12,069 --> 01:22:14,429
-<i>spread like wildfire across
-the Great Nations.</i>
+<i>se extendió como la pólvora
+por las grandes naciones.</i>
 
 1171
 01:22:15,731 --> 01:22:16,865
-<i>In the Land of Lightning,</i>
+<i>En el País del Rayo</i>
 
 1172
 01:22:16,890 --> 01:22:20,477
-<i>Hidden Cloud Village was formed
-with its leader named the Raikage.</i>
+<i>se formó la Villa Oculta de la Nube
+y a su jefe lo llamaron Raikage.</i>
 
 1173
 01:22:21,269 --> 01:22:22,354
-<i>In the Land of Earth,</i>
+<i>En el País de la Tierra</i>
 
 1174
 01:22:22,437 --> 01:22:25,857
-<i>Hidden Stone Village was formed
-with its leader named the Tsuchikage.</i>
+<i>se formó la Villa Oculta de la Roca
+y a su jefe lo llamaron Tsuchikage.</i>
 
 1175
 01:22:26,525 --> 01:22:31,388
-<i>The Land of Water had the Hidden Mist
-with their Mizukage.</i>
+<i>En el País del Agua se fundó
+la Villa Oculta de la Niebla, con su Mizukage.</i>
 
 1176
 01:22:31,988 --> 01:22:33,140
-<i>And in the Land of Wind,</i>
+<i>Y en el País del Viento</i>
 
 1177
 01:22:33,165 --> 01:22:37,657
-<i>the Hidden Sand was formed and
-they named their leader the Kazekage.</i>
+<i>se formó la Villa Oculta de la Arena
+y a su jefe lo llamaron Kazekage.</i>
 
 1178
 01:22:38,495 --> 01:22:39,996
-<i>Not only the Great Nations,</i>
+<i>El sistema llegó a las grandes naciones</i>
 
 1179
 01:22:40,021 --> 01:22:42,940
-<i>but even the smaller nations
-adopted this system.</i>
+<i>y también lo adoptaron
+los países más pequeños.</i>
 
 1180
 01:22:43,492 --> 01:22:46,086
-<i>Madara's and my dream had come true.</i>
+<i>Nuestro sueño se había hecho realidad.</i>
 
 1181
 01:22:51,081 --> 01:22:57,004
-<i>Shinobi children learned
-and played instead of battling.</i>
+<i>Los niños shinobi estudiaban y jugaban
+en vez de luchar.</i>
 
 1182
 01:22:57,421 --> 01:23:00,424
-<i>And they started living long enough
-to even know the taste of alcohol.</i>
+<i>Y vivían lo suficiente como para llegar
+a probar el alcohol.</i>
 
 1183
 01:23:02,310 --> 01:23:05,939
-<i>But, as if he wanted to destroy
-his previous dream...</i>
+<i>Pero, como si quisiera destruir
+su antiguo sueño...</i>
 
 1184
 01:23:06,022 --> 01:23:08,434
-<i>Madara came back to
-attack the Leaf Village.</i>
+<i>Madara regresó para atacar
+la Villa de la Hoja.</i>
 
 1185
 01:23:13,345 --> 01:23:14,346
-<i>Wood Style:</i>
+<i>¡Técnica de madera:</i>
 
 1186
 01:23:15,748 --> 01:23:16,957
-<i>Wood Golem jutsu!</i>
+<i>Hombre de madera!</i>
 
 1187
 01:23:48,565 --> 01:23:50,316
-The Wood Style
-Wood Expulsion Jutsu, was it?
+Era la Técnica de madera: Hóbi, ¿no?
 
 1188
 01:23:50,859 --> 01:23:52,986
-Perfect for taking on
-Tailed Beasts...
+Ideal para enfrentarse a los Bijū...
 
 1189
 01:23:56,531 --> 01:24:00,201
-<i>He clad his Susano'o around
-the Tailed Beast like armor!</i>
+<i>¡Ha recubierto al Bijū con el Susanoo
+como una armadura!</i>
 
 1190
 01:24:00,743 --> 01:24:02,778
-<i>Madara, you crafty fox!</i>
+<i>¡Qué zorro eres, Madara!</i>
 
 1191
 01:24:05,874 --> 01:24:08,001
-I can read your sword swings!
+¡Puedo anticipar tus espadazos!
 
 1192
 01:24:09,085 --> 01:24:11,254
-<i>Wood Style:
-Laughing Buddha Jutsu!</i>
+<i>¡Técnica de madera: Hotei!</i>
 
 1193
 01:24:23,683 --> 01:24:25,894
-<i>At this rate, this land
-will be completely obliterated.</i>
+<i>A este paso, no quedará nada de esta tierra.</i>
 
 1194
 01:24:26,186 --> 01:24:28,021
-<i>It's best to move this
-to the seashore!</i>
+<i>Será mejor llevar el combate a la costa.</i>
 
 1195
 01:24:31,107 --> 01:24:32,233
-You're not getting away!
+¡No te escaparás!
 
 1196
 01:24:40,950 --> 01:24:43,078
-There, try grabbing that!
+¡A ver si atrapas eso!
 
 1197
 01:24:43,995 --> 01:24:45,080
-What will you do now?!
+¡¿Qué vas a hacer ahora?!
 
 1198
 01:24:45,121 --> 01:24:46,247
-<i>Summoning...</i>
+<i>¡Técnica de invocación...</i>
 
 1199
 01:24:46,915 --> 01:24:48,333
-<i>Five-Layer Rashomon!</i>
+<i>quíntuple puerta del Más Allá!</i>
 
 1200
 01:24:51,919 --> 01:24:52,920
-<i>This...</i>
+<i>Con esto...</i>
 
 1201
 01:24:53,070 --> 01:24:54,697
-<i>will change the trajectory!</i>
+<i>¡desviaré el ataque!</i>
 
 1202
 01:24:59,777 --> 01:25:00,987
-<i>All the way to the other shore?</i>
+<i>¿Hasta la otra orilla?</i>
 
 1203
 01:25:10,355 --> 01:25:11,523
@@ -5371,321 +5161,308 @@ Hashirama...
 
 1204
 01:25:12,065 --> 01:25:14,943
-It's been a while since we've
-fought each other seriously!
+¡Hace tiempo que no luchamos en serio!
 
 1205
 01:25:15,735 --> 01:25:18,113
-You can see that I have changed!
+¡Ya ves que he cambiado!
 
 1206
 01:25:20,532 --> 01:25:24,702
-Will you destroy everything that
-we've accomplished until now, Madara?
+¿Vas a destruir todo lo que hemos
+conseguido hasta ahora, Madara?
 
 1207
 01:25:25,703 --> 01:25:28,540
-Nothing will come of us
-battling each other.
+No sacaremos nada de luchar entre nosotros.
 
 1208
 01:25:28,665 --> 01:25:32,127
-This fight will only...
-hurt the village and shinobi!
+¡Este combate solo hará daño
+a la villa y a los shinobi!
 
 1209
 01:25:32,836 --> 01:25:37,048
-It is an insult to
-our siblings and our comrades!
+¡Es un insulto a nuestros hermanos
+y a nuestros compañeros!
 
 1210
 01:25:37,564 --> 01:25:39,883
-You know nothing...
+No sabes nada...
 
 1211
 01:25:40,385 --> 01:25:42,345
-I don't want to kill you!
+¡No quiero matarte!
 
 1212
 01:25:42,846 --> 01:25:45,640
-Are you implying that
-you could kill me at any moment?
+¿Insinúas que podrías matarme
+en cualquier momento?
 
 1213
 01:25:45,640 --> 01:25:48,268
-No! I'm saying we are friends...
+¡No! ¡Digo que somos amigos!
 
 1214
 01:25:48,726 --> 01:25:51,521
-I've already... reached it!
+¡Yo ya he llegado!
 
 1215
 01:25:55,483 --> 01:25:56,734
-Then so be it!
+¡Pues que así sea!
 
 1216
 01:25:57,819 --> 01:25:59,279
-<i>Sage Art!</i>
+<i>¡Técnica ermitaña</i>
 
 1217
 01:26:00,047 --> 01:26:01,072
-<i>Wood Style:</i>
+<i>de madera:</i>
 
 1218
 01:26:01,156 --> 01:26:03,408
-<i>Shinsu Senju
-True 1000-Armed Kannon!</i>
+<i>Mil brazos literales!</i>
 
 1219
 01:26:05,994 --> 01:26:07,412
-Here I come, Madara!
+¡Allá voy, Madara!
 
 1220
 01:26:07,495 --> 01:26:08,997
-Come, Hashirama!
+¡Ven, Hashirama!
 
 1221
 01:26:13,334 --> 01:26:15,670
-<i>Chojo Kebutsu!
-Artifacts of the Buddha!</i>
+<i>¡Buda transformado en la cima!</i>
 
 1222
 01:27:02,926 --> 01:27:04,886
-He stripped off the Susano'o!
+¡Le ha arrancado el Susanoo!
 
 1223
 01:27:26,999 --> 01:27:28,034
-Here I come!
+¡Allá voy!
 
 1224
 01:27:33,480 --> 01:27:35,816
-<i>Tenth Edict on Enlightenment!</i>
+<i>¡Regreso a la sociedad de Kuoan!</i>
 
 1225
 01:28:07,665 --> 01:28:08,666
-Madara!
+¡Madara!
 
 1226
 01:28:08,991 --> 01:28:11,243
-Hashirama!
+¡Hashirama!
 
 1227
 01:28:37,478 --> 01:28:38,479
-This time...
+Esta vez...
 
 1228
 01:28:38,938 --> 01:28:40,523
-you're not going to
-reach the other side!
+¡no vas a llegar a la otra orilla!
 
 1229
 01:29:03,880 --> 01:29:05,089
-I'm the one still standing.
+Soy yo quien sigue en pie.
 
 1230
 01:29:06,382 --> 01:29:07,925
-Opposite to the last time.
+Al revés que la última vez.
 
 1231
 01:29:10,011 --> 01:29:11,512
-I just want to protect...
+Solo quiero proteger...
 
 1232
 01:29:12,638 --> 01:29:14,140
-the dream I finally realized.
+el sueño que por fin hice realidad.
 
 1233
 01:29:14,364 --> 01:29:16,825
-I don't want anymore...
+No quiero nada más...
 
 1234
 01:29:18,728 --> 01:29:22,106
-You look pretty depressed, Hashirama.
+Pareces bastante abatido, Hashirama.
 
 1235
 01:29:23,107 --> 01:29:25,318
-Can't perk back up this time, eh?
+Esta vez no se te pasa, ¿eh?
 
 1236
 01:29:32,617 --> 01:29:36,788
-<i>Can't we show each other
-our guts?</i>
+<i>¿No podemos mostrarnos
+lo que llevamos dentro?</i>
 
 1237
 01:29:37,038 --> 01:29:39,624
-<i>The first steps are for us to
-not give up on our ideals</i>
+<i>Lo primero es no renunciar a nuestros ideales</i>
 
 1238
 01:29:39,823 --> 01:29:42,075
-<i>and to get a lot stronger.</i>
+<i>y hacernos mucho más fuertes.</i>
 
 1239
 01:29:42,752 --> 01:29:44,962
-<i>Let's build our settlement here!</i>
+<i>¡Construyamos aquí nuestra villa!</i>
 
 1240
 01:29:48,891 --> 01:29:51,936
-<i>They say where there's a will,
-there's a way...</i>
+<i>Dicen que querer es poder...</i>
 
 1241
 01:29:52,136 --> 01:29:53,137
-<i>And yet, I...</i>
+<i>Y, sin embargo, yo...</i>
 
 1242
 01:29:53,638 --> 01:29:55,473
-<i>That dream is now becoming reality.</i>
+<i>Nuestro sueño se está haciendo realidad.</i>
 
 1243
 01:30:11,363 --> 01:30:13,866
-A Wood Style Clone...
+Una duplicación de madera...
 
 1244
 01:30:15,201 --> 01:30:18,246
-I can't believe my back was taken...
+No puedo creer que me hayan pillado
+por la espalda...
 
 1245
 01:30:18,538 --> 01:30:23,000
-I will protect our... no, my village.
+Protegeré nuestra... mi villa.
 
 1246
 01:30:23,918 --> 01:30:25,420
-No matter what.
+Pase lo que pase.
 
 1247
 01:30:26,170 --> 01:30:28,673
-I still believe to this day
-that protecting the village
+Aún hoy creo que proteger la villa
 
 1248
 01:30:29,299 --> 01:30:34,178
-will lead to the protection of
-the people, shinobi, and children!
+¡es proteger a su gente,
+a los shinobi y a los niños!
 
 1249
 01:30:35,087 --> 01:30:40,927
-I will not forgive anyone
-who threatens the village.
+No perdonaré a nadie
+que amenace la villa.
 
 1250
 01:30:41,227 --> 01:30:44,188
-Whether they are a friend... sibling...
-or even my own child...
+Sea un amigo... un hermano...
+o hasta mi propio hijo.
 
 1251
 01:30:47,666 --> 01:30:50,210
-You've changed... Hashirama.
+Has cambiado... Hashirama.
 
 1252
 01:30:52,321 --> 01:30:55,283
-<i>I made up my mind right then...</i>
+<i>En aquel mismo instante decidí...</i>
 
 1253
 01:30:55,716 --> 01:30:59,553
-<i>to endure in order to watch
-over the present.</i>
+<i>resistir para proteger el presente.</i>
 
 1254
 01:31:00,955 --> 01:31:02,707
-You've got your priorities backwards.
+Tienes las prioridades al revés.
 
 1255
 01:31:03,374 --> 01:31:07,503
-Ultimately... It shall someday
-lead the village to darkness.
+Al final, algún día...
+eso llevará a la villa a la oscuridad.
 
 1256
 01:31:26,288 --> 01:31:30,209
-<i>And thus... my battle with Madara
-came to an end.</i>
+<i>Y así acabó mi combate con Madara.</i>
 
 1257
 01:31:31,277 --> 01:31:34,489
-I don't know how Madara
-returned to life now.
+No sé cómo ha vuelto Madara a la vida.
 
 1258
 01:31:34,739 --> 01:31:37,283
-I definitely killed my friend...
+Yo maté a mi amigo, de eso estoy seguro...
 
 1259
 01:31:38,159 --> 01:31:39,285
-For the sake of the village.
+Por el bien de la villa.
 
 1260
 01:31:40,953 --> 01:31:42,038
-The village...
+La villa...
 
 1261
 01:31:42,947 --> 01:31:46,284
-that Madara and I first envisioned...
+que Madara y yo imaginamos al principio...
 
 1262
 01:31:47,134 --> 01:31:49,762
-is something that united
-one clan to another.
+unió a los clanes entre sí.
 
 1263
 01:31:50,230 --> 01:31:52,899
-It was an invaluable cornerstone
-that created order out of chaos,
+Fue un pilar fundamental:
+puso orden en el caos
 
 1264
 01:31:52,924 --> 01:31:55,635
-then maintained it.
+y lo mantuvo.
 
 1265
 01:31:56,861 --> 01:32:00,198
-It protected the children and
-averted pointless conflict.
+Protegió a los niños
+y evitó conflictos innecesarios.
 
 1266
 01:32:00,223 --> 01:32:02,350
-It made peace a reality.
+Hizo posible la paz.
 
 1267
 01:32:03,059 --> 01:32:05,603
-However... it gave rise to despair,
+Sin embargo... también trajo desgracias,
 
 1268
 01:32:05,886 --> 01:32:08,847
-the kind that your brother Itachi
-was forced to bear.
+como la que tu hermano Itachi
+se vio obligado a soportar.
 
 1269
 01:32:11,133 --> 01:32:13,761
-Perhaps what Madara said
-was correct, after all.
+Quizá Madara tuviera razón.
 
 1270
 01:32:14,711 --> 01:32:17,256
-Perhaps he foresaw
-this state of affairs.
+Quizá previó que acabaríamos así.
 
 1271
 01:32:18,366 --> 01:32:21,619
-I am the shinobi who created
-these circumstances.
+Yo soy el shinobi
+que creó esas circunstancias.
 
 1272
 01:32:21,702 --> 01:32:26,582
-Furthermore, I am also the one
-who considered them acceptable.
+Y también fui yo
+quien las dio por buenas.
 
 1273
 01:32:27,583 --> 01:32:31,420
-I believe that shinobi are those
-who endure for a purpose.
+Creo que los shinobi son quienes
+resisten por un propósito.
 
 1274
 01:32:31,712 --> 01:32:34,715
-But depending on what that purpose is,
-a shinobi can change.
+Y según cuál sea ese propósito,
+un shinobi puede cambiar.
 
 1275
 01:32:35,224 --> 01:32:37,393
-Just as Madara... and I did.
+Igual que cambiamos Madara y yo.
 
 1276
 01:32:41,948 --> 01:32:43,382
@@ -5693,569 +5470,552 @@ Shinobi...
 
 1277
 01:32:44,892 --> 01:32:47,170
-Shinobi are those who endure...
+Los shinobi son quienes resisten
 
 1278
 01:32:48,213 --> 01:32:51,107
-in order to achieve their goals.
+para alcanzar sus objetivos.
 
 1279
 01:32:51,607 --> 01:32:54,526
-For me, it was building a village.
+El mío era construir una villa.
 
 1280
 01:32:54,859 --> 01:32:57,553
-But it seems Madara
-found something else.
+Pero parece que Madara
+encontró otro objetivo.
 
 1281
 01:32:58,072 --> 01:33:01,492
-This plan of Madara's that
-Orochimaru mentioned earlier...
+Sobre el plan de Madara
+del que hablaba Orochimaru...
 
 1282
 01:33:01,576 --> 01:33:03,578
-To erase all the shinobi in this world...
+Eso de borrar a todos los shinobi del mundo...
 
 1283
 01:33:03,578 --> 01:33:06,914
-I don't know what exactly that means, but
+No sé qué significa exactamente, pero...
 
 1284
 01:33:08,349 --> 01:33:09,750
-It's the Infinite Tsukuyomi
+Es el Tsukuyomi infinito.
 
 1285
 01:33:10,251 --> 01:33:13,504
-where village, shinobi,
-and citizen are all irrelevant.
+En él no importan las villas,
+ni los shinobi, ni los habitantes.
 
 1286
 01:33:14,463 --> 01:33:16,431
-He intends to put everyone
-under genjutsu
+Piensa someter a todo el mundo
+a un genjutsu
 
 1287
 01:33:16,757 --> 01:33:19,051
-and manipulate them as he sees fit.
+y manipularlo a su antojo.
 
 1288
 01:33:19,826 --> 01:33:22,930
-To nullify everything that my older
-brother, Madara's younger brother...
+Y así borrar todo lo que mi hermano,
+el hermano de Madara...
 
 1289
 01:33:23,639 --> 01:33:26,642
-and all of you...
+y todos vosotros...
 
 1290
 01:33:28,334 --> 01:33:29,644
-have tried to protect.
+habéis intentado proteger.
 
 1291
 01:33:41,105 --> 01:33:48,613
-My older brother inherited your will
-without even talking to you.
+Mi hermano heredó tu voluntad
+sin haber hablado nunca contigo.
 
 1292
 01:33:50,583 --> 01:33:53,794
-My older brother endured longer
-and harder than you.
+Resistió más tiempo y sufrió más que tú.
 
 1293
 01:33:55,094 --> 01:33:59,724
-And died stating he was proud
-to be Leaf shinobi.
+Y murió diciendo que estaba orgulloso
+de ser un shinobi de la Hoja.
 
 1294
 01:34:01,552 --> 01:34:04,179
-Isn't it ironic that the shinobi who
-understood you more than anyone else...
+¿No es irónico que el shinobi
+que mejor te comprendió...
 
 1295
 01:34:04,204 --> 01:34:06,363
-was from the Uchiha Clan?
+perteneciera al clan Uchiha?
 
 1296
 01:34:09,359 --> 01:34:11,069
-Your brother was not the only one.
+Tu hermano no fue el único.
 
 1297
 01:34:12,605 --> 01:34:14,790
-I had a subordinate
-named Kagami Uchiha
+Tuve un subordinado llamado Kagami Uchiha
 
 1298
 01:34:14,815 --> 01:34:16,951
-who was much like your brother.
+que se parecía mucho a tu hermano.
 
 1299
 01:34:17,617 --> 01:34:20,703
-Second Hokage... I thought
-you despised the Uchiha.
+Segundo Hokage... Creía que despreciabas
+a los Uchiha.
 
 1300
 01:34:21,296 --> 01:34:22,756
-That's not entirely true.
+Eso no es del todo cierto.
 
 1301
 01:34:23,574 --> 01:34:25,559
-I treated anyone who posed
-a danger to the village,
+Yo trataba con extrema cautela
 
 1302
 01:34:25,584 --> 01:34:29,668
-no matter what clan they belonged to,
-with extreme caution.
+a cualquiera que supusiera un peligro
+para la villa, fuera del clan que fuera.
 
 1303
 01:34:30,790 --> 01:34:34,960
-And there's no doubt that
-the Uchiha Clan warranted my suspicions...
+Y no hay duda de que tenía motivos
+para recelar de los Uchiha.
 
 1304
 01:34:35,936 --> 01:34:38,272
-The Uchiha just happened to be a clan
+Era un clan al que resultaba
+especialmente fácil
 
 1305
 01:34:38,297 --> 01:34:40,157
-particularly susceptible
-to being viewed that way.
+ver de ese modo.
 
 1306
 01:34:40,308 --> 01:34:42,568
-But, it is also because
-they could feel such deep love
+Pero precisamente porque podían
+amar tan profundamente,
 
 1307
 01:34:42,593 --> 01:34:44,387
-that there were quite
-a few Uchiha over the years
+hubo bastantes Uchiha
+a lo largo de los años,
 
 1308
 01:34:44,387 --> 01:34:45,680
-like your brother and Kagami...
+como tu hermano y Kagami...
 
 1309
 01:34:45,680 --> 01:34:47,473
-who could transcend
-the boundaries of the clan
+que pudieron ver más allá de su clan
 
 1310
 01:34:47,515 --> 01:34:49,016
-and devote themselves to the village.
+y consagrarse a la villa.
 
 1311
 01:34:49,809 --> 01:34:51,435
-My elder brother believed the village
+Mi hermano creía que la villa
 
 1312
 01:34:51,460 --> 01:34:54,629
-was something that could
-eliminate the framework of clans.
+podía acabar con la división entre clanes.
 
 1313
 01:34:56,440 --> 01:34:58,984
-Well, the reality is...
-This wasn't so simple.
+Pero resultó que no era tan sencillo.
 
 1314
 01:35:00,569 --> 01:35:02,446
-The idealism of
-my elder brother Hashirama...
+El idealismo de mi hermano Hashirama...
 
 1315
 01:35:02,571 --> 01:35:04,824
-And the danger that Madara posed...
+y el peligro que representaba Madara...
 
 1316
 01:35:05,365 --> 01:35:07,576
-Mediating between these two things,
+Me correspondía mediar entre ambos
 
 1317
 01:35:07,785 --> 01:35:10,079
-and protecting and
-strengthening the village
+y proteger y fortalecer la villa.
 
 1318
 01:35:10,362 --> 01:35:12,407
-were my duties as
-the Second Hokage.
+Esas eran mis obligaciones
+como Segundo Hokage.
 
 1319
 01:35:16,293 --> 01:35:19,588
-Shisui Uchiha was
-a descendant of Kagami Uchiha.
+Shisui Uchiha descendía de Kagami Uchiha.
 
 1320
 01:35:20,497 --> 01:35:23,792
-He was a friend of
-your older brother Itachi.
+Era amigo de tu hermano Itachi.
 
 1321
 01:35:25,110 --> 01:35:30,074
-Many, including myself, embraced
-the First Hokage's Will of Fire.
+Muchos, yo incluido, abrazamos
+la Voluntad de Fuego del Primer Hokage.
 
 1322
 01:35:30,641 --> 01:35:34,895
-But perhaps, I was more naïve
-than any other shinobi.
+Pero quizá yo fuera el más ingenuo
+de todos los shinobi.
 
 1323
 01:35:35,204 --> 01:35:37,331
-I wasn't able to continue
-the Second Hokage's task
+No supe continuar con suficiente acierto
 
 1324
 01:35:37,356 --> 01:35:39,024
-of village-building skillfully enough.
+la labor del Segundo Hokage
+de construir la villa.
 
 1325
 01:35:39,499 --> 01:35:44,189
-Which is how I ended up burdening Danzo
-with the village's darkness.
+Así acabé dejando que Danzo cargara
+con su lado oscuro.
 
 1326
 01:35:45,238 --> 01:35:47,741
-I killed Danzo in vengeance.
+Maté a Danzo por venganza.
 
 1327
 01:35:48,909 --> 01:35:52,054
-Until the end, he insisted that
-he would protect the village,
+Hasta el final insistió
+en que protegería la villa,
 
 1328
 01:35:52,079 --> 01:35:53,873
-no matter how dirty the means.
+por sucios que fueran sus métodos.
 
 1329
 01:35:55,708 --> 01:36:00,588
-It seems I've failed miserably
-time after time as the Hokage.
+Parece que fracasé estrepitosamente
+una y otra vez como Hokage.
 
 1330
 01:36:01,137 --> 01:36:06,935
-I guess I'm responsible for creating
-the situation that exists now.
+Supongo que soy responsable
+de que hayamos llegado a esto.
 
 1331
 01:36:07,694 --> 01:36:09,905
-No... You're not to blame, Lord Third.
+No... Tú no tienes la culpa, Tercer Hokage.
 
 1332
 01:36:10,139 --> 01:36:13,993
-You did everything you could
-for the sake of the village respectably.
+Hiciste cuanto pudiste por la villa
+con toda dignidad.
 
 1333
 01:36:14,477 --> 01:36:17,730
-I'm the one who died during
-the Nine-Tails' attack on the village!
+¡Fui yo quien murió
+cuando el Kyubi atacó la villa!
 
 1334
 01:36:18,689 --> 01:36:21,025
-You had such high hopes for me
-as the Hokage...
+Habías puesto tantas esperanzas
+en mí como Hokage...
 
 1335
 01:36:22,359 --> 01:36:24,195
-And I couldn't live up to them.
+Y no estuve a la altura.
 
 1336
 01:36:25,277 --> 01:36:28,990
-I'll say... After he passed over me
-and picked you.
+Ya lo creo... Me pasó por alto
+y te eligió a ti.
 
 1337
 01:36:29,508 --> 01:36:31,552
-Everyone was so disappointed.
+Todos se llevaron un buen chasco.
 
 1338
 01:36:32,369 --> 01:36:35,164
-Lord Orochimaru...
-You sound like you're pouting.
+Orochimaru... Parece que estás picado.
 
 1339
 01:36:36,606 --> 01:36:38,984
-A little... since the Third Hokage
-is right here.
+Un poco... El Tercer Hokage
+está aquí delante.
 
 1340
 01:36:39,911 --> 01:36:43,647
-Had I lived, perhaps I could
-have helped to foil
+Si hubiera sobrevivido, quizá habría podido
 
 1341
 01:36:44,080 --> 01:36:47,115
-the Uchiha's plans for
-a coup d'état much sooner...
+frustrar antes el golpe de Estado
+de los Uchiha...
 
 1342
 01:36:47,760 --> 01:36:50,679
-Now then... Sasuke...
+Bien, Sasuke...
 
 1343
 01:36:51,639 --> 01:36:53,057
-What will you do?
+¿Qué vas a hacer?
 
 1344
 01:36:54,716 --> 01:36:56,760
-Will you destroy the village?
+¿Destruirás la villa?
 
 1345
 01:36:58,479 --> 01:36:59,772
-Or...
+¿O...?
 
 1346
 01:37:06,770 --> 01:37:07,771
-<i>Sorry, Sasuke...</i>
+<i>Perdona, Sasuke...</i>
 
 1347
 01:37:08,405 --> 01:37:09,615
-<i>Let's do it some other time.</i>
+<i>Ya lo haremos otro día.</i>
 
 1348
 01:37:09,999 --> 01:37:12,793
-<i>Forgive me, Sasuke. Next time...</i>
+<i>Perdóname, Sasuke. La próxima vez...</i>
 
 1349
 01:37:15,621 --> 01:37:16,956
-<i>You probably hate me, huh?</i>
+<i>Seguro que me odias, ¿eh?</i>
 
 1350
 01:37:19,041 --> 01:37:22,378
-<i>But, we only have each other
-as siblings.</i>
+<i>Pero tú y yo somos los únicos
+que nos tenemos el uno al otro.</i>
 
 1351
 01:37:23,128 --> 01:37:25,907
-<i>I'm always going to
-be there for you,</i>
+<i>Siempre estaré ahí para ti,</i>
 
 1352
 01:37:26,340 --> 01:37:28,643
-<i>even if it's only as an obstacle
-for you to overcome.</i>
+<i>aunque solo sea un obstáculo
+que debas superar.</i>
 
 1353
 01:37:28,668 --> 01:37:30,378
-<i>Even if you do hate me...</i>
+<i>Aunque me odies...</i>
 
 1354
 01:37:32,012 --> 01:37:33,681
-<i>That's what big brothers are for.</i>
+<i>Para eso están los hermanos mayores.</i>
 
 1355
 01:37:37,768 --> 01:37:39,895
-<i>You all suspect me?</i>
+<i>¿Sospecháis de mí?</i>
 
 1356
 01:37:53,967 --> 01:37:58,430
-<i>There is no value in killing you now...
-my foolish little brother.</i>
+<i>No gano nada matándote ahora...
+hermanito idiota.</i>
 
 1357
 01:37:59,164 --> 01:38:03,168
-<i>If you wish to kill me,
-resent me, hate me,</i>
+<i>Si quieres matarme,
+guarda rencor y ódiame,</i>
 
 1358
 01:38:03,252 --> 01:38:06,589
-<i>and survive... in obscurity.</i>
+<i>y sobrevive... en las sombras.</i>
 
 1359
 01:38:13,903 --> 01:38:15,905
-<i>I did what you said...</i>
+<i>Hice lo que me dijiste...</i>
 
 1360
 01:38:16,307 --> 01:38:18,851
-<i>I resented you and hated you...</i>
+<i>Te guardé rencor y te odié...</i>
 
 1361
 01:38:19,226 --> 01:38:23,146
-<i>and I survived just so I...</i>
+<i>Y sobreviví solo para poder...</i>
 
 1362
 01:38:23,856 --> 01:38:27,776
-<i>so I could kill you!</i>
+<i>¡para poder matarte!</i>
 
 1363
 01:38:34,533 --> 01:38:37,077
-<i>I have no interest
-in someone like you...</i>
+<i>Alguien como tú no me interesa.</i>
 
 1364
 01:38:37,620 --> 01:38:41,498
-<i>You're weak, because you lack...</i>
+<i>Eres débil porque te falta...</i>
 
 1365
 01:38:41,739 --> 01:38:43,032
-<i>hatred.</i>
+<i>odio.</i>
 
 1366
 01:38:55,429 --> 01:38:59,642
-<i>I always lied to you and
-asked you to forgive me.</i>
+<i>Siempre te mentía
+y te pedía que me perdonaras.</i>
 
 1367
 01:39:00,225 --> 01:39:02,937
-<i>Deliberately keeping you at
-a distance by my own hand.</i>
+<i>Yo mismo te mantenía lejos de mí
+a propósito.</i>
 
 1368
 01:39:04,813 --> 01:39:07,316
-<i>All because I didn't want you
-to get caught up in any of this.</i>
+<i>Todo porque no quería
+que acabaras metido en esto.</i>
 
 1369
 01:39:08,492 --> 01:39:10,243
-<i>But now, I believe...</i>
+<i>Pero ahora creo...</i>
 
 1370
 01:39:11,111 --> 01:39:13,656
-<i>That perhaps you could have changed</i>
+<i>que quizá podrías haber cambiado</i>
 
 1371
 01:39:14,014 --> 01:39:18,169
-<i>Father, Mother,
-and the rest of the Uchiha.</i>
+<i>a papá, a mamá
+y al resto de los Uchiha.</i>
 
 1372
 01:39:21,246 --> 01:39:23,791
-<i>If I had treated you as an equal
-from the start...</i>
+<i>Si te hubiera tratado como a un igual
+desde el principio...</i>
 
 1373
 01:39:24,242 --> 01:39:27,711
-<i>and looked you in the eye
-to share the truth,</i>
+<i>y te hubiera mirado a los ojos
+para decirte la verdad,</i>
 
 1374
 01:39:28,987 --> 01:39:31,482
-<i>then I wouldn't have
-to stand before you now...</i>
+<i>ahora no tendría que estar
+delante de ti...</i>
 
 1375
 01:39:31,507 --> 01:39:33,717
-<i>from above, as a failure,
-trying to reach you.</i>
+<i>hablándote desde arriba,
+como un fracasado que intenta llegar a ti.</i>
 
 1376
 01:39:34,668 --> 01:39:39,840
-<i>So this time, I want to convey
-this truth to you...</i>
+<i>Esta vez quiero que sepas la verdad...</i>
 
 1377
 01:39:41,558 --> 01:39:44,311
-<i>You don't ever have to forgive me.</i>
+<i>No tienes por qué perdonarme nunca.</i>
 
 1378
 01:39:46,063 --> 01:39:49,149
-<i>And no matter what becomes of you
-from here on out, know this...</i>
+<i>Pase lo que pase contigo
+a partir de ahora, quiero que sepas...</i>
 
 1379
 01:39:50,442 --> 01:39:53,028
-<i>I will always love you.</i>
+<i>que siempre te querré.</i>
 
 1380
 01:40:01,787 --> 01:40:03,288
-I'm going to the battlefield!
+¡Voy al campo de batalla!
 
 1381
 01:40:03,706 --> 01:40:07,584
-I won't let the village,
-and Itachi be in vain!
+¡No dejaré que haya sido en vano
+lo que hicieron Itachi y la villa!
 
 1382
 01:40:13,632 --> 01:40:14,633
-It's been decided then!
+¡Pues está decidido!
 
 1383
 01:40:15,009 --> 01:40:15,802
-Tobirama!
+¡Tobirama!
 
 1384
 01:40:16,001 --> 01:40:17,336
-Prepare to teleport us outside!
+¡Prepárate para teletransportarnos fuera!
 
 1385
 01:40:17,837 --> 01:40:20,764
-Even if I wanted to use Flying Raijin,
-I'm bound right now.
+Aunque quisiera usar la Técnica del dios relámpago,
+ahora mismo estoy bajo su control.
 
 1386
 01:40:21,407 --> 01:40:23,784
-Orochimaru, was it?
-What will you do?
+Orochimaru, ¿verdad?
+¿Qué vas a hacer?
 
 1387
 01:40:24,184 --> 01:40:27,855
-You said earlier that
-you'd follow Sasuke.
+Antes has dicho que seguirías a Sasuke.
 
 1388
 01:40:28,972 --> 01:40:32,272
-Of course... We will accompany him.
+Por supuesto. Lo acompañaremos.
 
 1389
 01:40:32,492 --> 01:40:33,702
-What?!
+¡¿Qué?!
 
 1390
 01:40:33,927 --> 01:40:35,846
-J-Jugo, what about you?
+J-Jugo, ¿y tú?
 
 1391
 01:40:35,946 --> 01:40:37,030
-I'm going too.
+Yo también voy.
 
 1392
 01:40:37,489 --> 01:40:39,709
-It's my job to protect Sasuke.
+Mi tarea es proteger a Sasuke.
 
 1393
 01:40:40,642 --> 01:40:42,435
-<i>Four super-strong zombies...</i>
+<i>Cuatro zombis superfuertes...</i>
 
 1394
 01:40:42,786 --> 01:40:44,121
-<i>Three monsters...</i>
+<i>Tres monstruos...</i>
 
 1395
 01:40:44,496 --> 01:40:47,583
-<i>If I tag along, I'm dead for sure!</i>
+<i>¡Si voy con ellos, estoy muerto!</i>
 
 1396
 01:40:48,042 --> 01:40:49,694
-<i>I'm making a break for it
-when I see a chance!</i>
+<i>¡A la primera oportunidad, me largo!</i>
 
 1397
 01:40:53,330 --> 01:40:55,582
-This view brings back memories!
+¡Qué recuerdos me trae esta vista!
 
 1398
 01:40:57,634 --> 01:40:58,885
-<i>It's now or never!</i>
+<i>¡Ahora o nunca!</i>
 
 1399
 01:40:59,586 --> 01:41:00,671
-What the hell?!
+¡¿Qué demonios?!
 
 1400
 01:41:00,804 --> 01:41:03,724
-It's you after all, Sasuke!
+¡Conque eras tú, Sasuke!
 
 1401
 01:41:04,308 --> 01:41:06,810
-I sensed your chakra
-and I couldn't believe it,
+He sentido tu chakra
+y no me lo podía creer.
 
 1402
 01:41:06,835 --> 01:41:08,777
-so I backtracked and look what I found!
+¡Me he dado la vuelta y mira qué me encuentro!
 
 1403
 01:41:10,080 --> 01:41:11,081
@@ -6263,84 +6023,84 @@ Karin...
 
 1404
 01:41:11,206 --> 01:41:16,419
-Oh my... So many of my best experiments
-gathered here in one place!
+Vaya... ¡Cuántos de mis mejores experimentos
+reunidos en un solo sitio!
 
 1405
 01:41:20,741 --> 01:41:21,825
-You bastard...!
+¡Cabrón...!
 
 1406
 01:41:21,909 --> 01:41:24,036
-I'll never forgive you!
+¡Jamás te perdonaré!
 
 1407
 01:41:24,244 --> 01:41:25,871
-I'm sorry, Karin.
+Lo siento, Karin.
 
 1408
 01:41:27,515 --> 01:41:33,254
-You bastard! As if a simple apology
-will get you off the hook...
+¡Cabrón! Como si con pedir perdón
+te fueras a librar...
 
 1409
 01:41:33,727 --> 01:41:35,521
-you good for nothing...
+¡inútil...!
 
 1410
 01:41:36,215 --> 01:41:39,760
-I see you still have
-a weakness for Sasuke, Karin...
+Veo que Sasuke sigue siendo
+tu debilidad, Karin...
 
 1411
 01:41:40,636 --> 01:41:42,563
-Listen, Lord Orochimaru!
+¡Escúchame, Orochimaru!
 
 1412
 01:41:42,628 --> 01:41:46,549
-Sasuke... had the nerve...
-to stab me and...
+Sasuke... tuvo el descaro...
+de atravesarme y...
 
 1413
 01:41:46,666 --> 01:41:49,210
-What a coincidence. Me too.
+Qué casualidad. A mí también.
 
 1414
 01:41:49,711 --> 01:41:52,088
-But I'm helping Sasuke now.
+Pero ahora estoy ayudando a Sasuke.
 
 1415
 01:41:52,631 --> 01:41:55,592
-This is perfect timing. You help too.
+Llegas en el momento justo.
+Ayuda tú también.
 
 1416
 01:41:55,984 --> 01:41:57,151
-What?!
+¡¿Qué?!
 
 1417
 01:41:58,078 --> 01:41:59,621
-I guess I have no choice...
+Supongo que no me queda otra...
 
 1418
 01:41:59,863 --> 01:42:00,656
-Who is she?
+¿Quién es?
 
 1419
 01:42:00,656 --> 01:42:02,616
-Judging from the chakra
-and that red hair...
+Por su chakra y ese pelo rojo...
 
 1420
 01:42:02,825 --> 01:42:04,593
-She's from the Uzumaki Clan.
+Es del clan Uzumaki.
 
 1421
 01:42:04,968 --> 01:42:08,263
-<i>One more idiot joins the pack.</i>
+<i>Otra idiota más para el grupo.</i>
 
 1422
 01:42:08,394 --> 01:42:10,563
-<i>I bet Madara will be surprised.</i>
+<i>Seguro que Madara se lleva una sorpresa.</i>
 
 1423
 01:42:12,668 --> 01:42:13,877
@@ -6348,104 +6108,99 @@ Orochimaru...
 
 1424
 01:42:13,961 --> 01:42:16,839
-Why did you decide to help Sasuke?
+¿Por qué has decidido ayudar a Sasuke?
 
 1425
 01:42:17,172 --> 01:42:20,175
-You were trying to destroy the village.
+Tú querías destruir la villa.
 
 1426
 01:42:20,825 --> 01:42:23,637
-After being inside Kabuto,
-I realized something...
+Dentro de Kabuto, me di cuenta de algo...
 
 1427
 01:42:24,287 --> 01:42:28,367
-He copied my way of life and
-tried to possess everything,
+Copió mi forma de vivir
+e intentó acapararlo todo.
 
 1428
 01:42:28,392 --> 01:42:30,060
-and failed.
+Y fracasó.
 
 1429
 01:42:30,769 --> 01:42:35,023
-So now, I'm just curious about
-the different path Sasuke has chosen.
+Ahora tengo curiosidad por ver
+adónde lleva el camino que ha elegido Sasuke.
 
 1430
 01:42:35,665 --> 01:42:39,532
-Unlike Kabuto, Sasuke didn't copy me.
+Sasuke ha tomado su propio camino.
 
 1431
 01:42:40,921 --> 01:42:42,297
-Fellow Hokages!
+¡Compañeros Hokage!
 
 1432
 01:42:42,322 --> 01:42:43,991
-As we stand atop the Stone Faces
+Desde lo alto de los rostros de piedra
 
 1433
 01:42:44,016 --> 01:42:45,592
-that have watched over
-the Hidden Leaf...
+que han velado por la Villa de la Hoja...
 
 1434
 01:42:45,617 --> 01:42:48,662
-Let us burn this sight of
-the village into our memory!
+¡grabemos esta imagen
+de la villa en la memoria!
 
 1435
 01:42:55,043 --> 01:42:56,753
-I'm finally going to see my son.
+Por fin voy a ver a mi hijo.
 
 1436
 01:42:56,837 --> 01:43:01,008
-Naruto, I wasn't able to do
-anything for you as a father...
+Naruto, no pude hacer nada por ti
+como padre...
 
 1437
 01:43:01,391 --> 01:43:03,727
-I'll make it up to you
-with a huge present.
+Lo compensaré con un gran regalo.
 
 1438
 01:43:04,052 --> 01:43:06,638
-All right! It's been a while
-since my last war!
+¡Bien! ¡Ya ha llovido desde mi última guerra!
 
 1439
 01:43:07,139 --> 01:43:09,349
-I'd better be on my toes!
+¡Más me vale estar atento!
 
 1440
 01:43:09,766 --> 01:43:12,561
-Madara... We'll defeat you
-this time for sure!
+Madara...
+¡Esta vez sí que vamos a derrotarte!
 
 1441
 01:43:12,603 --> 01:43:14,146
-This may sound foolish,
+Puede que suene absurdo,
 
 1442
 01:43:14,403 --> 01:43:17,907
-but I'm kind of looking forward
-to seeing my old friend!
+¡pero tengo ganas de ver a mi viejo amigo!
 
 1443
 01:43:18,692 --> 01:43:20,360
-Just you wait, Madara!
+¡Ya puedes esperar, Madara!
 
 1444
 01:43:20,885 --> 01:43:22,804
-There's always conflict,
-no matter what the era.
+Siempre hay conflictos,
+sea cual sea la época.
 
 1445
 01:43:23,405 --> 01:43:26,241
-But this shall be the end of wars!
+¡Pero esta será la última guerra!
 
 1446
 01:43:26,742 --> 01:43:28,076
-Let's go!
+¡Vamos!
 
