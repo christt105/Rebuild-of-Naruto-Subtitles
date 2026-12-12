@@ -7723,11 +7723,9 @@
       "start": "00:59:43,162",
       "end": "00:59:47,166",
       "en": "Remember, shinobi must honor\nthe \"Shinobi's Three Taboos\"!",
-      "es": "¡Recuerda que los shinobi deben respetar\nlos \"Tres Tabúes del Shinobi\"! {TABU}",
+      "es": "¡Recuerda que los shinobi deben respetar\nlas tres prohibiciones ninja!",
       "translated": true,
-      "tags": [
-        "TABU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7735,7 +7733,7 @@
       "start": "00:59:47,500",
       "end": "00:59:50,670",
       "en": "Shinobi's Three Taboos...?\nWhat's that?",
-      "es": "¿Los Tres Tabúes del Shinobi...?\n¿Qué es eso?",
+      "es": "¿Las tres prohibiciones ninja...?\n¿Y eso qué es?",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -7755,7 +7753,7 @@
       "start": "00:59:52,964",
       "end": "00:59:54,650",
       "en": "The \"three taboos\" are\nthe three temptations",
-      "es": "Los \"tres tabúes\" son\nlas tres tentaciones",
+      "es": "Son las tres tentaciones",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -7765,7 +7763,7 @@
       "start": "00:59:54,674",
       "end": "00:59:57,343",
       "en": "that will bring shinobi to ruin!",
-      "es": "¡que llevan a la ruina a los shinobi!",
+      "es": "que llevan a la ruina a los shinobi.",
       "translated": true,
       "tags": [],
       "es_prev": null
@@ -8205,7 +8203,7 @@
       "start": "01:03:13,456",
       "end": "01:03:17,043",
       "en": "Repeat those three Shinobi Taboos again!",
-      "es": "¡Repite otra vez esos tres Tabúes del Shinobi!",
+      "es": "¡Repíteme las tres prohibiciones ninja!",
       "translated": true,
       "tags": [],
       "es_prev": null

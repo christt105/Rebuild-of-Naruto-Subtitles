@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:07:16.908433+00:00",
+  "generated_at": "2026-12-12T09:20:01.709816+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -166,8 +166,7 @@
       "cue_count": 1251,
       "translated_count": 1235,
       "unresolved_tags": [
-        "DARKNIN",
-        "TABU"
+        "DARKNIN"
       ],
       "srt_error": null
     },
@@ -823,7 +822,7 @@
       "status": "Fusionado",
       "notes": "PR #79, PR #106",
       "cue_count": 1031,
-      "translated_count": 1031,
+      "translated_count": 1026,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -835,7 +834,7 @@
       "status": "Fusionado",
       "notes": "PR #85, PR #106",
       "cue_count": 1335,
-      "translated_count": 1330,
+      "translated_count": 1325,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -913,10 +912,10 @@
       "title_en": "The Power of a Name",
       "title_es": "El Poder de un Nombre",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #82, PR #109",
       "cue_count": 1483,
-      "translated_count": 0,
+      "translated_count": 1471,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -925,10 +924,10 @@
       "title_en": "Eyes That See in the Dark",
       "title_es": "Ojos que Ven en la Oscuridad",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #91, PR #109",
       "cue_count": 1775,
-      "translated_count": 0,
+      "translated_count": 1756,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -937,11 +936,13 @@
       "title_en": "The Risk of Reanimation",
       "title_es": "El Riesgo de la Reanimación",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #86, PR #109",
       "cue_count": 1359,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1333,
+      "unresolved_tags": [
+        "KYUSUKEVELOZ"
+      ],
       "srt_error": null
     },
     {
@@ -949,10 +950,10 @@
       "title_en": "Sasuke's Answer",
       "title_es": "La Respuesta de Sasuke",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #95, PR #109",
       "cue_count": 1446,
-      "translated_count": 0,
+      "translated_count": 1426,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -961,11 +962,13 @@
       "title_en": "The Allied Shinobi Forces",
       "title_es": "La Alianza Shinobi",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #83, PR #109",
       "cue_count": 1526,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1501,
+      "unresolved_tags": [
+        "E15TIERRA"
+      ],
       "srt_error": null
     },
     {
@@ -973,10 +976,10 @@
       "title_en": "The Ten-Tails Jinchuriki",
       "title_es": "El Jinchūriki del Diez Colas",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #93, PR #109",
       "cue_count": 1531,
-      "translated_count": 0,
+      "translated_count": 1502,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -985,10 +988,10 @@
       "title_en": "Madara Uchiha",
       "title_es": "Madara Uchiha",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #92, PR #109",
       "cue_count": 2051,
-      "translated_count": 0,
+      "translated_count": 2013,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -997,10 +1000,10 @@
       "title_en": "She of the Beginning",
       "title_es": "Ella, la del Principio",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #97, PR #109",
       "cue_count": 1188,
-      "translated_count": 0,
+      "translated_count": 1174,
       "unresolved_tags": [],
       "srt_error": null
     },
@@ -1009,11 +1012,13 @@
       "title_en": "Revolution",
       "title_es": "Revolución",
       "season": "Naruto Senjou",
-      "status": "Pendiente",
-      "notes": "",
+      "status": "Fusionado",
+      "notes": "PR #80, PR #109",
       "cue_count": 1039,
-      "translated_count": 0,
-      "unresolved_tags": [],
+      "translated_count": 1021,
+      "unresolved_tags": [
+        "HONOIKAZUCHI"
+      ],
       "srt_error": null
     },
     {
@@ -1092,7 +1097,7 @@
   "totals": {
     "episodes": 73,
     "cues_total": 98189,
-    "cues_translated": 70800,
-    "unresolved_tags": 161
+    "cues_translated": 83987,
+    "unresolved_tags": 162
   }
 }
