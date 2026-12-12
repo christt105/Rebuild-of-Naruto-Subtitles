@@ -762,7 +762,7 @@ Por favor, acéptalo...
 
 176
 00:13:44,615 --> 00:13:46,700
-La herramienta ninja científica. {HERRAMIENTANINJA}
+La herramienta científica ninja.
 
 177
 00:13:53,123 --> 00:13:54,083
@@ -2276,7 +2276,7 @@ Dejadme a mí la de trueno.
 
 522
 00:34:39,604 --> 00:34:41,294
-<i>¡Técnica de viento: Palma del Vendaval! {PALMAVENDAVAL}</i>
+<i>¡Técnica de viento: Vientos violentos!</i>
 
 523
 00:34:45,443 --> 00:34:47,195
@@ -3223,7 +3223,7 @@ Ah, Katasuke.
 738
 00:48:22,175 --> 00:48:25,304
 Como jefe del departamento
-de herramientas ninja científicas,
+de herramientas científicas ninja,
 
 739
 00:48:25,387 --> 00:48:28,056
@@ -3244,7 +3244,7 @@ Para los próximos exámenes de Chunin,
 
 743
 00:48:33,770 --> 00:48:35,355
-las herramientas ninja científicas
+las herramientas científicas ninja
 que ha desarrollado nuestro equipo!
 
 744
@@ -3326,7 +3326,7 @@ Su objetivo es formar shinobi.
 
 762
 00:49:25,322 --> 00:49:29,493
-La herramienta ninja científica
+La herramienta científica ninja
 se inventó para el shinobi moderno.
 
 763
@@ -5161,7 +5161,7 @@ entrenando así!
 1191
 01:16:47,170 --> 01:16:49,506
 ¡Sí que es práctica
-la herramienta ninja científica!
+la herramienta científica ninja!
 
 1192
 01:17:02,348 --> 01:17:04,187
@@ -5913,7 +5913,7 @@ Ya lo sé...
 1361
 01:28:30,628 --> 01:28:33,893
 <i>Si te ves en un apuro,
-la herramienta ninja científica te sacará de él.</i>
+la herramienta científica ninja te sacará de él.</i>
 
 1362
 01:28:34,636 --> 01:28:36,513
@@ -9753,7 +9753,7 @@ que peleamos en serio, ¿no?
 
 2258
 02:31:25,478 --> 02:31:29,065
-Me han dicho que puedes crear
+¿Es verdad que puedes crear
 hasta cuatro clones de sombra?
 
 2259
@@ -9917,7 +9917,7 @@ Shikadai se lo está tomando en serio.
 
 2296
 02:34:06,722 --> 02:34:08,182
-<i>¡Técnica de viento: Palma del Vendaval!</i>
+<i>¡Técnica de viento: Vientos violentos!</i>
 
 2297
 02:34:08,182 --> 02:34:08,682
@@ -11276,8 +11276,8 @@ no me quedan opciones.</i>
 
 2614
 02:53:59,470 --> 02:54:00,971
-<i>tendré que recurrir
-a la Transformación Ermitaña... {TRANSFORMACIONERMITANA}</i>
+<i>tendré que transformarme
+en ermitaño... {TRANSFORMACIONERMITANA}</i>
 
 2615
 02:54:11,602 --> 02:54:12,936
@@ -12652,7 +12652,7 @@ Es...
 
 2936
 03:15:29,452 --> 03:15:31,788
-Ha usado una herramienta ninja científica,
+Ha usado una herramienta científica ninja,
 
 2937
 03:15:31,830 --> 03:15:35,500
@@ -12662,7 +12662,7 @@ en los exámenes de Chunin.
 2938
 03:15:36,251 --> 03:15:37,627
 ¿Una herramienta...
-ninja científica?
+científica ninja?
 
 2939
 03:15:38,002 --> 03:15:41,881
@@ -12810,7 +12810,7 @@ este anuncio después de que ganara.
 2972
 03:17:55,456 --> 03:17:58,334
 ¡Boruto ha usado
-una herramienta ninja científica!
+una herramienta científica ninja!
 
 2973
 03:17:58,852 --> 03:18:00,395
@@ -12819,7 +12819,7 @@ Aquí estaba prohibida...
 2974
 03:18:00,436 --> 03:18:02,689
 Pero es indudable
-que esta herramienta ninja científica
+que esta herramienta científica ninja
 
 2975
 03:18:02,730 --> 03:18:04,983
@@ -12837,7 +12837,7 @@ y habitantes de las villas...
 2978
 03:18:11,558 --> 03:18:13,751
 Este era el recinto ideal para mostraros
-esta increíble herramienta ninja científica y...
+esta increíble herramienta científica ninja y...
 
 2979
 03:18:19,664 --> 03:18:21,916
@@ -14455,7 +14455,7 @@ Corte de Huesos! {CORTEHUESOS}</i>
 
 3357
 03:49:12,925 --> 03:49:14,427
-<i>¡Sellado de Piedra de Ceniza! {SELLADOCENIZA}</i>
+<i>Sellado de Piedra de Ceniza! {SELLADOCENIZA}</i>
 
 3358
 03:49:22,452 --> 03:49:24,079
@@ -14493,7 +14493,7 @@ Qué mala suerte tenéis...
 3366
 03:50:00,011 --> 03:50:05,392
 Absorbió todas las técnicas que le lancé
-con la herramienta ninja científica.
+con la herramienta científica ninja.
 
 3367
 03:50:05,976 --> 03:50:08,318
@@ -14524,7 +14524,7 @@ la técnica ya no te sirve.
 3373
 03:50:32,085 --> 03:50:35,213
 Igual que los juguetes
-del equipo de herramientas ninja científicas...
+del equipo de herramientas científicas ninja...
 
 3374
 03:50:35,672 --> 03:50:37,716
@@ -14899,7 +14899,7 @@ cuando hemos venido!
 3463
 04:00:48,784 --> 04:00:52,502
 ¡Asegúrate de grabar el poder
-de esta herramienta ninja científica!
+de esta herramienta científica ninja!
 
 3464
 04:00:52,527 --> 04:00:53,257
@@ -14908,7 +14908,7 @@ de esta herramienta ninja científica!
 3465
 04:00:53,598 --> 04:00:56,575
 ¡Acabaré contigo con mi
-herramienta ninja científica!
+herramienta científica ninja!
 
 3466
 04:00:56,834 --> 04:00:57,919
@@ -15723,7 +15723,7 @@ Pero, antes de eso,
 3657
 04:15:16,258 --> 04:15:19,594
 Aunque uses otra vez
-esa herramienta ninja científica.
+esa herramienta científica ninja.
 
 3658
 04:15:20,303 --> 04:15:22,264

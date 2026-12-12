@@ -653,7 +653,7 @@ Tarde o temprano se enterará
 
 164
 00:10:41,802 --> 00:10:43,428
-de lo del País del Silencio. {PAISSILENCIO}
+de lo del País del Silencio.
 
 165
 00:10:43,848 --> 00:10:45,975
@@ -5416,7 +5416,8 @@ Zabuza...
 
 1353
 01:25:49,635 --> 01:25:54,982
-<i>Confiábamos en que Zabuza cumpliría su promesa de volver algún día y crear la sociedad ideal.</i>
+<i>Confiábamos en que Zabuza cumpliría su promesa
+de volver algún día y crear la sociedad ideal.</i>
 
 1354
 01:25:55,499 --> 01:25:59,252
@@ -6203,7 +6204,8 @@ De relaciones sí que sé alguna que otra cosa.
 
 1549
 01:37:17,955 --> 01:37:21,483
-Primero debe averiguar todo lo que pueda sobre lo que le gusta y lo que no le gusta a Temari...
+Primero debe averiguar todo lo que pueda
+sobre lo que le gusta y lo que no le gusta a Temari...
 
 1550
 01:37:21,508 --> 01:37:23,719

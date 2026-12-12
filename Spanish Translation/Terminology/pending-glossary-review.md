@@ -119,9 +119,9 @@ Rendered as «Arte ninja de los Fuma: Conjuro del Mandala». It creates the shri
 
 Keeps «bikochu» as in the Spanish episode title and uses it unchanged in the plural. No Planeta OCR match for «bikochu», «bikōchū» or «escarabajo rastreador».
 
-### `{INVOCINSECTOS}` - Insect Summoning Jutsu (S02E02, cue 440)
+### `{INVOCINSECTOS}` - Insect Summoning Jutsu (S02E02, cue 440, S07E04, cue 1786)
 
-Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru».
+Rendered as «Técnica de Invocación de Insectos», following the glossary's general summoning terminology. No Planeta OCR match for «invocación insectos», «invocación abejas» or «kamizuru». The beekeeper repeats the call in S07E04. Guide vol. 3 p. 23 identifies insect users but gives no name for this summon.
 
 ### `{MIEL}` - Honey Jutsu (S02E02, cue 562)
 
@@ -175,9 +175,9 @@ Rendered as «Colmillo de Relámpago». No Planeta OCR match for «colmillo rel�
 
 Rendered as «Funeral del Trueno: Banquete de Relámpagos». No Planeta OCR match for «funeral trueno», «banquete relámpagos» or «banquete rayo».
 
-### `{BOLARELAMPAGO}` - Lightning Ball (S02E03, cue 587)
+### `{BOLARELAMPAGO}` - Lightning Ball (S02E03, cue 587, and S08E02, cue 2458)
 
-Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack.
+Rendered as «Bola de Relámpago». «Bola» or «esfera» with «relámpago» finds lists of separate techniques. No match identifies Raiga’s attack or the lightning ball in the Chunin exam. The ball also forms part of the separately tagged shuriken combination in S08E02 cue 2822.
 
 ### `{AVALANCHAPIEDRAS}` - Boulder Avalanche (S02E03, cue 620)
 
@@ -660,10 +660,6 @@ Rendered «Barrera terrestre», matching Shikamaru's preceding description of th
 
 Rendered «Técnica flamígera: Honoikazuchi». Manga vol. 50, archive p. 184, verifies «técnica flamígera» for Enton. Searches for «Honoikazuchi», «Hono Ikazuchi», «Takemikazuchi» and «relámpago de fuego» did not verify the full attack name. Manga vol. 72 p. 196 names Kagutsuchi in the final duel. Neither the scene nor the notes identify this separate Honoikazuchi call.
 
-### `{BOMBADEAGUA}` - Water Style: Water Bomb Jutsu (S06E01, cue 264)
-
-Rendered as «Técnica acuática: Bomba de Agua» for the seal identified in the Academy lesson. Searches for «bomba de agua», «bomba acuática» and «suidan» did not verify the name. The official guide vol. 2, archive p. 237, identifies the toad's separate Balas de Agua technique. Guide vol. 3, archive p. 321, also lists a technique under Balas de Agua without tying it to this Academy lesson.
-
 ### `{CLONESRESIDUALES}` - Afterimage Clones (S06E01, cue 779)
 
 Rendered as «clones de imagen residual» for the images left by Shisui's high-speed movement. Searches for «clones de imágenes residuales», «imagen residual», «zanzo bunshin» and «clon de posimagen» did not verify the name. Official guide vol. 1, archive p. 198, verifies Técnica instantánea for the underlying movement technique.
@@ -676,13 +672,9 @@ Rendered as «Técnica de viento: Tifón Supremo». Searches for «tifón suprem
 
 Rendered as «Gran Duna del Este» for the landmark near Orochimaru's hideout. Searches for «gran duna oriental», «gran duna» and «gran duna del este» gave no Planeta matches.
 
-### `{UNIDADDEMOLICIONES}` - Demolitions Unit (S06E01, cue 1618)
-
-Rendered as «Unidad de Demoliciones» for Deidara's former unit in the Stone. Searches for «unidad de demolición», «brigada de demolición», «unidad de explosivos», «escuadrón de explosivos» and «bakuhabutai» did not verify its name.
-
 ### `{AUN}` - Aun Gate (S07E02, cue 10)
 
-Use “puerta Aun”. No matching gate name in the Planeta OCR search for “Aun”.
+Use “puerta Aun”. Naruto: Historia especial p. 51 glosses the letters on the Leaf gate, and manga vol. 23 p. 182 explains the Buddhist term A-Un when discussing Sakon and Ukon. Neither passage gives the gate a Spanish name.
 
 ### `{HUMANOEXP}` - Exploding Human (S07E02, cue 44 and later)
 
@@ -691,10 +683,6 @@ Use “humano explosivo” for victims of Chino's technique. No matching Planeta
 ### `{GRANIZOAGUA}` - Water Style: Rain Hail (S07E02, cues 143–144)
 
 Use “Técnica acuática: granizada”. The Planeta OCR search for “lluvia de granizo” did not identify Chino's technique.
-
-### `{ALDEATERMAL}` - Village Hidden in the Hot Springs (S07E02, cue 166)
-
-Use “Villa Oculta de las Aguas Termales”. Planeta's character guide vol. 1, OCR p. 75, mentions hot springs without naming this village.
 
 ### `{ALDEABAMBU}` - Bamboo Village (S07E02, cue 170 and later)
 
@@ -720,10 +708,6 @@ Use “Raimei, el Relámpago Negro”. No matching Planeta OCR result for “Rai
 
 Use “Suzuran, la Llama Siniestra de la Luna Blanca”. No matching Planeta OCR result for “Suzuran” or “llama siniestra”.
 
-### `{NIEBLASOLIDA}` - Vapor Style: Solid Fog Jutsu (S07E02, cue 489)
-
-Use “Técnica de vapor: niebla sólida” for Futsu's technique. Planeta OCR searches for “niebla sólida” and “niebla solidificada” did not identify it.
-
 ### `{KETSURYUGAN}` - Ketsuryugan (S07E02, cue 615 and later)
 
 Keep “Ketsuryugan” for the Chinoike clan's eye technique, following the pattern for Sharingan. Neither name returned a match in the Planeta OCR index.
@@ -732,10 +716,6 @@ Keep “Ketsuryugan” for the Chinoike clan's eye technique, following the patt
 
 Use “Valle del Infierno”. Neither “valle del infierno” nor “valle infernal” returned a matching Planeta OCR entry.
 
-### `{PAISVAPOR}` - Land of Steam (S07E02, cue 649 and later)
-
-Use “País del Vapor”. The Planeta OCR search for “país del vapor” did not identify this country.
-
 ### `{VENDAVALDEV}` - Severe Wind Destruction / Typhoon Style: High Wind Destruction (S07E02, cues 749–750 and 806)
 
 Use “vendaval devastador”, with “Técnica de tifón” in the full call. Planeta OCR searches for “técnica de tifón” and “destrucción de viento” did not identify Fuushin's technique. The English cues vary the wording, but both calls refer to his wind attack.
@@ -743,10 +723,6 @@ Use “vendaval devastador”, with “Técnica de tifón” in the full call. P
 ### `{CHICOHURACAN}` - the Hurricane Kid (S07E02, cue 792)
 
 Use “el Chico Huracán” for Fuushin's arena nickname. The Planeta OCR search for “niño huracán” did not identify it.
-
-### `{PAISSILENCIO}` - Land of Silence (S07E03, cue 164 and later)
-
-Use “País del Silencio”. The Planeta OCR result for “país del silencio” came from interleaved speech bubbles in Naruto vol. 49, archive p. 48, and did not name the country.
 
 ### `{TOBARI}` - Village of Tobari (S07E03, cue 375 and later)
 
@@ -776,29 +752,17 @@ Use “Baile de la Nube” for the dance Killer Bee proposes. “Baile de la Nub
 
 Use “Samba de la Arena” for the suggested counter to the Raikage's dance. “Samba de la Arena” returned no Planeta OCR match.
 
-### `{NINJAINSECTOS}` - Insect User (S07E04, cue 1672 and later)
-
-Use “ninja de los insectos” for the specialty Shino shares with the beekeeper. Planeta OCR searches for “manipulador de insectos” and “domador de insectos” returned no matches.
-
 ### `{SORAKU}` - Soraku (S07E04, cue 1761 and later)
 
 Keep “Soraku” for the settlement near the beekeeper's bamboo grove. “Soraku” returned no Planeta OCR match.
 
 ### `{REINAGULA}` - Legendary Queen of Gluttony (S08E01, cues 252-253, 267 and 273)
 
-Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be Hinata. Rendered as «Legendaria Reina de la Gula», shortened in Boruto's follow-up. The local Spanish manga and guide search for «reina de la gula» returned no match.
-
-### `{PASOSHIKORO}` - Shikoro Pass (S08E01, cue 708)
-
-Mitsuki names the pass Naruto is heading toward. Rendered as «paso de Shikoro», preserving the English baseline's proper name. The local Spanish manga and guide search for «Shikoro» returned no match.
+Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be Hinata. Rendered as «Legendaria Reina de la Gula», shortened in Boruto's follow-up. The local Spanish manga and guide search for «reina de la gula» returned no match. Manga vol. 44 p. 91 contains «gula» in an unrelated annotation.
 
 ### `{PALACIODRAGON}` - Palace of the Dragon King (S08E02, cue 54)
 
 Rendered «Palacio del Rey Dragón» for Urashiki's place of confinement for Toneri. Planeta archive searches for «palacio del rey dragón» and «ryugujo» did not verify the name.
-
-### `{HERRAMIENTANINJA}` - Scientific Ninja Tool (S08E02, cue 176 and later uses)
-
-Rendered «herramienta ninja científica» for Katasuke's invention and its broader device category. Planeta archive searches for «herramienta ninja científica» and «herramienta científica ninja» did not verify the wording.
 
 ### `{TRENTRUENO}` - Thunder Train (S08E02, cues 204-205)
 
@@ -807,10 +771,6 @@ Rendered «Tren del Trueno» for the train robbed in Team 7's mission. Planeta a
 ### `{SERPIENTEELECTRICA}` - Snake Lightning (S08E02, cue 520)
 
 Rendered «Serpiente Eléctrica» for Mitsuki's counterattack. Planeta archive searches for «serpiente eléctrica» and «serpiente de trueno» did not identify this technique.
-
-### `{PALMAVENDAVAL}` - Wind Style: Gale Palm (S08E02, cue 522)
-
-Rendered «Técnica de viento: Palma del Vendaval». Planeta archive searches for «palma de vendaval» and «palma de viento» did not identify the technique.
 
 ### `{FORMACIONGENBU}` - Genbu Winter Wind Emperor Formation (S08E02, cue 1542)
 
@@ -834,7 +794,7 @@ Rendered «marca de arena ferruginosa» for Shinki's magnetic mark. Official gui
 
 ### `{TRANSFORMACIONERMITANA}` - Sage Transformation (S08E02, cue 2614)
 
-Rendered «Transformación Ermitaña» for the power Mitsuki considers revealing. Planeta archive searches for «senninka» and «transformación de ermitaño» did not verify the name. The Jūgo profile in official guide vol. 3, OCR p. 107, describes a related ability to absorb natural energy.
+Mitsuki says «tendré que transformarme en ermitaño». Official guide vol. 3 p. 107 uses the verb for Jugo. Manga vol. 61 pp. 73-74 describes his clan’s absorption of natural energy and distinguishes Kabuto’s sage mode. Vol. 68 p. 9 describes Jugo’s power in Sasuke’s Susanoo. These passages support the wording of the action, but leave the name for Mitsuki’s transformation unconfirmed.
 
 ### `{PUNOHIERRO}` - Black Iron Fist (S08E02, cues 2788 and 2793)
 

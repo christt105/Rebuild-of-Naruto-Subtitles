@@ -1104,8 +1104,8 @@ Pues... ¿Itachi?
 
 264
 00:19:57,988 --> 00:20:00,407
-Es el sello de la Técnica acuática: Bomba
-de Agua. {BOMBADEAGUA}
+Es el sello de la Técnica acuática:
+Balas de agua.
 
 265
 00:20:00,782 --> 00:20:02,075
@@ -3758,8 +3758,8 @@ Me lo imaginaba.
 
 902
 01:00:52,964 --> 01:00:56,300
-Es Shisui Uchiha, el del Cuerpo Parpadeante
-de la Hoja. {E17SHISUI}
+Es Shisui Uchiha,
+el Instantáneo de la Hoja.
 
 903
 01:00:56,663 --> 01:00:59,541
@@ -6774,8 +6774,7 @@ Eres el chico de la Villa Oculta de la Roca...
 
 1618
 01:51:54,084 --> 01:51:55,879
-Eras de la Unidad de Demoliciones, ¿verdad?
-{UNIDADDEMOLICIONES}
+Eras de la tropa de explosivos, ¿verdad?
 
 1619
 01:51:55,979 --> 01:51:58,357

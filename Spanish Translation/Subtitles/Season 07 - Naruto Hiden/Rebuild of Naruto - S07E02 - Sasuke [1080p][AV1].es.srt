@@ -660,7 +660,7 @@ Acabábamos de actuar en un balneario
 
 166
 00:15:36,792 --> 00:15:38,711
-de la Villa Oculta de las Aguas Termales. {ALDEATERMAL}
+de la Villa Oculta del Agua Caliente.
 
 167
 00:15:39,478 --> 00:15:42,189
@@ -1954,7 +1954,7 @@ Preparados...
 
 489
 00:39:12,266 --> 00:39:14,769
-Técnica de vapor: niebla sólida, ¿eh? {NIEBLASOLIDA}
+Técnica de ebullición: Niebla habilidosa, ¿eh?
 
 490
 00:39:23,215 --> 00:39:25,217
@@ -2594,7 +2594,7 @@ quizá averigües algo si vas al Valle del Infierno.
 
 649
 00:49:57,612 --> 00:49:58,863
-En el País del Vapor. {PAISVAPOR}
+En el País del Agua Caliente.
 
 650
 00:50:03,041 --> 00:50:04,042
@@ -2734,7 +2734,7 @@ Como último superviviente del clan Uchiha.
 
 684
 00:52:46,737 --> 00:52:48,890
-¡¿Hemos venido hasta el País del Vapor
+¡¿Hemos venido hasta el País del Agua Caliente
 
 685
 00:52:48,915 --> 00:52:51,781
@@ -4319,7 +4319,8 @@ Pensaba que estaría.
 
 1080
 01:28:01,200 --> 01:28:04,776
-Pero pidieron que los ninjas de la Hoja fueran al País del Vapor a recogerla.
+Pero pidieron que los ninjas de la Hoja
+fueran al País del Agua Caliente a recogerla.
 
 1081
 01:28:05,426 --> 01:28:08,471

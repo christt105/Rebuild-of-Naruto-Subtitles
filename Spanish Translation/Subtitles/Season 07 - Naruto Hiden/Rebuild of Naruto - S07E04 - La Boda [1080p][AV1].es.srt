@@ -5905,7 +5905,7 @@ Lo que importa es que le haga ilusión a Naruto.
 
 1465
 01:09:11,271 --> 01:09:13,857
-¡Adivinad quién soy! ¡Yeah!
+¡Adivinad quién soy! ¡Oh, sí!
 
 1466
 01:09:14,176 --> 01:09:15,361
@@ -5945,7 +5945,7 @@ Encontrar un regalo es mi misión.
 
 1475
 01:09:40,761 --> 01:09:43,503
-A ver si tomamos una buena decisión. ¡Yeah!
+A ver si tomamos una buena decisión. ¡Oh, sí!
 
 1476
 01:09:43,815 --> 01:09:46,776
@@ -5973,7 +5973,7 @@ Diez barriles enormes de sake de la Nube
 
 1482
 01:09:59,172 --> 01:10:01,633
-del que aquí siempre nos hemos enorgullecido. ¡Yeah!
+del que aquí siempre nos hemos enorgullecido. ¡Oh, sí!
 
 1483
 01:10:02,010 --> 01:10:04,800
@@ -5981,7 +5981,7 @@ Ternera de la Nube de primera calidad.
 
 1484
 01:10:04,825 --> 01:10:09,330
-Os la mandamos entera, asada de verdad. ¡Yeah!
+Os la mandamos entera, asada de verdad. ¡Oh, sí!
 
 1485
 01:10:10,267 --> 01:10:11,832
@@ -5993,7 +5993,7 @@ Lo mejor de lo mejor.
 
 1487
 01:10:14,084 --> 01:10:16,128
-¡Diez piezas de buena caza, nada menos! ¡Yeah!
+¡Diez piezas de buena caza, nada menos! ¡Oh, sí!
 
 1488
 01:10:16,211 --> 01:10:17,879
@@ -6005,7 +6005,7 @@ Una boda merece una gran celebración.
 
 1490
 01:10:19,906 --> 01:10:20,907
-¡Yeah!
+¡Oh, sí!
 
 1491
 01:10:21,341 --> 01:10:23,051
@@ -6061,7 +6061,7 @@ el mejor regalo del corazón parte.
 
 1504
 01:10:52,093 --> 01:10:53,761
-¡Así empezó Naruto, yeah!
+¡Así empezó Naruto! ¡Oh, sí!
 
 1505
 01:10:54,958 --> 01:10:56,960
@@ -6121,11 +6121,12 @@ Tonto, tontorrón.
 
 1519
 01:11:35,515 --> 01:11:40,754
-Y para animar la fiesta, tal vez mi hermano se atreva a bailar... el «Baile de la Nube». {BAILENUBE}
+Y para animar la fiesta, tal vez mi hermano
+se atreva a bailar... el «Baile de la Nube». {BAILENUBE}
 
 1520
 01:11:40,834 --> 01:11:42,132
-¡Yeah!
+¡Oh, sí!
 
 1521
 01:11:43,060 --> 01:11:43,910
@@ -6145,7 +6146,7 @@ Ahora ya os podéis imaginar
 
 1525
 01:11:50,289 --> 01:11:53,674
-cómo vamos a hacer que la fiesta se ponga a bailar. ¡Yeah!
+cómo vamos a hacer que la fiesta se ponga a bailar. ¡Oh, sí!
 
 1526
 01:11:56,502 --> 01:11:59,130
@@ -6273,7 +6274,7 @@ Aun así...
 
 1557
 01:13:27,466 --> 01:13:31,029
-Si os lo perdéis, desfasados os vais a quedar. ¡Yeah!
+Si os lo perdéis, desfasados os vais a quedar. ¡Oh, sí!
 
 1558
 01:13:32,574 --> 01:13:34,200
@@ -6293,7 +6294,7 @@ No creo que tengáis que intervenir.
 
 1562
 01:13:47,464 --> 01:13:50,717
-Si os lo perdéis, desfasados os vais a quedar. ¡Yeah!
+Si os lo perdéis, desfasados os vais a quedar. ¡Oh, sí!
 
 1563
 01:13:51,104 --> 01:13:53,216
@@ -6735,7 +6736,7 @@ Esta hora era para actividades extraescolares. ¿Adónde habrán ido?
 
 1672
 01:20:02,422 --> 01:20:04,106
-¡Nunca había visto un ninja de los insectos! {NINJAINSECTOS}
+¡Nunca había visto un ninja usuario de insectos!
 
 1673
 01:20:04,179 --> 01:20:07,210
@@ -6763,7 +6764,7 @@ T-Tienes razón... Son hasta monos.
 
 1679
 01:20:24,390 --> 01:20:26,517
-¿Crees que quieres ser ninja de los insectos?
+¿Crees que quieres ser ninja usuario de insectos?
 
 1680
 01:20:26,821 --> 01:20:31,200
@@ -6831,7 +6832,7 @@ No, nunca me lo he planteado.
 
 1696
 01:21:10,782 --> 01:21:13,409
-Entonces, ¿tú querías ser ninja de los insectos?
+Entonces, ¿tú querías ser ninja usuario de insectos?
 
 1697
 01:21:13,831 --> 01:21:15,916
@@ -7564,7 +7565,7 @@ Bien, he perdido. Qué le vamos a hacer.
 
 1879
 01:31:04,333 --> 01:31:08,170
-Me honra morir a manos de un ninja de los insectos de tu talla.
+Me honra morir a manos de un ninja usuario de insectos de tu talla.
 
 1880
 01:31:08,253 --> 01:31:09,505
@@ -8056,7 +8057,7 @@ No hay nada de malo en escribir cartas. ¡¿Verdad, Akamaru?!
 
 2002
 01:37:36,991 --> 01:37:39,619
-A lo mejor yo también me propongo ser ninja de los insectos.
+A lo mejor yo también me propongo ser ninja usuario de insectos.
 
 2003
 01:37:39,828 --> 01:37:40,495

@@ -1676,7 +1676,7 @@
   verified: true
 
 - japanese: ""
-  english: "Shisui of the Body Flicker"
+  english: "Shisui of the Body Flicker / the Teleporter of the Leaf"
   spanish_es: "Shisui el Instantáneo"
   source: "Manga vol. 58 p. 105. Bee recognizes Shisui by this epithet when Itachi identifies his eye. Review code: {E17SHISUI}."
   verified: true
@@ -1732,7 +1732,7 @@
 - japanese: ""
   english: "Water Style: Water Bomb Jutsu"
   spanish_es: "Técnica acuática: Balas de agua"
-  source: "Manga vol. 64 pp. 83 and 176. The notes give Suidan no jutsu on printed p. 88 during the allied attack. Review code: {E15AGUA}."
+  source: "Manga vol. 64 pp. 83 and 176. The notes give Suidan no jutsu on printed p. 88 during the allied attack. Official guide vol. 3 p. 321 identifies the basic water technique. Review codes: {E15AGUA}, {BOMBADEAGUA}."
   verified: true
 
 - japanese: ""
@@ -1859,4 +1859,58 @@
   english: "Indra's Arrow"
   spanish_es: "Flecha de Indra"
   source: "Manga vol. 72 p. 111. Sasuke identifies the arrow he has just fired at Naruto. Review code: {FLECHAINDRA}."
+  verified: true
+
+- japanese: ""
+  english: "Demolitions Unit"
+  spanish_es: "tropa de explosivos"
+  source: "Official guide vol. 3 p. 84. Gari and Deidara are explicitly identified as members of this unit of the Stone. Review code: {UNIDADDEMOLICIONES}."
+  verified: true
+
+- japanese: ""
+  english: "Village Hidden in the Hot Springs"
+  spanish_es: "Villa Oculta del Agua Caliente"
+  source: "Official guide vol. 4 p. 146. Hidan’s profile names his village. Review code: {ALDEATERMAL}."
+  verified: true
+
+- japanese: ""
+  english: "Vapor Style: Solid Fog Jutsu / Boil Release: Skilled Mist Technique"
+  spanish_es: "Técnica de ebullición: Niebla habilidosa"
+  source: "Official guide vol. 3 p. 293 and manga vol. 50 pp. 185-186. The guide names the acidic mist that melts Sasuke’s defences. Review code: {NIEBLASOLIDA}."
+  verified: true
+
+- japanese: ""
+  english: "Land of Steam / Land of Hot Water"
+  spanish_es: "País del Agua Caliente"
+  source: "Manga vol. 55 p. 44 and official guide vol. 3 p. 214. Both name the country of the feudal lord. Review code: {PAISVAPOR}."
+  verified: true
+
+- japanese: ""
+  english: "Land of Silence"
+  spanish_es: "País del Silencio"
+  source: "Planeta Cómic, La historia secreta de Shikamaru, publisher’s synopsis (https://www.planetadelibros.com/libro-naruto-la-historia-secreta-de-shikamaru-novela/360903). Review code: {PAISSILENCIO}."
+  verified: true
+
+- japanese: ""
+  english: "Insect User"
+  spanish_es: "ninja usuario de insectos"
+  source: "Official guide vol. 3 p. 23. Shibi Aburame’s profile gives the term for the specialty. Review code: {NINJAINSECTOS}."
+  verified: true
+
+- japanese: ""
+  english: "Shikoro Pass"
+  spanish_es: "paso de Shikoro"
+  source: "Naruto: Historia especial (vol. 72 + 1), p. 57. The lunch delivery scene names the pass Naruto is heading toward. Review code: {PASOSHIKORO}."
+  verified: true
+
+- japanese: ""
+  english: "Scientific Ninja Tool"
+  spanish_es: "herramienta científica ninja"
+  source: "Planeta Cómic, Boruto vol. 2, publisher’s synopsis of the Chunin exam (https://www.planetadelibros.com/libro-boruto-n-0220/265126). Review code: {HERRAMIENTANINJA}."
+  verified: true
+
+- japanese: ""
+  english: "Wind Style: Gale Palm"
+  spanish_es: "Técnica de viento: Vientos violentos"
+  source: "Manga vol. 41 pp. 70 and 184. Nagato uses the move with Konan’s paper shuriken. Official guide vol. 4 p. 301 also names it. Review code: {PALMAVENDAVAL}."
   verified: true

@@ -43,8 +43,8 @@ with a version of events shaped by his brother.
   Gran bola de fuego**, **Técnica del Banco de Niebla** and **Técnica
   acuática: Olas revueltas**.
 - Shisui's high-speed movement is **Técnica instantánea** (official
-  character guide vol. 1, archive p. 198). The English also gives him
-  an epithet tied to that speed. Check pending glossary review for it.
+  character guide vol. 1, archive p. 198). His epithet is **Shisui el
+  Instantáneo** (manga vol. 58, archive p. 105).
 - Keep **Amaterasu** and **Tsukuyomi**. Planeta calls the Third Bijū
   **Sanbi** (official character guide vol. 3, archive p. 186) and names
   its contact attack **Palmada de Coral** (p. 320).
