@@ -763,3 +763,23 @@ Keep “Castillo Fushu” as the name and translate the characters' explanation 
 ### `{PLATAASCENDENTE}` - Climbing Silver (S07E03, cues 1144 and 1153)
 
 Use “plata ascendente” for the shógi strategy and “plata” for the piece in move sequences. No matching Planeta OCR result for “plata ascendente” or “general de plata”.
+
+### `{AMAGURIAMA}` - Amaguriama (S07E04, cue 1023)
+
+Keep “Amaguriama”, the shop name as written in the subtitle. No matching Planeta OCR result for “Amaguriama”. Official character guide vol. 4, archive p. 112, mentions amaguri chestnuts as a food, without naming the shop.
+
+### `{BAILENUBE}` - Hidden Cloud Dance (S07E04, cues 1519, 1522 and 1545)
+
+Use “Baile de la Nube” for the dance Killer Bee proposes. “Baile de la Nube” and “Danza de la Nube” did not identify the dance in the Planeta OCR archive.
+
+### `{SAMBAARENA}` - Hidden Sand Samba (S07E04, cue 1546)
+
+Use “Samba de la Arena” for the suggested counter to the Raikage's dance. “Samba de la Arena” returned no Planeta OCR match.
+
+### `{NINJAINSECTOS}` - Insect User (S07E04, cue 1672 and later)
+
+Use “ninja de los insectos” for the specialty Shino shares with the beekeeper. Planeta OCR searches for “manipulador de insectos” and “domador de insectos” returned no matches.
+
+### `{SORAKU}` - Soraku (S07E04, cue 1761 and later)
+
+Keep “Soraku” for the settlement near the beekeeper's bamboo grove. “Soraku” returned no Planeta OCR match.
