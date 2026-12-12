@@ -791,3 +791,87 @@ Chocho's title for the holder of Ichiraku's ramen-eating record, revealed to be 
 ### `{PASOSHIKORO}` - Shikoro Pass (S08E01, cue 708)
 
 Mitsuki names the pass Naruto is heading toward. Rendered as «paso de Shikoro», preserving the English baseline's proper name. The local Spanish manga and guide search for «Shikoro» returned no match.
+
+### `{PALACIODRAGON}` - Palace of the Dragon King (S08E02, cue 54)
+
+Rendered «Palacio del Rey Dragón» for Urashiki's place of confinement for Toneri. Planeta archive searches for «palacio del rey dragón» and «ryugujo» did not verify the name.
+
+### `{HERRAMIENTANINJA}` - Scientific Ninja Tool (S08E02, cue 176 and later uses)
+
+Rendered «herramienta ninja científica» for Katasuke's invention and its broader device category. Planeta archive searches for «herramienta ninja científica» and «herramienta científica ninja» did not verify the wording.
+
+### `{TRENTRUENO}` - Thunder Train (S08E02, cues 204-205)
+
+Rendered «Tren del Trueno» for the train robbed in Team 7's mission. Planeta archive searches for «tren del trueno» and «tren relámpago» did not verify the name.
+
+### `{SERPIENTEELECTRICA}` - Snake Lightning (S08E02, cue 520)
+
+Rendered «Serpiente Eléctrica» for Mitsuki's counterattack. Planeta archive searches for «serpiente eléctrica» and «serpiente de trueno» did not identify this technique.
+
+### `{PALMAVENDAVAL}` - Wind Style: Gale Palm (S08E02, cue 522)
+
+Rendered «Técnica de viento: Palma del Vendaval». Planeta archive searches for «palma de vendaval» and «palma de viento» did not identify the technique.
+
+### `{FORMACIONGENBU}` - Genbu Winter Wind Emperor Formation (S08E02, cue 1542)
+
+Rendered «Formación del Emperador del Viento Invernal Genbu» for the Genbu Trio's interrupted call. The Planeta archive finds other uses of «Genbu» (official guide vol. 3, OCR p. 208), with no match for this move or «viento invernal».
+
+### `{MANUALESTRATEGIA}` - Shinobi Military Strategy Handbook (S08E02, cues 1581 and 1591)
+
+Rendered «Manual de Estrategia Militar Shinobi» for the textbook named in the first Chunin exam, shortened in Sarada's reply. Planeta archive searches for «manual de estrategia», «manual de estrategia militar» and «manual de estrategia shinobi» did not verify the title.
+
+### `{SOBRECARGA}` - Lightning Style: Overdrive (S08E02, cue 2073)
+
+Rendered «Técnica de trueno: Sobrecarga» for Mitsuki's use of lightning chakra to increase his speed. Planeta archive searches for «sobrecarga», «sobremarcha» and «sobremarcha de trueno» did not verify the name.
+
+### `{SEPULTURASERPIENTES}` - Striking Shadow Snake Burial (S08E02, cue 2571)
+
+Rendered «Sepultura de las Serpientes de las Sombras» after the established «Serpientes de las Sombras». Planeta archive searches for «sepultura de serpientes» and «entierro serpientes» did not verify the variant.
+
+### `{MARCAARENA}` - Iron Sand Marking (S08E02, cue 2607)
+
+Rendered «marca de arena ferruginosa» for Shinki's magnetic mark. Official guide vol. 4, OCR pp. 258-259, verifies the material name. Searches for «marca de arena ferruginosa» and «sello de arena ferruginosa» did not identify this mark.
+
+### `{TRANSFORMACIONERMITANA}` - Sage Transformation (S08E02, cue 2614)
+
+Rendered «Transformación Ermitaña» for the power Mitsuki considers revealing. Planeta archive searches for «senninka» and «transformación de ermitaño» did not verify the name. The Jūgo profile in official guide vol. 3, OCR p. 107, describes a related ability to absorb natural energy.
+
+### `{PUNOHIERRO}` - Black Iron Fist (S08E02, cues 2788 and 2793)
+
+Rendered «Puño de Hierro Negro» for Shinki's attack and defence technique. Planeta archive searches for «puño de hierro negro» and «puño negro de hierro» did not verify the name.
+
+### `{SHURIKENRELAMPAGO}` - Lightning Ball Shuriken Jutsu (S08E02, cue 2822)
+
+Rendered «Shuriken de Bola de Relámpago» for Boruto's improvised combination with Sarada. Planeta archive search for «shuriken de bola de relámpago» did not verify the name.
+
+### `{ALASHIERRO}` - Iron Sand: Black Iron Wings (S08E02, cue 2865)
+
+Rendered «Arena ferruginosa: Alas de Hierro Negro» for Shinki's attack. Planeta archive searches for «alas de hierro negro» and «alas negras de hierro» did not verify the name.
+
+### `{RAFAGABORUTO}` - Boruto Stream (S08E02, cues 2885 and 2892-2894)
+
+Rendered «Ráfaga de Boruto» for Boruto's wind-propelled attack, with the call split across the existing cues. Planeta archive searches for «ráfaga Boruto» and «corriente Boruto» did not verify the name.
+
+### `{RELAMPAGOPURPURA}` - Purple Lightning (S08E02, cues 2914 and 2916)
+
+Rendered «Relámpago Púrpura» for the Sixth Hokage's technique used in the final. Planeta archive searches for «relámpago púrpura», «rayo púrpura» and «shiden» did not verify the name.
+
+### `{SUBARUBOSHI}` - Ameno Subaruboshinomikoto (S08E02, cue 3054)
+
+Retains the baseline's spelling of Urashiki's spoken technique. A Planeta archive search for «Ameno Subaruboshinomikoto» did not verify the transcription.
+
+### `{CORTEHUESOS}` - Bloody Mist Sword Art: Bone Mutilation (S08E02, cue 3353)
+
+Rendered «Arte de espada de la Niebla Sangrienta: Corte de Huesos» for Chojuro's sword attack. Planeta archive searches for «mutilación ósea», «corte de huesos» and «honekiri» did not verify the name.
+
+### `{SELLADOCENIZA}` - Lava Style: Ash Stone Sealing Jutsu (S08E02, cues 3356-3357)
+
+Rendered «Técnica de fusión: Sellado de Piedra de Ceniza» for Kurotsuchi's call. Planeta archive searches for «sellado de piedra de ceniza» and «piedra de ceniza» did not identify this call. Official guide vol. 3, OCR p. 328, gives «Técnica de fusión: Cal concentrada» for a related technique.
+
+### `{INUKAITAKERU}` - Inukai Takeru no Mikoto (S08E02, cue 3436)
+
+Retains the baseline's spelling of Momoshiki's spoken technique. A Planeta archive search for «Inukai Takeru no Mikoto» did not verify the transcription.
+
+### `{RASENGANINVISIBLE}` - Vanishing Rasengan (S08E02, cues 3523-3524)
+
+Rendered «Rasengan Invisible» for the Rasengan that continues its path after vanishing from sight. Planeta archive searches for «Rasengan invisible» and «Rasengan evanescente» did not verify the name.

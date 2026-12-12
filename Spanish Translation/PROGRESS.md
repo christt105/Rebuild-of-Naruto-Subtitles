@@ -78,4 +78,4 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S07E03 | Shikamaru | Shikamaru | Naruto Hiden | PR abierta | PR #104 |
 | S07E04 | The Wedding | La Boda | Naruto Hiden | PR abierta | PR #107 |
 | S08E01 | The 7th Hokage and the Scarlet Spring | El Séptimo Hokage y la Primavera Escarlata | Naruto Next Generations | PR abierta | PR #103 |
-| S08E02 | Boruto Naruto the Movie (Extended) | Boruto: La Película de Naruto (Extendida) | Naruto Next Generations | Pendiente |  |
+| S08E02 | Boruto Naruto the Movie (Extended) | Boruto: La Película de Naruto (Extendida) | Naruto Next Generations | PR abierta | PR #108 |
