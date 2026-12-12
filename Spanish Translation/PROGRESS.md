@@ -73,9 +73,17 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E17 | Madara Uchiha | Madara Uchiha | Naruto Senjou | Fusionado | PR #92, PR #109 |
 | S05E18 | She of the Beginning | Ella, la del Principio | Naruto Senjou | Fusionado | PR #97, PR #109 |
 | S05E19 | Revolution | Revolución | Naruto Senjou | Fusionado | PR #80, PR #109 |
-| S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | PR abierta | PR #105 |
-| S07E02 | Sasuke | Sasuke | Naruto Hiden | PR abierta | PR #102 |
-| S07E03 | Shikamaru | Shikamaru | Naruto Hiden | PR abierta | PR #104 |
-| S07E04 | The Wedding | La Boda | Naruto Hiden | PR abierta | PR #107 |
-| S08E01 | The 7th Hokage and the Scarlet Spring | El Séptimo Hokage y la Primavera Escarlata | Naruto Next Generations | PR abierta | PR #103 |
-| S08E02 | Boruto Naruto the Movie (Extended) | Boruto: La Película de Naruto (Extendida) | Naruto Next Generations | PR abierta | PR #108 |
+| S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | Fusionado | [PR #105], [PR #110] |
+| S07E02 | Sasuke | Sasuke | Naruto Hiden | Fusionado | [PR #102], [PR #110] |
+| S07E03 | Shikamaru | Shikamaru | Naruto Hiden | Fusionado | [PR #104], [PR #110] |
+| S07E04 | The Wedding | La Boda | Naruto Hiden | Fusionado | [PR #107], [PR #110] |
+| S08E01 | The 7th Hokage and the Scarlet Spring | El Séptimo Hokage y la Primavera Escarlata | Naruto Next Generations | Fusionado | [PR #103], [PR #110] |
+| S08E02 | Boruto Naruto the Movie (Extended) | Boruto: La Película de Naruto (Extendida) | Naruto Next Generations | Fusionado | [PR #108], [PR #110] |
+
+[PR #102]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/102
+[PR #103]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/103
+[PR #104]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/104
+[PR #105]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/105
+[PR #107]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/107
+[PR #108]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/108
+[PR #110]: https://github.com/christt105/Rebuild-of-Naruto-Subtitles/pull/110
