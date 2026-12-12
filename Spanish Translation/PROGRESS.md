@@ -75,7 +75,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E19 | Revolution | Revolución | Naruto Senjou | Fusionado | PR #80, PR #109 |
 | S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | PR abierta | PR #105 |
 | S07E02 | Sasuke | Sasuke | Naruto Hiden | PR abierta | PR #102 |
-| S07E03 | Shikamaru | Shikamaru | Naruto Hiden | Pendiente |  |
+| S07E03 | Shikamaru | Shikamaru | Naruto Hiden | PR abierta | PR #104 |
 | S07E04 | The Wedding | La Boda | Naruto Hiden | Pendiente |  |
 | S08E01 | The 7th Hokage and the Scarlet Spring | El Séptimo Hokage y la Primavera Escarlata | Naruto Next Generations | Pendiente |  |
 | S08E02 | Boruto Naruto the Movie (Extended) | Boruto: La Película de Naruto (Extendida) | Naruto Next Generations | Pendiente |  |
