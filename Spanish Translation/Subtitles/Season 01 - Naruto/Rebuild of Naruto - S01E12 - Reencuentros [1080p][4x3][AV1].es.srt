@@ -3675,7 +3675,7 @@ de la Villa Oculta de la Piedra,
 837
 01:04:06,133 --> 01:04:10,012
 ¡el legendario "Ninja de las Tinieblas",
-temido por todos! {DARKNIN}
+temido por todos!
 
 838
 01:04:10,388 --> 01:04:13,724

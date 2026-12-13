@@ -1772,7 +1772,7 @@ la fuerza del contrario.
 
 406
 00:31:50,780 --> 00:31:52,365
-<i>¡Prisión de Cristal! {PRISIONCRISTAL}</i>
+<i>¡Prisión de Cristal!</i>
 
 407
 00:31:58,166 --> 00:31:59,574
@@ -2571,7 +2571,7 @@ tan fuerte, Gamariki.
 587
 00:45:59,757 --> 00:46:04,386
 Con el ritmo justo, mi chakra ha fluido
-hacia su Pistola de Agua. {PISTOLAGUA}
+hacia su Pistola de Agua.
 
 588
 00:46:06,847 --> 00:46:10,350
@@ -2696,7 +2696,7 @@ algo tan sencillo?!
 614
 00:47:29,956 --> 00:47:32,167
 ¡Eh! ¡Quieto ahí!
-¡Beso de Amor! {BESOAMOR}
+¡Beso de Amor!
 
 615
 00:47:35,561 --> 00:47:37,688
@@ -4089,8 +4089,7 @@ todo a su alrededor es un arma.</i>
 
 931
 01:12:35,932 --> 01:12:37,266
-<i>Así que esa es la técnica de cristal.
-{TECNICACRISTAL}</i>
+<i>Así que esa es la técnica de cristal.</i>
 
 932
 01:12:37,903 --> 01:12:40,572
@@ -5490,7 +5489,7 @@ Por supuesto.
 1255
 01:38:06,881 --> 01:38:08,674
 <i>Técnica secreta:
-Capullo de Insectos. {CAPULLOINSECTOS}</i>
+Capullo de Insectos.</i>
 
 1256
 01:38:20,853 --> 01:38:21,937
@@ -6775,12 +6774,12 @@ Yo me encargaré del resto...
 1551
 02:03:24,647 --> 02:03:26,440
 <i>La semilla del Cristal de Jade
-Octogonal {JADEOCTOGONAL}</i>
+Octogonal</i>
 
 1552
 02:03:26,465 --> 02:03:28,759
 <i>está en la Formación Octogonal
-de los Signos Hakke. {FORMACIONHAKKE}</i>
+de los Signos Hakke.</i>
 
 1553
 02:03:28,859 --> 02:03:31,654
@@ -6795,7 +6794,7 @@ atrapada para siempre.</i>
 1555
 02:03:37,034 --> 02:03:40,413
 ¡Florece!
-<i>¡Técnica de cristal: Laberinto de Jade! {LABERINTOJADE}</i>
+<i>¡Técnica de cristal: Laberinto de Jade!</i>
 
 1556
 02:04:03,144 --> 02:04:05,062
@@ -6899,8 +6898,7 @@ Infinitas... imágenes... de nosotros...
 
 1579
 02:05:28,187 --> 02:05:30,188
-<i>Técnica de cristal: Espejo de Jade.
-{ESPEJOJADE}</i>
+<i>Técnica de cristal: Espejo de Jade.</i>
 
 1580
 02:05:38,962 --> 02:05:41,247
@@ -6908,8 +6906,7 @@ Precioso, como siempre...
 
 1581
 02:05:41,567 --> 02:05:43,164
-<i>Técnica de Clones de Cristal de Jade.
-{CLONESJADE}</i>
+<i>Técnica de Clones de Cristal de Jade.</i>
 
 1582
 02:05:58,008 --> 02:06:01,679
@@ -6936,8 +6933,7 @@ estaba más lejos, ¿verdad?
 
 1587
 02:06:28,789 --> 02:06:30,457
-<i>¡Técnica de cristal: Hoja de Jade!
-{HOJAJADE}</i>
+<i>¡Técnica de cristal: Hoja de Jade!</i>
 
 1588
 02:07:00,081 --> 02:07:02,282
@@ -7024,8 +7020,7 @@ pero yo...</i>
 
 1607
 02:08:26,755 --> 02:08:29,675
-<i>¡Técnica blanda: 32 signos hakke!
-{HAKKE32}</i>
+<i>¡Técnica blanda: 32 signos hakke!</i>
 
 1608
 02:08:32,621 --> 02:08:34,832
@@ -7050,7 +7045,7 @@ pero yo...</i>
 1613
 02:09:01,316 --> 02:09:03,694
 <i>¡Técnica de cristal: Prisión
-de Cristal de Jade! {PRISIONJADE}</i>
+de Cristal de Jade!</i>
 
 1614
 02:09:20,753 --> 02:09:21,962
@@ -7327,7 +7322,7 @@ suéltalo todo de golpe.
 1675
 02:13:32,254 --> 02:13:34,047
 <i>¡Técnica de viento: Pistola de Agua
-del Sapo! {PISTOLASAPO}</i>
+del Sapo!</i>
 
 1676
 02:13:45,368 --> 02:13:46,117
@@ -7465,7 +7460,7 @@ para desafiarme.
 1706
 02:15:25,835 --> 02:15:28,254
 <i>Técnica de cristal: Descenso
-del Dragón Estallante. {DRAGONCRISTAL}</i>
+del Dragón Estallante.</i>
 
 1707
 02:15:31,612 --> 02:15:32,739
@@ -8472,7 +8467,7 @@ Guren, te toca.
 1936
 02:29:38,161 --> 02:29:40,747
 <i>¡Técnica de cristal: Columna
-Hexagonal de Jade! {COLUMNAJADE}</i>
+Hexagonal de Jade!</i>
 
 1937
 02:29:51,461 --> 02:29:52,265

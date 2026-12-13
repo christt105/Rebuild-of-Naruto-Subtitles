@@ -1539,7 +1539,7 @@ no perderá contra unos malvados como vosotros!
 
 357
 00:25:18,621 --> 00:25:19,914
-<i>Golpe de las Mil Manos! {RAIGOMANOS}</i>
+<i>Golpe de las Mil Manos!</i>
 
 358
 00:25:26,191 --> 00:25:27,776

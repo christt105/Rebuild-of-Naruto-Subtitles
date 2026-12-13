@@ -1914,3 +1914,1255 @@
   spanish_es: "Técnica de viento: Vientos violentos"
   source: "Manga vol. 41 pp. 70 and 184. Nagato uses the move with Konan’s paper shuriken. Official guide vol. 4 p. 301 also names it. Review code: {PALMAVENDAVAL}."
   verified: true
+
+# ---------------------------------------------------------------------------
+# Cierre de la revision de etiquetas {CODE} (2026-12-13)
+# Los 206 codigos que quedaban en pending-glossary-review.md, casi todos de
+# relleno del anime o de material sin equivalente en el manga de Planeta.
+# verified: true  -> nombre de Planeta aplicable a la misma tecnica.
+# verified: false -> "Traduccion propia": no hay nombre oficial en castellano
+#                    (manga y guias de Planeta revisados; el doblaje castellano
+#                    no tiene fuente fiable por tecnica). Es la decision fija
+#                    del proyecto mientras no aparezca una fuente oficial.
+# ---------------------------------------------------------------------------
+
+- japanese: ""
+  english: "Bee Bombs Jutsu"
+  spanish_es: "Técnica de las Abejas Explosivas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Kamizuru clan filler. Review code: {ABEJASEXPLOSIVAS}."
+  verified: false
+
+- japanese: ""
+  english: "Ameno's Medical Water Style"
+  spanish_es: "Técnica acuática médica: Mosquito de Agua / Mantis de Agua / Medusa de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Ameno's three summons keep the same prefix. Review code: {ACUATICAMEDICA}."
+  verified: false
+
+- japanese: ""
+  english: "Gentle Fist: Chakra Point Needle"
+  spanish_es: "Técnica blanda: Aguja de Chakra"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Keeps the glossary's «Técnica blanda» prefix. Review code: {AGUJACHAKRA}."
+  verified: false
+
+- japanese: ""
+  english: "Needle Senbon"
+  spanish_es: "Arte ninja: Ráfaga de Agujas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Ráfaga» describes the volley better than a literal «senbon de agujas». Review code: {AGUJASKUSHIMARU}."
+  verified: false
+
+- japanese: ""
+  english: "Iron Sand: Black Iron Wings"
+  spanish_es: "Arena ferruginosa: Alas de Hierro Negro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Arena ferruginosa» is Planeta's material name (guide vol. 4 pp. 258-259). Review code: {ALASHIERRO}."
+  verified: false
+
+- japanese: ""
+  english: "Bamboo Village"
+  spanish_es: "Villa del Bambú"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {ALDEABAMBU}."
+  verified: false
+
+- japanese: ""
+  english: "Amaguriama"
+  spanish_es: "Amaguriama"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Shop name, kept as written. Review code: {AMAGURIAMA}."
+  verified: false
+
+- japanese: ""
+  english: "Long Blade: Stitching Spider"
+  spanish_es: "Arte ninja de la espada larga: Araña Tejedora"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Nuibari sews, so «Tejedora» keeps the image. Review code: {ARANANUIBARI}."
+  verified: false
+
+- japanese: ""
+  english: "Infinite Kujaku Armor"
+  spanish_es: "Armadura Infinita de Kujaku"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ARMADURAKUJAKU}."
+  verified: false
+
+- japanese: ""
+  english: "Super Ultimate Art"
+  spanish_es: "Arte Más que Definitivo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Builds on Planeta's «Arte Definitivo» for C0 (guide vol. 4 pp. 109 and 263) to mark the step beyond it. Review code: {ARTEMAS}."
+  verified: false
+
+- japanese: ""
+  english: "Wordbind Jutsu"
+  spanish_es: "Técnica de Atadura Verbal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ATADURAVERBAL}."
+  verified: false
+
+- japanese: ""
+  english: "Aun Gate"
+  spanish_es: "puerta Aun"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. A-Un is a Buddhist term kept untranslated by Planeta (manga vol. 23 p. 182); no Spanish name for the gate. Review code: {AUN}."
+  verified: false
+
+- japanese: ""
+  english: "Boulder Avalanche"
+  spanish_es: "Arte ninja: Avalancha de Rocas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {AVALANCHAPIEDRAS}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Cloud Dance"
+  spanish_es: "Baile de la Nube"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Comic dance name, literal. Review code: {BAILENUBE}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Gang"
+  spanish_es: "Banda del Rayo"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Gang name, literal. Review code: {BANDARAYO}."
+  verified: false
+
+- japanese: ""
+  english: "Four-Corner Sealing Barrier"
+  spanish_es: "Barrera de Sellado de las Cuatro Esquinas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Stages: Búsqueda, Sujeción, Cierre. Review code: {BARRERACUATRO}."
+  verified: false
+
+- japanese: ""
+  english: "Love Smack"
+  spanish_es: "Beso de Amor"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Gamariki's comic move. Review code: {BESOAMOR}."
+  verified: false
+
+- japanese: ""
+  english: "Bikochu"
+  spanish_es: "bikochu"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Insect name kept, as in the Spanish episode title; invariable plural. Review code: {BIKOCHU}."
+  verified: false
+
+- japanese: ""
+  english: "Ninja Art: Blockade Jutsu"
+  spanish_es: "Arte ninja: Técnica del Bloqueo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Tobi's comic call. Review code: {BLOQUEOTOBI}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Ball"
+  spanish_es: "Bola de Relámpago"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Same call for Raiga and in S08E02. Review code: {BOLARELAMPAGO}."
+  verified: false
+
+- japanese: ""
+  english: "Bubble Bomb"
+  spanish_es: "Bomba de Burbujas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {BOMBABURBUJAS}."
+  verified: false
+
+- japanese: ""
+  english: "Wind Style: Toad Flame Bombs"
+  spanish_es: "Técnica de viento: Bombas de Fuego del Sapo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Distinct from Planeta's «Llamas aceitosas del sapo» (guide vol. 2 p. 203), a different technique. Review code: {BOMBASFUEGOSAPO}."
+  verified: false
+
+- japanese: ""
+  english: "Leaf Drop"
+  spanish_es: "Caída de la Hoja"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Pairs with the glossary's «Remolino de la Hoja». Review code: {CAIDAHOJA}."
+  verified: false
+
+- japanese: ""
+  english: "Ninja Art: Cocoon"
+  spanish_es: "Arte ninja: Capullo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CAPULLOFUU}."
+  verified: false
+
+- japanese: ""
+  english: "Secret Jutsu: Insect Cocoon"
+  spanish_es: "Técnica secreta: Capullo de Insectos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CAPULLOINSECTOS}."
+  verified: false
+
+- japanese: ""
+  english: "Water in a Frog's Face"
+  spanish_es: "Agua en la cara del sapo"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Name of Jiraiya's stillness exercise, literal. Review code: {CARASAPO}."
+  verified: false
+
+- japanese: ""
+  english: "Depth Charge"
+  spanish_es: "Técnica de rayo: Carga de Profundidad"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Carga de profundidad» is the standard Spanish naval term. Review code: {CARGAPROFUNDA}."
+  verified: false
+
+- japanese: ""
+  english: "Kikyo Castle"
+  spanish_es: "castillo de Kikyo"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {CASTILLOKIKYO}."
+  verified: false
+
+- japanese: ""
+  english: "Four Celestials"
+  spanish_es: "Cuatro Celestiales"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Group name, literal. Review code: {CELESTIALES}."
+  verified: false
+
+- japanese: ""
+  english: "the Hurricane Kid"
+  spanish_es: "el Chico Huracán"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Arena nickname, literal. Review code: {CHICOHURACAN}."
+  verified: false
+
+- japanese: ""
+  english: "Multi-Smoke Clone"
+  spanish_es: "Multiclones de Humo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CLONESHUMO}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Clone Jutsu"
+  spanish_es: "Técnica de Clones de Cristal de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CLONESJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Afterimage Clones"
+  spanish_es: "clones de imagen residual"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Planeta's «Técnica instantánea» (guide vol. 1 p. 198) is the movement behind it, not the clones. Review code: {CLONESRESIDUALES}."
+  verified: false
+
+- japanese: ""
+  english: "Coliseum"
+  spanish_es: "Coliseo"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {COLISEO}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Fang"
+  spanish_es: "Colmillo de Relámpago"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Ameyuri's swords are «Kiba (Colmillo)» in Planeta (guide vol. 3 p. 205), which the name keeps. Review code: {COLMILLORAYO}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Hexagonal Column"
+  spanish_es: "Técnica de cristal: Columna Hexagonal de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {COLUMNAJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Naruto's remaining comedic combo-move names"
+  spanish_es: "Placaje de Clones / Primer Pergamino de las Crónicas Ninja de Naruto Uzumaki / Manual Ninja de Naruto / Ráfaga de Cuatro Mil Golpes"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Naruto's joke combo names. «Dos Mil Golpes Encadenados» is Planeta's (manga vol. 16 p. 194) and the 4,000 extension follows it. Review code: {COMBONARUTO}."
+  verified: false
+
+- japanese: ""
+  english: "Unsealing Jutsu: Confetti Storm"
+  spanish_es: "Liberación de sello: Tormenta de Confeti"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CONFETI}."
+  verified: false
+
+- japanese: ""
+  english: "Earth Style: Mud Slide"
+  spanish_es: "Técnica terrestre: Corrimiento de Barro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CORRIBARRO}."
+  verified: false
+
+- japanese: ""
+  english: "Bloody Mist Sword Art: Bone Mutilation"
+  spanish_es: "Arte de espada de la Niebla Sangrienta: Corte de Huesos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {CORTEHUESOS}."
+  verified: false
+
+- japanese: ""
+  english: "Wind Slash"
+  spanish_es: "Corte de Viento"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Same wording as the guide index entry «Técnica de viento: corte de viento» (guide vol. 3 p. 339), which cannot be tied to Kujaku. Review code: {CORTEVIENTO}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style: Four Shark Shower"
+  spanish_es: "Técnica acuática: Lluvia de Cuatro Tiburones"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Planeta's shark attacks (e.g. «Cinco tiburones hambrientos») are different moves. Review code: {CUATROTIBURONES}."
+  verified: false
+
+- japanese: ""
+  english: "Punishment x300 curry"
+  spanish_es: "curry Castigo x300"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Joke about the spice level, literal. Review code: {CURRCASTIGO}."
+  verified: false
+
+- japanese: ""
+  english: "Curry of Life"
+  spanish_es: "Curry de la Vida"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Matches the Spanish episode title. Review code: {CURRVIDA}."
+  verified: false
+
+- japanese: ""
+  english: "Hexagonal Crystal Shuriken: Wild Dance"
+  spanish_es: "Shuriken Hexagonal de Cristal: Danza Salvaje"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DANZASHURIKENJADE}."
+  verified: false
+
+- japanese: ""
+  english: "the legendary \"Dark Ninja\""
+  spanish_es: "Ninja de las Tinieblas"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Filler gang leader's epithet. Review code: {DARKNIN}."
+  verified: false
+
+- japanese: ""
+  english: "Demon Desert"
+  spanish_es: "Desierto de los Demonios"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {DEMONDES}."
+  verified: false
+
+- japanese: ""
+  english: "Rock Collapse"
+  spanish_es: "Derrumbe de Rocas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DERRUMBEROCAS}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Style: Earth Flash"
+  spanish_es: "Técnica de trueno: Descarga Terrestre"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Técnica de trueno» prefix as in Planeta (guide vol. 3 p. 306). Review code: {DESCARGATERRESTRE}."
+  verified: false
+
+- japanese: ""
+  english: "Ink Flush"
+  spanish_es: "Arte ninja: Descarga de Tinta"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DESCARGATINTA}."
+  verified: false
+
+- japanese: ""
+  english: "Dharma Power: Silhouette"
+  spanish_es: "Poder del Dharma: Silueta"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DHARMASILUETA}."
+  verified: false
+
+- japanese: ""
+  english: "Pharmaceuticals Division"
+  spanish_es: "División Farmacéutica"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {DIVFARMACIA}."
+  verified: false
+
+- japanese: ""
+  english: "Double Black Panthers"
+  spanish_es: "Doble Diferencia de Manchas Negras"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Darui's single panther is Planeta's «Diferencia de Manchas Negras» (guide vol. 3 p. 305, manga vol. 56 p. 184), already used in the same episode; the double variant builds on it instead of «Doble Pantera Negra». Review code: {DOBLEPANTERA}."
+  verified: false
+  deprecated:
+    - "Doble Pantera Negra"
+
+- japanese: ""
+  english: "Dokudami"
+  spanish_es: "dokudami"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Japanese plant name (Houttuynia cordata) kept; no common Spanish name a viewer would know. Review code: {DOKUDAMI}."
+  verified: false
+
+- japanese: ""
+  english: "Rising Dragon Control"
+  spanish_es: "Control del Dragón Ascendente"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DRAGONASCENDENTE}."
+  verified: false
+
+- japanese: ""
+  english: "Burst Crystal Falling Dragon"
+  spanish_es: "Técnica de cristal: Descenso del Dragón Estallante"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DRAGONCRISTAL}."
+  verified: false
+
+- japanese: ""
+  english: "Smoke Dragon"
+  spanish_es: "Dragón de Humo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DRAGONHUMO}."
+  verified: false
+
+- japanese: ""
+  english: "Wind Style: Great Sea Dragon"
+  spanish_es: "Técnica de viento: Gran Dragón Marino"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {DRAGONMARINO}."
+  verified: false
+
+- japanese: ""
+  english: "Earth Style Barrier"
+  spanish_es: "Barrera terrestre"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Matches Shikaku's description of the simple wall any shinobi can raise (manga vol. 66 pp. 50-54, no spoken name). Review code: {E15TIERRA}."
+  verified: false
+
+- japanese: ""
+  english: "Kagero Ninja Art: Ephemera"
+  spanish_es: "Arte ninja de Kagero: Efímera"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Efímera» is the insect Kagero names in the same episode. Review code: {EFIMERA}."
+  verified: false
+
+- japanese: ""
+  english: "Bee Swarm Jutsu"
+  spanish_es: "Técnica del Enjambre de Abejas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ENJAMBREABEJAS}."
+  verified: false
+
+- japanese: ""
+  english: "Reverse Scale Position / Formation"
+  spanish_es: "Escama Invertida"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Used as «posición de la Escama Invertida» and «Formación de la Escama Invertida». Review code: {ESCAMAINVERTIDA}."
+  verified: false
+
+- japanese: ""
+  english: "Water Shield Shot"
+  spanish_es: "Disparo del Escudo de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ESCUDOACUATICO}."
+  verified: false
+
+- japanese: ""
+  english: "Reverse Secret White Technique: Esematsu's Ten Puppets"
+  spanish_es: "Técnica secreta blanca inversa: Las Diez Marionetas de Esematsu"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Distinct from Chiyo's Chikamatsu puppets in Planeta. Review code: {ESEMATSU}."
+  verified: false
+
+- japanese: ""
+  english: "Dragon Eye: Fang Release: Dark Sword"
+  spanish_es: "Ojo del Dragón: Liberación del Colmillo: Espada Oscura"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ESPADAOSCURA}."
+  verified: false
+
+- japanese: ""
+  english: "Flying Kujaku Double Edge Sword"
+  spanish_es: "Espadas Voladoras de Doble Filo de Kujaku"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ESPADASKUJAKU}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Mirror"
+  spanish_es: "Técnica de cristal: Espejo de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {ESPEJOJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Arrow of Light"
+  spanish_es: "Técnica de cristal: Flecha de Luz"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {FLECHALUZ}."
+  verified: false
+
+- japanese: ""
+  english: "Acid Flower"
+  spanish_es: "Flor Ácida"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {FLORACIDA}."
+  verified: false
+
+- japanese: ""
+  english: "Genbu Winter Wind Emperor Formation"
+  spanish_es: "Arte ninja: Formación del Emperador del Viento Invernal Genbu"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Genbu kept as a name. Review code: {FORMACIONGENBU}."
+  verified: false
+
+- japanese: ""
+  english: "8 Trigrams Octagonal Formation"
+  spanish_es: "Formación Octogonal de los Signos Hakke"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Keeps Planeta's «signos hakke» (manga vol. 29 p. 182). Review code: {FORMACIONHAKKE}."
+  verified: false
+
+- japanese: ""
+  english: "Spindle Formation"
+  spanish_es: "Formación de Huso"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {FORMACIONHUSO}."
+  verified: false
+
+- japanese: ""
+  english: "Shishio's Sand Formations"
+  spanish_es: "Formación de Arena: Shisa / Formación de Arena Polarizada: Camuflaje de Arena Abrasadora / Formación de Arena Cegadora: Ruido"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Shishio's three formations share the prefix. Review code: {FORMARARENA}."
+  verified: false
+
+- japanese: ""
+  english: "Sand Waterfall Pit"
+  spanish_es: "Fosa de la Cascada de Arena"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {FOSACASCADA}."
+  verified: false
+
+- japanese: ""
+  english: "Crimson Fruit"
+  spanish_es: "Técnica de cristal: Fruto Carmesí"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {FRUTOCARMESI}."
+  verified: false
+
+- japanese: ""
+  english: "Thunder Funeral: Banquet of Lightning"
+  spanish_es: "Funeral del Trueno: Banquete de Relámpagos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {FUNERALTRUENO}."
+  verified: false
+
+- japanese: ""
+  english: "Fury Jutsu"
+  spanish_es: "Técnica de la Furia"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Tsuchigumo forbidden technique. Review code: {FURIATSUCHIGUMO}."
+  verified: false
+
+- japanese: ""
+  english: "Fushu Castle"
+  spanish_es: "Castillo Fushu"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. The next cues explain the meaning in dialogue. Review code: {FUSHU}."
+  verified: false
+
+- japanese: ""
+  english: "Water Balloon Jutsu"
+  spanish_es: "Técnica de Globos de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Distinct from the Hozuki «Chorro de Agua» (manga vol. 59 p. 15). Review code: {GLOBOSAGUA}."
+  verified: false
+
+- japanese: ""
+  english: "Great Sand Dune of the East"
+  spanish_es: "Gran Duna del Este"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {GRANDUNAESTE}."
+  verified: false
+
+- japanese: ""
+  english: "Tsuchigumo Style: Forbidden Jutsu Release / Great Explosion"
+  spanish_es: "Estilo Tsuchigumo: Liberación de la técnica prohibida / Gran Explosión"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {GRANEXPLOSION}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style: Rain Hail"
+  spanish_es: "Técnica acuática: granizada"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {GRANIZOAGUA}."
+  verified: false
+
+- japanese: ""
+  english: "Gentle Fist: 8 Trigrams 32 Palms"
+  spanish_es: "Técnica blanda: 32 signos hakke"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. By analogy with Planeta's «64 signos hakke» (guide vol. 1 p. 110), whose count-up calls pass through 32. Review code: {HAKKE32}."
+  verified: false
+
+- japanese: ""
+  english: "Protective 8 Trigrams 64 Palms"
+  spanish_es: "64 signos hakke de protección"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Builds on Planeta's «64 signos hakke»; the protective variant is anime-only. Review code: {HAKKEPROTECCION}."
+  verified: false
+
+- japanese: ""
+  english: "Have toni Channel"
+  spanish_es: "canal de Have Toni"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Spelling of the English subtitle kept. Review code: {HAVETONI}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Blade"
+  spanish_es: "Técnica de cristal: Hoja de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {HOJAJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Ninja Art: Human Beast Mimicry / Beast Human Mimicry"
+  spanish_es: "Arte ninja: Multiplicación Bestial / Arte ninja: Técnica animal"
+  source: "Planeta names (guide vol. 1 p. 195-196, manga vol. 9 pp. 74-75). The anime calls mirror the manga pair: Akamaru's human transformation is Multiplicación Bestial and Kiba's own is Técnica animal, right before Colmillos Cruzados. Replaces the provisional «Imitación Hombre-Bestia / Bestia-Hombre». Review code: {HOMBREBESTIA}."
+  verified: true
+  deprecated:
+    - "Imitación Hombre-Bestia"
+    - "Imitación Bestia-Hombre"
+
+- japanese: ""
+  english: "Inferno Style: Honoikazuchi"
+  spanish_es: "Técnica flamígera: Honoikazuchi"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Técnica flamígera» is Planeta's Enton prefix (manga vol. 50 p. 184); the attack name is kept in Japanese. Review code: {HONOIKAZUCHI}."
+  verified: false
+
+- japanese: ""
+  english: "Ant Lion Jutsu"
+  spanish_es: "Técnica de la Hormiga León"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Hormiga león» is the insect's standard Spanish name (also in guide vol. 2 p. 220). Review code: {HORMIGALEON}."
+  verified: false
+
+- japanese: ""
+  english: "Exploding Human"
+  spanish_es: "humano explosivo"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {HUMANOEXP}."
+  verified: false
+
+- japanese: ""
+  english: "Dark Smoke Sphere"
+  spanish_es: "Esfera de Humo Oscuro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {HUMOOSCURO}."
+  verified: false
+
+- japanese: ""
+  english: "Sandstorm Hurricane"
+  spanish_es: "Técnica de viento: Huracán de Arena"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {HURACANARENA}."
+  verified: false
+
+- japanese: ""
+  english: "Inukai Takeru no Mikoto"
+  spanish_es: "Inukai Takeru no Mikoto"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Momoshiki's spoken technique, kept as a Japanese name. Review code: {INUKAITAKERU}."
+  verified: false
+
+- japanese: ""
+  english: "Wind Reversal"
+  spanish_es: "Inversión del Viento"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {INVERSIONVIENTO}."
+  verified: false
+
+- japanese: ""
+  english: "Insect Summoning Jutsu"
+  spanish_es: "Técnica de Invocación de Insectos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Follows the glossary's summoning terminology. Review code: {INVOCINSECTOS}."
+  verified: false
+
+- japanese: ""
+  english: "Rope javelin"
+  spanish_es: "jabalina con cuerda"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Matsuri's weapon (johyo), described rather than named. Review code: {JABALINACUERDA}."
+  verified: false
+
+- japanese: ""
+  english: "Octangular Jade Crystal"
+  spanish_es: "Cristal de Jade Octogonal"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {JADEOCTOGONAL}."
+  verified: false
+
+- japanese: ""
+  english: "Friend-Killer Kakashi"
+  spanish_es: "Kakashi, el que mata a sus amigos"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {KAKASHIAMIGOS}."
+  verified: false
+
+- japanese: ""
+  english: "Cold-Blooded Kakashi"
+  spanish_es: "Kakashi el de Sangre Fría"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {KAKASHIFRIO}."
+  verified: false
+
+- japanese: ""
+  english: "Ketsuryugan"
+  spanish_es: "Ketsuryugan"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Dojutsu name kept like Sharingan, without macron. Review code: {KETSURYUGAN}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Sword Style: Thunderbolt"
+  spanish_es: "Estilo de la espada de rayo: Descarga Eléctrica"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {KIBADESCARGA}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Jutsu: Kirisame"
+  spanish_es: "Técnica oculta: Kirisame"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Name of the chakra-draining rain kept in Japanese. Review code: {KIRISAME}."
+  verified: false
+
+- japanese: ""
+  english: "Kyusuke the Swift"
+  spanish_es: "Kyusuke el Veloz"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {KYUSUKEVELOZ}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Labyrinth"
+  spanish_es: "Técnica de cristal: Laberinto de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LABERINTOJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Jutsu: Frill-Necked Lizard"
+  spanish_es: "Técnica secreta: Lagarto de Gorguera"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Lagarto de gorguera» is the usual Spanish name of the frilled lizard. Review code: {LAGARTOGORGUERA}."
+  verified: false
+
+- japanese: ""
+  english: "Conch Spear"
+  spanish_es: "Lanza de Caracola"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LANZACARACOLA}."
+  verified: false
+
+- japanese: ""
+  english: "Ultimate Absolute Attack: Shukaku's Pike"
+  spanish_es: "Ataque Absoluto Definitivo: Lanza de Shukaku"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LANZASHUKAKU}."
+  verified: false
+
+- japanese: ""
+  english: "Conch Whip"
+  spanish_es: "Arte ninja: Látigo de Caracola"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LATICARACOLA}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style: Water Whip"
+  spanish_es: "Técnica acuática: Látigo de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LATIGOAGUA}."
+  verified: false
+
+- japanese: ""
+  english: "Sand Letters"
+  spanish_es: "Letras de Arena"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LETRASARENA}."
+  verified: false
+
+- japanese: ""
+  english: "Book of Secrets"
+  spanish_es: "Libro de los Secretos"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {LIBROKAMIZURU}."
+  verified: false
+
+- japanese: ""
+  english: "Fire Style: Misty Flames Dance Jutsu"
+  spanish_es: "Técnica ígnea: Danza de las Llamas Brumosas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LLAMASBRUMA}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Drizzle Jutsu"
+  spanish_es: "Técnica acuática: Llovizna Oculta"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {LLOVIZNA}."
+  verified: false
+
+- japanese: ""
+  english: "Senbon Rainstorm"
+  spanish_es: "Lluvia de Agujas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Planeta's «Tormenta de varillas» (guide vol. 1 p. 200) is Oboro's umbrella technique and cannot be tied to this paired attack. Review code: {LLUVIAAGUJAS}."
+  verified: false
+
+- japanese: ""
+  english: "Lock Village and Land of Key"
+  spanish_es: "Villa Oculta del Cerrojo / País de la Llave"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Follows «Villa Oculta de la Hoja». Review code: {LOCK}."
+  verified: false
+
+- japanese: ""
+  english: "Ninja Art: Whack-A-Mole Jutsu"
+  spanish_es: "Arte ninja: Técnica de darle al topo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Planeta calls the arcade game «darle al topo» (manga vol. 44 p. 182). Review code: {MACHACATOPOS}."
+  verified: false
+
+- japanese: ""
+  english: "Fuma Ninja Art: Spell of the Mandala"
+  spanish_es: "Arte ninja de los Fuma: Conjuro del Mandala"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MANDALA}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style: Hand of Waves"
+  spanish_es: "Técnica acuática: Mano de las Olas"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MANOOLAS}."
+  verified: false
+
+- japanese: ""
+  english: "Shinobi Military Strategy Handbook"
+  spanish_es: "Manual de Estrategia Militar Shinobi"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {MANUALESTRATEGIA}."
+  verified: false
+
+- japanese: ""
+  english: "Iron Sand Marking"
+  spanish_es: "marca de arena ferruginosa"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Arena ferruginosa» is Planeta's material name (guide vol. 4 pp. 258-259). Review code: {MARCAARENA}."
+  verified: false
+
+- japanese: ""
+  english: "Corpse Puppet Jutsu"
+  spanish_es: "Arte ninja: Técnica de la Marioneta de Cadáver"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MARIONETACADAVER}."
+  verified: false
+
+- japanese: ""
+  english: "demon killer"
+  spanish_es: "Matademonios"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Shogi move name. Review code: {MATADEMONIOS}."
+  verified: false
+
+- japanese: ""
+  english: "silvervine drink"
+  spanish_es: "bebida de matatabi"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Keeps the cat-plant pun; «matatabi» is also the usual name in Spanish cat products. Review code: {MATATABI}."
+  verified: false
+
+- japanese: ""
+  english: "Merchant of Death"
+  spanish_es: "Mercader de la Muerte"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {MERCADERMUERTE}."
+  verified: false
+
+- japanese: ""
+  english: "Deadly Shell Meteorite"
+  spanish_es: "Meteorito de Concha Mortal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {METEORITO}."
+  verified: false
+
+- japanese: ""
+  english: "Honey Jutsu"
+  spanish_es: "Arte ninja: Técnica de la Miel"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MIEL}."
+  verified: false
+
+- japanese: ""
+  english: "1000 Bee Stingers Jutsu"
+  spanish_es: "Técnica de los Mil Aguijones"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MILAGUIJONES}."
+  verified: false
+
+- japanese: ""
+  english: "Katabami Gold Mine"
+  spanish_es: "mina de oro de Katabami"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {MINAKATABAMI}."
+  verified: false
+
+- japanese: ""
+  english: "How a Shinobi Should Die"
+  spanish_es: "Cómo debe morir un shinobi"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Book title. Review code: {MORIRSHINOBI}."
+  verified: false
+
+- japanese: ""
+  english: "Multi-Mugenhouyo"
+  spanish_es: "Mugenhouyo Múltiple"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Japanese name kept as spelled in the English subtitle. Review code: {MUGENHOUYO}."
+  verified: false
+
+- japanese: ""
+  english: "Crystal Wall, 8th Formation"
+  spanish_es: "Técnica de cristal: Muro de Cristal, Octava Formación"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MUROCRISTALOCHO}."
+  verified: false
+
+- japanese: ""
+  english: "Wall of Insects Jutsu"
+  spanish_es: "Técnica del Muro de Insectos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {MUROINSECTOS}."
+  verified: false
+
+- japanese: ""
+  english: "Reverse butterfly knot"
+  spanish_es: "nudo ninja de mariposa invertida"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {NUDOMARIPOSA}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Frost Jutsu"
+  spanish_es: "Técnica de Ocultación en la Escarcha"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {OCULTACIONESCARCHA}."
+  verified: false
+
+- japanese: ""
+  english: "Earth Style: Mud Wave Jutsu"
+  spanish_es: "Técnica terrestre: Ola de Barro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {OLABARRO}."
+  verified: false
+
+- japanese: ""
+  english: "Pachinko Jutsu"
+  spanish_es: "Técnica Pachinko"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PACHINKO}."
+  verified: false
+
+- japanese: ""
+  english: "Land of Swamps"
+  spanish_es: "País de los Pantanos"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {PAISPANTANOS}."
+  verified: false
+
+- japanese: ""
+  english: "Palace of the Dragon King"
+  spanish_es: "Palacio del Rey Dragón"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Usual Spanish name of Ryugu-jo in the Urashima Taro tale. Review code: {PALACIODRAGON}."
+  verified: false
+
+- japanese: ""
+  english: "Clone Spinning Axe Kick"
+  spanish_es: "Patada de Hacha Giratoria de Clones"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PATADAHACHA}."
+  verified: false
+
+- japanese: ""
+  english: "Paw Encyclopedia"
+  spanish_es: "Enciclopedia de Patas"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {PAWENC}."
+  verified: false
+
+- japanese: ""
+  english: "Shadow Clone Jutsu: Fishing Version"
+  spanish_es: "Técnica de Clones de Sombra: Versión Pesca"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Joke technique; keeps the glossary's «Clones de Sombra». Review code: {PESCA}."
+  verified: false
+
+- japanese: ""
+  english: "Earth Style: Flying Stones"
+  spanish_es: "Técnica terrestre: Piedras Voladoras"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PIEDRASVOLADORAS}."
+  verified: false
+
+- japanese: ""
+  english: "Dharma Barrier: Celestial Pillars"
+  spanish_es: "Barrera del Dharma: Pilares Celestiales"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PILARESDHARMA}."
+  verified: false
+
+- japanese: ""
+  english: "Water Pistol"
+  spanish_es: "Pistola de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Gamariki's technique. Review code: {PISTOLAGUA}."
+  verified: false
+
+- japanese: ""
+  english: "Wind Style: Toad Water Pistol"
+  spanish_es: "Técnica de viento: Pistola de Agua del Sapo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Combined technique built on Gamariki's «Pistola de Agua». Review code: {PISTOLASAPO}."
+  verified: false
+
+- japanese: ""
+  english: "Climbing Silver"
+  spanish_es: "plata ascendente"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Shogi strategy (bo-gin); «plata» for the piece. Review code: {PLATAASCENDENTE}."
+  verified: false
+
+- japanese: ""
+  english: "Crystal Prison"
+  spanish_es: "Prisión de Cristal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PRISIONCRISTAL}."
+  verified: false
+
+- japanese: ""
+  english: "Vanishing Smoke Prison"
+  spanish_es: "Prisión de Humo Evanescente"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PRISIONHUMO}."
+  verified: false
+
+- japanese: ""
+  english: "Binding Smoke Prison"
+  spanish_es: "Prisión Inmovilizadora de Humo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PRISIONHUMOATADURA}."
+  verified: false
+
+- japanese: ""
+  english: "Jade Crystal Prison"
+  spanish_es: "Técnica de cristal: Prisión de Cristal de Jade"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PRISIONJADE}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style Genjutsu: Mystic Fog Prison"
+  spanish_es: "Genjutsu acuático: Prisión de Niebla Mística"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PRISIONNIEBLA}."
+  verified: false
+
+- japanese: ""
+  english: "Solid Blanks"
+  spanish_es: "Proyectiles Sólidos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PROYECTILESSOLIDOS}."
+  verified: false
+
+- japanese: ""
+  english: "Gate of Rainwater"
+  spanish_es: "Técnica de invocación: Puerta de la Lluvia"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PUERTALLUVIA}."
+  verified: false
+
+- japanese: ""
+  english: "Thunder Gate"
+  spanish_es: "Técnica de rayo: Puerta del Trueno"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PUERTATRUENO}."
+  verified: false
+
+- japanese: ""
+  english: "Black Iron Fist"
+  spanish_es: "Puño de Hierro Negro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PUNOHIERRO}."
+  verified: false
+
+- japanese: ""
+  english: "Silent Fist"
+  spanish_es: "Puño Silencioso"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {PUNOSILENTE}."
+  verified: false
+
+- japanese: ""
+  english: "Boruto Stream"
+  spanish_es: "Ráfaga de Boruto"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {RAFAGABORUTO}."
+  verified: false
+
+- japanese: ""
+  english: "Raigo: Thousand-Hand Strike"
+  spanish_es: "Raigo: Golpe de las Mil Manos"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {RAIGOMANOS}."
+  verified: false
+
+- japanese: ""
+  english: "Raimei, the Black Lightning Flash"
+  spanish_es: "Raimei, el Relámpago Negro"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {RAIMEIRELAMPAGO}."
+  verified: false
+
+- japanese: ""
+  english: "Vanishing Rasengan"
+  spanish_es: "Rasengan Invisible"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. The Rasengan becomes invisible rather than vanishing, which the anime explains later; Planeta's Boruto volumes are not in the local archive. Review code: {RASENGANINVISIBLE}."
+  verified: false
+
+- japanese: ""
+  english: "Legendary Queen of Gluttony"
+  spanish_es: "Legendaria Reina de la Gula"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {REINAGULA}."
+  verified: false
+
+- japanese: ""
+  english: "Realm of Devil's Beyond the Horizon"
+  spanish_es: "Reino del Diablo Más Allá del Horizonte"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Part of Jiraiya's bravado, literal. Review code: {REINODIABLO}."
+  verified: false
+
+- japanese: ""
+  english: "Purple Lightning"
+  spanish_es: "Relámpago Púrpura"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Kakashi's Shiden; literal reading of the name. Review code: {RELAMPAGOPURPURA}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Waterfall Hurricane"
+  spanish_es: "Remolino de la Cascada"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Follows the glossary's «Remolino de la Hoja». Review code: {REMCASCADA}."
+  verified: false
+
+- japanese: ""
+  english: "Conch King"
+  spanish_es: "Rey de las Caracolas"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Kandachi's summon. Review code: {REYCARACOLAS}."
+  verified: false
+
+- japanese: ""
+  english: "Saganken: Sand Stone Fist"
+  spanish_es: "Saganken: Puño de Arenisca"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SAGANKEN}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Sand Samba"
+  spanish_es: "Samba de la Arena"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Comic dance name, pairs with «Baile de la Nube». Review code: {SAMBAARENA}."
+  verified: false
+
+- japanese: ""
+  english: "Hot-Blooded (young Lee's Academy nickname)"
+  spanish_es: "Sangre Caliente"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Lee's Academy nickname; «Perdedor de Sangre Caliente» in the full insult. Review code: {SANGRE}."
+  verified: false
+
+- japanese: ""
+  english: "Lava Style: Ash Stone Sealing Jutsu"
+  spanish_es: "Técnica de fusión: Sellado de Piedra de Ceniza"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. «Técnica de fusión» is Planeta's Yoton prefix (guide vol. 3 p. 328). Review code: {SELLADOCENIZA}."
+  verified: false
+
+- japanese: ""
+  english: "Enclosing Jutsu"
+  spanish_es: "Técnica de Almacenamiento"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. The reverse call is «Liberación de sello». Review code: {SELLALMACEN}."
+  verified: false
+
+- japanese: ""
+  english: "Dharma Sealing Jutsu: Sen no Rikyu"
+  spanish_es: "Técnica de Sellado del Dharma: Sen no Rikyu"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SELLODHARMA}."
+  verified: false
+
+- japanese: ""
+  english: "Divine Pathway"
+  spanish_es: "Técnica de cristal: Senda Divina"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SENDADIVINA}."
+  verified: false
+
+- japanese: ""
+  english: "Spirit Sensor"
+  spanish_es: "sensor espiritual"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Lee's name for the sensing exercise. Review code: {SENSORESPIRITUAL}."
+  verified: false
+
+- japanese: ""
+  english: "Severing Jutsu"
+  spanish_es: "Técnica de Separación"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SEPARACION}."
+  verified: false
+
+- japanese: ""
+  english: "Striking Shadow Snake Burial"
+  spanish_es: "Sepultura de las Serpientes de las Sombras"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Builds on the glossary's «Serpientes de las Sombras». Review code: {SEPULTURASERPIENTES}."
+  verified: false
+
+- japanese: ""
+  english: "Snake Lightning"
+  spanish_es: "Serpiente Eléctrica"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SERPIENTEELECTRICA}."
+  verified: false
+
+- japanese: ""
+  english: "Multiple Explosions of Death"
+  spanish_es: "Técnica de la espada explosiva: Explosiones Mortales Múltiples"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SHIBUKIEXPLOSIONES}."
+  verified: false
+
+- japanese: ""
+  english: "Water Style: Water Shuriken"
+  spanish_es: "Técnica acuática: Shuriken de Agua"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SHURIKENAGUA}."
+  verified: false
+
+- japanese: ""
+  english: "Crystal Style: Hexagonal Shuriken"
+  spanish_es: "Técnica de cristal: Shuriken Hexagonal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SHURIKENCRISTAL}."
+  verified: false
+
+- japanese: ""
+  english: "Giant Crystal Hexagonal Shuriken"
+  spanish_es: "Shuriken Hexagonal Gigante de Cristal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SHURIKENHEXCRISTAL}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Ball Shuriken Jutsu"
+  spanish_es: "Shuriken de Bola de Relámpago"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Combines «Bola de Relámpago» with the shuriken. Review code: {SHURIKENRELAMPAGO}."
+  verified: false
+
+- japanese: ""
+  english: "Seven Heavenly Breaths"
+  spanish_es: "Siete Respiraciones Celestiales"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SIETERESP}."
+  verified: false
+
+- japanese: ""
+  english: "Lightning Style: Overdrive"
+  spanish_es: "Técnica de trueno: Sobrecarga"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {SOBRECARGA}."
+  verified: false
+
+- japanese: ""
+  english: "Soraku"
+  spanish_es: "Soraku"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Place name kept. Review code: {SORAKU}."
+  verified: false
+
+- japanese: ""
+  english: "Ameno Subaruboshinomikoto"
+  spanish_es: "Ameno Subaruboshinomikoto"
+  source: "Traducción propia (own translation). Proper name kept untranslated and without macrons, as the project does for Japanese names. Urashiki's spoken technique, kept as a Japanese name. Review code: {SUBARUBOSHI}."
+  verified: false
+
+- japanese: ""
+  english: "Suzuran, the Eerie Flame of the White Moon"
+  spanish_es: "Suzuran, la Llama Siniestra de la Luna Blanca"
+  source: "Traducción propia (own translation). Anime-only name or epithet with no Planeta source; literal, natural Spanish rendering. Review code: {SUZURANLLAMA}."
+  verified: false
+
+- japanese: ""
+  english: "Hidden Mist Slice"
+  spanish_es: "Tajo de la Niebla Oculta"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Omoi's modified version adds «Kai». Review code: {TAJONIEBLA}."
+  verified: false
+
+- japanese: ""
+  english: "Crystal Style"
+  spanish_es: "técnica de cristal"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Guren's nature, as a class and prefix, in the «Técnica de X» style Planeta uses for other natures. Review code: {TECNICACRISTAL}."
+  verified: false
+
+- japanese: ""
+  english: "Spider Web Area"
+  spanish_es: "Arte ninja: Territorio de la Telaraña"
+  source: "Planeta guide index «Territorio de la telaraña» (guide vol. 3 p. 336, entry in guide vol. 2 p. 215) for the web that detects intruders, the same technique Jigumo uses. Review code: {TERRTELARANA}."
+  verified: true
+
+- japanese: ""
+  english: "Wind Style: Supreme Typhoon"
+  spanish_es: "Técnica de viento: Tifón Supremo"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {TIFONSUPREMO}."
+  verified: false
+
+- japanese: ""
+  english: "Village of Tobari"
+  spanish_es: "Villa de Tobari"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {TOBARI}."
+  verified: false
+
+- japanese: ""
+  english: "Black Tornado"
+  spanish_es: "Arte ninja: Tornado Negro"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {TORNADONEGRO}."
+  verified: false
+
+- japanese: ""
+  english: "Sage Transformation"
+  spanish_es: "transformarme en ermitaño"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Mitsuki's line describes the action; «ermitaño» follows Planeta's sage terminology (guide vol. 3 p. 107). Review code: {TRANSFORMACIONERMITANA}."
+  verified: false
+
+- japanese: ""
+  english: "Transportation Technique"
+  spanish_es: "Técnica de Transporte"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {TRANSPROLLO}."
+  verified: false
+
+- japanese: ""
+  english: "Thunder Train"
+  spanish_es: "Tren del Trueno"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {TRENTRUENO}."
+  verified: false
+
+- japanese: ""
+  english: "Moonlit Night: Secret Sword: Tsukikage"
+  spanish_es: "Espada secreta: Tsukikage"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Hayate's technique name kept in Japanese. Review code: {TSUKIKAGE}."
+  verified: false
+
+- japanese: ""
+  english: "Hell Valley"
+  spanish_es: "Valle del Infierno"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {VALLEINFIERNO}."
+  verified: false
+
+- japanese: ""
+  english: "Severe Wind Destruction / Typhoon Style: High Wind Destruction"
+  spanish_es: "vendaval devastador"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Uses «Técnica de tifón» in the full call. Review code: {VENDAVALDEV}."
+  verified: false
+
+- japanese: ""
+  english: "Kujaku Hurricane / Hurricane Formation"
+  spanish_es: "Vendaval de Kujaku / Kujaku: Formación del Vendaval"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {VENDAVALKUJAKU}."
+  verified: false
+
+- japanese: ""
+  english: "vendetta"
+  spanish_es: "vendetta"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Common in Spain Spanish; «permiso de vendetta» for the permit. Review code: {VENDETTA}."
+  verified: false
+
+- japanese: ""
+  english: "Ventriloquism Jutsu"
+  spanish_es: "Técnica de Ventriloquia"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {VENTRILOQUIA}."
+  verified: false
+
+- japanese: ""
+  english: "Chakra Points: Life and Death"
+  spanish_es: "Puntos de Chakra: Vida y Muerte"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {VIDAMUERTE}."
+  verified: false
+
+- japanese: ""
+  english: "Youthful Vigor Herbal Pills"
+  spanish_es: "Píldoras Herbales del Vigor Juvenil"
+  source: "Traducción propia (own translation). Anime-only term with no Planeta source; literal, natural Spanish rendering. Review code: {VIGOR}."
+  verified: false
+
+- japanese: ""
+  english: "Village of Artisans"
+  spanish_es: "Villa de los Artesanos"
+  source: "Traducción propia (own translation). Anime-only place with no Planeta name; follows the project's place-name convention. Review code: {VILLAARTESANOS}."
+  verified: false
+
+- japanese: ""
+  english: "Vortex Wind"
+  spanish_es: "Vórtice de Viento"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Review code: {VORTICEVIENTO}."
+  verified: false
+
+- japanese: ""
+  english: "Fuma Ninja Blade Zanbato"
+  spanish_es: "Zanbato, espada ninja de los Fuma"
+  source: "Traducción propia (own translation). Anime-only technique with no Planeta name (earlier review passes searched the Planeta manga and guides without a match); literal rendering of the English call in the glossary's technique style. Weapon name kept. Review code: {ZANBATOFUMA}."
+  verified: false

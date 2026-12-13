@@ -4958,7 +4958,7 @@ Tú encárgate de los débiles.
 
 1159
 01:27:51,516 --> 01:27:56,813
-¡Soy Kyusuke el Veloz! {KYUSUKEVELOZ}
+¡Soy Kyusuke el Veloz!
 ¡No subestimes mi velocidad!
 
 1160

@@ -3141,7 +3141,7 @@ y observad con atención.
 713
 01:08:14,699 --> 01:08:19,704
 El del legendario ninja Jiraiya...
-el Reino del Diablo Más Allá del Horizonte... {REINODIABLO}
+el Reino del Diablo Más Allá del Horizonte...
 
 714
 01:08:22,139 --> 01:08:25,351
@@ -5455,7 +5455,7 @@ Ni siquiera eres capaz de tocarme...
 1249
 01:58:51,207 --> 01:58:55,294
 Naruto Uzumaki...
-¡Placaje de Clones! {COMBONARUTO}
+¡Placaje de Clones!
 
 1250
 01:59:00,925 --> 01:59:01,509

@@ -81,7 +81,7 @@ el equipo de sellado</i>
 19
 00:02:39,367 --> 00:02:41,786
 <i>y volveremos a intentar la Barrera
-de Sellado de las Cuatro Esquinas. {BARRERACUATRO}</i>
+de Sellado de las Cuatro Esquinas.</i>
 
 20
 00:02:42,204 --> 00:02:43,205
@@ -1480,7 +1480,7 @@ Tienes razón. No la hay.
 
 345
 00:25:24,858 --> 00:25:27,110
-<i>¡Técnica de cristal: Shuriken Hexagonal! {SHURIKENCRISTAL}</i>
+<i>¡Técnica de cristal: Shuriken Hexagonal!</i>
 
 346
 00:25:31,281 --> 00:25:33,867
@@ -1625,7 +1625,7 @@ No nos subestiméis.
 
 379
 00:27:47,040 --> 00:27:48,208
-<i>¡Esfera de Humo Oscuro! {HUMOOSCURO}</i>
+<i>¡Esfera de Humo Oscuro!</i>
 
 380
 00:27:49,834 --> 00:27:51,461
@@ -1647,7 +1647,7 @@ Mi kunai...
 384
 00:28:03,473 --> 00:28:06,601
 ¡Aparece!
-<i>¡Dragón de Humo! {DRAGONHUMO}</i>
+<i>¡Dragón de Humo!</i>
 
 385
 00:28:21,783 --> 00:28:22,784
@@ -2412,7 +2412,7 @@ Vale.
 
 564
 00:42:54,575 --> 00:42:55,836
-<i>¡Disparo del Escudo de Agua! {ESCUDOACUATICO}</i>
+<i>¡Disparo del Escudo de Agua!</i>
 
 565
 00:43:34,653 --> 00:43:35,946
@@ -2978,7 +2978,7 @@ Yukimaru... ¡¿Dónde está Yukimaru?!
 
 697
 00:55:12,475 --> 00:55:14,269
-<i>Multiclones de Humo. {CLONESHUMO}</i>
+<i>Multiclones de Humo.</i>
 
 698
 00:55:19,482 --> 00:55:22,152
@@ -3346,7 +3346,7 @@ Ya era hora...
 
 782
 01:03:07,074 --> 01:03:08,159
-<i>¡Prisión Inmovilizadora de Humo! {PRISIONHUMOATADURA}</i>
+<i>¡Prisión Inmovilizadora de Humo!</i>
 
 783
 01:03:19,879 --> 01:03:22,673
@@ -3402,7 +3402,7 @@ Entonces tendré que cambiar de técnica...
 
 795
 01:04:14,767 --> 01:04:16,644
-<i>¡Técnica acuática: Mano de las Olas! {MANOOLAS}</i>
+<i>¡Técnica acuática: Mano de las Olas!</i>
 
 796
 01:04:22,525 --> 01:04:23,526
@@ -3440,7 +3440,7 @@ Se acabó el juego.
 
 804
 01:05:23,461 --> 01:05:24,795
-<i>¡Formación de Huso! {FORMACIONHUSO}</i>
+<i>¡Formación de Huso!</i>
 
 805
 01:05:29,634 --> 01:05:31,552
@@ -4263,7 +4263,7 @@ No voy a fallar.
 
 994
 01:21:30,760 --> 01:21:32,596
-<i>¡Técnica de cristal: Fruto Carmesí! {FRUTOCARMESI}</i>
+<i>¡Técnica de cristal: Fruto Carmesí!</i>
 
 995
 01:21:36,474 --> 01:21:37,684
@@ -4573,7 +4573,7 @@ Si no, no os habría llamado.
 1067
 01:29:49,842 --> 01:29:52,053
 ¡Gamatatsu, prepara
-la Pistola de Agua del Sapo! {PISTOLASAPO}
+la Pistola de Agua del Sapo!
 
 1068
 01:29:52,351 --> 01:29:53,060
@@ -4866,7 +4866,7 @@ Vale, tío.
 1135
 01:33:21,137 --> 01:33:24,432
 <i>¡Ninjutsu combinado! ¡Técnica de viento:
-Bombas de Fuego del Sapo! {BOMBASFUEGOSAPO}</i>
+Bombas de Fuego del Sapo!</i>
 
 1136
 01:33:30,062 --> 01:33:31,063

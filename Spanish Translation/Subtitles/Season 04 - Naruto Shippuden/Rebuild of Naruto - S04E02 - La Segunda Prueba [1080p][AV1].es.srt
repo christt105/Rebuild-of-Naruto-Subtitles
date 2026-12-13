@@ -288,7 +288,7 @@ Bueno, ¿qué hacemos?
 66
 00:05:05,930 --> 00:05:09,726
 Nos dijeron que no entráramos
-en el Desierto de los Demonios... {DEMONDES}
+en el Desierto de los Demonios...
 
 67
 00:05:10,349 --> 00:05:12,059
@@ -957,7 +957,7 @@ Nos hemos ocupado de ellos.
 224
 00:13:57,586 --> 00:13:59,713
 Han caído en la Fosa de la Cascada
-de Arena. {FOSACASCADA}
+de Arena.
 
 225
 00:14:00,089 --> 00:14:02,550
@@ -1783,7 +1783,7 @@ hasta que le pidáis perdón a Shira!
 
 413
 00:27:17,504 --> 00:27:19,089
-<i>Huracán de Arena! {HURACANARENA}</i>
+<i>Huracán de Arena!</i>
 
 414
 00:27:33,063 --> 00:27:34,022
@@ -2766,7 +2766,7 @@ sea un rival.
 
 640
 00:41:17,266 --> 00:41:18,476
-<i>¡Puño Silencioso! {PUNOSILENTE}</i>
+<i>¡Puño Silencioso!</i>
 
 641
 00:41:18,934 --> 00:41:20,352
@@ -3178,7 +3178,7 @@ Pues bien...
 736
 00:46:36,752 --> 00:46:39,254
 <i>¡Siete Respiraciones Celestiales:
-primera activación! {SIETERESP}</i>
+primera activación!</i>
 
 737
 00:46:41,920 --> 00:46:43,213
@@ -3655,7 +3655,7 @@ Ajisai...
 847
 00:54:04,796 --> 00:54:07,215
 <i>liberación de sello:
-Tormenta de Confeti! {CONFETI}</i>
+Tormenta de Confeti!</i>
 
 848
 00:54:23,635 --> 00:54:24,636
@@ -4061,7 +4061,7 @@ Si venís a por él, lucharemos.
 944
 01:00:42,013 --> 01:00:44,140
 <i>¡Técnica de invocación:
-Puerta de la Lluvia! {PUERTALLUVIA}</i>
+Puerta de la Lluvia!</i>
 
 945
 01:01:01,157 --> 01:01:01,991
@@ -4120,7 +4120,7 @@ con habilidades sensoriales.
 
 958
 01:01:59,757 --> 01:02:01,259
-<i>Llovizna Oculta! {LLOVIZNA}</i>
+<i>Llovizna Oculta!</i>
 
 959
 01:02:13,385 --> 01:02:14,428
@@ -4154,7 +4154,7 @@ pero no nos queda otra que luchar.
 
 966
 01:02:46,007 --> 01:02:47,509
-<i>– ¡Lluvia de Agujas! {LLUVIAAGUJAS}
+<i>– ¡Lluvia de Agujas!
 – ¡Lluvia de Agujas!</i>
 
 967
@@ -4167,7 +4167,7 @@ pero no nos queda otra que luchar.
 
 969
 01:03:16,793 --> 01:03:18,878
-<i>¡Caída de la Hoja! {CAIDAHOJA}</i>
+<i>¡Caída de la Hoja!</i>
 
 970
 01:03:50,455 --> 01:03:51,456
@@ -4444,7 +4444,7 @@ o usarlo para atraer cosas a distancia...
 
 1034
 01:07:30,869 --> 01:07:34,331
-La Técnica de Transporte {TRANSPROLLO}
+La Técnica de Transporte
 es un tipo de técnica de invocación.
 
 1035
@@ -5438,7 +5438,7 @@ o agoto mi chakra.
 
 1267
 01:22:11,718 --> 01:22:12,844
-<i>¡Técnica de Almacenamiento! {SELLALMACEN}</i>
+<i>¡Técnica de Almacenamiento!</i>
 
 1268
 01:22:28,985 --> 01:22:30,111

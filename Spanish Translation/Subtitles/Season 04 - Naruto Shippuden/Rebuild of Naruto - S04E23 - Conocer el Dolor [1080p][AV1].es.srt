@@ -1728,7 +1728,7 @@ Estos son Nagato y Konan.
 
 403
 00:32:19,479 --> 00:32:21,522
-Soy Kyusuke el Veloz. {KYUSUKEVELOZ}
+Soy Kyusuke el Veloz.
 
 404
 00:32:21,856 --> 00:32:25,693

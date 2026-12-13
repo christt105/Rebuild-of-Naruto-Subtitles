@@ -75,7 +75,7 @@ Si quien la usa se pone serio...
 
 18
 00:02:22,580 --> 00:02:24,708
-<i>¡Las Diez Marionetas de Esematsu! {ESEMATSU}</i>
+<i>¡Las Diez Marionetas de Esematsu!</i>
 
 19
 00:02:38,500 --> 00:02:39,210
@@ -2905,7 +2905,7 @@ Está lanzando técnicas por su cuenta.
 
 670
 00:47:37,354 --> 00:47:38,939
-Es mi Técnica de Globos de Agua. {GLOBOSAGUA}
+Es mi Técnica de Globos de Agua.
 
 671
 00:47:39,398 --> 00:47:40,566

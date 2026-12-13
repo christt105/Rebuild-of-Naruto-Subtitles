@@ -1604,7 +1604,7 @@ y colaborar un poco con nosotros.
 378
 00:25:35,076 --> 00:25:39,413
 Kabuto me ha dado la oportunidad
-de crear mi Arte Más que Definitivo {ARTEMAS}.
+de crear mi Arte Más que Definitivo.
 
 379
 00:25:41,507 --> 00:25:43,426
@@ -1971,8 +1971,7 @@ Escapa. Yo los entretengo.
 
 466
 00:29:49,696 --> 00:29:51,281
-<i>Técnica de Ocultación en la Escarcha
-{OCULTACIONESCARCHA}.</i>
+<i>Técnica de Ocultación en la Escarcha.</i>
 
 467
 00:29:58,838 --> 00:29:59,923

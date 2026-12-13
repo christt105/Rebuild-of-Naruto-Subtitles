@@ -39,7 +39,7 @@ else's files, so there is no reason to hesitate: just do the translation.
 4. Read the season's arc primer (`Context/season-XX-*.md`) in full — it's
    small and meant to be loaded whole.
 5. Read `Terminology/pending-glossary-review.md` in full — also small.
-   Check whether any of its open codes apply to lines in this episode.
+   Check whether any of its open notes apply to lines in this episode.
 
 Do not re-read the target `.es.srt` end-to-end more than once. It starts as
 a literal copy of the English source, so its initial content is already
@@ -80,17 +80,18 @@ session on a single episode before. Concretely:
 Never edit `naruto_glosario_es_es.yml` directly during a translation task.
 
 For a term that's new, ambiguous, or bends an existing convention:
-1. Tag it inline in the `.es.srt` text with a short, UPPERCASE code in
-   curly braces, e.g. `¡El Nueve Colas! {NC}`.
-2. Append an entry for that code to `Terminology/pending-glossary-review.md`
-   (append at the end of the file — don't edit existing entries — this
-   keeps concurrent episodes from conflicting on this file).
-3. `check_episode.py --strict` fails if a code is used but not documented,
-   so this isn't optional bookkeeping — it's a merge gate.
+1. Write the best Spanish rendering directly in the `.es.srt`. Inline
+   `{CODE}` tags are no longer used: `check_episode.py --strict` and the CI
+   fail on any tag, documented or not.
+2. Append a short note to `Terminology/pending-glossary-review.md` with the
+   episode, cue and reasoning (append at the end of the file, don't edit
+   existing notes, so concurrent work doesn't conflict on it).
+3. Mention the term in the PR description so the glossary can be updated.
 
-Tags must never reach a merged PR as tags — they get resolved (glossary
-updated, tags stripped from every episode that used them) in a separate,
-periodic glossary-review pass, not per episode.
+The tag-based staging of the original translation pass was closed on
+2026-12-13: every staged code is now a glossary entry (`Review code: CODE`
+in its `source`), marked `verified: false` with «Traducción propia» when no
+official Spanish name exists.
 
 ## Real ambiguity (not terminology)
 
@@ -105,7 +106,7 @@ the PR description, per `WORKFLOW.md`.
   pass — that's expensive and `check_episode.py` already catches everything
   a script can catch. Trust it.
 - Don't touch `naruto_glosario_es_es.yml`.
-- Don't leave a `{CODE}` tag undocumented.
+- Don't leave a `{CODE}` tag in a `.es.srt`.
 - Don't merge or push to `main` — PR only, merge is always Christian's call.
 
 ## Finishing up
@@ -115,5 +116,5 @@ the PR description, per `WORKFLOW.md`.
 2. Push the branch, `gh pr create` against `main` (include any noted
    ambiguity in the description).
 3. `python3 "Spanish Translation/scripts/update_progress.py" <code> "PR abierta" --pr <N>`.
-4. Report back briefly: cues translated, any new `{CODE}` tags raised, any
+4. Report back briefly: cues translated, any new terms noted for the glossary, any
    ambiguity flagged, the PR link. Not a line-by-line recap.

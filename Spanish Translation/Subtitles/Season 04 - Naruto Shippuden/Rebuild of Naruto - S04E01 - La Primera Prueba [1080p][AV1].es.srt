@@ -485,7 +485,7 @@ Gaara piensa proponer
 
 111
 00:07:49,051 --> 00:07:53,055
-el Desierto de los Demonios {DEMONDES}
+el Desierto de los Demonios
 como escenario.
 
 112
@@ -3163,7 +3163,7 @@ Así no hay forma de comunicarse.
 
 730
 00:47:16,351 --> 00:47:17,561
-<i>¡Letras de Arena! {LETRASARENA}</i>
+<i>¡Letras de Arena!</i>
 
 731
 00:47:25,239 --> 00:47:27,324
@@ -5449,7 +5449,7 @@ escorpiones gigantes por la noche!
 
 1258
 01:21:18,832 --> 01:21:20,834
-<i>¡Remolino de la Cascada! {REMCASCADA}</i>
+<i>¡Remolino de la Cascada!</i>
 
 1259
 01:21:28,425 --> 01:21:32,178

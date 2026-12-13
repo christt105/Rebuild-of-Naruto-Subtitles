@@ -2082,7 +2082,7 @@ La ficha que tenéis detrás es... es la mía.
 478
 00:35:00,447 --> 00:35:05,268
 Y bien... ¿Empezamos con el ejercicio
-«Agua en la cara del sapo»? {CARASAPO}
+«Agua en la cara del sapo»?
 
 479
 00:35:06,116 --> 00:35:08,702

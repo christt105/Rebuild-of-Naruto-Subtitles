@@ -328,7 +328,7 @@ Tamaki...
 
 78
 00:06:10,988 --> 00:06:13,491
-Tráeme la Enciclopedia de Patas. {PAWENC}
+Tráeme la Enciclopedia de Patas.
 
 79
 00:06:13,837 --> 00:06:15,213
@@ -857,7 +857,7 @@ conseguir información es un bar.</i>
 
 197
 00:14:58,848 --> 00:15:00,099
-Su bebida de matatabi, señorita. {MATATABI}
+Su bebida de matatabi, señorita.
 
 198
 00:15:00,375 --> 00:15:03,712
@@ -1308,7 +1308,7 @@ Vamos.
 
 302
 00:23:11,349 --> 00:23:13,600
-No, parece ser una vendetta. {VENDETTA}
+No, parece ser una vendetta.
 
 303
 00:23:13,934 --> 00:23:15,143
@@ -2392,7 +2392,7 @@ Esa banda...
 549
 00:41:24,207 --> 00:41:27,460
 Pertenece a la Villa Oculta del Cerrojo
-del País de la Llave. {LOCK}
+del País de la Llave.
 
 550
 00:41:56,504 --> 00:41:59,424
@@ -4716,7 +4716,7 @@ Maldito... ¡Me toma por tonto!
 
 1082
 01:22:55,654 --> 01:22:57,990
-¡Técnica Pachinko! {PACHINKO}
+¡Técnica Pachinko!
 
 1083
 01:23:13,964 --> 01:23:16,509

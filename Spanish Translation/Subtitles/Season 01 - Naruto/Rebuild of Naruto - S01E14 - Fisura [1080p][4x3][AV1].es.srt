@@ -721,7 +721,7 @@ de arroz tan asquerosamente amarga?</i>
 
 168
 00:12:28,122 --> 00:12:31,083
-<i>Son Píldoras Herbales del Vigor Juvenil. {VIGOR}</i>
+<i>Son Píldoras Herbales del Vigor Juvenil.</i>
 
 169
 00:12:31,459 --> 00:12:34,086

@@ -146,7 +146,7 @@ La Villa Oculta de la Hoja...
 34
 00:04:48,881 --> 00:04:51,439
 La misión de escoltar a Chichiyasu-sama,
-señor del País de los Pantanos, {PAISPANTANOS}
+señor del País de los Pantanos,
 
 35
 00:04:51,464 --> 00:04:52,805
@@ -176,7 +176,7 @@ son de la Villa de la Hoja, ¿verdad?
 41
 00:05:14,761 --> 00:05:17,974
 ¡He venido a derrotar a los piratas
-del canal de Have Toni {HAVETONI}
+del canal de Have Toni
 
 42
 00:05:17,999 --> 00:05:19,380
@@ -264,7 +264,7 @@ han venido desde muy lejos,
 61
 00:06:34,120 --> 00:06:36,799
 desde la mina de oro de Katabami,
-para solicitar una misión. {MINAKATABAMI}
+para solicitar una misión.
 
 62
 00:06:38,015 --> 00:06:41,929
@@ -818,7 +818,7 @@ huele a curry picante.
 
 190
 00:14:06,089 --> 00:14:08,549
-¡Ahí! ¡Es el local del Curry de la Vida! {CURRVIDA}
+¡Ahí! ¡Es el local del Curry de la Vida!
 
 191
 00:14:14,208 --> 00:14:15,871
@@ -2103,7 +2103,7 @@ no tengo ningún recuerdo de ellos.
 488
 00:37:50,606 --> 00:37:54,040
 Mira.
-<i>¡Arte ninja: Colmillo de Relámpago!</i> {COLMILLORAYO}
+<i>¡Arte ninja: Colmillo de Relámpago!</i>
 
 489
 00:38:04,799 --> 00:38:06,425
@@ -2259,7 +2259,7 @@ pero me ocuparé de que no quede ni rastro.
 525
 00:41:16,006 --> 00:41:19,034
 <i>¡Funeral del Trueno:
-Banquete de Relámpagos! {FUNERALTRUENO}</i>
+Banquete de Relámpagos!</i>
 
 526
 00:41:34,147 --> 00:41:36,191
@@ -2517,7 +2517,7 @@ Tú... Eres más débil que hace un momento.
 
 587
 00:45:22,282 --> 00:45:23,617
-<i>¡Bola de Relámpago! {BOLARELAMPAGO}</i>
+<i>¡Bola de Relámpago!</i>
 
 588
 00:45:32,955 --> 00:45:33,955
@@ -2655,7 +2655,7 @@ La Técnica del Banco de Niebla se disipa...</i>
 
 620
 00:48:09,903 --> 00:48:11,571
-<i>¡Arte ninja: Avalancha de Rocas! {AVALANCHAPIEDRAS}</i>
+<i>¡Arte ninja: Avalancha de Rocas!</i>
 
 621
 00:48:17,577 --> 00:48:18,577
@@ -3088,7 +3088,7 @@ y la Técnica de Transformación.
 
 720
 00:57:31,063 --> 00:57:33,191
-<i>¡Arte ninja: Tornado Negro! {TORNADONEGRO}</i>
+<i>¡Arte ninja: Tornado Negro!</i>
 
 721
 00:57:40,040 --> 00:57:40,653
@@ -3150,7 +3150,7 @@ Allá voy.
 
 735
 00:59:52,065 --> 00:59:54,275
-<i>¡Patada de Hacha Giratoria de Clones! {PATADAHACHA}</i>
+<i>¡Patada de Hacha Giratoria de Clones!</i>
 
 736
 00:59:57,828 --> 00:59:59,205
@@ -3763,7 +3763,7 @@ Mamá... ¡Gracias por la comida!
 
 879
 01:09:41,255 --> 01:09:44,467
-Este es el curry «Castigo x300»... {CURRCASTIGO}
+Este es el curry «Castigo x300»...
 
 880
 01:09:48,242 --> 01:09:50,160

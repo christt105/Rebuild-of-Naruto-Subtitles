@@ -236,7 +236,7 @@ En fin... No te preocupes...
 
 54
 00:06:12,744 --> 00:06:16,373
-Disfruta del Palacio del Rey Dragón {PALACIODRAGON}
+Disfruta del Palacio del Rey Dragón
 los próximos diez mil años.
 
 55
@@ -886,7 +886,7 @@ a unos ladrones
 
 204
 00:15:11,356 --> 00:15:13,709
-que atracaron el Tren del Trueno. {TRENTRUENO}
+que atracaron el Tren del Trueno.
 
 205
 00:15:17,295 --> 00:15:21,007
@@ -2268,7 +2268,7 @@ Dejadme a mí la de trueno.
 
 520
 00:34:32,388 --> 00:34:33,384
-<i>¡Serpiente Eléctrica! {SERPIENTEELECTRICA}</i>
+<i>¡Serpiente Eléctrica!</i>
 
 521
 00:34:38,561 --> 00:34:39,395
@@ -6698,7 +6698,7 @@ de mostrarles de qué estamos hechos.
 1542
 01:39:01,344 --> 01:39:04,180
 <i>¡Arte ninja: Formación del Emperador
-del Viento Invernal Genbu! {FORMACIONGENBU}</i>
+del Viento Invernal Genbu!</i>
 
 1543
 01:39:04,663 --> 01:39:06,498
@@ -6864,7 +6864,7 @@ Bien, ahí va la pregunta.
 1581
 01:42:05,452 --> 01:42:07,913
 En el tomo 5 del
-Manual de Estrategia Militar Shinobi {MANUALESTRATEGIA}
+Manual de Estrategia Militar Shinobi
 
 1582
 01:42:07,947 --> 01:42:09,240
@@ -8970,7 +8970,7 @@ Por poco.
 2073
 02:17:58,380 --> 02:18:02,008
 ¡Esta es mi técnica de trueno:
-Sobrecarga! {SOBRECARGA}
+Sobrecarga!
 
 2074
 02:18:02,801 --> 02:18:06,012
@@ -10610,7 +10610,7 @@ En ese caso...
 
 2458
 02:44:39,273 --> 02:44:40,900
-<i>¡Técnica de trueno: Bola de Relámpago! {BOLARELAMPAGO}</i>
+<i>¡Técnica de trueno: Bola de Relámpago!</i>
 
 2459
 02:44:48,530 --> 02:44:50,156
@@ -11090,7 +11090,7 @@ de hierro impenetrable...
 
 2571
 02:51:16,501 --> 02:51:17,877
-<i>Sepultura de las Serpientes de las Sombras. {SEPULTURASERPIENTES}</i>
+<i>Sepultura de las Serpientes de las Sombras.</i>
 
 2572
 02:51:27,266 --> 02:51:28,183
@@ -11245,7 +11245,7 @@ Voy a hacer que me lo enseñes.
 2607
 02:53:39,296 --> 02:53:42,616
 Con el ataque de antes te he puesto
-una marca de arena ferruginosa. {MARCAARENA}
+una marca de arena ferruginosa.
 
 2608
 02:53:43,113 --> 02:53:45,073
@@ -11277,7 +11277,7 @@ no me quedan opciones.</i>
 2614
 02:53:59,470 --> 02:54:00,971
 <i>tendré que transformarme
-en ermitaño... {TRANSFORMACIONERMITANA}</i>
+en ermitaño...</i>
 
 2615
 02:54:11,602 --> 02:54:12,936
@@ -12024,7 +12024,7 @@ me recuerda a alguien.
 
 2788
 03:03:44,342 --> 03:03:45,969
-El Puño de Hierro Negro... {PUNOHIERRO}
+El Puño de Hierro Negro...
 
 2789
 03:03:46,792 --> 03:03:50,337
@@ -12167,7 +12167,7 @@ Voy a llamarla...
 
 2822
 03:05:58,841 --> 03:06:00,592
-¡Shuriken de Bola de Relámpago! {SHURIKENRELAMPAGO}
+¡Shuriken de Bola de Relámpago!
 
 2823
 03:06:11,482 --> 03:06:12,483
@@ -12354,7 +12354,7 @@ Primero, tú...
 
 2865
 03:08:37,634 --> 03:08:40,220
-<i>¡Arena ferruginosa: Alas de Hierro Negro! {ALASHIERRO}</i>
+<i>¡Arena ferruginosa: Alas de Hierro Negro!</i>
 
 2866
 03:08:42,440 --> 03:08:44,383
@@ -12437,7 +12437,7 @@ supongo que acabas así.
 
 2885
 03:10:10,675 --> 03:10:13,011
-¡¿Va a usar su Ráfaga de Boruto?! {RAFAGABORUTO}
+¡¿Va a usar su Ráfaga de Boruto?!
 
 2886
 03:10:13,053 --> 03:10:15,138
@@ -12560,7 +12560,7 @@ Que yo...
 
 2914
 03:12:50,418 --> 03:12:51,294
-<i>¡Relámpago Púrpura! {RELAMPAGOPURPURA}</i>
+<i>¡Relámpago Púrpura!</i>
 
 2915
 03:12:52,337 --> 03:12:53,088
@@ -13160,7 +13160,7 @@ que sois unos ingenuos?
 
 3054
 03:24:46,550 --> 03:24:48,886
-<i>¡Ameno Subaruboshinomikoto! {SUBARUBOSHI}</i>
+<i>¡Ameno Subaruboshinomikoto!</i>
 
 3055
 03:24:56,772 --> 03:24:59,942
@@ -14439,7 +14439,7 @@ criatura inferior!
 3353
 03:49:06,436 --> 03:49:08,897
 <i>¡Arte de espada de la Niebla Sangrienta:
-Corte de Huesos! {CORTEHUESOS}</i>
+Corte de Huesos!</i>
 
 3354
 03:49:08,939 --> 03:49:09,940
@@ -14455,7 +14455,7 @@ Corte de Huesos! {CORTEHUESOS}</i>
 
 3357
 03:49:12,925 --> 03:49:14,427
-<i>Sellado de Piedra de Ceniza! {SELLADOCENIZA}</i>
+<i>Sellado de Piedra de Ceniza!</i>
 
 3358
 03:49:22,452 --> 03:49:24,079
@@ -14783,7 +14783,7 @@ Esto se pone divertido.
 
 3436
 03:58:14,213 --> 03:58:17,383
-<i>¡Inukai Takeru no Mikoto! {INUKAITAKERU}</i>
+<i>¡Inukai Takeru no Mikoto!</i>
 
 3437
 03:58:23,890 --> 03:58:25,725
@@ -15153,7 +15153,7 @@ la naturaleza del chakra. Así creó...
 
 3523
 04:04:43,087 --> 04:04:45,020
-el Rasengan Invisible. {RASENGANINVISIBLE}
+el Rasengan Invisible.
 
 3524
 04:04:47,148 --> 04:04:49,275

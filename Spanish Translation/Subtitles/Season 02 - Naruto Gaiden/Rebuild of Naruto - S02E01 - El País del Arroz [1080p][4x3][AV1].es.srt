@@ -102,7 +102,7 @@ con el pelo negro de una doncella.
 24
 00:03:54,367 --> 00:03:56,786
 Y llevan un nudo ninja
-de mariposa invertida. {NUDOMARIPOSA}
+de mariposa invertida.
 
 25
 00:03:57,018 --> 00:03:59,103
@@ -1371,7 +1371,7 @@ porque también eres shinobi.
 
 319
 00:27:54,172 --> 00:27:56,966
-<i>¡Zanbato, espada ninja de los Fuma! {ZANBATOFUMA}</i>
+<i>¡Zanbato, espada ninja de los Fuma!</i>
 
 320
 00:28:02,867 --> 00:28:04,243
@@ -1917,7 +1917,7 @@ ahora tenemos que traer a dos.
 
 446
 00:37:22,742 --> 00:37:24,661
-<i>¡Arte ninja: Territorio de la Telaraña! {TERRTELARANA}</i>
+<i>¡Arte ninja: Territorio de la Telaraña!</i>
 
 447
 00:37:26,527 --> 00:37:31,073
@@ -1935,7 +1935,7 @@ el secreto a la tumba!</i>
 
 450
 00:37:49,274 --> 00:37:51,193
-¡Naruto! ¡Es la Técnica de Ventriloquia! {VENTRILOQUIA}
+¡Naruto! ¡Es la Técnica de Ventriloquia!
 
 451
 00:37:51,613 --> 00:37:53,382
@@ -2018,7 +2018,7 @@ donde muestro todo mi poder.</i>
 
 469
 00:39:07,841 --> 00:39:09,718
-<i>¡Técnica de la Hormiga León! {HORMIGALEON}</i>
+<i>¡Técnica de la Hormiga León!</i>
 
 470
 00:39:21,431 --> 00:39:23,594
@@ -2872,7 +2872,7 @@ aunque solo pueda hacerlo una vez en la vida.
 
 670
 00:54:20,647 --> 00:54:22,886
-<i>¡Arte ninja de Kagero: Efímera! {EFIMERA}</i>
+<i>¡Arte ninja de Kagero: Efímera!</i>
 
 671
 00:54:26,801 --> 00:54:28,344
@@ -4201,7 +4201,7 @@ Así que ya no te quedan kunais...
 
 978
 01:20:32,256 --> 01:20:34,008
-<i>¡Danza de las Llamas Brumosas! {LLAMASBRUMA}</i>
+<i>¡Danza de las Llamas Brumosas!</i>
 
 979
 01:20:38,111 --> 01:20:41,753
@@ -4877,7 +4877,7 @@ es solo un pedazo de carne
 1136
 01:35:05,676 --> 01:35:09,217
 que sigue vivo gracias al
-<i>¡Arte ninja: Técnica de la Marioneta de Cadáver!</i> {MARIONETACADAVER}
+<i>¡Arte ninja: Técnica de la Marioneta de Cadáver!</i>
 
 1137
 01:35:21,155 --> 01:35:24,595
@@ -5069,7 +5069,7 @@ usar los antiguos jefes del clan Fuma...
 
 1182
 01:39:30,899 --> 01:39:32,424
-<i>¡Conjuro del Mandala! {MANDALA}</i>
+<i>¡Conjuro del Mandala!</i>
 
 1183
 01:39:33,932 --> 01:39:34,600

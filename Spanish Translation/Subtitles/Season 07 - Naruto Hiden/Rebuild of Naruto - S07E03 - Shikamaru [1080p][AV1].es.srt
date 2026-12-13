@@ -1498,7 +1498,7 @@ Y mira un poco más arriba.
 
 375
 00:21:12,265 --> 00:21:14,767
-Es el único puesto de control para entrar en la Villa de Tobari. {TOBARI}
+Es el único puesto de control para entrar en la Villa de Tobari.
 
 376
 00:21:15,526 --> 00:21:19,029
@@ -1654,7 +1654,7 @@ No tengo nada que decirles a los forasteros.
 
 414
 00:24:18,502 --> 00:24:20,212
-¿El «Matademonios»? {MATADEMONIOS}
+¿El «Matademonios»?
 
 415
 00:24:21,776 --> 00:24:24,779
@@ -2909,7 +2909,7 @@ Pero he averiguado una cosa.
 
 727
 00:43:24,181 --> 00:43:27,226
-Ese castillo se llama Castillo Fushu. {FUSHU}
+Ese castillo se llama Castillo Fushu.
 
 728
 00:43:27,518 --> 00:43:28,561
@@ -4580,7 +4580,7 @@ La cosa pinta mal.
 
 1144
 01:12:09,977 --> 01:12:12,021
-<i>No me creo que hayas jugado la plata ascendente. {PLATAASCENDENTE}</i>
+<i>No me creo que hayas jugado la plata ascendente.</i>
 
 1145
 01:12:12,046 --> 01:12:14,590

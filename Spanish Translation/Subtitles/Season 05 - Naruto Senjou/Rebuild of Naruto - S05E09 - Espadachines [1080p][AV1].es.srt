@@ -805,7 +805,7 @@ Por fuerte que sea la defensa...
 
 186
 00:15:10,993 --> 00:15:13,162
-<i>¡Arte ninja: Ráfaga de Agujas! {AGUJASKUSHIMARU}</i>
+<i>¡Arte ninja: Ráfaga de Agujas!</i>
 
 187
 00:15:22,588 --> 00:15:24,256
@@ -969,7 +969,7 @@ no lo entiendes.
 222
 00:17:21,957 --> 00:17:24,084
 <i>¡Técnica terrestre:
-Corrimiento de Barro! {CORRIBARRO}</i>
+Corrimiento de Barro!</i>
 
 223
 00:17:26,128 --> 00:17:28,213
@@ -1339,7 +1339,7 @@ los brazos para atacar. Pero...</i>
 306
 00:24:48,936 --> 00:24:51,689
 <i>¡Arte ninja de la espada larga:
-Araña Tejedora! {ARANANUIBARI}</i>
+Araña Tejedora!</i>
 
 307
 00:24:59,484 --> 00:25:01,152
@@ -1348,7 +1348,7 @@ Araña Tejedora! {ARANANUIBARI}</i>
 308
 00:25:04,252 --> 00:25:07,839
 <i>¡Técnica de la espada explosiva:
-Explosiones Mortales Múltiples! {SHIBUKIEXPLOSIONES}</i>
+Explosiones Mortales Múltiples!</i>
 
 309
 00:25:20,769 --> 00:25:23,355
@@ -1644,7 +1644,7 @@ sentir una descarga en el corazón?
 376
 00:31:14,289 --> 00:31:15,957
 <i>¡Técnica de rayo:
-Colmillo de Relámpago! {COLMILLORAYO}</i>
+Colmillo de Relámpago!</i>
 
 377
 00:31:24,090 --> 00:31:26,050
@@ -1662,7 +1662,7 @@ Para que aprendáis...
 380
 00:31:41,078 --> 00:31:43,860
 <i>¡Técnica de rayo:
-Puerta del Trueno! {PUERTATRUENO}</i>
+Puerta del Trueno!</i>
 
 381
 00:32:00,306 --> 00:32:01,891
@@ -2133,7 +2133,7 @@ Anda, aquí hay uno.
 488
 00:38:50,793 --> 00:38:52,795
 <i>¡Estilo de la espada de rayo:
-Descarga Eléctrica! {KIBADESCARGA}</i>
+Descarga Eléctrica!</i>
 
 489
 00:39:00,379 --> 00:39:03,132
@@ -2147,7 +2147,7 @@ que me enseñó Bee!</i>
 
 491
 00:39:05,926 --> 00:39:07,386
-<i>Tajo de la Niebla Oculta. {TAJONIEBLA}</i>
+<i>Tajo de la Niebla Oculta.</i>
 
 492
 00:39:07,845 --> 00:39:09,722
@@ -2187,7 +2187,7 @@ a ejecutar la técnica!</i>
 500
 00:39:33,996 --> 00:39:35,748
 <i>¡Técnica de rayo:
-Carga de Profundidad! {CARGAPROFUNDA}</i>
+Carga de Profundidad!</i>
 
 501
 00:39:40,528 --> 00:39:42,030
@@ -3833,7 +3833,7 @@ te las verás conmigo!
 877
 01:02:30,266 --> 01:02:32,018
 <i>¡Técnica terrestre:
-Piedras Voladoras! {PIEDRASVOLADORAS}</i>
+Piedras Voladoras!</i>
 
 878
 01:02:37,253 --> 01:02:38,296
@@ -4151,7 +4151,7 @@ Han matado a Hayate Gekko.
 953
 01:08:39,175 --> 01:08:43,137
 Lo han encontrado cerca
-del castillo de Kikyo. {CASTILLOKIKYO}
+del castillo de Kikyo.
 
 954
 01:08:44,290 --> 01:08:45,333
@@ -4346,7 +4346,7 @@ Hayate...
 
 999
 01:13:10,123 --> 01:13:11,374
-<i>¡Espada secreta: Tsukikage! {TSUKIKAGE}</i>
+<i>¡Espada secreta: Tsukikage!</i>
 
 1000
 01:13:21,742 --> 01:13:24,120

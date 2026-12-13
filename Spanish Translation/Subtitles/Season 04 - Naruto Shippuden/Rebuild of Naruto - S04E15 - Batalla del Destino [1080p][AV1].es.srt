@@ -341,7 +341,7 @@ debajo de cada brizna de hierba!
 
 81
 00:06:31,587 --> 00:06:33,199
-<i>¡Técnica acuática: Lluvia de Cuatro Tiburones! {CUATROTIBURONES}</i>
+<i>¡Técnica acuática: Lluvia de Cuatro Tiburones!</i>
 
 82
 00:07:00,665 --> 00:07:04,568
@@ -1338,7 +1338,7 @@ Qué fuerza bruta tiene esa chica.
 
 314
 00:24:50,140 --> 00:24:52,267
-<i>¡Arte ninja: Técnica del Bloqueo! {BLOQUEOTOBI}</i>
+<i>¡Arte ninja: Técnica del Bloqueo!</i>
 
 315
 00:24:55,787 --> 00:24:58,661
@@ -1371,7 +1371,7 @@ ay, ay, ay, ay! ¡To...!
 
 322
 00:25:23,715 --> 00:25:26,760
-<i>¡Arte ninja: Técnica de darle al topo! {MACHACATOPOS}</i>
+<i>¡Arte ninja: Técnica de darle al topo!</i>
 
 323
 00:25:26,844 --> 00:25:29,889
@@ -2972,7 +2972,7 @@ Soy muy flexible, ¿sabéis?
 
 695
 01:10:23,638 --> 01:10:25,264
-<i>Lagarto de Gorguera! {LAGARTOGORGUERA}</i>
+<i>Lagarto de Gorguera!</i>
 
 696
 01:10:32,136 --> 01:10:34,556

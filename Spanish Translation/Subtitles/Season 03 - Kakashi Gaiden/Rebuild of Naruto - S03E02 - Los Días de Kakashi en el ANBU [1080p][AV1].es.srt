@@ -558,7 +558,7 @@ debería...
 
 130
 00:11:39,961 --> 00:11:41,463
-¡¿«Cómo debe morir un shinobi»?! {MORIRSHINOBI}
+¡¿«Cómo debe morir un shinobi»?!
 
 131
 00:11:41,813 --> 00:11:42,527
@@ -924,7 +924,7 @@ son sorprendentes.
 217
 00:21:00,666 --> 00:21:03,044
 ¡Así que tú eres Kakashi
-el de Sangre Fría! {KAKASHIFRIO}
+el de Sangre Fría!
 
 218
 00:21:06,998 --> 00:21:08,208
@@ -3685,7 +3685,7 @@ renegados y traidores de la Hoja.
 857
 01:16:33,803 --> 01:16:37,265
 Me da igual que me llamen «Kakashi,
-el que mata a sus amigos»... {KAKASHIAMIGOS}
+el que mata a sus amigos»...
 
 858
 01:16:38,434 --> 01:16:39,363
@@ -5335,7 +5335,7 @@ Nosotros nos ocupamos desde aquí.
 
 1245
 01:43:31,828 --> 01:43:33,163
-<i>- ¡Derrumbe de Rocas! {DERRUMBEROCAS}
+<i>- ¡Derrumbe de Rocas!
 - ¡Derrumbe de Rocas!</i>
 
 1246
