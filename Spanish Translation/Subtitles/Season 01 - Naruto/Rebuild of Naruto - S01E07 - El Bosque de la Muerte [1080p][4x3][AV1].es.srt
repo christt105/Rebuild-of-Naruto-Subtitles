@@ -4335,7 +4335,7 @@ Me han dado una paliza de muerte.
 
 1010
 01:15:13,544 --> 01:15:15,922
-<i>¡Técnica de Clones de Sombra: Versión Pesca!</i> {PESCA}
+<i>¡Técnica de Clones de Sombra: Versión Pesca!</i>
 
 1011
 01:15:31,096 --> 01:15:32,389

@@ -3239,7 +3239,6 @@ Clones de sombra...
 779
 00:53:24,144 --> 00:53:26,146
 No, son clones de imagen residual.
-{CLONESRESIDUALES}
 
 780
 00:53:26,733 --> 00:53:30,611
@@ -6013,8 +6012,7 @@ Sí.
 
 1435
 01:37:53,464 --> 01:37:55,525
-<i>¡Técnica de viento: Tifón Supremo!
-{TIFONSUPREMO}</i>
+<i>¡Técnica de viento: Tifón Supremo!</i>
 
 1436
 01:37:56,432 --> 01:37:57,809
@@ -6697,7 +6695,7 @@ Si van al País del Viento, estarán aquí...
 
 1599
 01:50:45,868 --> 01:50:48,120
-La Gran Duna del Este... {GRANDUNAESTE}
+La Gran Duna del Este...
 
 1600
 01:50:48,328 --> 01:50:49,221

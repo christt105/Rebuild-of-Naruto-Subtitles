@@ -2604,7 +2604,7 @@ No voy a dejarte.
 
 605
 00:48:39,724 --> 00:48:40,725
-<i>¡Flor Ácida! {FLORACIDA}</i>
+<i>¡Flor Ácida!</i>
 
 606
 00:48:46,465 --> 00:48:47,758
@@ -3011,7 +3011,7 @@ Por favor, señor Utakata...
 
 699
 00:56:32,597 --> 00:56:34,057
-<i>Técnica oculta: Kirisame. {KIRISAME}</i>
+<i>Técnica oculta: Kirisame.</i>
 
 700
 00:56:41,606 --> 00:56:42,607
@@ -3045,7 +3045,7 @@ Quédate atrás, Hotaru.
 
 707
 00:57:05,518 --> 00:57:07,145
-<i>¡Técnica acuática: Látigo de Agua! {LATIGOAGUA}</i>
+<i>¡Técnica acuática: Látigo de Agua!</i>
 
 708
 00:57:09,339 --> 00:57:09,982
@@ -3093,7 +3093,7 @@ Entonces no nos dejas otra opción.
 
 718
 00:57:54,965 --> 00:57:56,384
-<i>¡Técnica de trueno: Descarga Terrestre! {DESCARGATERRESTRE}</i>
+<i>¡Técnica de trueno: Descarga Terrestre!</i>
 
 719
 00:58:01,144 --> 00:58:02,312
@@ -4095,7 +4095,7 @@ unas hierbas medicinales?
 952
 01:14:39,148 --> 01:14:44,376
 Por aquí debería de haber mucho
-dokudami en las zonas húmedas. {DOKUDAMI}
+dokudami en las zonas húmedas.
 
 953
 01:14:45,439 --> 01:14:48,442

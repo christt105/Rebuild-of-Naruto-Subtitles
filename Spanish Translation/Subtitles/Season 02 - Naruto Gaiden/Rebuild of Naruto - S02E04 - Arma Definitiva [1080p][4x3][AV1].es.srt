@@ -16,7 +16,7 @@ Tenemos una misión.
 
 5
 00:01:59,244 --> 00:02:01,830
-Esa es la Villa de los Artesanos, ¿no? {VILLAARTESANOS}
+Esa es la Villa de los Artesanos, ¿no?
 
 6
 00:02:02,163 --> 00:02:05,500
@@ -426,7 +426,7 @@ Vale. Dígame qué debería elegir.
 
 101
 00:09:10,107 --> 00:09:11,692
-La jabalina con cuerda. {JABALINACUERDA}
+La jabalina con cuerda.
 
 102
 00:09:12,325 --> 00:09:13,410
@@ -547,7 +547,7 @@ de la patrulla.
 129
 00:12:13,741 --> 00:12:16,393
 Unos tipos que se hacen llamar
-los Cuatro Celestiales, {CELESTIALES}
+los Cuatro Celestiales,
 
 130
 00:12:16,418 --> 00:12:21,006
@@ -1117,7 +1117,7 @@ a ellos por separado...
 257
 00:20:45,052 --> 00:20:48,222
 Yo aislaré a Gaara y lo llevaré
-a la posición de la Escama Invertida. {ESCAMAINVERTIDA}
+a la posición de la Escama Invertida.
 
 258
 00:20:48,914 --> 00:20:50,791
@@ -1177,7 +1177,7 @@ Puedo con ellos yo sola.
 271
 00:22:09,911 --> 00:22:12,497
 <i>¡Espadas Voladoras de Doble Filo
-de Kujaku: {ESPADASKUJAKU}</i>
+de Kujaku:</i>
 
 272
 00:22:13,239 --> 00:22:14,239
@@ -1276,7 +1276,7 @@ Tu rival soy yo.
 
 295
 00:23:40,669 --> 00:23:41,669
-<i>¡Corte de Viento! {CORTEVIENTO}</i>
+<i>¡Corte de Viento!</i>
 
 296
 00:23:49,202 --> 00:23:50,202
@@ -1345,7 +1345,7 @@ Gaara-sensei.
 311
 00:24:42,798 --> 00:24:44,466
 <i>Ojo del Dragón:
-Liberación del Colmillo: Espada Oscura. {ESPADAOSCURA}</i>
+Liberación del Colmillo: Espada Oscura.</i>
 
 312
 00:24:49,321 --> 00:24:50,321
@@ -1638,7 +1638,7 @@ Ahora ya no puedes esconderte.
 379
 00:30:47,686 --> 00:30:49,974
 <i>¡Técnica de viento:
-Gran Dragón Marino! {DRAGONMARINO}</i>
+Gran Dragón Marino!</i>
 
 380
 00:30:55,650 --> 00:30:58,903
@@ -1663,7 +1663,7 @@ Este combate no ha hecho más que empezar.
 
 385
 00:31:35,928 --> 00:31:36,929
-<i>¡Inversión del Viento! {INVERSIONVIENTO}</i>
+<i>¡Inversión del Viento!</i>
 
 386
 00:31:50,580 --> 00:31:51,580
@@ -2070,7 +2070,7 @@ a los que atacamos a media distancia</i>
 480
 00:41:43,255 --> 00:41:46,634
 <i>Aunque he amortiguado el golpe
-con mi Armadura Infinita de Kujaku... {ARMADURAKUJAKU}</i>
+con mi Armadura Infinita de Kujaku...</i>
 
 481
 00:41:53,586 --> 00:41:55,620
@@ -2982,7 +2982,7 @@ Estorbas, chaval.
 
 693
 00:58:36,138 --> 00:58:38,391
-<i>¡Vendaval de Kujaku! {VENDAVALKUJAKU}</i>
+<i>¡Vendaval de Kujaku!</i>
 
 694
 00:58:44,367 --> 00:58:45,460
@@ -3431,7 +3431,7 @@ Qué pérdida de tiempo...
 
 797
 01:06:51,723 --> 01:06:53,058
-<i>Vórtice de Viento. {VORTICEVIENTO}</i>
+<i>Vórtice de Viento.</i>
 
 798
 01:06:59,145 --> 01:07:00,187
@@ -3573,7 +3573,7 @@ Aquí se acaba el espectáculo.
 
 831
 01:09:20,838 --> 01:09:22,413
-<i>¡Proyectiles Sólidos! {PROYECTILESSOLIDOS}</i>
+<i>¡Proyectiles Sólidos!</i>
 
 832
 01:09:41,640 --> 01:09:45,811
@@ -4099,7 +4099,7 @@ Gaara...
 
 952
 01:20:37,170 --> 01:20:38,296
-<i>¡Lanza de Shukaku! {LANZASHUKAKU}</i>
+<i>¡Lanza de Shukaku!</i>
 
 953
 01:20:53,520 --> 01:20:57,482

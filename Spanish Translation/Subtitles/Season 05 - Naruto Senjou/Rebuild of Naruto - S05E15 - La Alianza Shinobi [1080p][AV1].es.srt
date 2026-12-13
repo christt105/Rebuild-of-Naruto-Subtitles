@@ -3667,7 +3667,7 @@ Se acabó.
 
 872
 01:05:10,567 --> 01:05:12,736
-- <i>¡Barrera terrestre! {E15TIERRA}</i>
+- <i>¡Barrera terrestre!</i>
 - <i>¡Barrera terrestre!</i>
 
 873

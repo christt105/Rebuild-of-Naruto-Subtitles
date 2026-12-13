@@ -469,8 +469,7 @@ puede controlar al Sanbi!</i>
 
 112
 00:10:34,676 --> 00:10:37,304
-<i>¡Técnica de cristal: Senda Divina!
-{SENDADIVINA}</i>
+<i>¡Técnica de cristal: Senda Divina!</i>
 
 113
 00:10:42,267 --> 00:10:43,268
@@ -483,7 +482,7 @@ puede controlar al Sanbi!</i>
 115
 00:10:55,905 --> 00:10:59,200
 <i>¡Shuriken Hexagonal Gigante
-de Cristal! {SHURIKENHEXCRISTAL}</i>
+de Cristal!</i>
 
 116
 00:11:06,207 --> 00:11:07,625
@@ -522,7 +521,7 @@ Deprisa...
 124
 00:11:47,875 --> 00:11:51,128
 <i>¡Técnica de cristal:
-Muro de Cristal, Octava Formación! {MUROCRISTALOCHO}</i>
+Muro de Cristal, Octava Formación!</i>
 
 125
 00:11:51,420 --> 00:11:53,422
@@ -2287,8 +2286,7 @@ Parece que esto no es una ilusión...
 
 530
 00:43:25,689 --> 00:43:27,483
-<i>¡Técnica de cristal: Hoja de Jade!
-{HOJAJADE}</i>
+<i>¡Técnica de cristal: Hoja de Jade!</i>
 
 531
 00:43:30,611 --> 00:43:31,502
@@ -2595,7 +2593,7 @@ si hace falta!
 602
 00:47:41,028 --> 00:47:43,573
 <i>¡Shuriken Hexagonal de Cristal:
-Danza Salvaje! {DANZASHURIKENJADE}</i>
+Danza Salvaje!</i>
 
 603
 00:47:49,366 --> 00:47:50,367
@@ -4791,7 +4789,7 @@ Sí... Hagámoslo como siempre.
 1103
 01:21:22,841 --> 01:21:26,303
 Usaremos la Barrera de Sellado
-de las Cuatro Esquinas. {BARRERACUATRO}
+de las Cuatro Esquinas.
 
 1104
 01:21:26,845 --> 01:21:30,849
@@ -5271,7 +5269,7 @@ Ya ha empezado...
 1214
 01:28:17,339 --> 01:28:19,758
 ¡Toma!
-<i>¡Prisión de Humo Evanescente! {PRISIONHUMO}</i>
+<i>¡Prisión de Humo Evanescente!</i>
 
 1215
 01:28:20,628 --> 01:28:22,422
@@ -5360,8 +5358,7 @@ que los cinco sentidos: la vista del corazón.</i>
 
 1234
 01:29:30,245 --> 01:29:32,789
-<i>Detecta al enemigo con tu sensor espiritual,
-{SENSORESPIRITUAL}</i>
+<i>Detecta al enemigo con tu sensor espiritual,</i>
 
 1235
 01:29:32,873 --> 01:29:35,375
@@ -5438,8 +5435,7 @@ dentro de la cortina de humo.
 
 1252
 01:30:36,728 --> 01:30:37,979
-<i>¡Control del Dragón Ascendente!
-{DRAGONASCENDENTE}</i>
+<i>¡Control del Dragón Ascendente!</i>
 
 1253
 01:30:46,357 --> 01:30:48,192
@@ -5682,8 +5678,7 @@ Mi tinta tiene otros usos.
 
 1308
 01:35:30,412 --> 01:35:32,456
-<i>Arte ninja: Descarga de Tinta.
-{DESCARGATINTA}</i>
+<i>Arte ninja: Descarga de Tinta.</i>
 
 1309
 01:35:34,583 --> 01:35:36,043
@@ -5709,7 +5704,7 @@ no usó todo su poder?</i>
 1314
 01:35:49,291 --> 01:35:51,001
 <i>¡Técnica de cristal: Descenso
-del Dragón Estallante! {DRAGONCRISTAL}</i>
+del Dragón Estallante!</i>
 
 1315
 01:35:51,168 --> 01:35:51,835
@@ -6964,7 +6959,7 @@ a rivales como estos hace rato.</i>
 1606
 01:59:25,428 --> 01:59:27,555
 <i>¡Ninjutsu combinado! ¡Técnica de viento:
-Pistola de Agua del Sapo! {PISTOLASAPO}</i>
+Pistola de Agua del Sapo!</i>
 
 1607
 01:59:28,502 --> 01:59:29,349
@@ -7688,8 +7683,7 @@ Vale.
 
 1779
 02:18:47,339 --> 02:18:51,051
-<i>¡Técnica de cristal: Fruto Carmesí!
-{FRUTOCARMESI}</i>
+<i>¡Técnica de cristal: Fruto Carmesí!</i>
 
 1780
 02:18:54,972 --> 02:18:56,056
@@ -7869,8 +7863,7 @@ que le ataques ahí, ¿no?
 
 1822
 02:22:59,925 --> 02:23:01,635
-<i>¡Puntos de Chakra: Vida y Muerte!
-{VIDAMUERTE}</i>
+<i>¡Puntos de Chakra: Vida y Muerte!</i>
 
 1823
 02:23:17,275 --> 02:23:18,276
@@ -7878,8 +7871,7 @@ que le ataques ahí, ¿no?
 
 1824
 02:23:19,277 --> 02:23:22,072
-<i>¡Técnica de cristal: Flecha de Luz!
-{FLECHALUZ}</i>
+<i>¡Técnica de cristal: Flecha de Luz!</i>
 
 1825
 02:23:29,996 --> 02:23:32,707

@@ -2077,7 +2077,7 @@ Vas a pagar muy caro lo que has hecho.
 485
 00:34:19,035 --> 00:34:22,423
 ¡Le daré tus amigos de comer
-al Rey de las Caracolas! {REYCARACOLAS}
+al Rey de las Caracolas!
 
 486
 00:34:35,705 --> 00:34:37,165
@@ -2085,7 +2085,7 @@ Madre mía...
 
 487
 00:34:39,123 --> 00:34:40,675
-<i>¡Arte ninja: Látigo de Caracola! {LATICARACOLA}</i>
+<i>¡Arte ninja: Látigo de Caracola!</i>
 
 488
 00:34:46,960 --> 00:34:49,123
@@ -2235,7 +2235,7 @@ Veo que te gusta que te den palos.
 
 523
 00:37:05,703 --> 00:37:06,628
-<i>¡Lanza de Caracola! {LANZACARACOLA}</i>
+<i>¡Lanza de Caracola!</i>
 
 524
 00:37:09,431 --> 00:37:10,327
@@ -2463,7 +2463,7 @@ Pues bien...
 577
 00:41:19,523 --> 00:41:22,032
 <i>¡Genjutsu acuático:
-Prisión de Niebla Mística! {PRISIONNIEBLA}</i>
+Prisión de Niebla Mística!</i>
 
 578
 00:41:31,711 --> 00:41:32,436

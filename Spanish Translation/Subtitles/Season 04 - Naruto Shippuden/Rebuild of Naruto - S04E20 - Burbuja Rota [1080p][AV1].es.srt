@@ -953,7 +953,7 @@ Sí.
 
 220
 00:16:59,471 --> 00:17:03,308
-La Técnica de Separación {SEPARACION}
+La Técnica de Separación
 parece requerir un preparado.
 
 221
@@ -1548,7 +1548,7 @@ y usad la siguiente técnica!
 
 359
 00:26:14,281 --> 00:26:16,366
-<i>¡Mugenhouyo Múltiple! {MUGENHOUYO}</i>
+<i>¡Mugenhouyo Múltiple!</i>
 
 360
 00:26:23,284 --> 00:26:25,119
@@ -2271,7 +2271,7 @@ No vais a estropear el ritual del jefe.
 
 527
 00:37:27,745 --> 00:37:28,996
-<i>Técnica de Atadura Verbal. {ATADURAVERBAL}</i>
+<i>Técnica de Atadura Verbal.</i>
 
 528
 00:37:34,252 --> 00:37:38,464
@@ -2452,7 +2452,7 @@ Liberación de la técnica prohibida!</i>
 
 568
 00:40:43,774 --> 00:40:44,986
-<i>¡Gran Explosión! {GRANEXPLOSION}</i>
+<i>¡Gran Explosión!</i>
 
 569
 00:41:22,029 --> 00:41:23,322
@@ -3109,7 +3109,7 @@ Aquí te dieron la espalda...
 
 721
 00:53:25,035 --> 00:53:26,203
-<i>¡Bomba de Burbujas! {BOMBABURBUJAS}</i>
+<i>¡Bomba de Burbujas!</i>
 
 722
 00:53:31,041 --> 00:53:32,042
@@ -3246,7 +3246,7 @@ mi poder!
 
 754
 00:56:02,776 --> 00:56:04,486
-<i>¡Técnica de la Furia! {FURIATSUCHIGUMO}</i>
+<i>¡Técnica de la Furia!</i>
 
 755
 00:56:05,695 --> 00:56:08,448

@@ -4130,7 +4130,7 @@ Sí, es verdad. Entonces...
 
 1023
 00:48:07,242 --> 00:48:09,334
-Yo me voy a Amaguriama. {AMAGURIAMA}
+Yo me voy a Amaguriama.
 
 1024
 00:48:09,359 --> 00:48:10,547
@@ -6122,7 +6122,7 @@ Tonto, tontorrón.
 1519
 01:11:35,515 --> 01:11:40,754
 Y para animar la fiesta, tal vez mi hermano
-se atreva a bailar... el «Baile de la Nube». {BAILENUBE}
+se atreva a bailar... el «Baile de la Nube».
 
 1520
 01:11:40,834 --> 01:11:42,132
@@ -6230,7 +6230,7 @@ Ha mencionado el «Baile de la Nube» a cargo del Raikage.
 
 1546
 01:12:49,364 --> 01:12:52,951
-¡Vale! Gaara hará la «Samba de la Arena». {SAMBAARENA}
+¡Vale! Gaara hará la «Samba de la Arena».
 
 1547
 01:12:52,976 --> 01:12:55,437
@@ -7093,7 +7093,7 @@ En fin, ¿dónde encontramos esa hidromiel?
 
 1761
 01:24:33,151 --> 01:24:35,074
-Me han hablado de un sitio llamado Soraku. {SORAKU}
+Me han hablado de un sitio llamado Soraku.
 
 1762
 01:24:35,733 --> 01:24:39,278
@@ -7193,7 +7193,7 @@ Vale, ¿y si lo cogemos y se lo sacamos?
 
 1786
 01:25:58,903 --> 01:26:00,112
-<i>¡Técnica de Invocación de Insectos! {INVOCINSECTOS}</i>
+<i>¡Técnica de Invocación de Insectos!</i>
 
 1787
 01:26:07,036 --> 01:26:08,037

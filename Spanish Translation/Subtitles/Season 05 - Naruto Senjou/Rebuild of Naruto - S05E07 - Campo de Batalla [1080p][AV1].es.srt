@@ -4716,7 +4716,7 @@ Lo siento...
 
 1085
 01:14:15,242 --> 01:14:17,369
-<i>¡Doble Pantera Negra {DOBLEPANTERA}!</i>
+<i>¡Doble Diferencia de Manchas Negras!</i>
 
 1086
 01:14:29,256 --> 01:14:30,257

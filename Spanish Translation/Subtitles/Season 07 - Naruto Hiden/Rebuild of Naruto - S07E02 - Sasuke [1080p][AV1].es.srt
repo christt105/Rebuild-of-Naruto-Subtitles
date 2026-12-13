@@ -36,7 +36,7 @@ Bueno, hay un cliente habitual de la floristería de la familia de Ino...
 
 10
 00:03:19,419 --> 00:03:20,795
-Viene de la puerta Aun. {AUN}
+Viene de la puerta Aun.
 
 11
 00:03:22,276 --> 00:03:24,023
@@ -172,7 +172,7 @@ Vamos a alejarnos de un salto.
 
 44
 00:05:59,234 --> 00:06:01,570
-¡Es un humano explosivo! {HUMANOEXP}
+¡Es un humano explosivo!
 
 45
 00:06:02,308 --> 00:06:03,309
@@ -572,7 +572,7 @@ Lo siento, no tengo nada contra ti, pero...
 
 144
 00:14:01,929 --> 00:14:03,347
-<i>granizada! {GRANIZOAGUA}</i>
+<i>granizada!</i>
 
 145
 00:14:04,261 --> 00:14:06,388
@@ -676,7 +676,7 @@ Decidimos cambiar de aires,
 
 170
 00:15:48,729 --> 00:15:52,276
-así que pasamos por la Villa del Bambú a abastecernos. {ALDEABAMBU}
+así que pasamos por la Villa del Bambú a abastecernos.
 
 171
 00:15:53,997 --> 00:15:57,427
@@ -752,7 +752,7 @@ Nunca... Fuushin...
 
 189
 00:17:48,222 --> 00:17:50,044
-El jefe de la Banda del Rayo. {BANDARAYO}
+El jefe de la Banda del Rayo.
 
 190
 00:17:51,236 --> 00:17:52,279
@@ -1236,7 +1236,7 @@ Le vende armas a cualquiera que pueda pagarlas.
 
 310
 00:27:03,330 --> 00:27:06,374
-Por eso lo llaman el «Mercader de la Muerte». {MERCADERMUERTE}
+Por eso lo llaman el «Mercader de la Muerte».
 
 311
 00:27:06,870 --> 00:27:10,222
@@ -1642,7 +1642,7 @@ Vamos.
 
 411
 00:33:53,554 --> 00:33:55,931
-Lo llaman el Coliseo. {COLISEO}
+Lo llaman el Coliseo.
 
 412
 00:33:56,393 --> 00:33:57,775
@@ -1702,7 +1702,7 @@ Con la placa de Makibi, presidente de la corporación Makibi...
 
 426
 00:34:52,014 --> 00:34:55,003
-¡Raimei, el Relámpago Negro! {RAIMEIRELAMPAGO}
+¡Raimei, el Relámpago Negro!
 
 427
 00:34:57,469 --> 00:34:58,793
@@ -1714,7 +1714,7 @@ Con la placa de Himeyuri, presidenta de la compañía Himeyuri...
 
 429
 00:35:03,059 --> 00:35:06,131
-¡Suzuran, la Llama Siniestra de la Luna Blanca! {SUZURANLLAMA}
+¡Suzuran, la Llama Siniestra de la Luna Blanca!
 
 430
 00:35:07,647 --> 00:35:09,925
@@ -2458,7 +2458,7 @@ Ojos inyectados en sangre...
 
 615
 00:47:51,866 --> 00:47:54,408
-El clan Chinoike y su Ketsuryugan. {KETSURYUGAN}
+El clan Chinoike y su Ketsuryugan.
 
 616
 00:47:55,414 --> 00:47:57,662
@@ -2522,7 +2522,7 @@ A raíz de eso, desterraron a la muchacha y a todo su clan
 
 631
 00:48:54,306 --> 00:48:56,725
-a un lugar conocido como el Valle del Infierno. {VALLEINFIERNO}
+a un lugar conocido como el Valle del Infierno.
 
 632
 00:48:57,046 --> 00:48:59,799
@@ -2994,7 +2994,7 @@ A ver si puedes obligarme.
 
 749
 00:59:06,543 --> 00:59:08,294
-<i>¡Vendaval devastador! {VENDAVALDEV}</i>
+<i>¡Vendaval devastador!</i>
 
 750
 00:59:40,910 --> 00:59:42,495
@@ -3166,7 +3166,7 @@ En representación de Kusabi, presidente de la inmobiliaria Kusabi,
 
 792
 01:06:23,026 --> 01:06:25,450
-El Chico Huracán, que no tiene piedad... {CHICOHURACAN}
+El Chico Huracán, que no tiene piedad...
 
 793
 01:06:26,204 --> 01:06:27,722

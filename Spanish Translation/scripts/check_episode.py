@@ -23,12 +23,10 @@ from srt_utils import english_baseline_matches, parse_srt
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EN_DIR = REPO_ROOT / "Rebuild of Naruto - Subtitles"
 ES_DIR = REPO_ROOT / "Spanish Translation" / "Subtitles"
-PENDING_REVIEW = REPO_ROOT / "Spanish Translation" / "Terminology" / "pending-glossary-review.md"
 GLOSSARY = REPO_ROOT / "Spanish Translation" / "Terminology" / "naruto_glosario_es_es.yml"
 
 CODE_RE = re.compile(r"[Ss]\d{2}[Ee]\d{2}")
 TAG_RE = re.compile(r"\{([A-Z0-9]+)\}")
-DOCUMENTED_CODE_RE = re.compile(r"`\{([A-Z0-9]+)\}`")
 
 
 def resolve_target(target):
@@ -51,12 +49,6 @@ def resolve_target(target):
         sys.exit(f"Esperaba 1 archivo .srt en inglés para {code}, encontrados {len(en_matches)}: {en_matches}")
 
     return code, en_matches[0], es_path
-
-
-def load_documented_codes():
-    if not PENDING_REVIEW.exists():
-        return set()
-    return set(DOCUMENTED_CODE_RE.findall(PENDING_REVIEW.read_text(encoding="utf-8")))
 
 
 def load_deprecated_terms():
@@ -96,7 +88,6 @@ def check(code, en_path, es_path):
     if len(en_cues) != len(es_cues):
         result["errors"].append(f"número de cues no coincide: EN={len(en_cues)} ES={len(es_cues)}")
 
-    documented = load_documented_codes()
     deprecated_terms = [
         (normalize("NFC", term).lower(), term, current)
         for term, current in load_deprecated_terms()
@@ -125,9 +116,10 @@ def check(code, en_path, es_path):
                 seen_deprecated.setdefault((term, current), []).append(i)
 
     for tag, cues in seen_tags.items():
-        result["tags"][tag] = {"cues": cues, "documented": tag in documented}
-        if tag not in documented:
-            result["errors"].append(f"tag {{{tag}}} usado en cues {cues} pero no documentado en pending-glossary-review.md")
+        result["tags"][tag] = {"cues": cues}
+        result["errors"].append(
+            f"etiqueta {{{tag}}} en cues {cues}: resuelve el término en el glosario y quita la etiqueta del texto"
+        )
 
     for (term, current), cues in seen_deprecated.items():
         result["deprecated_terms"][term] = {"cues": cues, "current": current}
@@ -155,10 +147,9 @@ def format_text(result):
     ]
     if result["tags"]:
         for tag, info in sorted(result["tags"].items()):
-            marker = "OK" if info["documented"] else "SIN DOCUMENTAR"
-            lines.append(f"  Tag {{{tag}}} en cues {info['cues']} [{marker}]")
+            lines.append(f"  Etiqueta {{{tag}}} en cues {info['cues']}")
     else:
-        lines.append("  Sin tags {CODE} pendientes")
+        lines.append("  Sin etiquetas {CODE}")
     for w in result["warnings"]:
         lines.append(f"  AVISO: {w}")
     for e in result["errors"]:
@@ -170,7 +161,7 @@ def format_text(result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("target", help="Código de episodio (S01E01) o ruta a su .es.srt")
-    parser.add_argument("--strict", action="store_true", help="Sale con código 1 si hay errores estructurales o tags {CODE} sin documentar")
+    parser.add_argument("--strict", action="store_true", help="Sale con código 1 si hay errores estructurales, términos obsoletos o cualquier etiqueta {CODE}")
     parser.add_argument("--json", action="store_true", help="Salida en JSON en vez de texto")
     args = parser.parse_args()
 

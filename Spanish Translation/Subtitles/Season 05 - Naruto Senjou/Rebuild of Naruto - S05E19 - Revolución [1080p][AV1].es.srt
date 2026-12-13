@@ -2002,7 +2002,7 @@ para todos los shinobi!</i>
 451
 00:36:46,954 --> 00:36:48,915
 <i>¡Técnica flamígera:
-Honoikazuchi! {HONOIKAZUCHI}</i>
+Honoikazuchi!</i>
 
 452
 00:37:27,370 --> 00:37:28,371

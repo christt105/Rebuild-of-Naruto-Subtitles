@@ -1078,11 +1078,11 @@ Hoy voy a batir tu récord legendario...
 252
 00:17:08,193 --> 00:17:12,489
 ¡Qué digo! ¡Voy a batir el récord
-de la Legendaria Reina de la Gula {REINAGULA}!
+de la Legendaria Reina de la Gula!
 
 253
 00:17:12,680 --> 00:17:14,432
-¿Legendaria Reina de la Gula {REINAGULA}?
+¿Legendaria Reina de la Gula?
 
 254
 00:17:15,034 --> 00:17:16,035
@@ -1140,7 +1140,7 @@ Me ha faltado un pelín para superar
 
 267
 00:18:13,926 --> 00:18:16,428
-a la Legendaria Reina de la Gula {REINAGULA}...
+a la Legendaria Reina de la Gula...
 
 268
 00:18:16,561 --> 00:18:17,562
@@ -1165,7 +1165,7 @@ Lo de esos dos es increíble...
 273
 00:18:25,312 --> 00:18:28,982
 ¿Quién narices será
-esa tal Reina Legendaria {REINAGULA}?
+esa tal Reina Legendaria?
 
 274
 00:18:29,316 --> 00:18:32,486

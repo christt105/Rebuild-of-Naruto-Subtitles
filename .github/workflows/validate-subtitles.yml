@@ -23,6 +23,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r "Spanish Translation/scripts/requirements.txt"
 
+      - name: Check that no {CODE} tag remains in any episode
+        run: |
+          if grep -rnP '\{[A-Z0-9]+\}' --include='*.es.srt' "Spanish Translation/Subtitles"; then
+            echo "::error::Quedan etiquetas {CODE} en los subtítulos. Resuelve el término en el glosario y quita la etiqueta."
+            exit 1
+          fi
+
       - name: Validate changed episodes
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

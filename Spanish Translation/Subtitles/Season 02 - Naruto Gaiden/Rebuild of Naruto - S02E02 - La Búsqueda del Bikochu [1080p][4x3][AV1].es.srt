@@ -709,7 +709,7 @@ Quizá tengamos una posibilidad...
 
 167
 00:13:24,471 --> 00:13:25,426
-Hablo de los bikochu. {BIKOCHU}
+Hablo de los bikochu.
 
 168
 00:13:26,928 --> 00:13:27,973
@@ -1872,7 +1872,7 @@ Todos los bichos son iguales.
 
 440
 00:30:45,721 --> 00:30:46,708
-<i>¡Técnica de Invocación de Insectos! {INVOCINSECTOS}</i>
+<i>¡Técnica de Invocación de Insectos!</i>
 
 441
 00:31:00,790 --> 00:31:02,001
@@ -2393,7 +2393,7 @@ Pero ¿podrás escapar de este ataque?
 
 562
 00:40:51,861 --> 00:40:53,902
-<i>¡Arte ninja: Técnica de la Miel! {MIEL}</i>
+<i>¡Arte ninja: Técnica de la Miel!</i>
 
 563
 00:40:55,247 --> 00:40:55,964
@@ -2765,7 +2765,7 @@ Pero para eso...
 647
 00:46:46,125 --> 00:46:47,506
 El Libro de los Secretos
-del fundador, ¿no? {LIBROKAMIZURU}
+del fundador, ¿no?
 
 648
 00:46:49,504 --> 00:46:51,176
@@ -3144,7 +3144,7 @@ mezcladas con las demás...
 
 733
 00:52:20,738 --> 00:52:21,854
-<i>¡Técnica del Muro de Insectos! {MUROINSECTOS}</i>
+<i>¡Técnica del Muro de Insectos!</i>
 
 734
 00:52:31,449 --> 00:52:33,281
@@ -3231,7 +3231,7 @@ Acabaremos con vosotros aquí mismo...
 
 754
 00:53:49,428 --> 00:53:50,909
-<i>¡Técnica de los Mil Aguijones! {MILAGUIJONES}</i>
+<i>¡Técnica de los Mil Aguijones!</i>
 
 755
 00:54:00,502 --> 00:54:01,473
@@ -4096,7 +4096,7 @@ Estos críos no son como los demás.
 
 958
 01:09:33,113 --> 01:09:34,403
-<i>¡Técnica de las Abejas Explosivas! {ABEJASEXPLOSIVAS}</i>
+<i>¡Técnica de las Abejas Explosivas!</i>
 
 959
 01:09:35,682 --> 01:09:37,222
@@ -4104,7 +4104,7 @@ Estos críos no son como los demás.
 
 960
 01:09:38,029 --> 01:09:39,444
-<i>¡Técnica del Enjambre de Abejas! {ENJAMBREABEJAS}</i>
+<i>¡Técnica del Enjambre de Abejas!</i>
 
 961
 01:09:46,536 --> 01:09:47,144
@@ -4116,7 +4116,7 @@ Estos críos no son como los demás.
 
 963
 01:09:59,921 --> 01:10:02,596
-<i>¡64 signos hakke de protección! {HAKKEPROTECCION}</i>
+<i>¡64 signos hakke de protección!</i>
 
 964
 01:10:05,673 --> 01:10:06,587

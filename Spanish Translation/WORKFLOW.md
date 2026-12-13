@@ -52,7 +52,7 @@ from the English baseline the same way.
 ## CI
 `.github/workflows/validate-subtitles.yml` runs `check_episode.py --strict`
 on every changed `.es.srt` in a PR (cue count, numbering, timestamps,
-undocumented `{CODE}` tags) and reports pass/fail in the job summary. It
+obsolete glossary terms, any `{CODE}` tag) and reports pass/fail in the job summary. It
 catches structural mistakes a human reviewer shouldn't have to — it doesn't
 judge translation quality.
 
