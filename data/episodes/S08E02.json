@@ -543,11 +543,9 @@
       "start": "00:06:12,744",
       "end": "00:06:16,373",
       "en": "Just enjoy the Palace of the Dragon King\nfor the next 10,000 years.",
-      "es": "Disfruta del Palacio del Rey Dragón {PALACIODRAGON}\nlos próximos diez mil años.",
+      "es": "Disfruta del Palacio del Rey Dragón\nlos próximos diez mil años.",
       "translated": true,
-      "tags": [
-        "PALACIODRAGON"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2045,11 +2043,9 @@
       "start": "00:15:11,356",
       "end": "00:15:13,709",
       "en": "who robbed the Thunder Train.",
-      "es": "que atracaron el Tren del Trueno. {TRENTRUENO}",
+      "es": "que atracaron el Tren del Trueno.",
       "translated": true,
-      "tags": [
-        "TRENTRUENO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5207,11 +5203,9 @@
       "start": "00:34:32,388",
       "end": "00:34:33,384",
       "en": "<i>Snake Lightning!</i>",
-      "es": "<i>¡Serpiente Eléctrica! {SERPIENTEELECTRICA}</i>",
+      "es": "<i>¡Serpiente Eléctrica!</i>",
       "translated": true,
-      "tags": [
-        "SERPIENTEELECTRICA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15429,11 +15423,9 @@
       "start": "01:39:01,344",
       "end": "01:39:04,180",
       "en": "<i>Ninja Art: Genbu Winter Wind\nEmperor Formation!</i>",
-      "es": "<i>¡Arte ninja: Formación del Emperador\ndel Viento Invernal Genbu! {FORMACIONGENBU}</i>",
+      "es": "<i>¡Arte ninja: Formación del Emperador\ndel Viento Invernal Genbu!</i>",
       "translated": true,
-      "tags": [
-        "FORMACIONGENBU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15821,11 +15813,9 @@
       "start": "01:42:05,452",
       "end": "01:42:07,913",
       "en": "In the 5th Volume of the Shinobi\nMilitary Strategy Handbook,",
-      "es": "En el tomo 5 del\nManual de Estrategia Militar Shinobi {MANUALESTRATEGIA}",
+      "es": "En el tomo 5 del\nManual de Estrategia Militar Shinobi",
       "translated": true,
-      "tags": [
-        "MANUALESTRATEGIA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -20743,11 +20733,9 @@
       "start": "02:17:58,380",
       "end": "02:18:02,008",
       "en": "This is my Lightning Style:\nOverdrive!",
-      "es": "¡Esta es mi técnica de trueno:\nSobrecarga! {SOBRECARGA}",
+      "es": "¡Esta es mi técnica de trueno:\nSobrecarga!",
       "translated": true,
-      "tags": [
-        "SOBRECARGA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -24595,11 +24583,9 @@
       "start": "02:44:39,273",
       "end": "02:44:40,900",
       "en": "<i>Lightning Style: Lightning Ball!</i>",
-      "es": "<i>¡Técnica de trueno: Bola de Relámpago! {BOLARELAMPAGO}</i>",
+      "es": "<i>¡Técnica de trueno: Bola de Relámpago!</i>",
       "translated": true,
-      "tags": [
-        "BOLARELAMPAGO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -25727,11 +25713,9 @@
       "start": "02:51:16,501",
       "end": "02:51:17,877",
       "en": "<i>Striking Shadow Snake Burial.</i>",
-      "es": "<i>Sepultura de las Serpientes de las Sombras. {SEPULTURASERPIENTES}</i>",
+      "es": "<i>Sepultura de las Serpientes de las Sombras.</i>",
       "translated": true,
-      "tags": [
-        "SEPULTURASERPIENTES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -26089,11 +26073,9 @@
       "start": "02:53:39,296",
       "end": "02:53:42,616",
       "en": "With that attack earlier, I placed\nan Iron Sand Marking on you.",
-      "es": "Con el ataque de antes te he puesto\nuna marca de arena ferruginosa. {MARCAARENA}",
+      "es": "Con el ataque de antes te he puesto\nuna marca de arena ferruginosa.",
       "translated": true,
-      "tags": [
-        "MARCAARENA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -26161,11 +26143,9 @@
       "start": "02:53:59,470",
       "end": "02:54:00,971",
       "en": "<i>I'll have to undergo\nSage Transformation...</i>",
-      "es": "<i>tendré que transformarme\nen ermitaño... {TRANSFORMACIONERMITANA}</i>",
+      "es": "<i>tendré que transformarme\nen ermitaño...</i>",
       "translated": true,
-      "tags": [
-        "TRANSFORMACIONERMITANA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -27903,11 +27883,9 @@
       "start": "03:03:44,342",
       "end": "03:03:45,969",
       "en": "The Black Iron Fist...",
-      "es": "El Puño de Hierro Negro... {PUNOHIERRO}",
+      "es": "El Puño de Hierro Negro...",
       "translated": true,
-      "tags": [
-        "PUNOHIERRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -28245,11 +28223,9 @@
       "start": "03:05:58,841",
       "end": "03:06:00,592",
       "en": "Lightning Ball Shuriken Jutsu!",
-      "es": "¡Shuriken de Bola de Relámpago! {SHURIKENRELAMPAGO}",
+      "es": "¡Shuriken de Bola de Relámpago!",
       "translated": true,
-      "tags": [
-        "SHURIKENRELAMPAGO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -28677,11 +28653,9 @@
       "start": "03:08:37,634",
       "end": "03:08:40,220",
       "en": "<i>Iron Sand: Black Iron Wings!</i>",
-      "es": "<i>¡Arena ferruginosa: Alas de Hierro Negro! {ALASHIERRO}</i>",
+      "es": "<i>¡Arena ferruginosa: Alas de Hierro Negro!</i>",
       "translated": true,
-      "tags": [
-        "ALASHIERRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -28879,11 +28853,9 @@
       "start": "03:10:10,675",
       "end": "03:10:13,011",
       "en": "Is he going to do his Boruto Stream?!",
-      "es": "¡¿Va a usar su Ráfaga de Boruto?! {RAFAGABORUTO}",
+      "es": "¡¿Va a usar su Ráfaga de Boruto?!",
       "translated": true,
-      "tags": [
-        "RAFAGABORUTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -29171,11 +29143,9 @@
       "start": "03:12:50,418",
       "end": "03:12:51,294",
       "en": "<i>Purple Lightning!</i>",
-      "es": "<i>¡Relámpago Púrpura! {RELAMPAGOPURPURA}</i>",
+      "es": "<i>¡Relámpago Púrpura!</i>",
       "translated": true,
-      "tags": [
-        "RELAMPAGOPURPURA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -30573,11 +30543,9 @@
       "start": "03:24:46,550",
       "end": "03:24:48,886",
       "en": "<i>Ameno Subaruboshinomikoto!</i>",
-      "es": "<i>¡Ameno Subaruboshinomikoto! {SUBARUBOSHI}</i>",
+      "es": "<i>¡Ameno Subaruboshinomikoto!</i>",
       "translated": true,
-      "tags": [
-        "SUBARUBOSHI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -33565,11 +33533,9 @@
       "start": "03:49:06,436",
       "end": "03:49:08,897",
       "en": "<i>Bloody Mist Sword Art:\nBone Mutilation!</i>",
-      "es": "<i>¡Arte de espada de la Niebla Sangrienta:\nCorte de Huesos! {CORTEHUESOS}</i>",
+      "es": "<i>¡Arte de espada de la Niebla Sangrienta:\nCorte de Huesos!</i>",
       "translated": true,
-      "tags": [
-        "CORTEHUESOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -33607,11 +33573,9 @@
       "start": "03:49:12,925",
       "end": "03:49:14,427",
       "en": "<i>Ash Stone Sealing Jutsu!</i>",
-      "es": "<i>Sellado de Piedra de Ceniza! {SELLADOCENIZA}</i>",
+      "es": "<i>Sellado de Piedra de Ceniza!</i>",
       "translated": true,
-      "tags": [
-        "SELLADOCENIZA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -34399,11 +34363,9 @@
       "start": "03:58:14,213",
       "end": "03:58:17,383",
       "en": "<i>Inukai Takeru no Mikoto!</i>",
-      "es": "<i>¡Inukai Takeru no Mikoto! {INUKAITAKERU}</i>",
+      "es": "<i>¡Inukai Takeru no Mikoto!</i>",
       "translated": true,
-      "tags": [
-        "INUKAITAKERU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -35271,11 +35233,9 @@
       "start": "04:04:43,087",
       "end": "04:04:45,020",
       "en": "a Vanishing Rasengan.",
-      "es": "el Rasengan Invisible. {RASENGANINVISIBLE}",
+      "es": "el Rasengan Invisible.",
       "translated": true,
-      "tags": [
-        "RASENGANINVISIBLE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

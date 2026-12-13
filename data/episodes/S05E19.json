@@ -4513,11 +4513,9 @@
       "start": "00:36:46,954",
       "end": "00:36:48,915",
       "en": "<i>Inferno Style: Honoikazuchi!</i>",
-      "es": "<i>¡Técnica flamígera:\nHonoikazuchi! {HONOIKAZUCHI}</i>",
+      "es": "<i>¡Técnica flamígera:\nHonoikazuchi!</i>",
       "translated": true,
-      "tags": [
-        "HONOIKAZUCHI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

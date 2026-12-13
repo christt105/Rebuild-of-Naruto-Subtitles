@@ -193,11 +193,9 @@
       "start": "00:02:39,367",
       "end": "00:02:41,786",
       "en": "<i>and then we'll attempt the\nFour-Corner Sealing Barrier again.</i>",
-      "es": "<i>y volveremos a intentar la Barrera\nde Sellado de las Cuatro Esquinas. {BARRERACUATRO}</i>",
+      "es": "<i>y volveremos a intentar la Barrera\nde Sellado de las Cuatro Esquinas.</i>",
       "translated": true,
-      "tags": [
-        "BARRERACUATRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3455,11 +3453,9 @@
       "start": "00:25:24,858",
       "end": "00:25:27,110",
       "en": "<i>Crystal Style: Hexagonal Shuriken!</i>",
-      "es": "<i>¡Técnica de cristal: Shuriken Hexagonal! {SHURIKENCRISTAL}</i>",
+      "es": "<i>¡Técnica de cristal: Shuriken Hexagonal!</i>",
       "translated": true,
-      "tags": [
-        "SHURIKENCRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3797,11 +3793,9 @@
       "start": "00:27:47,040",
       "end": "00:27:48,208",
       "en": "<i>Dark Smoke Sphere!</i>",
-      "es": "<i>¡Esfera de Humo Oscuro! {HUMOOSCURO}</i>",
+      "es": "<i>¡Esfera de Humo Oscuro!</i>",
       "translated": true,
-      "tags": [
-        "HUMOOSCURO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3849,11 +3843,9 @@
       "start": "00:28:03,473",
       "end": "00:28:06,601",
       "en": "Appear!\n<i>Smoke Dragon!</i>",
-      "es": "¡Aparece!\n<i>¡Dragón de Humo! {DRAGONHUMO}</i>",
+      "es": "¡Aparece!\n<i>¡Dragón de Humo!</i>",
       "translated": true,
-      "tags": [
-        "DRAGONHUMO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5651,11 +5643,9 @@
       "start": "00:42:54,575",
       "end": "00:42:55,836",
       "en": "<i>Water Shield Shot!</i>",
-      "es": "<i>¡Disparo del Escudo de Agua! {ESCUDOACUATICO}</i>",
+      "es": "<i>¡Disparo del Escudo de Agua!</i>",
       "translated": true,
-      "tags": [
-        "ESCUDOACUATICO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6983,11 +6973,9 @@
       "start": "00:55:12,475",
       "end": "00:55:14,269",
       "en": "<i>Multi-Smoke Clone.</i>",
-      "es": "<i>Multiclones de Humo. {CLONESHUMO}</i>",
+      "es": "<i>Multiclones de Humo.</i>",
       "translated": true,
-      "tags": [
-        "CLONESHUMO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7835,11 +7823,9 @@
       "start": "01:03:07,074",
       "end": "01:03:08,159",
       "en": "<i>Binding Smoke Prison!</i>",
-      "es": "<i>¡Prisión Inmovilizadora de Humo! {PRISIONHUMOATADURA}</i>",
+      "es": "<i>¡Prisión Inmovilizadora de Humo!</i>",
       "translated": true,
-      "tags": [
-        "PRISIONHUMOATADURA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7967,11 +7953,9 @@
       "start": "01:04:14,767",
       "end": "01:04:16,644",
       "en": "<i>Water Style: Hand of Waves!</i>",
-      "es": "<i>¡Técnica acuática: Mano de las Olas! {MANOOLAS}</i>",
+      "es": "<i>¡Técnica acuática: Mano de las Olas!</i>",
       "translated": true,
-      "tags": [
-        "MANOOLAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8059,11 +8043,9 @@
       "start": "01:05:23,461",
       "end": "01:05:24,795",
       "en": "<i>Spindle Formation!</i>",
-      "es": "<i>¡Formación de Huso! {FORMACIONHUSO}</i>",
+      "es": "<i>¡Formación de Huso!</i>",
       "translated": true,
-      "tags": [
-        "FORMACIONHUSO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9961,11 +9943,9 @@
       "start": "01:21:30,760",
       "end": "01:21:32,596",
       "en": "<i>Crystal Style: Crimson Fruit!</i>",
-      "es": "<i>¡Técnica de cristal: Fruto Carmesí! {FRUTOCARMESI}</i>",
+      "es": "<i>¡Técnica de cristal: Fruto Carmesí!</i>",
       "translated": true,
-      "tags": [
-        "FRUTOCARMESI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -10693,11 +10673,9 @@
       "start": "01:29:49,842",
       "end": "01:29:52,053",
       "en": "Gamatatsu, get ready for\nthe Toad Water Pistol!",
-      "es": "¡Gamatatsu, prepara\nla Pistola de Agua del Sapo! {PISTOLASAPO}",
+      "es": "¡Gamatatsu, prepara\nla Pistola de Agua del Sapo!",
       "translated": true,
-      "tags": [
-        "PISTOLASAPO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -11375,11 +11353,9 @@
       "start": "01:33:21,137",
       "end": "01:33:24,432",
       "en": "<i>Collaboration Jutsu!\nWind Style: Toad Flame Bombs!</i>",
-      "es": "<i>¡Ninjutsu combinado! ¡Técnica de viento:\nBombas de Fuego del Sapo! {BOMBASFUEGOSAPO}</i>",
+      "es": "<i>¡Ninjutsu combinado! ¡Técnica de viento:\nBombas de Fuego del Sapo!</i>",
       "translated": true,
-      "tags": [
-        "BOMBASFUEGOSAPO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

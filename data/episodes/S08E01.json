@@ -2523,11 +2523,9 @@
       "start": "00:17:08,193",
       "end": "00:17:12,489",
       "en": "No, I'm going to break the Legendary\nQueen of Gluttony's record!",
-      "es": "¡Qué digo! ¡Voy a batir el récord\nde la Legendaria Reina de la Gula {REINAGULA}!",
+      "es": "¡Qué digo! ¡Voy a batir el récord\nde la Legendaria Reina de la Gula!",
       "translated": true,
-      "tags": [
-        "REINAGULA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2535,11 +2533,9 @@
       "start": "00:17:12,680",
       "end": "00:17:14,432",
       "en": "Legendary Queen of Gluttony?",
-      "es": "¿Legendaria Reina de la Gula {REINAGULA}?",
+      "es": "¿Legendaria Reina de la Gula?",
       "translated": true,
-      "tags": [
-        "REINAGULA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2677,11 +2673,9 @@
       "start": "00:18:13,926",
       "end": "00:18:16,428",
       "en": "the Legendary Queen of Gluttony...",
-      "es": "a la Legendaria Reina de la Gula {REINAGULA}...",
+      "es": "a la Legendaria Reina de la Gula...",
       "translated": true,
-      "tags": [
-        "REINAGULA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2739,11 +2733,9 @@
       "start": "00:18:25,312",
       "end": "00:18:28,982",
       "en": "Just who the hell is\nthis Legendary Queen anyway?",
-      "es": "¿Quién narices será\nesa tal Reina Legendaria {REINAGULA}?",
+      "es": "¿Quién narices será\nesa tal Reina Legendaria?",
       "translated": true,
-      "tags": [
-        "REINAGULA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

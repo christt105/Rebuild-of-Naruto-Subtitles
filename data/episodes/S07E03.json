@@ -3753,11 +3753,9 @@
       "start": "00:21:12,265",
       "end": "00:21:14,767",
       "en": "That's the only checkpoint leading\ninto the village of Tobari.",
-      "es": "Es el único puesto de control para entrar en la Villa de Tobari. {TOBARI}",
+      "es": "Es el único puesto de control para entrar en la Villa de Tobari.",
       "translated": true,
-      "tags": [
-        "TOBARI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4145,11 +4143,9 @@
       "start": "00:24:18,502",
       "end": "00:24:20,212",
       "en": "The \"demon killer\"?",
-      "es": "¿El «Matademonios»? {MATADEMONIOS}",
+      "es": "¿El «Matademonios»?",
       "translated": true,
-      "tags": [
-        "MATADEMONIOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7277,11 +7273,9 @@
       "start": "00:43:24,181",
       "end": "00:43:27,226",
       "en": "That castle is known\nas Fushu Castle.",
-      "es": "Ese castillo se llama Castillo Fushu. {FUSHU}",
+      "es": "Ese castillo se llama Castillo Fushu.",
       "translated": true,
-      "tags": [
-        "FUSHU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -11449,11 +11443,9 @@
       "start": "01:12:09,977",
       "end": "01:12:12,021",
       "en": "<i>I can't believe you'd go\nwith the Climbing Silver.</i>",
-      "es": "<i>No me creo que hayas jugado la plata ascendente. {PLATAASCENDENTE}</i>",
+      "es": "<i>No me creo que hayas jugado la plata ascendente.</i>",
       "translated": true,
-      "tags": [
-        "PLATAASCENDENTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

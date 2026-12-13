@@ -813,11 +813,9 @@
       "start": "00:06:31,587",
       "end": "00:06:33,199",
       "en": "<i>Water Style: Four Shark Shower!</i>",
-      "es": "<i>¡Técnica acuática: Lluvia de Cuatro Tiburones! {CUATROTIBURONES}</i>",
+      "es": "<i>¡Técnica acuática: Lluvia de Cuatro Tiburones!</i>",
       "translated": true,
-      "tags": [
-        "CUATROTIBURONES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3145,11 +3143,9 @@
       "start": "00:24:50,140",
       "end": "00:24:52,267",
       "en": "<i>Ninja Art: Blockade Jutsu!</i>",
-      "es": "<i>¡Arte ninja: Técnica del Bloqueo! {BLOQUEOTOBI}</i>",
+      "es": "<i>¡Arte ninja: Técnica del Bloqueo!</i>",
       "translated": true,
-      "tags": [
-        "BLOQUEOTOBI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3227,11 +3223,9 @@
       "start": "00:25:23,715",
       "end": "00:25:26,760",
       "en": "<i>Ninja Art: Whack-A-Mole Jutsu!</i>",
-      "es": "<i>¡Arte ninja: Técnica de darle al topo! {MACHACATOPOS}</i>",
+      "es": "<i>¡Arte ninja: Técnica de darle al topo!</i>",
       "translated": true,
-      "tags": [
-        "MACHACATOPOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6959,11 +6953,9 @@
       "start": "01:10:23,638",
       "end": "01:10:25,264",
       "en": "<i>Frill-Necked Lizard!</i>",
-      "es": "<i>Lagarto de Gorguera! {LAGARTOGORGUERA}</i>",
+      "es": "<i>Lagarto de Gorguera!</i>",
       "translated": true,
-      "tags": [
-        "LAGARTOGORGUERA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

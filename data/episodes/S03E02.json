@@ -1303,11 +1303,9 @@
       "start": "00:11:39,961",
       "end": "00:11:41,463",
       "en": "\"How a Shinobi Should Die\"?!",
-      "es": "¡¿«Cómo debe morir un shinobi»?! {MORIRSHINOBI}",
+      "es": "¡¿«Cómo debe morir un shinobi»?!",
       "translated": true,
-      "tags": [
-        "MORIRSHINOBI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2175,11 +2173,9 @@
       "start": "00:21:00,666",
       "end": "00:21:03,044",
       "en": "So you're the one they call\nCold-Blooded Kakashi!",
-      "es": "¡Así que tú eres Kakashi\nel de Sangre Fría! {KAKASHIFRIO}",
+      "es": "¡Así que tú eres Kakashi\nel de Sangre Fría!",
       "translated": true,
-      "tags": [
-        "KAKASHIFRIO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8577,11 +8573,9 @@
       "start": "01:16:33,803",
       "end": "01:16:37,265",
       "en": "So I don't care if they call me\n\"Friend-Killer Kakashi\"...",
-      "es": "Me da igual que me llamen «Kakashi,\nel que mata a sus amigos»... {KAKASHIAMIGOS}",
+      "es": "Me da igual que me llamen «Kakashi,\nel que mata a sus amigos»...",
       "translated": true,
-      "tags": [
-        "KAKASHIAMIGOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12459,11 +12453,9 @@
       "start": "01:43:31,828",
       "end": "01:43:33,163",
       "en": "<i>- Rock Collapse!\n- Rock Collapse!</i>",
-      "es": "<i>- ¡Derrumbe de Rocas! {DERRUMBEROCAS}\n- ¡Derrumbe de Rocas!</i>",
+      "es": "<i>- ¡Derrumbe de Rocas!\n- ¡Derrumbe de Rocas!</i>",
       "translated": true,
-      "tags": [
-        "DERRUMBEROCAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

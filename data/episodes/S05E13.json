@@ -11593,11 +11593,9 @@
       "start": "01:27:51,516",
       "end": "01:27:56,813",
       "en": "I'm Kyusuke the Swift!\nDon't underestimate my speed!",
-      "es": "¡Soy Kyusuke el Veloz! {KYUSUKEVELOZ}\n¡No subestimes mi velocidad!",
+      "es": "¡Soy Kyusuke el Veloz!\n¡No subestimes mi velocidad!",
       "translated": true,
-      "tags": [
-        "KYUSUKEVELOZ"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

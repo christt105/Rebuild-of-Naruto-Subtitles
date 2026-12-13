@@ -7433,11 +7433,9 @@
       "start": "01:16:55,473",
       "end": "01:16:58,017",
       "en": "I'll clear it with\nthe Pharmaceuticals Division.",
-      "es": "Lo consultaré con la\nDivisión Farmacéutica. {DIVFARMACIA}",
+      "es": "Lo consultaré con la\nDivisión Farmacéutica.",
       "translated": true,
-      "tags": [
-        "DIVFARMACIA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

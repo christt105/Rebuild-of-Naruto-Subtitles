@@ -243,11 +243,9 @@
       "start": "00:03:54,367",
       "end": "00:03:56,786",
       "en": "And the knot is a shinobi\nreverse butterfly knot.",
-      "es": "Y llevan un nudo ninja\nde mariposa invertida. {NUDOMARIPOSA}",
+      "es": "Y llevan un nudo ninja\nde mariposa invertida.",
       "translated": true,
-      "tags": [
-        "NUDOMARIPOSA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3195,11 +3193,9 @@
       "start": "00:27:54,172",
       "end": "00:27:56,966",
       "en": "<i>Fuma Ninja Blade Zanbato!</i>",
-      "es": "<i>¡Zanbato, espada ninja de los Fuma! {ZANBATOFUMA}</i>",
+      "es": "<i>¡Zanbato, espada ninja de los Fuma!</i>",
       "translated": true,
-      "tags": [
-        "ZANBATOFUMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4467,11 +4463,9 @@
       "start": "00:37:22,742",
       "end": "00:37:24,661",
       "en": "<i>Ninja Art: Spider Web Area!</i>",
-      "es": "<i>¡Arte ninja: Territorio de la Telaraña! {TERRTELARANA}</i>",
+      "es": "<i>¡Arte ninja: Territorio de la Telaraña!</i>",
       "translated": true,
-      "tags": [
-        "TERRTELARANA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4509,11 +4503,9 @@
       "start": "00:37:49,274",
       "end": "00:37:51,193",
       "en": "Naruto! It's the Ventriloquism Jutsu!",
-      "es": "¡Naruto! ¡Es la Técnica de Ventriloquia! {VENTRILOQUIA}",
+      "es": "¡Naruto! ¡Es la Técnica de Ventriloquia!",
       "translated": true,
-      "tags": [
-        "VENTRILOQUIA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4701,11 +4693,9 @@
       "start": "00:39:07,841",
       "end": "00:39:09,718",
       "en": "<i>Ant Lion Jutsu!</i>",
-      "es": "<i>¡Técnica de la Hormiga León! {HORMIGALEON}</i>",
+      "es": "<i>¡Técnica de la Hormiga León!</i>",
       "translated": true,
-      "tags": [
-        "HORMIGALEON"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6713,11 +6703,9 @@
       "start": "00:54:20,647",
       "end": "00:54:22,886",
       "en": "<i>Kagero Ninja Art: Ephemera!</i>",
-      "es": "<i>¡Arte ninja de Kagero: Efímera! {EFIMERA}</i>",
+      "es": "<i>¡Arte ninja de Kagero: Efímera!</i>",
       "translated": true,
-      "tags": [
-        "EFIMERA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9795,11 +9783,9 @@
       "start": "01:20:32,256",
       "end": "01:20:34,008",
       "en": "<i>Misty Flames Dance Jutsu!</i>",
-      "es": "<i>¡Danza de las Llamas Brumosas! {LLAMASBRUMA}</i>",
+      "es": "<i>¡Danza de las Llamas Brumosas!</i>",
       "translated": true,
-      "tags": [
-        "LLAMASBRUMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -11377,11 +11363,9 @@
       "start": "01:35:05,676",
       "end": "01:35:09,217",
       "en": "kept alive by the\n<i>Ninja Art: Corpse Puppet Jutsu!</i>",
-      "es": "que sigue vivo gracias al\n<i>¡Arte ninja: Técnica de la Marioneta de Cadáver!</i> {MARIONETACADAVER}",
+      "es": "que sigue vivo gracias al\n<i>¡Arte ninja: Técnica de la Marioneta de Cadáver!</i>",
       "translated": true,
-      "tags": [
-        "MARIONETACADAVER"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -11839,11 +11823,9 @@
       "start": "01:39:30,899",
       "end": "01:39:32,424",
       "en": "<i>Spell of the Mandala!</i>",
-      "es": "<i>¡Conjuro del Mandala! {MANDALA}</i>",
+      "es": "<i>¡Conjuro del Mandala!</i>",
       "translated": true,
-      "tags": [
-        "MANDALA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

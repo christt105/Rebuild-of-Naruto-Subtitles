@@ -7793,11 +7793,9 @@
       "start": "00:53:24,144",
       "end": "00:53:26,146",
       "en": "No, they're just Afterimage Clones.",
-      "es": "No, son clones de imagen residual.\n{CLONESRESIDUALES}",
+      "es": "No, son clones de imagen residual.",
       "translated": true,
-      "tags": [
-        "CLONESRESIDUALES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -14355,11 +14353,9 @@
       "start": "01:37:53,464",
       "end": "01:37:55,525",
       "en": "<i>Wind Style: Supreme Typhoon!</i>",
-      "es": "<i>¡Técnica de viento: Tifón Supremo!\n{TIFONSUPREMO}</i>",
+      "es": "<i>¡Técnica de viento: Tifón Supremo!</i>",
       "translated": true,
-      "tags": [
-        "TIFONSUPREMO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15997,11 +15993,9 @@
       "start": "01:50:45,868",
       "end": "01:50:48,120",
       "en": "The Great Sand Dune of the East...",
-      "es": "La Gran Duna del Este... {GRANDUNAESTE}",
+      "es": "La Gran Duna del Este...",
       "translated": true,
-      "tags": [
-        "GRANDUNAESTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

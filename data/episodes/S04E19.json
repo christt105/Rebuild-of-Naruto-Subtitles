@@ -6053,11 +6053,9 @@
       "start": "00:48:39,724",
       "end": "00:48:40,725",
       "en": "<i>Acid Flower!</i>",
-      "es": "<i>¡Flor Ácida! {FLORACIDA}</i>",
+      "es": "<i>¡Flor Ácida!</i>",
       "translated": true,
-      "tags": [
-        "FLORACIDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6995,11 +6993,9 @@
       "start": "00:56:32,597",
       "end": "00:56:34,057",
       "en": "<i>Hidden Jutsu: Kirisame.</i>",
-      "es": "<i>Técnica oculta: Kirisame. {KIRISAME}</i>",
+      "es": "<i>Técnica oculta: Kirisame.</i>",
       "translated": true,
-      "tags": [
-        "KIRISAME"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7077,11 +7073,9 @@
       "start": "00:57:05,518",
       "end": "00:57:07,145",
       "en": "<i>Water Style: Water Whip!</i>",
-      "es": "<i>¡Técnica acuática: Látigo de Agua! {LATIGOAGUA}</i>",
+      "es": "<i>¡Técnica acuática: Látigo de Agua!</i>",
       "translated": true,
-      "tags": [
-        "LATIGOAGUA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7189,11 +7183,9 @@
       "start": "00:57:54,965",
       "end": "00:57:56,384",
       "en": "<i>Lightning Style: Earth Flash!</i>",
-      "es": "<i>¡Técnica de trueno: Descarga Terrestre! {DESCARGATERRESTRE}</i>",
+      "es": "<i>¡Técnica de trueno: Descarga Terrestre!</i>",
       "translated": true,
-      "tags": [
-        "DESCARGATERRESTRE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9531,11 +9523,9 @@
       "start": "01:14:39,148",
       "end": "01:14:44,376",
       "en": "The dokudami plant should be\nabundant around here in the moist areas.",
-      "es": "Por aquí debería de haber mucho\ndokudami en las zonas húmedas. {DOKUDAMI}",
+      "es": "Por aquí debería de haber mucho\ndokudami en las zonas húmedas.",
       "translated": true,
-      "tags": [
-        "DOKUDAMI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

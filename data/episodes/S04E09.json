@@ -3573,11 +3573,9 @@
       "start": "00:25:18,621",
       "end": "00:25:19,914",
       "en": "<i>A Thousand Hand Strike!</i>",
-      "es": "<i>Golpe de las Mil Manos! {RAIGOMANOS}</i>",
+      "es": "<i>Golpe de las Mil Manos!</i>",
       "translated": true,
-      "tags": [
-        "RAIGOMANOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -53,11 +53,9 @@
       "start": "00:01:59,244",
       "end": "00:02:01,830",
       "en": "That's the\nVillage of Artisans, isn't it?",
-      "es": "Esa es la Villa de los Artesanos, ¿no? {VILLAARTESANOS}",
+      "es": "Esa es la Villa de los Artesanos, ¿no?",
       "translated": true,
-      "tags": [
-        "VILLAARTESANOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1015,11 +1013,9 @@
       "start": "00:09:10,107",
       "end": "00:09:11,692",
       "en": "The rope javelin.",
-      "es": "La jabalina con cuerda. {JABALINACUERDA}",
+      "es": "La jabalina con cuerda.",
       "translated": true,
-      "tags": [
-        "JABALINACUERDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1297,11 +1293,9 @@
       "start": "00:12:13,741",
       "end": "00:12:16,393",
       "en": "Guys calling themselves\nthe Four Celestials,",
-      "es": "Unos tipos que se hacen llamar\nlos Cuatro Celestiales, {CELESTIALES}",
+      "es": "Unos tipos que se hacen llamar\nlos Cuatro Celestiales,",
       "translated": true,
-      "tags": [
-        "CELESTIALES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2579,11 +2573,9 @@
       "start": "00:20:45,052",
       "end": "00:20:48,222",
       "en": "I'll isolate Gaara and drive him into\nthe Reverse Scale Position.",
-      "es": "Yo aislaré a Gaara y lo llevaré\na la posición de la Escama Invertida. {ESCAMAINVERTIDA}",
+      "es": "Yo aislaré a Gaara y lo llevaré\na la posición de la Escama Invertida.",
       "translated": true,
-      "tags": [
-        "ESCAMAINVERTIDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2721,11 +2713,9 @@
       "start": "00:22:09,911",
       "end": "00:22:12,497",
       "en": "<i>Flying Kujaku Double Edge Sword:</i>",
-      "es": "<i>¡Espadas Voladoras de Doble Filo\nde Kujaku: {ESPADASKUJAKU}</i>",
+      "es": "<i>¡Espadas Voladoras de Doble Filo\nde Kujaku:</i>",
       "translated": true,
-      "tags": [
-        "ESPADASKUJAKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2963,11 +2953,9 @@
       "start": "00:23:40,669",
       "end": "00:23:41,669",
       "en": "<i>Wind Slash!</i>",
-      "es": "<i>¡Corte de Viento! {CORTEVIENTO}</i>",
+      "es": "<i>¡Corte de Viento!</i>",
       "translated": true,
-      "tags": [
-        "CORTEVIENTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3125,11 +3113,9 @@
       "start": "00:24:42,798",
       "end": "00:24:44,466",
       "en": "<i>Dragon Eye: Fang Release: Dark Sword.</i>",
-      "es": "<i>Ojo del Dragón:\nLiberación del Colmillo: Espada Oscura. {ESPADAOSCURA}</i>",
+      "es": "<i>Ojo del Dragón:\nLiberación del Colmillo: Espada Oscura.</i>",
       "translated": true,
-      "tags": [
-        "ESPADAOSCURA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3807,11 +3793,9 @@
       "start": "00:30:47,686",
       "end": "00:30:49,974",
       "en": "<i>Wind Style: Great Sea Dragon!</i>",
-      "es": "<i>¡Técnica de viento:\nGran Dragón Marino! {DRAGONMARINO}</i>",
+      "es": "<i>¡Técnica de viento:\nGran Dragón Marino!</i>",
       "translated": true,
-      "tags": [
-        "DRAGONMARINO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3869,11 +3853,9 @@
       "start": "00:31:35,928",
       "end": "00:31:36,929",
       "en": "<i>Wind Reversal!</i>",
-      "es": "<i>¡Inversión del Viento! {INVERSIONVIENTO}</i>",
+      "es": "<i>¡Inversión del Viento!</i>",
       "translated": true,
-      "tags": [
-        "INVERSIONVIENTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4821,11 +4803,9 @@
       "start": "00:41:43,255",
       "end": "00:41:46,634",
       "en": "<i>Although I reduced the damage\nwith my Infinite Kujaku Armor, still...</i>",
-      "es": "<i>Aunque he amortiguado el golpe\ncon mi Armadura Infinita de Kujaku... {ARMADURAKUJAKU}</i>",
+      "es": "<i>Aunque he amortiguado el golpe\ncon mi Armadura Infinita de Kujaku...</i>",
       "translated": true,
-      "tags": [
-        "ARMADURAKUJAKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6953,11 +6933,9 @@
       "start": "00:58:36,138",
       "end": "00:58:38,391",
       "en": "<i>Kujaku Hurricane!</i>",
-      "es": "<i>¡Vendaval de Kujaku! {VENDAVALKUJAKU}</i>",
+      "es": "<i>¡Vendaval de Kujaku!</i>",
       "translated": true,
-      "tags": [
-        "VENDAVALKUJAKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7995,11 +7973,9 @@
       "start": "01:06:51,723",
       "end": "01:06:53,058",
       "en": "<i>Vortex Wind.</i>",
-      "es": "<i>Vórtice de Viento. {VORTICEVIENTO}</i>",
+      "es": "<i>Vórtice de Viento.</i>",
       "translated": true,
-      "tags": [
-        "VORTICEVIENTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8337,11 +8313,9 @@
       "start": "01:09:20,838",
       "end": "01:09:22,413",
       "en": "<i>Solid Blanks!</i>",
-      "es": "<i>¡Proyectiles Sólidos! {PROYECTILESSOLIDOS}</i>",
+      "es": "<i>¡Proyectiles Sólidos!</i>",
       "translated": true,
-      "tags": [
-        "PROYECTILESSOLIDOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9549,11 +9523,9 @@
       "start": "01:20:37,170",
       "end": "01:20:38,296",
       "en": "<i>Shukaku's Pike!</i>",
-      "es": "<i>¡Lanza de Shukaku! {LANZASHUKAKU}</i>",
+      "es": "<i>¡Lanza de Shukaku!</i>",
       "translated": true,
-      "tags": [
-        "LANZASHUKAKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

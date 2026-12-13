@@ -783,11 +783,9 @@
       "start": "00:06:10,988",
       "end": "00:06:13,491",
       "en": "Bring me the Paw Encyclopedia.",
-      "es": "Tráeme la Enciclopedia de Patas. {PAWENC}",
+      "es": "Tráeme la Enciclopedia de Patas.",
       "translated": true,
-      "tags": [
-        "PAWENC"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1975,11 +1973,9 @@
       "start": "00:14:58,848",
       "end": "00:15:00,099",
       "en": "Your silvervine drink, miss.",
-      "es": "Su bebida de matatabi, señorita. {MATATABI}",
+      "es": "Su bebida de matatabi, señorita.",
       "translated": true,
-      "tags": [
-        "MATATABI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3027,11 +3023,9 @@
       "start": "00:23:11,349",
       "end": "00:23:13,600",
       "en": "No, it seems to be a vendetta.",
-      "es": "No, parece ser una vendetta. {VENDETTA}",
+      "es": "No, parece ser una vendetta.",
       "translated": true,
-      "tags": [
-        "VENDETTA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5499,11 +5493,9 @@
       "start": "00:41:24,207",
       "end": "00:41:27,460",
       "en": "It belongs to the Hidden Lock Village\nin the Land of Key.",
-      "es": "Pertenece a la Villa Oculta del Cerrojo\ndel País de la Llave. {LOCK}",
+      "es": "Pertenece a la Villa Oculta del Cerrojo\ndel País de la Llave.",
       "translated": true,
-      "tags": [
-        "LOCK"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -10831,11 +10823,9 @@
       "start": "01:22:55,654",
       "end": "01:22:57,990",
       "en": "Pachinko Jutsu!",
-      "es": "¡Técnica Pachinko! {PACHINKO}",
+      "es": "¡Técnica Pachinko!",
       "translated": true,
-      "tags": [
-        "PACHINKO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -1113,11 +1113,9 @@
       "start": "00:07:49,051",
       "end": "00:07:53,055",
       "en": "suggest the Demon Desert\nas a suitable arena.",
-      "es": "el Desierto de los Demonios {DEMONDES}\ncomo escenario.",
+      "es": "el Desierto de los Demonios\ncomo escenario.",
       "translated": true,
-      "tags": [
-        "DEMONDES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7305,11 +7303,9 @@
       "start": "00:47:16,351",
       "end": "00:47:17,561",
       "en": "<i>Sand Letters!</i>",
-      "es": "<i>¡Letras de Arena! {LETRASARENA}</i>",
+      "es": "<i>¡Letras de Arena!</i>",
       "translated": true,
-      "tags": [
-        "LETRASARENA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12587,11 +12583,9 @@
       "start": "01:21:18,832",
       "end": "01:21:20,834",
       "en": "<i>Hidden Waterfall Hurricane!</i>",
-      "es": "<i>¡Remolino de la Cascada! {REMCASCADA}</i>",
+      "es": "<i>¡Remolino de la Cascada!</i>",
       "translated": true,
-      "tags": [
-        "REMCASCADA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:37:01.746804+00:00",
+  "generated_at": "2026-12-13T19:18:35.289869+00:00",
   "seasons": [
     "Naruto",
     "Naruto Gaiden",
@@ -68,13 +68,7 @@
       "notes": "PR #13",
       "cue_count": 1351,
       "translated_count": 1333,
-      "unresolved_tags": [
-        "LOCK",
-        "MATATABI",
-        "PACHINKO",
-        "PAWENC",
-        "VENDETTA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -98,9 +92,7 @@
       "notes": "PR #17",
       "cue_count": 1309,
       "translated_count": 1287,
-      "unresolved_tags": [
-        "PESCA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -112,9 +104,7 @@
       "notes": "PR #21",
       "cue_count": 1774,
       "translated_count": 1727,
-      "unresolved_tags": [
-        "SANGRE"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -150,10 +140,7 @@
       "notes": "PR #28 — PR #31",
       "cue_count": 1706,
       "translated_count": 1678,
-      "unresolved_tags": [
-        "COMBONARUTO",
-        "REINODIABLO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -165,9 +152,7 @@
       "notes": "PR #29 — PR #31",
       "cue_count": 1251,
       "translated_count": 1235,
-      "unresolved_tags": [
-        "DARKNIN"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -191,9 +176,7 @@
       "notes": "PR #34, PR #42",
       "cue_count": 915,
       "translated_count": 899,
-      "unresolved_tags": [
-        "VIGOR"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -205,9 +188,7 @@
       "notes": "PR #35, PR #42",
       "cue_count": 952,
       "translated_count": 942,
-      "unresolved_tags": [
-        "HOMBREBESTIA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -243,17 +224,7 @@
       "notes": "PR #39, PR #52",
       "cue_count": 1365,
       "translated_count": 1340,
-      "unresolved_tags": [
-        "EFIMERA",
-        "HORMIGALEON",
-        "LLAMASBRUMA",
-        "MANDALA",
-        "MARIONETACADAVER",
-        "NUDOMARIPOSA",
-        "TERRTELARANA",
-        "VENTRILOQUIA",
-        "ZANBATOFUMA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -265,17 +236,7 @@
       "notes": "PR #40, PR #52",
       "cue_count": 1047,
       "translated_count": 1025,
-      "unresolved_tags": [
-        "ABEJASEXPLOSIVAS",
-        "BIKOCHU",
-        "ENJAMBREABEJAS",
-        "HAKKEPROTECCION",
-        "INVOCINSECTOS",
-        "LIBROKAMIZURU",
-        "MIEL",
-        "MILAGUIJONES",
-        "MUROINSECTOS"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -287,19 +248,7 @@
       "notes": "PR #41, PR #52",
       "cue_count": 882,
       "translated_count": 871,
-      "unresolved_tags": [
-        "AVALANCHAPIEDRAS",
-        "BOLARELAMPAGO",
-        "COLMILLORAYO",
-        "CURRCASTIGO",
-        "CURRVIDA",
-        "FUNERALTRUENO",
-        "HAVETONI",
-        "MINAKATABAMI",
-        "PAISPANTANOS",
-        "PATADAHACHA",
-        "TORNADONEGRO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -311,22 +260,7 @@
       "notes": "PR #43, PR #52",
       "cue_count": 1151,
       "translated_count": 1134,
-      "unresolved_tags": [
-        "ARMADURAKUJAKU",
-        "CELESTIALES",
-        "CORTEVIENTO",
-        "DRAGONMARINO",
-        "ESCAMAINVERTIDA",
-        "ESPADAOSCURA",
-        "ESPADASKUJAKU",
-        "INVERSIONVIENTO",
-        "JABALINACUERDA",
-        "LANZASHUKAKU",
-        "PROYECTILESSOLIDOS",
-        "VENDAVALKUJAKU",
-        "VILLAARTESANOS",
-        "VORTICEVIENTO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -338,12 +272,7 @@
       "notes": "PR #44, PR #52",
       "cue_count": 725,
       "translated_count": 718,
-      "unresolved_tags": [
-        "LANZACARACOLA",
-        "LATICARACOLA",
-        "PRISIONNIEBLA",
-        "REYCARACOLAS"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -355,9 +284,7 @@
       "notes": "PR #46, PR #52",
       "cue_count": 1140,
       "translated_count": 1125,
-      "unresolved_tags": [
-        "OLABARRO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -369,12 +296,7 @@
       "notes": "PR #48, PR #52",
       "cue_count": 1422,
       "translated_count": 1398,
-      "unresolved_tags": [
-        "DERRUMBEROCAS",
-        "KAKASHIAMIGOS",
-        "KAKASHIFRIO",
-        "MORIRSHINOBI"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -398,11 +320,7 @@
       "notes": "PR #53, PR #66",
       "cue_count": 1340,
       "translated_count": 1330,
-      "unresolved_tags": [
-        "DEMONDES",
-        "LETRASARENA",
-        "REMCASCADA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -414,20 +332,7 @@
       "notes": "PR #54, PR #66",
       "cue_count": 1345,
       "translated_count": 1331,
-      "unresolved_tags": [
-        "CAIDAHOJA",
-        "CONFETI",
-        "DEMONDES",
-        "FOSACASCADA",
-        "HURACANARENA",
-        "LLOVIZNA",
-        "LLUVIAAGUJAS",
-        "PUERTALLUVIA",
-        "PUNOSILENTE",
-        "SELLALMACEN",
-        "SIETERESP",
-        "TRANSPROLLO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -439,19 +344,7 @@
       "notes": "PR #55, PR #66",
       "cue_count": 1326,
       "translated_count": 1311,
-      "unresolved_tags": [
-        "ACUATICAMEDICA",
-        "AGUJACHAKRA",
-        "CAPULLOFUU",
-        "DEMONDES",
-        "DHARMASILUETA",
-        "FORMARARENA",
-        "METEORITO",
-        "PILARESDHARMA",
-        "SAGANKEN",
-        "SELLODHARMA",
-        "SHURIKENAGUA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -487,9 +380,7 @@
       "notes": "PR #58, PR #66",
       "cue_count": 1235,
       "translated_count": 1221,
-      "unresolved_tags": [
-        "DIVFARMACIA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -525,9 +416,7 @@
       "notes": "PR #61, PR #66",
       "cue_count": 1537,
       "translated_count": 1520,
-      "unresolved_tags": [
-        "RAIGOMANOS"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -551,24 +440,7 @@
       "notes": "PR #63, PR #66",
       "cue_count": 1947,
       "translated_count": 1931,
-      "unresolved_tags": [
-        "BESOAMOR",
-        "CAPULLOINSECTOS",
-        "CLONESJADE",
-        "COLUMNAJADE",
-        "DRAGONCRISTAL",
-        "ESPEJOJADE",
-        "FORMACIONHAKKE",
-        "HAKKE32",
-        "HOJAJADE",
-        "JADEOCTOGONAL",
-        "LABERINTOJADE",
-        "PISTOLAGUA",
-        "PISTOLASAPO",
-        "PRISIONCRISTAL",
-        "PRISIONJADE",
-        "TECNICACRISTAL"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -580,23 +452,7 @@
       "notes": "PR #64, PR #66",
       "cue_count": 1834,
       "translated_count": 1802,
-      "unresolved_tags": [
-        "BARRERACUATRO",
-        "DANZASHURIKENJADE",
-        "DESCARGATINTA",
-        "DRAGONASCENDENTE",
-        "DRAGONCRISTAL",
-        "FLECHALUZ",
-        "FRUTOCARMESI",
-        "HOJAJADE",
-        "MUROCRISTALOCHO",
-        "PISTOLASAPO",
-        "PRISIONHUMO",
-        "SENDADIVINA",
-        "SENSORESPIRITUAL",
-        "SHURIKENHEXCRISTAL",
-        "VIDAMUERTE"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -608,20 +464,7 @@
       "notes": "PR #65, PR #78",
       "cue_count": 1320,
       "translated_count": 1297,
-      "unresolved_tags": [
-        "BARRERACUATRO",
-        "BOMBASFUEGOSAPO",
-        "CLONESHUMO",
-        "DRAGONHUMO",
-        "ESCUDOACUATICO",
-        "FORMACIONHUSO",
-        "FRUTOCARMESI",
-        "HUMOOSCURO",
-        "MANOOLAS",
-        "PISTOLASAPO",
-        "PRISIONHUMOATADURA",
-        "SHURIKENCRISTAL"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -645,12 +488,7 @@
       "notes": "PR #74, PR #78",
       "cue_count": 850,
       "translated_count": 841,
-      "unresolved_tags": [
-        "BLOQUEOTOBI",
-        "CUATROTIBURONES",
-        "LAGARTOGORGUERA",
-        "MACHACATOPOS"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -674,9 +512,7 @@
       "notes": "PR #72, PR #78",
       "cue_count": 602,
       "translated_count": 595,
-      "unresolved_tags": [
-        "CARASAPO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -700,13 +536,7 @@
       "notes": "PR #73, PR #78",
       "cue_count": 979,
       "translated_count": 969,
-      "unresolved_tags": [
-        "DESCARGATERRESTRE",
-        "DOKUDAMI",
-        "FLORACIDA",
-        "KIRISAME",
-        "LATIGOAGUA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -718,14 +548,7 @@
       "notes": "PR #68, PR #78",
       "cue_count": 1052,
       "translated_count": 1037,
-      "unresolved_tags": [
-        "ATADURAVERBAL",
-        "BOMBABURBUJAS",
-        "FURIATSUCHIGUMO",
-        "GRANEXPLOSION",
-        "MUGENHOUYO",
-        "SEPARACION"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -761,9 +584,7 @@
       "notes": "PR #76, PR #78",
       "cue_count": 1063,
       "translated_count": 1029,
-      "unresolved_tags": [
-        "KYUSUKEVELOZ"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -847,9 +668,7 @@
       "notes": "PR #89, PR #106",
       "cue_count": 1838,
       "translated_count": 1820,
-      "unresolved_tags": [
-        "DOBLEPANTERA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -861,10 +680,7 @@
       "notes": "PR #94, PR #106",
       "cue_count": 1112,
       "translated_count": 1107,
-      "unresolved_tags": [
-        "ARTEMAS",
-        "OCULTACIONESCARCHA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -876,20 +692,7 @@
       "notes": "PR #81, PR #106",
       "cue_count": 1400,
       "translated_count": 1372,
-      "unresolved_tags": [
-        "AGUJASKUSHIMARU",
-        "ARANANUIBARI",
-        "CARGAPROFUNDA",
-        "CASTILLOKIKYO",
-        "COLMILLORAYO",
-        "CORRIBARRO",
-        "KIBADESCARGA",
-        "PIEDRASVOLADORAS",
-        "PUERTATRUENO",
-        "SHIBUKIEXPLOSIONES",
-        "TAJONIEBLA",
-        "TSUKIKAGE"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -901,10 +704,7 @@
       "notes": "PR #87, PR #106",
       "cue_count": 1083,
       "translated_count": 1078,
-      "unresolved_tags": [
-        "ESEMATSU",
-        "GLOBOSAGUA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -940,9 +740,7 @@
       "notes": "PR #86, PR #109",
       "cue_count": 1359,
       "translated_count": 1333,
-      "unresolved_tags": [
-        "KYUSUKEVELOZ"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -966,9 +764,7 @@
       "notes": "PR #83, PR #109",
       "cue_count": 1526,
       "translated_count": 1501,
-      "unresolved_tags": [
-        "E15TIERRA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1016,9 +812,7 @@
       "notes": "PR #80, PR #109",
       "cue_count": 1039,
       "translated_count": 1021,
-      "unresolved_tags": [
-        "HONOIKAZUCHI"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1030,11 +824,7 @@
       "notes": "[PR #105], [PR #110]",
       "cue_count": 1928,
       "translated_count": 1900,
-      "unresolved_tags": [
-        "CLONESRESIDUALES",
-        "GRANDUNAESTE",
-        "TIFONSUPREMO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1046,21 +836,7 @@
       "notes": "[PR #102], [PR #110]",
       "cue_count": 1214,
       "translated_count": 1202,
-      "unresolved_tags": [
-        "ALDEABAMBU",
-        "AUN",
-        "BANDARAYO",
-        "CHICOHURACAN",
-        "COLISEO",
-        "GRANIZOAGUA",
-        "HUMANOEXP",
-        "KETSURYUGAN",
-        "MERCADERMUERTE",
-        "RAIMEIRELAMPAGO",
-        "SUZURANLLAMA",
-        "VALLEINFIERNO",
-        "VENDAVALDEV"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1072,12 +848,7 @@
       "notes": "[PR #104], [PR #110]",
       "cue_count": 1556,
       "translated_count": 1543,
-      "unresolved_tags": [
-        "FUSHU",
-        "MATADEMONIOS",
-        "PLATAASCENDENTE",
-        "TOBARI"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1089,13 +860,7 @@
       "notes": "[PR #107], [PR #110]",
       "cue_count": 2724,
       "translated_count": 2705,
-      "unresolved_tags": [
-        "AMAGURIAMA",
-        "BAILENUBE",
-        "INVOCINSECTOS",
-        "SAMBAARENA",
-        "SORAKU"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1107,9 +872,7 @@
       "notes": "[PR #103], [PR #110]",
       "cue_count": 1779,
       "translated_count": 1765,
-      "unresolved_tags": [
-        "REINAGULA"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     },
     {
@@ -1121,28 +884,7 @@
       "notes": "[PR #108], [PR #110]",
       "cue_count": 3809,
       "translated_count": 3768,
-      "unresolved_tags": [
-        "ALASHIERRO",
-        "BOLARELAMPAGO",
-        "CORTEHUESOS",
-        "FORMACIONGENBU",
-        "INUKAITAKERU",
-        "MANUALESTRATEGIA",
-        "MARCAARENA",
-        "PALACIODRAGON",
-        "PUNOHIERRO",
-        "RAFAGABORUTO",
-        "RASENGANINVISIBLE",
-        "RELAMPAGOPURPURA",
-        "SELLADOCENIZA",
-        "SEPULTURASERPIENTES",
-        "SERPIENTEELECTRICA",
-        "SHURIKENRELAMPAGO",
-        "SOBRECARGA",
-        "SUBARUBOSHI",
-        "TRANSFORMACIONERMITANA",
-        "TRENTRUENO"
-      ],
+      "unresolved_tags": [],
       "srt_error": null
     }
   ],
@@ -1150,6 +892,6 @@
     "episodes": 73,
     "cues_total": 98189,
     "cues_translated": 96870,
-    "unresolved_tags": 206
+    "unresolved_tags": 0
   }
 }

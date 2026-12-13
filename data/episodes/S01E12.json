@@ -8373,11 +8373,9 @@
       "start": "01:04:06,133",
       "end": "01:04:10,012",
       "en": "the legendary \"Dark Ninja,\" feared by all!",
-      "es": "¡el legendario \"Ninja de las Tinieblas\",\ntemido por todos! {DARKNIN}",
+      "es": "¡el legendario \"Ninja de las Tinieblas\",\ntemido por todos!",
       "translated": true,
-      "tags": [
-        "DARKNIN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

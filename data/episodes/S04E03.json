@@ -93,11 +93,9 @@
       "start": "00:00:36,202",
       "end": "00:00:37,704",
       "en": "<i>Medical Water Style:\nWater Mosquito!</i>",
-      "es": "<i>¡Técnica acuática médica:\nMosquito de Agua! {ACUATICAMEDICA}</i>",
+      "es": "<i>¡Técnica acuática médica:\nMosquito de Agua!</i>",
       "translated": true,
-      "tags": [
-        "ACUATICAMEDICA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1005,11 +1003,9 @@
       "start": "00:07:07,009",
       "end": "00:07:09,011",
       "en": "<i>Sand Formation: Shisa!</i>",
-      "es": "<i>¡Formación de Arena: Shisa! {FORMARARENA}</i>",
+      "es": "<i>¡Formación de Arena: Shisa!</i>",
       "translated": true,
-      "tags": [
-        "FORMARARENA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1197,11 +1193,9 @@
       "start": "00:08:27,415",
       "end": "00:08:28,625",
       "en": "<i>Saganken: Sand Stone Fist!</i>",
-      "es": "<i>¡Saganken: Puño de Arenisca! {SAGANKEN}</i>",
+      "es": "<i>¡Saganken: Puño de Arenisca!</i>",
       "translated": true,
-      "tags": [
-        "SAGANKEN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4559,11 +4553,9 @@
       "start": "00:31:34,568",
       "end": "00:31:38,602",
       "en": "<i>This place is called Demon Desert\nbecause it's difficult to survive</i>",
-      "es": "<i>Se llama Desierto de los Demonios {DEMONDES}\nporque cuesta sobrevivir en él,</i>",
+      "es": "<i>Se llama Desierto de los Demonios\nporque cuesta sobrevivir en él,</i>",
       "translated": true,
-      "tags": [
-        "DEMONDES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7131,11 +7123,9 @@
       "start": "00:52:13,659",
       "end": "00:52:15,620",
       "en": "<i>Dharma Power: Silhouette.</i>",
-      "es": "<i>Poder del Dharma: Silueta. {DHARMASILUETA}</i>",
+      "es": "<i>Poder del Dharma: Silueta.</i>",
       "translated": true,
-      "tags": [
-        "DHARMASILUETA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7263,11 +7253,9 @@
       "start": "00:53:41,488",
       "end": "00:53:43,406",
       "en": "<i>Dharma Sealing Jutsu:</i>",
-      "es": "<i>¡Técnica de Sellado del Dharma:\n{SELLODHARMA}</i>",
+      "es": "<i>¡Técnica de Sellado del Dharma:</i>",
       "translated": true,
-      "tags": [
-        "SELLODHARMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8795,11 +8783,9 @@
       "start": "01:07:30,421",
       "end": "01:07:32,131",
       "en": "<i>Ninja Art: Cocoon...</i>",
-      "es": "<i>Arte ninja: Capullo... {CAPULLOFUU}</i>",
+      "es": "<i>Arte ninja: Capullo...</i>",
       "translated": true,
-      "tags": [
-        "CAPULLOFUU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9687,11 +9673,9 @@
       "start": "01:14:14,516",
       "end": "01:14:16,226",
       "en": "<i>Water Style: Water Shuriken!</i>",
-      "es": "<i>¡Técnica acuática:\nShuriken de Agua! {SHURIKENAGUA}</i>",
+      "es": "<i>¡Técnica acuática:\nShuriken de Agua!</i>",
       "translated": true,
-      "tags": [
-        "SHURIKENAGUA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9699,11 +9683,9 @@
       "start": "01:14:16,653",
       "end": "01:14:18,446",
       "en": "<i>Deadly Shell Meteorite!</i>",
-      "es": "<i>¡Meteorito de Concha Mortal! {METEORITO}</i>",
+      "es": "<i>¡Meteorito de Concha Mortal!</i>",
       "translated": true,
-      "tags": [
-        "METEORITO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9721,11 +9703,9 @@
       "start": "01:14:24,751",
       "end": "01:14:26,753",
       "en": "<i>Dharma Barrier:\nCelestial Pillars!</i>",
-      "es": "<i>¡Barrera del Dharma:\nPilares Celestiales! {PILARESDHARMA}</i>",
+      "es": "<i>¡Barrera del Dharma:\nPilares Celestiales!</i>",
       "translated": true,
-      "tags": [
-        "PILARESDHARMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -10113,11 +10093,9 @@
       "start": "01:17:12,461",
       "end": "01:17:14,379",
       "en": "<i>Gentle Fist: Chakra Point Needle!</i>",
-      "es": "<i>¡Técnica blanda:\nAguja de Chakra! {AGUJACHAKRA}</i>",
+      "es": "<i>¡Técnica blanda:\nAguja de Chakra!</i>",
       "translated": true,
-      "tags": [
-        "AGUJACHAKRA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

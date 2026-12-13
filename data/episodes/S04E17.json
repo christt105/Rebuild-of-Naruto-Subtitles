@@ -4783,11 +4783,9 @@
       "start": "00:35:00,447",
       "end": "00:35:05,268",
       "en": "Now then... Shall we begin our\n\"Water in a Frog's Face\" training?",
-      "es": "Y bien... ¿Empezamos con el ejercicio\n«Agua en la cara del sapo»? {CARASAPO}",
+      "es": "Y bien... ¿Empezamos con el ejercicio\n«Agua en la cara del sapo»?",
       "translated": true,
-      "tags": [
-        "CARASAPO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

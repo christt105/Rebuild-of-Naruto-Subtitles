@@ -4033,11 +4033,9 @@
       "start": "00:32:19,479",
       "end": "00:32:21,522",
       "en": "I'm Kyusuke the Swift.",
-      "es": "Soy Kyusuke el Veloz. {KYUSUKEVELOZ}",
+      "es": "Soy Kyusuke el Veloz.",
       "translated": true,
-      "tags": [
-        "KYUSUKEVELOZ"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

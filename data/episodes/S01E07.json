@@ -10103,11 +10103,9 @@
       "start": "01:15:13,544",
       "end": "01:15:15,922",
       "en": "<i>Shadow Clone Jutsu: Fishing Version!</i>",
-      "es": "<i>¡Técnica de Clones de Sombra: Versión Pesca!</i> {PESCA}",
+      "es": "<i>¡Técnica de Clones de Sombra: Versión Pesca!</i>",
       "translated": true,
-      "tags": [
-        "PESCA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

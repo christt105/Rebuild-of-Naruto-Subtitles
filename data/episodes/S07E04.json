@@ -10233,11 +10233,9 @@
       "start": "00:48:07,242",
       "end": "00:48:09,334",
       "en": "I'm going to Amaguriama.",
-      "es": "Yo me voy a Amaguriama. {AMAGURIAMA}",
+      "es": "Yo me voy a Amaguriama.",
       "translated": true,
-      "tags": [
-        "AMAGURIAMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15195,11 +15193,9 @@
       "start": "01:11:35,515",
       "end": "01:11:40,754",
       "en": "For entertainment, Brother might perchance...\nperform the \"Hidden Cloud Dance.\"",
-      "es": "Y para animar la fiesta, tal vez mi hermano\nse atreva a bailar... el «Baile de la Nube». {BAILENUBE}",
+      "es": "Y para animar la fiesta, tal vez mi hermano\nse atreva a bailar... el «Baile de la Nube».",
       "translated": true,
-      "tags": [
-        "BAILENUBE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15467,11 +15463,9 @@
       "start": "01:12:49,364",
       "end": "01:12:52,951",
       "en": "Okay! Gaara will do\nthe \"Hidden Sand Samba.\"",
-      "es": "¡Vale! Gaara hará la «Samba de la Arena». {SAMBAARENA}",
+      "es": "¡Vale! Gaara hará la «Samba de la Arena».",
       "translated": true,
-      "tags": [
-        "SAMBAARENA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -17619,11 +17613,9 @@
       "start": "01:24:33,151",
       "end": "01:24:35,074",
       "en": "I heard there's a place\ncalled Soraku.",
-      "es": "Me han hablado de un sitio llamado Soraku. {SORAKU}",
+      "es": "Me han hablado de un sitio llamado Soraku.",
       "translated": true,
-      "tags": [
-        "SORAKU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -17871,11 +17863,9 @@
       "start": "01:25:58,903",
       "end": "01:26:00,112",
       "en": "<i>Insect Summoning Jutsu!</i>",
-      "es": "<i>¡Técnica de Invocación de Insectos! {INVOCINSECTOS}</i>",
+      "es": "<i>¡Técnica de Invocación de Insectos!</i>",
       "translated": true,
-      "tags": [
-        "INVOCINSECTOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

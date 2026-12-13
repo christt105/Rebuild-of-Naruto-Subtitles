@@ -1123,11 +1123,9 @@
       "start": "00:10:34,676",
       "end": "00:10:37,304",
       "en": "<i>Crystal Style: Divine Pathway jutsu!</i>",
-      "es": "<i>¡Técnica de cristal: Senda Divina!\n{SENDADIVINA}</i>",
+      "es": "<i>¡Técnica de cristal: Senda Divina!</i>",
       "translated": true,
-      "tags": [
-        "SENDADIVINA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1155,11 +1153,9 @@
       "start": "00:10:55,905",
       "end": "00:10:59,200",
       "en": "<i>Giant Crystal Hexagonal Shuriken!</i>",
-      "es": "<i>¡Shuriken Hexagonal Gigante\nde Cristal! {SHURIKENHEXCRISTAL}</i>",
+      "es": "<i>¡Shuriken Hexagonal Gigante\nde Cristal!</i>",
       "translated": true,
-      "tags": [
-        "SHURIKENHEXCRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1247,11 +1243,9 @@
       "start": "00:11:47,875",
       "end": "00:11:51,128",
       "en": "<i>Crystal Style:\nCrystal Wall, 8th Formation!</i>",
-      "es": "<i>¡Técnica de cristal:\nMuro de Cristal, Octava Formación! {MUROCRISTALOCHO}</i>",
+      "es": "<i>¡Técnica de cristal:\nMuro de Cristal, Octava Formación!</i>",
       "translated": true,
-      "tags": [
-        "MUROCRISTALOCHO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5309,11 +5303,9 @@
       "start": "00:43:25,689",
       "end": "00:43:27,483",
       "en": "<i>Crystal Style: Jade Crystal Blade!</i>",
-      "es": "<i>¡Técnica de cristal: Hoja de Jade!\n{HOJAJADE}</i>",
+      "es": "<i>¡Técnica de cristal: Hoja de Jade!</i>",
       "translated": true,
-      "tags": [
-        "HOJAJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6031,11 +6023,9 @@
       "start": "00:47:41,028",
       "end": "00:47:43,573",
       "en": "<i>Hexagonal Crystal Shuriken:\nWild Dance!</i>",
-      "es": "<i>¡Shuriken Hexagonal de Cristal:\nDanza Salvaje! {DANZASHURIKENJADE}</i>",
+      "es": "<i>¡Shuriken Hexagonal de Cristal:\nDanza Salvaje!</i>",
       "translated": true,
-      "tags": [
-        "DANZASHURIKENJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -11043,11 +11033,9 @@
       "start": "01:21:22,841",
       "end": "01:21:26,303",
       "en": "We will proceed with\nthe Four-Corner Sealing Barrier.",
-      "es": "Usaremos la Barrera de Sellado\nde las Cuatro Esquinas. {BARRERACUATRO}",
+      "es": "Usaremos la Barrera de Sellado\nde las Cuatro Esquinas.",
       "translated": true,
-      "tags": [
-        "BARRERACUATRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12155,11 +12143,9 @@
       "start": "01:28:17,339",
       "end": "01:28:19,758",
       "en": "Eat this!\n<i>Vanishing Smoke Prison!</i>",
-      "es": "¡Toma!\n<i>¡Prisión de Humo Evanescente! {PRISIONHUMO}</i>",
+      "es": "¡Toma!\n<i>¡Prisión de Humo Evanescente!</i>",
       "translated": true,
-      "tags": [
-        "PRISIONHUMO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12357,11 +12343,9 @@
       "start": "01:29:30,245",
       "end": "01:29:32,789",
       "en": "<i>Seize the enemy with\nyour Spirit sensor</i>",
-      "es": "<i>Detecta al enemigo con tu sensor espiritual,\n{SENSORESPIRITUAL}</i>",
+      "es": "<i>Detecta al enemigo con tu sensor espiritual,</i>",
       "translated": true,
-      "tags": [
-        "SENSORESPIRITUAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12539,11 +12523,9 @@
       "start": "01:30:36,728",
       "end": "01:30:37,979",
       "en": "<i>Rising Dragon Control!</i>",
-      "es": "<i>¡Control del Dragón Ascendente!\n{DRAGONASCENDENTE}</i>",
+      "es": "<i>¡Control del Dragón Ascendente!</i>",
       "translated": true,
-      "tags": [
-        "DRAGONASCENDENTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -13101,11 +13083,9 @@
       "start": "01:35:30,412",
       "end": "01:35:32,456",
       "en": "<i>Ninja Art: Ink Flush.</i>",
-      "es": "<i>Arte ninja: Descarga de Tinta.\n{DESCARGATINTA}</i>",
+      "es": "<i>Arte ninja: Descarga de Tinta.</i>",
       "translated": true,
-      "tags": [
-        "DESCARGATINTA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -13163,11 +13143,9 @@
       "start": "01:35:49,291",
       "end": "01:35:51,001",
       "en": "<i>Crystal Style:\nBurst Crystal Falling Dragon!</i>",
-      "es": "<i>¡Técnica de cristal: Descenso\ndel Dragón Estallante! {DRAGONCRISTAL}</i>",
+      "es": "<i>¡Técnica de cristal: Descenso\ndel Dragón Estallante!</i>",
       "translated": true,
-      "tags": [
-        "DRAGONCRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16085,11 +16063,9 @@
       "start": "01:59:25,428",
       "end": "01:59:27,555",
       "en": "<i>Collaboration Ninjutsu!\nWind Style: Toad Water Pistol!</i>",
-      "es": "<i>¡Ninjutsu combinado! ¡Técnica de viento:\nPistola de Agua del Sapo! {PISTOLASAPO}</i>",
+      "es": "<i>¡Ninjutsu combinado! ¡Técnica de viento:\nPistola de Agua del Sapo!</i>",
       "translated": true,
-      "tags": [
-        "PISTOLASAPO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -17817,11 +17793,9 @@
       "start": "02:18:47,339",
       "end": "02:18:51,051",
       "en": "<i>Crystal Style: Crimson Fruit!</i>",
-      "es": "<i>¡Técnica de cristal: Fruto Carmesí!\n{FRUTOCARMESI}</i>",
+      "es": "<i>¡Técnica de cristal: Fruto Carmesí!</i>",
       "translated": true,
-      "tags": [
-        "FRUTOCARMESI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -18249,11 +18223,9 @@
       "start": "02:22:59,925",
       "end": "02:23:01,635",
       "en": "<i>Chakra points! Life and Death!</i>",
-      "es": "<i>¡Puntos de Chakra: Vida y Muerte!\n{VIDAMUERTE}</i>",
+      "es": "<i>¡Puntos de Chakra: Vida y Muerte!</i>",
       "translated": true,
-      "tags": [
-        "VIDAMUERTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -18271,11 +18243,9 @@
       "start": "02:23:19,277",
       "end": "02:23:22,072",
       "en": "<i>Crystal Style: Arrow of Light!</i>",
-      "es": "<i>¡Técnica de cristal: Flecha de Luz!\n{FLECHALUZ}</i>",
+      "es": "<i>¡Técnica de cristal: Flecha de Luz!</i>",
       "translated": true,
-      "tags": [
-        "FLECHALUZ"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

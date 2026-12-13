@@ -2203,11 +2203,9 @@
       "start": "00:16:59,471",
       "end": "00:17:03,308",
       "en": "It looks like the Severing Jutsu\nrequires potions to perform.",
-      "es": "La Técnica de Separación {SEPARACION}\nparece requerir un preparado.",
+      "es": "La Técnica de Separación\nparece requerir un preparado.",
       "translated": true,
-      "tags": [
-        "SEPARACION"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3595,11 +3593,9 @@
       "start": "00:26:14,281",
       "end": "00:26:16,366",
       "en": "<i>Multi-Mugenhouyo!</i>",
-      "es": "<i>¡Mugenhouyo Múltiple! {MUGENHOUYO}</i>",
+      "es": "<i>¡Mugenhouyo Múltiple!</i>",
       "translated": true,
-      "tags": [
-        "MUGENHOUYO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5277,11 +5273,9 @@
       "start": "00:37:27,745",
       "end": "00:37:28,996",
       "en": "<i>Wordbind Jutsu.</i>",
-      "es": "<i>Técnica de Atadura Verbal. {ATADURAVERBAL}</i>",
+      "es": "<i>Técnica de Atadura Verbal.</i>",
       "translated": true,
-      "tags": [
-        "ATADURAVERBAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5689,11 +5683,9 @@
       "start": "00:40:43,774",
       "end": "00:40:44,986",
       "en": "<i>Great Explosion!</i>",
-      "es": "<i>¡Gran Explosión! {GRANEXPLOSION}</i>",
+      "es": "<i>¡Gran Explosión!</i>",
       "translated": true,
-      "tags": [
-        "GRANEXPLOSION"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7221,11 +7213,9 @@
       "start": "00:53:25,035",
       "end": "00:53:26,203",
       "en": "<i>Bubble Bomb!</i>",
-      "es": "<i>¡Bomba de Burbujas! {BOMBABURBUJAS}</i>",
+      "es": "<i>¡Bomba de Burbujas!</i>",
       "translated": true,
-      "tags": [
-        "BOMBABURBUJAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7553,11 +7543,9 @@
       "start": "00:56:02,776",
       "end": "00:56:04,486",
       "en": "<i>Fury Jutsu!</i>",
-      "es": "<i>¡Técnica de la Furia! {FURIATSUCHIGUMO}</i>",
+      "es": "<i>¡Técnica de la Furia!</i>",
       "translated": true,
-      "tags": [
-        "FURIATSUCHIGUMO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -4063,11 +4063,9 @@
       "start": "00:31:50,780",
       "end": "00:31:52,365",
       "en": "<i>Crystal Prison!</i>",
-      "es": "<i>¡Prisión de Cristal! {PRISIONCRISTAL}</i>",
+      "es": "<i>¡Prisión de Cristal!</i>",
       "translated": true,
-      "tags": [
-        "PRISIONCRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5875,11 +5873,9 @@
       "start": "00:45:59,757",
       "end": "00:46:04,386",
       "en": "With perfect timing, my chakra flowed\ninto Gamariki's Water Pistol.",
-      "es": "Con el ritmo justo, mi chakra ha fluido\nhacia su Pistola de Agua. {PISTOLAGUA}",
+      "es": "Con el ritmo justo, mi chakra ha fluido\nhacia su Pistola de Agua.",
       "translated": true,
-      "tags": [
-        "PISTOLAGUA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6147,11 +6143,9 @@
       "start": "00:47:29,956",
       "end": "00:47:32,167",
       "en": "Hey! Stop right there!\nLove Smack!",
-      "es": "¡Eh! ¡Quieto ahí!\n¡Beso de Amor! {BESOAMOR}",
+      "es": "¡Eh! ¡Quieto ahí!\n¡Beso de Amor!",
       "translated": true,
-      "tags": [
-        "BESOAMOR"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9319,11 +9313,9 @@
       "start": "01:12:35,932",
       "end": "01:12:37,266",
       "en": "<i>So that is the Crystal Style.</i>",
-      "es": "<i>Así que esa es la técnica de cristal.\n{TECNICACRISTAL}</i>",
+      "es": "<i>Así que esa es la técnica de cristal.</i>",
       "translated": true,
-      "tags": [
-        "TECNICACRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12561,11 +12553,9 @@
       "start": "01:38:06,881",
       "end": "01:38:08,674",
       "en": "<i>Secret Jutsu: Insect Cocoon</i>",
-      "es": "<i>Técnica secreta:\nCapullo de Insectos. {CAPULLOINSECTOS}</i>",
+      "es": "<i>Técnica secreta:\nCapullo de Insectos.</i>",
       "translated": true,
-      "tags": [
-        "CAPULLOINSECTOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15523,11 +15513,9 @@
       "start": "02:03:24,647",
       "end": "02:03:26,440",
       "en": "<i>The seed of the Octangular Jade Crystal</i>",
-      "es": "<i>La semilla del Cristal de Jade\nOctogonal {JADEOCTOGONAL}</i>",
+      "es": "<i>La semilla del Cristal de Jade\nOctogonal</i>",
       "translated": true,
-      "tags": [
-        "JADEOCTOGONAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15535,11 +15523,9 @@
       "start": "02:03:26,465",
       "end": "02:03:28,759",
       "en": "<i>placed in the 8 Trigrams\nOctagonal Formation.</i>",
-      "es": "<i>está en la Formación Octogonal\nde los Signos Hakke. {FORMACIONHAKKE}</i>",
+      "es": "<i>está en la Formación Octogonal\nde los Signos Hakke.</i>",
       "translated": true,
-      "tags": [
-        "FORMACIONHAKKE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15567,11 +15553,9 @@
       "start": "02:03:37,034",
       "end": "02:03:40,413",
       "en": "Blossom!\n<i>Crystal Style: Jade Crystal Labyrinth!</i>",
-      "es": "¡Florece!\n<i>¡Técnica de cristal: Laberinto de Jade! {LABERINTOJADE}</i>",
+      "es": "¡Florece!\n<i>¡Técnica de cristal: Laberinto de Jade!</i>",
       "translated": true,
-      "tags": [
-        "LABERINTOJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15809,11 +15793,9 @@
       "start": "02:05:28,187",
       "end": "02:05:30,188",
       "en": "<i>Crystal Style: Jade Crystal Mirror</i>",
-      "es": "<i>Técnica de cristal: Espejo de Jade.\n{ESPEJOJADE}</i>",
+      "es": "<i>Técnica de cristal: Espejo de Jade.</i>",
       "translated": true,
-      "tags": [
-        "ESPEJOJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15831,11 +15813,9 @@
       "start": "02:05:41,567",
       "end": "02:05:43,164",
       "en": "<i>Jade Crystal Clone Jutsu</i>",
-      "es": "<i>Técnica de Clones de Cristal de Jade.\n{CLONESJADE}</i>",
+      "es": "<i>Técnica de Clones de Cristal de Jade.</i>",
       "translated": true,
-      "tags": [
-        "CLONESJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -15893,11 +15873,9 @@
       "start": "02:06:28,789",
       "end": "02:06:30,457",
       "en": "<i>Crystal Style: Jade Crystal Blade!</i>",
-      "es": "<i>¡Técnica de cristal: Hoja de Jade!\n{HOJAJADE}</i>",
+      "es": "<i>¡Técnica de cristal: Hoja de Jade!</i>",
       "translated": true,
-      "tags": [
-        "HOJAJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16095,11 +16073,9 @@
       "start": "02:08:26,755",
       "end": "02:08:29,675",
       "en": "<i>Gentle Fist 8 Trigrams 32 Palms!</i>",
-      "es": "<i>¡Técnica blanda: 32 signos hakke!\n{HAKKE32}</i>",
+      "es": "<i>¡Técnica blanda: 32 signos hakke!</i>",
       "translated": true,
-      "tags": [
-        "HAKKE32"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16157,11 +16133,9 @@
       "start": "02:09:01,316",
       "end": "02:09:03,694",
       "en": "<i>Crystal Style: Jade Crystal Prison!</i>",
-      "es": "<i>¡Técnica de cristal: Prisión\nde Cristal de Jade! {PRISIONJADE}</i>",
+      "es": "<i>¡Técnica de cristal: Prisión\nde Cristal de Jade!</i>",
       "translated": true,
-      "tags": [
-        "PRISIONJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -16779,11 +16753,9 @@
       "start": "02:13:32,254",
       "end": "02:13:34,047",
       "en": "<i>Wind Style: Toad Water Pistol!</i>",
-      "es": "<i>¡Técnica de viento: Pistola de Agua\ndel Sapo! {PISTOLASAPO}</i>",
+      "es": "<i>¡Técnica de viento: Pistola de Agua\ndel Sapo!</i>",
       "translated": true,
-      "tags": [
-        "PISTOLASAPO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -17091,11 +17063,9 @@
       "start": "02:15:25,835",
       "end": "02:15:28,254",
       "en": "<i>Crystal Style:\nBurst Crystal Falling Dragon</i>",
-      "es": "<i>Técnica de cristal: Descenso\ndel Dragón Estallante. {DRAGONCRISTAL}</i>",
+      "es": "<i>Técnica de cristal: Descenso\ndel Dragón Estallante.</i>",
       "translated": true,
-      "tags": [
-        "DRAGONCRISTAL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -19393,11 +19363,9 @@
       "start": "02:29:38,161",
       "end": "02:29:40,747",
       "en": "<i>Crystal Style:\nJade Crystal Hexagonal Column!</i>",
-      "es": "<i>¡Técnica de cristal: Columna\nHexagonal de Jade! {COLUMNAJADE}</i>",
+      "es": "<i>¡Técnica de cristal: Columna\nHexagonal de Jade!</i>",
       "translated": true,
-      "tags": [
-        "COLUMNAJADE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -103,11 +103,9 @@
       "start": "00:03:19,419",
       "end": "00:03:20,795",
       "en": "It's coming from the Aun Gate.",
-      "es": "Viene de la puerta Aun. {AUN}",
+      "es": "Viene de la puerta Aun.",
       "translated": true,
-      "tags": [
-        "AUN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -445,11 +443,9 @@
       "start": "00:05:59,234",
       "end": "00:06:01,570",
       "en": "He's an exploding human!",
-      "es": "¡Es un humano explosivo! {HUMANOEXP}",
+      "es": "¡Es un humano explosivo!",
       "translated": true,
-      "tags": [
-        "HUMANOEXP"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1447,11 +1443,9 @@
       "start": "00:14:01,929",
       "end": "00:14:03,347",
       "en": "<i>Rain Hail!</i>",
-      "es": "<i>granizada! {GRANIZOAGUA}</i>",
+      "es": "<i>granizada!</i>",
       "translated": true,
-      "tags": [
-        "GRANIZOAGUA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1709,11 +1703,9 @@
       "start": "00:15:48,729",
       "end": "00:15:52,276",
       "en": "so we came through the Bamboo Village\nto stock up on supplies.",
-      "es": "así que pasamos por la Villa del Bambú a abastecernos. {ALDEABAMBU}",
+      "es": "así que pasamos por la Villa del Bambú a abastecernos.",
       "translated": true,
-      "tags": [
-        "ALDEABAMBU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1901,11 +1893,9 @@
       "start": "00:17:48,222",
       "end": "00:17:50,044",
       "en": "The leader of the Lightning Gang.",
-      "es": "El jefe de la Banda del Rayo. {BANDARAYO}",
+      "es": "El jefe de la Banda del Rayo.",
       "translated": true,
-      "tags": [
-        "BANDARAYO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3113,11 +3103,9 @@
       "start": "00:27:03,330",
       "end": "00:27:06,374",
       "en": "so he's known as\nthe \"Merchant of Death.\"",
-      "es": "Por eso lo llaman el «Mercader de la Muerte». {MERCADERMUERTE}",
+      "es": "Por eso lo llaman el «Mercader de la Muerte».",
       "translated": true,
-      "tags": [
-        "MERCADERMUERTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4125,11 +4113,9 @@
       "start": "00:33:53,554",
       "end": "00:33:55,931",
       "en": "It's called the Coliseum.",
-      "es": "Lo llaman el Coliseo. {COLISEO}",
+      "es": "Lo llaman el Coliseo.",
       "translated": true,
-      "tags": [
-        "COLISEO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4277,11 +4263,9 @@
       "start": "00:34:52,014",
       "end": "00:34:55,003",
       "en": "Raimei, the Black Lightning Flash!",
-      "es": "¡Raimei, el Relámpago Negro! {RAIMEIRELAMPAGO}",
+      "es": "¡Raimei, el Relámpago Negro!",
       "translated": true,
-      "tags": [
-        "RAIMEIRELAMPAGO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4309,11 +4293,9 @@
       "start": "00:35:03,059",
       "end": "00:35:06,131",
       "en": "Suzuran, the Eerie Flame\nof the White Moon!",
-      "es": "¡Suzuran, la Llama Siniestra de la Luna Blanca! {SUZURANLLAMA}",
+      "es": "¡Suzuran, la Llama Siniestra de la Luna Blanca!",
       "translated": true,
-      "tags": [
-        "SUZURANLLAMA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6171,11 +6153,9 @@
       "start": "00:47:51,866",
       "end": "00:47:54,408",
       "en": "The Chinoike Clan with\ntheir Ketsuryugan.",
-      "es": "El clan Chinoike y su Ketsuryugan. {KETSURYUGAN}",
+      "es": "El clan Chinoike y su Ketsuryugan.",
       "translated": true,
-      "tags": [
-        "KETSURYUGAN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6333,11 +6313,9 @@
       "start": "00:48:54,306",
       "end": "00:48:56,725",
       "en": "were exiled to a place known\nas Hell Valley.",
-      "es": "a un lugar conocido como el Valle del Infierno. {VALLEINFIERNO}",
+      "es": "a un lugar conocido como el Valle del Infierno.",
       "translated": true,
-      "tags": [
-        "VALLEINFIERNO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7515,11 +7493,9 @@
       "start": "00:59:06,543",
       "end": "00:59:08,294",
       "en": "<i>Severe Wind Destruction!</i>",
-      "es": "<i>¡Vendaval devastador! {VENDAVALDEV}</i>",
+      "es": "<i>¡Vendaval devastador!</i>",
       "translated": true,
-      "tags": [
-        "VENDAVALDEV"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7947,11 +7923,9 @@
       "start": "01:06:23,026",
       "end": "01:06:25,450",
       "en": "The Hurricane Kid\nwho has no mercy...",
-      "es": "El Chico Huracán, que no tiene piedad... {CHICOHURACAN}",
+      "es": "El Chico Huracán, que no tiene piedad...",
       "translated": true,
-      "tags": [
-        "CHICOHURACAN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

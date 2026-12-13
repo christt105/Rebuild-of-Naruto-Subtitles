@@ -8723,11 +8723,9 @@
       "start": "01:05:10,567",
       "end": "01:05:12,736",
       "en": "- <i>Earth Style Barrier!</i>\n- <i>Earth Style Barrier!</i>",
-      "es": "- <i>¡Barrera terrestre! {E15TIERRA}</i>\n- <i>¡Barrera terrestre!</i>",
+      "es": "- <i>¡Barrera terrestre!</i>\n- <i>¡Barrera terrestre!</i>",
       "translated": true,
-      "tags": [
-        "E15TIERRA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

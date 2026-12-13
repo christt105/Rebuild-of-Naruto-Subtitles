@@ -7133,11 +7133,9 @@
       "start": "01:08:14,699",
       "end": "01:08:19,704",
       "en": "The legendary ninja Jiraiya's...\nRealm of Devil's Beyond the Horizon...",
-      "es": "El del legendario ninja Jiraiya...\nel Reino del Diablo Más Allá del Horizonte... {REINODIABLO}",
+      "es": "El del legendario ninja Jiraiya...\nel Reino del Diablo Más Allá del Horizonte...",
       "translated": true,
-      "tags": [
-        "REINODIABLO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12495,11 +12493,9 @@
       "start": "01:58:51,207",
       "end": "01:58:55,294",
       "en": "Naruto Uzumaki...\nClone Body Slam!",
-      "es": "Naruto Uzumaki...\n¡Placaje de Clones! {COMBONARUTO}",
+      "es": "Naruto Uzumaki...\n¡Placaje de Clones!",
       "translated": true,
-      "tags": [
-        "COMBONARUTO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

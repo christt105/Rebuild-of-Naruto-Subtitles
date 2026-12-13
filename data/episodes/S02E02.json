@@ -1673,11 +1673,9 @@
       "start": "00:13:24,471",
       "end": "00:13:25,426",
       "en": "I'm talking about bikochu.",
-      "es": "Hablo de los bikochu. {BIKOCHU}",
+      "es": "Hablo de los bikochu.",
       "translated": true,
-      "tags": [
-        "BIKOCHU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4405,11 +4403,9 @@
       "start": "00:30:45,721",
       "end": "00:30:46,708",
       "en": "<i>Insect Summoning Jutsu!</i>",
-      "es": "<i>¡Técnica de Invocación de Insectos! {INVOCINSECTOS}</i>",
+      "es": "<i>¡Técnica de Invocación de Insectos!</i>",
       "translated": true,
-      "tags": [
-        "INVOCINSECTOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5627,11 +5623,9 @@
       "start": "00:40:51,861",
       "end": "00:40:53,902",
       "en": "<i>Ninja Art: Honey Jutsu!</i>",
-      "es": "<i>¡Arte ninja: Técnica de la Miel! {MIEL}</i>",
+      "es": "<i>¡Arte ninja: Técnica de la Miel!</i>",
       "translated": true,
-      "tags": [
-        "MIEL"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6479,11 +6473,9 @@
       "start": "00:46:46,125",
       "end": "00:46:47,506",
       "en": "The founder's Book of Secrets, huh?",
-      "es": "El Libro de los Secretos\ndel fundador, ¿no? {LIBROKAMIZURU}",
+      "es": "El Libro de los Secretos\ndel fundador, ¿no?",
       "translated": true,
-      "tags": [
-        "LIBROKAMIZURU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7341,11 +7333,9 @@
       "start": "00:52:20,738",
       "end": "00:52:21,854",
       "en": "<i>Wall of Insects Jutsu!</i>",
-      "es": "<i>¡Técnica del Muro de Insectos! {MUROINSECTOS}</i>",
+      "es": "<i>¡Técnica del Muro de Insectos!</i>",
       "translated": true,
-      "tags": [
-        "MUROINSECTOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7553,11 +7543,9 @@
       "start": "00:53:49,428",
       "end": "00:53:50,909",
       "en": "<i>1000 Bee Stingers Jutsu!</i>",
-      "es": "<i>¡Técnica de los Mil Aguijones! {MILAGUIJONES}</i>",
+      "es": "<i>¡Técnica de los Mil Aguijones!</i>",
       "translated": true,
-      "tags": [
-        "MILAGUIJONES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9595,11 +9583,9 @@
       "start": "01:09:33,113",
       "end": "01:09:34,403",
       "en": "<i>Bee Bombs Jutsu!</i>",
-      "es": "<i>¡Técnica de las Abejas Explosivas! {ABEJASEXPLOSIVAS}</i>",
+      "es": "<i>¡Técnica de las Abejas Explosivas!</i>",
       "translated": true,
-      "tags": [
-        "ABEJASEXPLOSIVAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9617,11 +9603,9 @@
       "start": "01:09:38,029",
       "end": "01:09:39,444",
       "en": "<i>Bee Swarm Jutsu!</i>",
-      "es": "<i>¡Técnica del Enjambre de Abejas! {ENJAMBREABEJAS}</i>",
+      "es": "<i>¡Técnica del Enjambre de Abejas!</i>",
       "translated": true,
-      "tags": [
-        "ENJAMBREABEJAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9649,11 +9633,9 @@
       "start": "01:09:59,921",
       "end": "01:10:02,596",
       "en": "<i>Protective 8 Trigrams 64 palms!</i>",
-      "es": "<i>¡64 signos hakke de protección! {HAKKEPROTECCION}</i>",
+      "es": "<i>¡64 signos hakke de protección!</i>",
       "translated": true,
-      "tags": [
-        "HAKKEPROTECCION"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

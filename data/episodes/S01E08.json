@@ -14853,11 +14853,9 @@
       "start": "01:46:30,384",
       "end": "01:46:31,985",
       "en": "Hot-Blooded!",
-      "es": "¡Sangre Caliente! {SANGRE}",
+      "es": "¡Sangre Caliente!",
       "translated": true,
-      "tags": [
-        "SANGRE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

@@ -1863,11 +1863,9 @@
       "start": "00:15:10,993",
       "end": "00:15:13,162",
       "en": "<i>Ninja Art: Needle Senbon!</i>",
-      "es": "<i>¡Arte ninja: Ráfaga de Agujas! {AGUJASKUSHIMARU}</i>",
+      "es": "<i>¡Arte ninja: Ráfaga de Agujas!</i>",
       "translated": true,
-      "tags": [
-        "AGUJASKUSHIMARU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2225,11 +2223,9 @@
       "start": "00:17:21,957",
       "end": "00:17:24,084",
       "en": "<i>Earth Style: Mud Slide!</i>",
-      "es": "<i>¡Técnica terrestre:\nCorrimiento de Barro! {CORRIBARRO}</i>",
+      "es": "<i>¡Técnica terrestre:\nCorrimiento de Barro!</i>",
       "translated": true,
-      "tags": [
-        "CORRIBARRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3067,11 +3063,9 @@
       "start": "00:24:48,936",
       "end": "00:24:51,689",
       "en": "<i>Ninja Art Long Blade:\nStitching Spider!</i>",
-      "es": "<i>¡Arte ninja de la espada larga:\nAraña Tejedora! {ARANANUIBARI}</i>",
+      "es": "<i>¡Arte ninja de la espada larga:\nAraña Tejedora!</i>",
       "translated": true,
-      "tags": [
-        "ARANANUIBARI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3089,11 +3083,9 @@
       "start": "00:25:04,252",
       "end": "00:25:07,839",
       "en": "<i>Explosive Blade Jutsu:\nMultiple Explosions of Death!</i>",
-      "es": "<i>¡Técnica de la espada explosiva:\nExplosiones Mortales Múltiples! {SHIBUKIEXPLOSIONES}</i>",
+      "es": "<i>¡Técnica de la espada explosiva:\nExplosiones Mortales Múltiples!</i>",
       "translated": true,
-      "tags": [
-        "SHIBUKIEXPLOSIONES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3771,11 +3763,9 @@
       "start": "00:31:14,289",
       "end": "00:31:15,957",
       "en": "<i>Lightning Style: Lighting Fang!</i>",
-      "es": "<i>¡Técnica de rayo:\nColmillo de Relámpago! {COLMILLORAYO}</i>",
+      "es": "<i>¡Técnica de rayo:\nColmillo de Relámpago!</i>",
       "translated": true,
-      "tags": [
-        "COLMILLORAYO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -3813,11 +3803,9 @@
       "start": "00:31:41,078",
       "end": "00:31:43,860",
       "en": "<i>Lighting Style: Thunder Gate!</i>",
-      "es": "<i>¡Técnica de rayo:\nPuerta del Trueno! {PUERTATRUENO}</i>",
+      "es": "<i>¡Técnica de rayo:\nPuerta del Trueno!</i>",
       "translated": true,
-      "tags": [
-        "PUERTATRUENO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4895,11 +4883,9 @@
       "start": "00:38:50,793",
       "end": "00:38:52,795",
       "en": "<i>Lightning Sword Style: Thunderbolt!</i>",
-      "es": "<i>¡Estilo de la espada de rayo:\nDescarga Eléctrica! {KIBADESCARGA}</i>",
+      "es": "<i>¡Estilo de la espada de rayo:\nDescarga Eléctrica!</i>",
       "translated": true,
-      "tags": [
-        "KIBADESCARGA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4927,11 +4913,9 @@
       "start": "00:39:05,926",
       "end": "00:39:07,386",
       "en": "<i>Hidden Mist Slice.</i>",
-      "es": "<i>Tajo de la Niebla Oculta. {TAJONIEBLA}</i>",
+      "es": "<i>Tajo de la Niebla Oculta.</i>",
       "translated": true,
-      "tags": [
-        "TAJONIEBLA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5019,11 +5003,9 @@
       "start": "00:39:33,996",
       "end": "00:39:35,748",
       "en": "<i>Lightning Style: Depth Charge!</i>",
-      "es": "<i>¡Técnica de rayo:\nCarga de Profundidad! {CARGAPROFUNDA}</i>",
+      "es": "<i>¡Técnica de rayo:\nCarga de Profundidad!</i>",
       "translated": true,
-      "tags": [
-        "CARGAPROFUNDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8791,11 +8773,9 @@
       "start": "01:02:30,266",
       "end": "01:02:32,018",
       "en": "<i>Earth Style: Flying Stones!</i>",
-      "es": "<i>¡Técnica terrestre:\nPiedras Voladoras! {PIEDRASVOLADORAS}</i>",
+      "es": "<i>¡Técnica terrestre:\nPiedras Voladoras!</i>",
       "translated": true,
-      "tags": [
-        "PIEDRASVOLADORAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9553,11 +9533,9 @@
       "start": "01:08:39,175",
       "end": "01:08:43,137",
       "en": "He was found on the outskirts\nof Kikyo Castle.",
-      "es": "Lo han encontrado cerca\ndel castillo de Kikyo. {CASTILLOKIKYO}",
+      "es": "Lo han encontrado cerca\ndel castillo de Kikyo.",
       "translated": true,
-      "tags": [
-        "CASTILLOKIKYO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -10015,11 +9993,9 @@
       "start": "01:13:10,123",
       "end": "01:13:11,374",
       "en": "<i>Secret Sword: Tsukikage!</i>",
-      "es": "<i>¡Espada secreta: Tsukikage! {TSUKIKAGE}</i>",
+      "es": "<i>¡Espada secreta: Tsukikage!</i>",
       "translated": true,
-      "tags": [
-        "TSUKIKAGE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

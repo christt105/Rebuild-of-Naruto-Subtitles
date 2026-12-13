@@ -343,11 +343,9 @@
       "start": "00:04:48,881",
       "end": "00:04:51,439",
       "en": "The escort mission for the ruler of\nthe Land of Swamps, Lord Chichiyasu,",
-      "es": "La misión de escoltar a Chichiyasu-sama,\nseñor del País de los Pantanos, {PAISPANTANOS}",
+      "es": "La misión de escoltar a Chichiyasu-sama,\nseñor del País de los Pantanos,",
       "translated": true,
-      "tags": [
-        "PAISPANTANOS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -415,11 +413,9 @@
       "start": "00:05:14,761",
       "end": "00:05:17,974",
       "en": "I've come to strike down\nthe pirates of the Have toni Channel",
-      "es": "¡He venido a derrotar a los piratas\ndel canal de Have Toni {HAVETONI}",
+      "es": "¡He venido a derrotar a los piratas\ndel canal de Have Toni",
       "translated": true,
-      "tags": [
-        "HAVETONI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -617,11 +613,9 @@
       "start": "00:06:34,120",
       "end": "00:06:36,799",
       "en": "from the Katabami Gold Mine\nto request a mission.",
-      "es": "desde la mina de oro de Katabami,\npara solicitar una misión. {MINAKATABAMI}",
+      "es": "desde la mina de oro de Katabami,\npara solicitar una misión.",
       "translated": true,
-      "tags": [
-        "MINAKATABAMI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -1909,11 +1903,9 @@
       "start": "00:14:06,089",
       "end": "00:14:08,549",
       "en": "Over there!\nIt's the Curry of Life Shop!",
-      "es": "¡Ahí! ¡Es el local del Curry de la Vida! {CURRVIDA}",
+      "es": "¡Ahí! ¡Es el local del Curry de la Vida!",
       "translated": true,
-      "tags": [
-        "CURRVIDA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4891,11 +4883,9 @@
       "start": "00:37:50,606",
       "end": "00:37:54,040",
       "en": "Watch,\n<i>Ninja Art: Lightning Fang!</i>",
-      "es": "Mira.\n<i>¡Arte ninja: Colmillo de Relámpago!</i> {COLMILLORAYO}",
+      "es": "Mira.\n<i>¡Arte ninja: Colmillo de Relámpago!</i>",
       "translated": true,
-      "tags": [
-        "COLMILLORAYO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5263,11 +5253,9 @@
       "start": "00:41:16,006",
       "end": "00:41:19,034",
       "en": "<i>Thunder Funeral: Banquet of Lightning!</i>",
-      "es": "<i>¡Funeral del Trueno:\nBanquete de Relámpagos! {FUNERALTRUENO}</i>",
+      "es": "<i>¡Funeral del Trueno:\nBanquete de Relámpagos!</i>",
       "translated": true,
-      "tags": [
-        "FUNERALTRUENO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5885,11 +5873,9 @@
       "start": "00:45:22,282",
       "end": "00:45:23,617",
       "en": "<i>Lightning Ball!</i>",
-      "es": "<i>¡Bola de Relámpago! {BOLARELAMPAGO}</i>",
+      "es": "<i>¡Bola de Relámpago!</i>",
       "translated": true,
-      "tags": [
-        "BOLARELAMPAGO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6217,11 +6203,9 @@
       "start": "00:48:09,903",
       "end": "00:48:11,571",
       "en": "<i>Ninja Art: Boulder Avalanche</i>",
-      "es": "<i>¡Arte ninja: Avalancha de Rocas! {AVALANCHAPIEDRAS}</i>",
+      "es": "<i>¡Arte ninja: Avalancha de Rocas!</i>",
       "translated": true,
-      "tags": [
-        "AVALANCHAPIEDRAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7219,11 +7203,9 @@
       "start": "00:57:31,063",
       "end": "00:57:33,191",
       "en": "<i>Ninja Art: Black Tornado!</i>",
-      "es": "<i>¡Arte ninja: Tornado Negro! {TORNADONEGRO}</i>",
+      "es": "<i>¡Arte ninja: Tornado Negro!</i>",
       "translated": true,
-      "tags": [
-        "TORNADONEGRO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7371,11 +7353,9 @@
       "start": "00:59:52,065",
       "end": "00:59:54,275",
       "en": "<i>Clone Spinning Axe Kick!</i>",
-      "es": "<i>¡Patada de Hacha Giratoria de Clones! {PATADAHACHA}</i>",
+      "es": "<i>¡Patada de Hacha Giratoria de Clones!</i>",
       "translated": true,
-      "tags": [
-        "PATADAHACHA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8813,11 +8793,9 @@
       "start": "01:09:41,255",
       "end": "01:09:44,467",
       "en": "This is the \"Punishment x300\" curry...",
-      "es": "Este es el curry «Castigo x300»... {CURRCASTIGO}",
+      "es": "Este es el curry «Castigo x300»...",
       "translated": true,
-      "tags": [
-        "CURRCASTIGO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

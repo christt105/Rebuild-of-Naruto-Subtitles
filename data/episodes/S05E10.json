@@ -183,11 +183,9 @@
       "start": "00:02:22,580",
       "end": "00:02:24,708",
       "en": "<i>Esematsu's Ten Puppets!</i>",
-      "es": "<i>¡Las Diez Marionetas de Esematsu! {ESEMATSU}</i>",
+      "es": "<i>¡Las Diez Marionetas de Esematsu!</i>",
       "translated": true,
-      "tags": [
-        "ESEMATSU"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6705,11 +6703,9 @@
       "start": "00:47:37,354",
       "end": "00:47:38,939",
       "en": "It's my Water Balloon Jutsu.",
-      "es": "Es mi Técnica de Globos de Agua. {GLOBOSAGUA}",
+      "es": "Es mi Técnica de Globos de Agua.",
       "translated": true,
-      "tags": [
-        "GLOBOSAGUA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

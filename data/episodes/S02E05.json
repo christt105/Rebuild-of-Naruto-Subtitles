@@ -4853,11 +4853,9 @@
       "start": "00:34:19,035",
       "end": "00:34:22,423",
       "en": "And feed your friends\nto the Conch King!",
-      "es": "¡Le daré tus amigos de comer\nal Rey de las Caracolas! {REYCARACOLAS}",
+      "es": "¡Le daré tus amigos de comer\nal Rey de las Caracolas!",
       "translated": true,
-      "tags": [
-        "REYCARACOLAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4875,11 +4873,9 @@
       "start": "00:34:39,123",
       "end": "00:34:40,675",
       "en": "<i>Ninja Art: Conch Whip!</i>",
-      "es": "<i>¡Arte ninja: Látigo de Caracola! {LATICARACOLA}</i>",
+      "es": "<i>¡Arte ninja: Látigo de Caracola!</i>",
       "translated": true,
-      "tags": [
-        "LATICARACOLA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5237,11 +5233,9 @@
       "start": "00:37:05,703",
       "end": "00:37:06,628",
       "en": "<i>Conch Spear!</i>",
-      "es": "<i>¡Lanza de Caracola! {LANZACARACOLA}</i>",
+      "es": "<i>¡Lanza de Caracola!</i>",
       "translated": true,
-      "tags": [
-        "LANZACARACOLA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -5779,11 +5773,9 @@
       "start": "00:41:19,523",
       "end": "00:41:22,032",
       "en": "<i>Water Style Genjutsu:\nMystic Fog Prison!</i>",
-      "es": "<i>¡Genjutsu acuático:\nPrisión de Niebla Mística! {PRISIONNIEBLA}</i>",
+      "es": "<i>¡Genjutsu acuático:\nPrisión de Niebla Mística!</i>",
       "translated": true,
-      "tags": [
-        "PRISIONNIEBLA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

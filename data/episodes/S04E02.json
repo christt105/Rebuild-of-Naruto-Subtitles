@@ -663,11 +663,9 @@
       "start": "00:05:05,930",
       "end": "00:05:09,726",
       "en": "We were told not to enter\nthe Demon Desert...",
-      "es": "Nos dijeron que no entráramos\nen el Desierto de los Demonios... {DEMONDES}",
+      "es": "Nos dijeron que no entráramos\nen el Desierto de los Demonios...",
       "translated": true,
-      "tags": [
-        "DEMONDES"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2245,11 +2243,9 @@
       "start": "00:13:57,586",
       "end": "00:13:59,713",
       "en": "They fell into the Sand Waterfall Pit.",
-      "es": "Han caído en la Fosa de la Cascada\nde Arena. {FOSACASCADA}",
+      "es": "Han caído en la Fosa de la Cascada\nde Arena.",
       "translated": true,
-      "tags": [
-        "FOSACASCADA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4137,11 +4133,9 @@
       "start": "00:27:17,504",
       "end": "00:27:19,089",
       "en": "<i>Sandstorm Hurricane!</i>",
-      "es": "<i>Huracán de Arena! {HURACANARENA}</i>",
+      "es": "<i>Huracán de Arena!</i>",
       "translated": true,
-      "tags": [
-        "HURACANARENA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -6409,11 +6403,9 @@
       "start": "00:41:17,266",
       "end": "00:41:18,476",
       "en": "<i>Silent Fist!</i>",
-      "es": "<i>¡Puño Silencioso! {PUNOSILENTE}</i>",
+      "es": "<i>¡Puño Silencioso!</i>",
       "translated": true,
-      "tags": [
-        "PUNOSILENTE"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -7371,11 +7363,9 @@
       "start": "00:46:36,752",
       "end": "00:46:39,254",
       "en": "<i>Seven Heavenly Breaths:\nFirst Activation!</i>",
-      "es": "<i>¡Siete Respiraciones Celestiales:\nprimera activación! {SIETERESP}</i>",
+      "es": "<i>¡Siete Respiraciones Celestiales:\nprimera activación!</i>",
       "translated": true,
-      "tags": [
-        "SIETERESP"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -8483,11 +8473,9 @@
       "start": "00:54:04,796",
       "end": "00:54:07,215",
       "en": "<i>Unsealing Jutsu: Confetti Storm!</i>",
-      "es": "<i>liberación de sello:\nTormenta de Confeti! {CONFETI}</i>",
+      "es": "<i>liberación de sello:\nTormenta de Confeti!</i>",
       "translated": true,
-      "tags": [
-        "CONFETI"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9455,11 +9443,9 @@
       "start": "01:00:42,013",
       "end": "01:00:44,140",
       "en": "<i>Summoning Jutsu:\nGate of Rainwater!</i>",
-      "es": "<i>¡Técnica de invocación:\nPuerta de la Lluvia! {PUERTALLUVIA}</i>",
+      "es": "<i>¡Técnica de invocación:\nPuerta de la Lluvia!</i>",
       "translated": true,
-      "tags": [
-        "PUERTALLUVIA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9597,11 +9583,9 @@
       "start": "01:01:59,757",
       "end": "01:02:01,259",
       "en": "<i>Hidden Drizzle Jutsu!</i>",
-      "es": "<i>Llovizna Oculta! {LLOVIZNA}</i>",
+      "es": "<i>Llovizna Oculta!</i>",
       "translated": true,
-      "tags": [
-        "LLOVIZNA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9679,11 +9663,9 @@
       "start": "01:02:46,007",
       "end": "01:02:47,509",
       "en": "<i>– Senbon Rainstorm!\n– Senbon Rainstorm!</i>",
-      "es": "<i>– ¡Lluvia de Agujas! {LLUVIAAGUJAS}\n– ¡Lluvia de Agujas!</i>",
+      "es": "<i>– ¡Lluvia de Agujas!\n– ¡Lluvia de Agujas!</i>",
       "translated": true,
-      "tags": [
-        "LLUVIAAGUJAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -9711,11 +9693,9 @@
       "start": "01:03:16,793",
       "end": "01:03:18,878",
       "en": "<i>Leaf Drop!</i>",
-      "es": "<i>¡Caída de la Hoja! {CAIDAHOJA}</i>",
+      "es": "<i>¡Caída de la Hoja!</i>",
       "translated": true,
-      "tags": [
-        "CAIDAHOJA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -10363,11 +10343,9 @@
       "start": "01:07:30,869",
       "end": "01:07:34,331",
       "en": "The Transportation Technique,\nwhich is a type of Summoning Jutsu.",
-      "es": "La Técnica de Transporte {TRANSPROLLO}\nes un tipo de técnica de invocación.",
+      "es": "La Técnica de Transporte\nes un tipo de técnica de invocación.",
       "translated": true,
-      "tags": [
-        "TRANSPROLLO"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -12695,11 +12673,9 @@
       "start": "01:22:11,718",
       "end": "01:22:12,844",
       "en": "<i>Enclosing Jutsu!</i>",
-      "es": "<i>¡Técnica de Almacenamiento! {SELLALMACEN}</i>",
+      "es": "<i>¡Técnica de Almacenamiento!</i>",
       "translated": true,
-      "tags": [
-        "SELLALMACEN"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

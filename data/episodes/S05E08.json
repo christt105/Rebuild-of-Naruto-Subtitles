@@ -3783,11 +3783,9 @@
       "start": "00:25:35,076",
       "end": "00:25:39,413",
       "en": "Kabuto gave me an opportunity\nto acquire the Super Ultimate Art.",
-      "es": "Kabuto me ha dado la oportunidad\nde crear mi Arte Más que Definitivo {ARTEMAS}.",
+      "es": "Kabuto me ha dado la oportunidad\nde crear mi Arte Más que Definitivo.",
       "translated": true,
-      "tags": [
-        "ARTEMAS"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -4665,11 +4663,9 @@
       "start": "00:29:49,696",
       "end": "00:29:51,281",
       "en": "<i>Hidden Frost Jutsu.</i>",
-      "es": "<i>Técnica de Ocultación en la Escarcha\n{OCULTACIONESCARCHA}.</i>",
+      "es": "<i>Técnica de Ocultación en la Escarcha.</i>",
       "translated": true,
-      "tags": [
-        "OCULTACIONESCARCHA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {

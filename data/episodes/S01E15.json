@@ -2363,11 +2363,9 @@
       "start": "00:20:43,700",
       "end": "00:20:45,869",
       "en": "Akamaru!\n<i>Ninja Art: Human Beast Mimicry</i>",
-      "es": "¡Akamaru!\n<i>Arte ninja: Imitación Hombre-Bestia</i> {HOMBREBESTIA}",
+      "es": "¡Akamaru!\n<i>Arte ninja: Multiplicación Bestial</i>",
       "translated": true,
-      "tags": [
-        "HOMBREBESTIA"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
@@ -2375,7 +2373,7 @@
       "start": "00:20:47,788",
       "end": "00:20:49,790",
       "en": "<i>And for me,\nNinja Art: Beast Human Mimicry</i>",
-      "es": "<i>Y para mí,\nArte ninja: Imitación Bestia-Hombre</i>",
+      "es": "<i>Y para mí,\nArte ninja: Técnica animal</i>",
       "translated": true,
       "tags": [],
       "es_prev": null

@@ -1683,11 +1683,9 @@
       "start": "00:12:28,122",
       "end": "00:12:31,083",
       "en": "<i>They are Youthful Vigor Herbal Pills.</i>",
-      "es": "<i>Son Píldoras Herbales del Vigor Juvenil. {VIGOR}</i>",
+      "es": "<i>Son Píldoras Herbales del Vigor Juvenil.</i>",
       "translated": true,
-      "tags": [
-        "VIGOR"
-      ],
+      "tags": [],
       "es_prev": null
     },
     {
