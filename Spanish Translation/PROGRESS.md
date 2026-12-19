@@ -74,6 +74,7 @@ Fuente: 73 episodios actualmente publicados en [Maediem/Rebuild-of-Naruto-Subtit
 | S05E18 | She of the Beginning | Ella, la del Principio | Naruto Senjou | Fusionado | PR #97, PR #109 |
 | S05E19 | Revolution | Revolución | Naruto Senjou | Fusionado | PR #80, PR #109 |
 | S06E01 | Itachi Death and Rebirth | Itachi: Muerte y Renacimiento | Itachi Shiden | Fusionado | [PR #105], [PR #110] |
+| S07E01 | The Last | The Last | Naruto Hiden | Pendiente | Base inglesa por OCR de la pista retail del BluRay (no publicada por Maediem) |
 | S07E02 | Sasuke | Sasuke | Naruto Hiden | Fusionado | [PR #102], [PR #110] |
 | S07E03 | Shikamaru | Shikamaru | Naruto Hiden | Fusionado | [PR #104], [PR #110] |
 | S07E04 | The Wedding | La Boda | Naruto Hiden | Fusionado | [PR #107], [PR #110] |
