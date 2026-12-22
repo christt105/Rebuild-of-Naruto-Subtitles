@@ -57,7 +57,7 @@ quién será el próximo Hokage.
 
 14
 00:02:13,216 --> 00:02:15,093
-Ahora la aldea puede estar tranquila.
+Ahora la Villa puede estar tranquila.
 
 15
 00:02:16,719 --> 00:02:19,347
@@ -136,7 +136,7 @@ ya se ha elegido al Quinto Hokage.
 32
 00:03:40,845 --> 00:03:45,099
 Hoy empezaremos los preparativos
-de la ceremonia de investidura en la aldea.
+de la ceremonia de investidura en la Villa.
 
 33
 00:03:45,558 --> 00:03:49,020
@@ -168,7 +168,7 @@ Emitid un aviso oficial e
 
 39
 00:04:02,674 --> 00:04:06,219
-informad a la aldea
+informad a la Villa
 en los próximos días.
 
 40
@@ -1167,7 +1167,7 @@ lo mejor es que lo dejes!</i>
 
 269
 00:22:10,912 --> 00:22:13,373
-<i>Todos los de la aldea
+<i>Todos los de la Villa
 son mi familia.</i>
 
 270
@@ -1723,7 +1723,7 @@ no me interesas...</i>
 
 394
 00:32:59,560 --> 00:33:01,646
-Es una aldea tranquila como siempre...
+Es una villa tranquila como siempre...
 
 395
 00:33:02,146 --> 00:33:03,898
@@ -1736,7 +1736,7 @@ La seguridad es un desastre.
 397
 00:33:05,122 --> 00:33:10,378
 Deberíamos matar a todos
-en esta patética aldea.
+en esta patética Villa.
 
 398
 00:33:10,863 --> 00:33:12,407
@@ -2170,7 +2170,7 @@ Un Chidori de ese tamaño no debía apuntarse
 
 499
 00:42:21,647 --> 00:42:23,774
-a un compañero de tu propia aldea.
+a un compañero de tu propia Villa.
 
 500
 00:42:26,252 --> 00:42:29,004
@@ -2712,7 +2712,7 @@ Orochimaru te dará poder.
 
 622
 00:53:22,922 --> 00:53:27,135
-en una aldea pacífica como esta,
+en una villa pacífica como esta,
 intentando olvidaros de Itachi Uchiha?
 
 623
@@ -2721,7 +2721,7 @@ No olvides tu meta.
 
 624
 00:53:31,089 --> 00:53:33,841
-¡Una aldea como esta
+¡Una villa como esta
 solo sirve para encadenarte!
 
 625
@@ -2746,7 +2746,7 @@ como este en plena noche?
 629
 00:54:55,640 --> 00:54:58,434
 Hay que tomar este camino
-para salir de la aldea...
+para salir de la Villa...
 
 630
 00:55:00,979 --> 00:55:02,017
@@ -3028,7 +3028,7 @@ serías nuestro líder
 
 695
 01:00:30,131 --> 01:00:33,259
-en el momento en que dejaras la aldea.
+en el momento en que dejaras la Villa.
 
 696
 01:00:34,100 --> 01:00:36,936
@@ -3184,7 +3184,7 @@ de la Quinta Hokage.
 731
 01:03:02,209 --> 01:03:05,546
 Parece que Sasuke Uchiha se escabulló
-de la aldea anoche tarde.
+de la Villa anoche tarde.
 
 732
 01:03:07,173 --> 01:03:08,411
@@ -3297,7 +3297,7 @@ el mínimo imprescindible de Jonin
 756
 01:04:33,877 --> 01:04:36,085
 y todos los demás han salido
-de la aldea en misiones.
+de la Villa en misiones.
 
 757
 01:04:39,178 --> 01:04:40,971
@@ -3306,7 +3306,7 @@ Dentro de 30 minutos,
 758
 01:04:40,996 --> 01:04:45,333
 ¡reúne a los mejores Genin disponibles
-y sal de la aldea!
+y sal de la Villa!
 
 759
 01:04:50,998 --> 01:04:54,960
@@ -3452,7 +3452,7 @@ pero vamos justos de tiempo.
 792
 01:07:04,781 --> 01:07:08,327
 Si no encontramos a nadie más
-para cuando salgamos de la aldea,
+para cuando salgamos de la Villa,
 
 793
 01:07:08,352 --> 01:07:09,562
@@ -3528,7 +3528,7 @@ Tenemos que seguir sus órdenes.
 
 810
 01:08:10,910 --> 01:08:14,038
-Significa que los ancianos de la aldea lo reconocieron
+Significa que los ancianos de la Villa lo reconocieron
 
 811
 01:08:14,063 --> 01:08:15,647

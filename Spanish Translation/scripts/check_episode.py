@@ -27,6 +27,8 @@ GLOSSARY = REPO_ROOT / "Spanish Translation" / "Terminology" / "naruto_glosario_
 
 CODE_RE = re.compile(r"[Ss]\d{2}[Ee]\d{2}")
 TAG_RE = re.compile(r"\{([A-Z0-9]+)\}")
+ALDEA_RE = re.compile(r"\baldeas?\b", re.IGNORECASE)
+CIVILIAN_VILLAGES = REPO_ROOT / "Spanish Translation" / "Terminology" / "non-shinobi-villages.yml"
 
 
 def resolve_target(target):
@@ -66,6 +68,14 @@ def load_deprecated_terms():
     return pairs
 
 
+def load_civilian_village_cues(code):
+    """Cue numbers of `code` where "aldea" is allowed (non-shinobi villages)."""
+    if not CIVILIAN_VILLAGES.exists():
+        return set()
+    entries = yaml.safe_load(CIVILIAN_VILLAGES.read_text(encoding="utf-8")) or []
+    return {cue for entry in entries if entry["episode"] == code for cue in entry["cues"]}
+
+
 def check(code, en_path, es_path):
     result = {
         "code": code,
@@ -76,6 +86,7 @@ def check(code, en_path, es_path):
         "untranslated_cues": [],
         "tags": {},
         "deprecated_terms": {},
+        "aldea_cues": [],
     }
 
     try:
@@ -92,6 +103,7 @@ def check(code, en_path, es_path):
         (normalize("NFC", term).lower(), term, current)
         for term, current in load_deprecated_terms()
     ]
+    civilian_village_cues = load_civilian_village_cues(code)
     seen_tags = {}
     seen_deprecated = {}
 
@@ -110,6 +122,9 @@ def check(code, en_path, es_path):
         for tm in TAG_RE.finditer(es.text):
             seen_tags.setdefault(tm.group(1), []).append(i)
 
+        if i not in civilian_village_cues and ALDEA_RE.search(es.text):
+            result["aldea_cues"].append(i)
+
         es_lower = normalize("NFC", es.text).lower()
         for normalized_term, term, current in deprecated_terms:
             if normalized_term in es_lower:
@@ -125,6 +140,11 @@ def check(code, en_path, es_path):
         result["deprecated_terms"][term] = {"cues": cues, "current": current}
         result["errors"].append(
             f"término obsoleto «{term}» en cues {cues}: el glosario ya usa «{current}»"
+        )
+
+    if result["aldea_cues"]:
+        result["errors"].append(
+            f"«aldea» en cues {result['aldea_cues']}: las aldeas shinobi son «Villa»; si es una aldea civil, añádela a non-shinobi-villages.yml"
         )
 
     if result["untranslated_cues"]:
@@ -161,7 +181,7 @@ def format_text(result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("target", help="Código de episodio (S01E01) o ruta a su .es.srt")
-    parser.add_argument("--strict", action="store_true", help="Sale con código 1 si hay errores estructurales, términos obsoletos o cualquier etiqueta {CODE}")
+    parser.add_argument("--strict", action="store_true", help="Sale con código 1 si hay errores estructurales, términos obsoletos, «aldea» fuera de non-shinobi-villages.yml o cualquier etiqueta {CODE}")
     parser.add_argument("--json", action="store_true", help="Salida en JSON en vez de texto")
     args = parser.parse_args()
 
