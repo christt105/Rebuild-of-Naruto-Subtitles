@@ -53,7 +53,7 @@ Ahora no podré morir en paz.
 
 13
 00:02:23,215 --> 00:02:24,615
-¡No dejaré que entréis en la aldea!
+¡No dejaré que entréis en la Villa!
 
 14
 00:02:37,657 --> 00:02:38,926
@@ -511,7 +511,7 @@ de la Puerta Este de la Hoja Oculta!
 120
 00:10:03,728 --> 00:10:07,106
 ¡Y tras ella, un centenar
-de ninjas de la Arena se están infiltrando en la aldea!
+de ninjas de la Arena se están infiltrando en la Villa!
 
 121
 00:10:07,648 --> 00:10:09,626
@@ -781,7 +781,7 @@ bastantes
 182
 00:14:54,418 --> 00:14:57,132
 shinobi de la Arena y del Sonido
-infiltrados en la aldea.
+infiltrados en la Villa.
 
 183
 00:14:59,273 --> 00:15:03,360
@@ -1094,7 +1094,7 @@ y los demás llegan tarde...
 253
 00:20:00,486 --> 00:20:04,326
 ¡Tenemos informes de que varias unidades enemigas
-ya se han infiltrado en la aldea!
+ya se han infiltrado en la Villa!
 
 254
 00:20:05,454 --> 00:20:09,458
@@ -1477,12 +1477,12 @@ parece ventajosa a primera vista,
 339
 00:26:39,556 --> 00:26:43,101
 ya que conocemos la geografía
-de nuestra aldea.
+de nuestra Villa.
 
 340
 00:26:43,435 --> 00:26:46,155
 Es probable que informaran a nuestros perseguidores
-sobre el terreno de esta aldea
+sobre el terreno de esta Villa
 
 341
 00:26:46,180 --> 00:26:50,101
@@ -2342,7 +2342,7 @@ esa técnica prohibida?
 535
 00:48:42,920 --> 00:48:46,924
 Luché durante décadas...
-después de dejar la aldea.
+después de dejar la Villa.
 
 536
 00:48:47,549 --> 00:48:50,594
@@ -2392,7 +2392,7 @@ Pero ya veo... Así que eras tú.
 546
 00:49:47,064 --> 00:49:50,665
 Últimamente, ha habido un flujo constante
-de gente que desaparece de la aldea,
+de gente que desaparece de la Villa,
 
 547
 00:49:50,912 --> 00:49:52,976
@@ -2578,7 +2578,7 @@ más hermoso y más fuerte...
 
 587
 00:52:50,591 --> 00:52:54,554
-La Aldea de la Hoja sin duda me proporciona
+La Villa de la Hoja sin duda me proporciona
 un entretenimiento sin fin...
 
 588
@@ -2744,11 +2744,11 @@ He ganado.
 
 624
 00:57:00,500 --> 00:57:02,252
-¡La Aldea de la Hoja Oculta será destruida!
+¡La Villa Oculta de la Hoja será destruida!
 
 625
 00:57:02,836 --> 00:57:05,505
-La Aldea de la Hoja Oculta
+La Villa Oculta de la Hoja
 es el hogar en el que vivo.
 
 626
@@ -2780,7 +2780,7 @@ y a quien se confía la voluntad de la Hoja.
 632
 00:57:35,524 --> 00:57:38,860
 <i>en la historia de la organización
-llamada la Aldea de la Hoja...</i>
+llamada la Villa de la Hoja...</i>
 
 633
 00:57:46,212 --> 00:57:51,217
@@ -2794,7 +2794,7 @@ mucho más que una simple organización!
 
 635
 00:58:01,603 --> 00:58:03,229
-En la Aldea de la Hoja,
+En la Villa de la Hoja,
 
 636
 00:58:03,605 --> 00:58:06,858
@@ -2804,11 +2804,11 @@ muchos shinobi...
 637
 00:58:07,066 --> 00:58:11,112
 y viven y luchan...
-y mueren para proteger la aldea.
+y mueren para proteger la Villa.
 
 638
 00:58:37,597 --> 00:58:40,058
-La gente de esta aldea...
+La gente de esta Villa...
 
 639
 00:58:40,099 --> 00:58:42,727
@@ -2848,7 +2848,7 @@ del Primer y el Segundo Hokage...
 647
 00:59:25,895 --> 00:59:30,066
 Por mucho que ataques
-esta Aldea de la Hoja Oculta...
+esta Villa Oculta de la Hoja...
 
 648
 00:59:30,316 --> 00:59:35,863
@@ -3006,7 +3006,7 @@ mi alma también será devorada.
 683
 01:04:59,186 --> 01:05:01,856
 Esta es la técnica del héroe
-que una vez salvó nuestra aldea.
+que una vez salvó nuestra Villa.
 
 684
 01:05:02,231 --> 01:05:06,277
@@ -3382,7 +3382,7 @@ Eso sí, solo si consigues derrotarme.
 769
 01:13:12,262 --> 01:13:14,973
 Yo soy del clan Aburame
-de la Aldea de la Hoja...
+de la Villa de la Hoja...
 
 770
 01:13:15,759 --> 01:13:19,578
@@ -4889,7 +4889,7 @@ el poder de la arena.
 1119
 01:48:02,809 --> 01:48:06,980
 Con el tiempo, tu existencia se volvería
-demasiado peligrosa para la aldea.
+demasiado peligrosa para la Villa.
 
 1120
 01:48:09,566 --> 01:48:10,942
@@ -4955,12 +4955,12 @@ Mi hermana no eligió tenerte.
 1134
 01:49:09,166 --> 01:49:11,377
 Mi hermana se convirtió en un sacrificio
-para la aldea,
+para la Villa,
 
 1135
 01:49:11,589 --> 01:49:13,924
 ¡y murió mientras
-maldecía esta aldea!
+maldecía esta Villa!
 
 1136
 01:49:15,643 --> 01:49:17,312
@@ -5027,7 +5027,7 @@ de mi hermana,
 1150
 01:50:02,142 --> 01:50:05,062
 que murió odiando y maldiciendo
-esta aldea...
+esta Villa...
 
 1151
 01:50:06,745 --> 01:50:08,788
@@ -6394,7 +6394,7 @@ suéltame de una vez por todas.
 1466
 02:16:10,620 --> 02:16:16,126
 No voy a dejar que tus ambiciones
-sigan interfiriendo con la aldea... más tiempo...
+sigan interfiriendo con la Villa... más tiempo...
 
 1467
 02:16:16,426 --> 02:16:21,514
@@ -6412,7 +6412,7 @@ Como Tercer Hokage,
 1470
 02:16:27,311 --> 02:16:31,815
 ¿estás diciendo que todavía tienes
-el poder para salvar esta aldea?
+el poder para salvar esta Villa?
 
 1471
 02:16:32,851 --> 02:16:37,272
@@ -6422,7 +6422,7 @@ la situación actual?!
 1472
 02:16:38,024 --> 02:16:41,866
 ¡No subestimes a los shinobi
-de esta aldea!
+de esta Villa!
 
 1473
 02:16:53,496 --> 02:16:56,208
@@ -6466,7 +6466,7 @@ ni un paso más allá de aquí!
 1482
 02:18:19,596 --> 02:18:21,973
 Los Hyuga son el clan más fuerte
-de la Aldea de la Hoja.
+de la Villa de la Hoja.
 
 1483
 02:18:22,294 --> 02:18:23,586
@@ -6540,7 +6540,7 @@ Kuromaru... ¡vamos!
 
 1500
 02:19:35,325 --> 02:19:36,868
-Para proteger la aldea,
+Para proteger la Villa,
 
 1501
 02:19:36,975 --> 02:19:41,271
@@ -6773,7 +6773,7 @@ arde un fuego...</i>
 1552
 02:24:11,684 --> 02:24:14,356
 <i>La sombra del fuego
-iluminará la aldea...</i>
+iluminará la Villa...</i>
 
 1553
 02:24:31,663 --> 02:24:34,791
@@ -7445,7 +7445,7 @@ en sus corazones,</i>
 
 1705
 02:39:45,615 --> 02:39:49,404
-<i>Y brillará sobre esta aldea,
+<i>Y brillará sobre esta Villa,
 y velará y nos protegerá.</i>
 
 1706

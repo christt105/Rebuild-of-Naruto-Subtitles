@@ -13,7 +13,7 @@ De verdad que no se pudo evitar...
 
 4
 00:00:09,049 --> 00:00:11,440
-Dada la situación de la aldea...
+Dada la situación de la Villa...
 
 5
 00:00:16,891 --> 00:00:17,678
@@ -395,7 +395,7 @@ Perdiendo el tiempo con mis compañeros.
 
 93
 00:11:25,643 --> 00:11:27,228
-Por eso abandoné la aldea.
+Por eso abandoné la Villa.
 
 94
 00:11:28,187 --> 00:11:29,939
@@ -541,7 +541,7 @@ el clan Uchiha siempre ha estado
 126
 00:14:16,379 --> 00:14:19,215
 encargado de proteger
-al pueblo y la paz de esta aldea.
+al pueblo y la paz de esta Villa.
 
 127
 00:14:19,942 --> 00:14:24,321
@@ -561,7 +561,7 @@ pertenecen a la Policía de aquí.
 130
 00:14:33,497 --> 00:14:35,916
 Y contribuyen a mantener
-la paz en la aldea.
+la paz en la Villa.
 
 131
 00:14:37,129 --> 00:14:40,090
@@ -904,7 +904,7 @@ a nuestro clan
 
 208
 00:20:19,076 --> 00:20:20,870
-con los altos cargos de la aldea.
+con los altos cargos de la Villa.
 
 209
 00:20:22,215 --> 00:20:23,884
@@ -2588,7 +2588,7 @@ Voy a dejarte inconsciente...
 
 590
 00:54:52,481 --> 00:54:54,998
-¡y a arrastrarte de vuelta a la aldea
+¡y a arrastrarte de vuelta a la Villa
 si hace falta!
 
 591
@@ -4514,7 +4514,7 @@ Haré que los ANBU te vigilen
 1030
 01:49:12,245 --> 01:49:15,421
 y, según el caso,
-te prohibiré salir de la aldea.
+te prohibiré salir de la Villa.
 
 1031
 01:49:17,658 --> 01:49:19,785

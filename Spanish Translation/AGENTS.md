@@ -75,6 +75,10 @@ session on a single episode before. Concretely:
 4. Your own judgment — only when none of the above applies, and only for
    genuinely new terms.
 
+Shinobi villages are always «Villa», never «aldea». `check_episode.py --strict`
+fails on any «aldea» that is not listed in
+`Terminology/non-shinobi-villages.yml` (ordinary civilian villages only).
+
 ## Staging new or uncertain terminology
 
 Never edit `naruto_glosario_es_es.yml` directly during a translation task.
